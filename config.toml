@@ -85,6 +85,14 @@ under_max_sobre_media = 1.3  # "menos de X.5" con X <= media +30%
 # En el backtest los "X o más" de este nivel acertaron ~5 puntos menos de lo previsto: se corrige
 ajuste_over = 0.05
 
+[combinada]
+# Combinada diaria solo con picks de VALOR, uno por partido, hasta llegar a la cuota objetivo.
+# Las cuotas se multiplican: 1,35 x 1,35 = 1,82. Para cuota 5 suelen hacer falta 5-6 selecciones.
+activa = true
+cuota_objetivo = 5.0
+min_selecciones = 3
+max_selecciones = 8
+
 [mercados]
 # Qué estadísticas analizar (quita las que no quieras)
 activos = ["PTS", "REB", "AST", "3PM", "STL", "BLK", "PRA", "PR", "PA", "RA"]

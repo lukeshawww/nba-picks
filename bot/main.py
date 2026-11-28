@@ -12,7 +12,7 @@ from datetime import date, datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from . import data, espn, games as games_mod, props, report, tracker
+from . import combo, data, espn, games as games_mod, props, report, tracker
 
 ROOT = Path(__file__).resolve().parent.parent
 ET = ZoneInfo("America/New_York")
@@ -114,6 +114,8 @@ def run(day: date | None = None) -> None:
     for p in player_picks:
         p["matchup"] = by_id[p["game_id"]]["matchup"]
 
+    combinada = combo.build(player_picks, slate, cfg) if slate else None
+
     game_picks = []
     pmin = cfg["partidos"]["probabilidad_minima_ganador"]
     for g in slate:
@@ -134,7 +136,8 @@ def run(day: date | None = None) -> None:
     started = [g for g in slate if g["status"] != "STATUS_SCHEDULED"]
     if slate and not started:
         tracker.save_picks(today, {"date": today, "generated": now_et.isoformat(), "props": player_picks,
-                                   "games": [{"game_id": g["game_id"]} for g in slate], "game_picks": game_picks})
+                                   "games": [{"game_id": g["game_id"]} for g in slate], "game_picks": game_picks,
+                                   "combinada": combinada})
     elif started:
         print(f"   {len(started)} partidos ya empezados: no se sobrescriben los picks guardados")
 
@@ -142,7 +145,7 @@ def run(day: date | None = None) -> None:
     report.render(
         out_dir=ROOT / "site", day=today, generated=datetime.now(tz).strftime("%d/%m/%Y %H:%M"),
         slate=slate, game_info=game_info, ctx=ctx, player_picks=player_picks, cfg=cfg,
-        record=tracker.summary(hist), next_day=next_day,
+        record=tracker.summary(hist), next_day=next_day, combinada=combinada,
     )
     print(f"   {len(player_picks)} picks de jugador, {sum(1 for g in game_picks if g['market']=='ganador')} de ganador")
 

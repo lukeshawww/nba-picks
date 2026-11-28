@@ -57,6 +57,31 @@ def grade(games: pd.DataFrame, players: pd.DataFrame, today: str) -> pd.DataFram
                         "mercado": p["stat_name"], "seleccion": f"{p['player']} {p['label']} {p['stat_name'].lower()}",
                         "prob": p["prob"], "resultado": res, "real": real})
 
+        cb = data.get("combinada")
+        if cb and cb.get("legs"):
+            ok, prob, cuota, n_hit, n_valid = True, 1.0, 1.0, 0, 0
+            for leg in cb["legs"]:
+                key = (leg["game_id"], leg["player_id"])
+                if key not in pidx.index:
+                    continue
+                row = pidx.loc[key]
+                if isinstance(row, pd.DataFrame):
+                    row = row.iloc[0]
+                if int(row["dnp"]) == 1:
+                    continue  # selección nula (cuota 1), como en bet365
+                v = float(row[leg["stat"]])
+                hit = v >= leg["line"] if leg["direction"] == "over" else v < leg["line"]
+                n_valid += 1
+                n_hit += int(hit)
+                ok &= bool(hit)
+                prob *= leg["prob"]
+                cuota *= 1 / leg["prob"]
+            new.append({"date": day, "game_id": "", "partido": f"{len(cb['legs'])} partidos", "tipo": "combinada",
+                        "nivel": "combinada", "mercado": "Combinada",
+                        "seleccion": f"Combinada de {len(cb['legs'])} (cuota justa {cuota:.2f})",
+                        "prob": round(prob, 4), "resultado": int(ok) if n_valid else "nula",
+                        "real": f"{n_hit}/{n_valid}"})
+
         for gp in data.get("game_picks", []):
             res, real = "nula", ""
             if gp["game_id"] in gidx.index:
@@ -94,7 +119,7 @@ def summary(hist: pd.DataFrame) -> dict:
                 "pct": float(df["resultado"].mean()), "prob_media": float(df["prob"].mean())}
 
     out["global"] = block(h)
-    names = {"seguro": "Jugador · seguros (~90%)", "valor": "Jugador · valor (1,35-1,50)", "partido": "Partido"}
+    names = {"seguro": "Jugador · seguros (~90%)", "valor": "Jugador · valor (1,35-1,50)", "partido": "Partido", "combinada": "Combinada del día"}
     out["por_nivel"] = [{"nivel": names.get(n, n), **block(d)} for n, d in h.groupby(h["nivel"].fillna("seguro"))]
     out["por_mercado"] = sorted(({"mercado": m, **block(d)} for m, d in h.groupby("mercado")), key=lambda x: -x["n"])
     days = sorted(h["date"].unique())

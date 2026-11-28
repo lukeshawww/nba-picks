@@ -71,6 +71,25 @@ header.top .meta { display: grid; gap: 6px }
 .wp div { display: grid; place-items: center; color: #fff; min-width: 36px }
 .wp .a { background: var(--away) } .wp .h { background: var(--accent) }
 
+/* combinada */
+.combo { background: var(--panel); border: 1px solid var(--value); border-radius: 14px; overflow: hidden }
+.combo-head { display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: end; justify-content: space-between; padding: 16px 18px; background: var(--value-soft) }
+.combo-head .eyebrow { color: var(--value) }
+.combo-total { display: flex; gap: 18px; flex-wrap: wrap }
+.combo-total div { display: grid }
+.combo-total b { font-family: var(--display); font-size: 2rem; line-height: 1; color: var(--value) }
+.combo-total span { font-size: .72rem; text-transform: uppercase; letter-spacing: .07em; color: var(--muted) }
+.leg { display: grid; grid-template-columns: 56px minmax(0, 1fr) auto; gap: 4px 14px; padding: 12px 18px; border-top: 1px solid var(--line); align-items: center }
+.leg .hr { font-family: var(--display); font-weight: 700; font-size: 1.05rem }
+.leg .hr small { display: block; font-family: var(--body); font-weight: 500; font-size: .75rem; color: var(--muted) }
+.leg .what { display: grid; min-width: 0 }
+.leg .what a { font-size: .8rem; color: var(--muted); text-decoration: none }
+.leg .what a:hover { color: var(--accent) }
+.leg .odds { text-align: right; display: grid }
+.leg .odds b { font-family: var(--display); font-size: 1.2rem }
+.combo-foot { padding: 12px 18px; border-top: 1px solid var(--line); font-size: .85rem; color: var(--muted); display: grid; gap: 4px }
+.combo-foot b { color: var(--ink) }
+
 /* página de partido */
 .back { font-weight: 600; text-decoration: none; color: var(--accent); justify-self: start }
 .ghead { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; overflow: hidden }
@@ -188,6 +207,38 @@ td.r, th.r { text-align: right }
     </div>
   </header>
 
+  {% if combo %}
+  <section class="combo" aria-labelledby="combo-t">
+    <div class="combo-head">
+      <div style="display:grid; gap:4px">
+        <span class="eyebrow">Combinada del día · solo picks de valor</span>
+        {% set ngames = combo.legs | map(attribute='game_id') | unique | list | length %}
+        <h2 id="combo-t">{{ combo.legs | length }} selecciones de {{ ngames }} partidos</h2>
+      </div>
+      <div class="combo-total">
+        <div><b>{{ "%.2f" | format(combo.cuota_justa) }}</b><span>Cuota mín. total</span></div>
+        <div><b>{{ combo.prob | pct }}</b><span>Probabilidad</span></div>
+      </div>
+    </div>
+    {% for l in combo.legs %}
+    <div class="leg">
+      <span class="hr">{{ l.start_local.split(' ')[1] }}<small>{{ l.start_local.split(' ')[0] }}</small></span>
+      <div class="what">
+        <span><b>{{ l.player }}</b> <span class="muted small">{{ l.team }}</span></span>
+        <span class="sel {{ l.direction }}">{{ l.label }} <small>{{ l.stat_name }}</small></span>
+        <a href="#p-{{ l.game_id }}">{{ l.matchup }} · L10 {{ l.h10 }}/{{ l.n10 }} · temp. {{ l.hS }}/{{ l.nS }} →</a>
+      </div>
+      <div class="odds"><b>{{ l.prob | odds }}</b><span class="muted small">{{ l.prob | pct }}</span></div>
+    </div>
+    {% endfor %}
+    <div class="combo-foot">
+      <span>Cuota total = {% for l in combo.legs %}{{ l.prob | odds }}{% if not loop.last %} × {% endif %}{% endfor %} = <b>{{ "%.2f" | format(combo.cuota_justa) }}</b>. Las cuotas se multiplican, igual que las probabilidades.</span>
+      <span><b>Apuesta solo si bet365 paga {{ "%.2f" | format(combo.cuota_justa) }} o más en total.</b> Si alguna selección sale por debajo de su cuota mín., cámbiala por otra de valor del mismo partido.</span>
+      <span>Con esta probabilidad sale ~1 de cada {{ (1 / combo.prob) | round | int }} jornadas: apuesta siempre la misma cantidad pequeña. Si un jugador no juega, bet365 anula esa selección y la cuota baja.</span>
+    </div>
+  </section>
+  {% endif %}
+
   {% if not slate %}
   <div class="nogames">
     <span class="eyebrow">Día libre</span>
@@ -223,6 +274,7 @@ td.r, th.r { text-align: right }
     <h3 style="color: var(--ink)">Cómo leerlo</h3>
     <p><b>Seguros (~90%):</b> se han cumplido en al menos 9 de los últimos 10 partidos y casi toda la temporada. Cuotas muy bajas, ideales para combinar.</p>
     <p><b>Valor (cuota 1,35–1,50):</b> líneas cerca de la media del jugador que se cumplen ~3 de cada 4 veces. Mira la <b>cuota mín.</b>: apuesta solo si bet365 paga esa cuota o más. Si paga menos, a la larga pierdes aunque aciertes a menudo.</p>
+    <p><b>Combinada del día:</b> los picks de valor más consistentes, uno por partido y sin dudosos, hasta superar cuota {{ cfg.combinada.cuota_objetivo | default(5) }}. En el backtest de noviembre salió 5 de 20 jornadas (25%, previsto 20%).</p>
     <p><b>Probabilidad:</b> mezcla el acierto histórico (lo reciente pesa más) con un modelo de ritmo por minuto × minutos previstos × rival, con menos minutos en back-to-back o si se prevé paliza. Calibrada con backtest. Excluye lesionados ("Out") y marca dudosos.</p>
     <p>Análisis estadístico, no garantía. Juega con responsabilidad. +18.</p>
   </section>

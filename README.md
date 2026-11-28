@@ -6,6 +6,7 @@ Cada día analiza la jornada de la NBA y publica una web con los props de jugado
   - **Seguros (~90%):** cuotas de ~1,05–1,15, ideales para combinar.
   - **Valor (~75%):** líneas cerca de la media del jugador, pensadas para cuotas de **1,35–1,50**.
   - Puntos, rebotes, asistencias, triples, robos, tapones y combinados (P+R+A, P+R, P+A, R+A), tanto "X o más" como "menos de X.5".
+- **Combinada del día:** solo con picks de valor, uno por partido (dos en jornadas cortas, de equipos contrarios), hasta superar **cuota 5**. Muestra la cuota mínima total, que es el producto de las cuotas de cada selección.
 - **Web por partidos:** la portada lista los partidos del día; al pulsar uno ves todo lo de ese partido (ganador, totales, bajas, seguros y valor).
 - **Partido:** probabilidad de ganador y líneas alternativas de total de puntos (más de / menos de) al ~90%.
 - **Contexto:** excluye a los lesionados ("Out"), marca a los dudosos y los back-to-back, avisa de bajas importantes de compañeros y de posibles palizas. Los días sin partidos indica cuándo es la próxima jornada.
@@ -51,11 +52,14 @@ Todo es configurable sin tocar código. En la sección `[valor]` puedes mover la
 |---|---|---|---|
 | Props de jugador · seguros | 1.132 | **92,0%** | 90,9% |
 | Props de jugador · valor | 1.321 | **76,2%** | 74,4% (cuota justa media 1,34) |
+| Combinada del día (cuota ≥5) | 20 jornadas | **5/20 (25%)** | 20,1% (cuota justa media 5,24) |
 | Total alternativo "más de" | 147 | 90,5% | 90% |
 | Total alternativo "menos de" | 147 | 91,2% | 90% |
 | Favorito del partido | 147 | 67,3% | 67,7% |
 
 El backtest no conoce el parte de lesiones histórico (los que no jugaron cuentan como apuesta nula). Es una muestra de 3 semanas a principio de temporada, así que el historial real de la web es la referencia que irá contando.
+
+**Sobre la combinada:** a cuota justa el backtest gana dinero, pero con un margen de la casa de ~5% por selección habría perdido un 8%. Por eso solo hay que jugarla cuando bet365 paga la **cuota mín. total** o más. Si alguna selección sale peor, cámbiala por otra de valor del mismo partido.
 
 ## Ejecutarlo en tu ordenador (opcional)
 

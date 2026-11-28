@@ -27,7 +27,8 @@ def _odds(p) -> str:
     return "—" if not p else f"{1 / p:.2f}"
 
 
-def render(out_dir: Path, day: str, generated: str, slate, game_info, ctx, player_picks, cfg, record, next_day):
+def render(out_dir: Path, day: str, generated: str, slate, game_info, ctx, player_picks, cfg, record, next_day,
+           combinada=None):
     env = Environment(loader=FileSystemLoader(TEMPLATES), autoescape=select_autoescape(["html", "j2"]))
     env.filters["pct"] = _pct
     env.filters["odds"] = _odds
@@ -43,7 +44,7 @@ def render(out_dir: Path, day: str, generated: str, slate, game_info, ctx, playe
     body = tpl.render(day=day, generated=generated, slate=slate, gi=game_info, ctx=ctx, by_game=by_game,
                       n_seguro=sum(1 for p in player_picks if p.get("tier") == "seguro"),
                       n_valor=sum(1 for p in player_picks if p.get("tier") == "valor"), stats=stats, stat_names=names,
-                      cfg=cfg, rec=record, next_day=next_day)
+                      cfg=cfg, rec=record, next_day=next_day, combo=combinada)
     out_dir.mkdir(parents=True, exist_ok=True)
     # fragmento (para vista previa) + documento completo (para GitHub Pages)
     (out_dir / "fragment.html").write_text(body, encoding="utf-8")
@@ -51,5 +52,5 @@ def render(out_dir: Path, day: str, generated: str, slate, game_info, ctx, playe
         '<!doctype html>\n<html lang="es">\n<head>\n<meta charset="utf-8">\n'
         '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n'
         "</head>\n<body>\n" + body + "\n</body>\n</html>\n", encoding="utf-8")
-    (out_dir / "picks.json").write_text(json.dumps({"date": day, "props": player_picks, "games": game_info},
+    (out_dir / "picks.json").write_text(json.dumps({"date": day, "props": player_picks, "games": game_info, "combinada": combinada},
                                                    ensure_ascii=False, default=str), encoding="utf-8")
