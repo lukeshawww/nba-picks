@@ -1,0 +1,53 @@
+name: Picks NBA diarios
+
+on:
+  schedule:
+    # Horas en UTC (Madrid = UTC+1 en invierno). GitHub puede retrasar unos minutos cada ejecución.
+    - cron: "17 15 * * *"   # 16:17 Madrid · 10:17 Nueva York: primera versión del día
+    - cron: "47 21 * * *"   # 22:47 Madrid · 16:47 Nueva York: tras el parte de lesiones de la tarde
+    - cron: "23 23 * * *"   # 00:23 Madrid · 18:23 Nueva York: justo antes de los partidos de las 19:00
+  workflow_dispatch: {}     # botón "Run workflow" para lanzarlo a mano
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: picks-nba
+  cancel-in-progress: false
+
+jobs:
+  picks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Analizar jornada
+        run: python -m bot.main
+
+      - name: Guardar datos e historial en el repositorio
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || git commit -m "Datos $(date -u +%F_%H%M)"
+          git pull --rebase --autostash && git push
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deployment
+        uses: actions/deploy-pages@v4

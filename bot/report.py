@@ -1,0 +1,54 @@
+"""Genera la web estática (site/index.html) con Jinja2."""
+from __future__ import annotations
+
+import json
+from pathlib import Path
+
+from jinja2 import Environment, FileSystemLoader, select_autoescape
+
+TEMPLATES = Path(__file__).resolve().parent / "templates"
+
+DIAS = ["lunes", "martes", "miércoles", "jueves", "viernes", "sábado", "domingo"]
+MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre",
+         "octubre", "noviembre", "diciembre"]
+
+
+def _fecha_larga(iso: str) -> str:
+    from datetime import date
+    d = date.fromisoformat(iso)
+    return f"{DIAS[d.weekday()]} {d.day} de {MESES[d.month - 1]}"
+
+
+def _pct(x) -> str:
+    return "—" if x is None else f"{round(100 * x)}%"
+
+
+def _odds(p) -> str:
+    return "—" if not p else f"{1 / p:.2f}"
+
+
+def render(out_dir: Path, day: str, generated: str, slate, game_info, ctx, player_picks, cfg, record, next_day):
+    env = Environment(loader=FileSystemLoader(TEMPLATES), autoescape=select_autoescape(["html", "j2"]))
+    env.filters["pct"] = _pct
+    env.filters["odds"] = _odds
+    env.filters["fecha"] = _fecha_larga
+    tpl = env.get_template("page.html.j2")
+
+    by_game = {}
+    for p in player_picks:
+        by_game.setdefault(p["game_id"], []).append(p)
+    stats = sorted({p["stat"] for p in player_picks}, key=lambda s: ["PTS", "REB", "AST", "3PM", "STL", "BLK", "PRA", "PR", "PA", "RA"].index(s))
+    names = {p["stat"]: p["stat_name"] for p in player_picks}
+
+    body = tpl.render(day=day, generated=generated, slate=slate, gi=game_info, ctx=ctx, by_game=by_game,
+                      top=player_picks[:15], n_picks=len(player_picks), stats=stats, stat_names=names,
+                      cfg=cfg, rec=record, next_day=next_day)
+    out_dir.mkdir(parents=True, exist_ok=True)
+    # fragmento (para vista previa) + documento completo (para GitHub Pages)
+    (out_dir / "fragment.html").write_text(body, encoding="utf-8")
+    (out_dir / "index.html").write_text(
+        '<!doctype html>\n<html lang="es">\n<head>\n<meta charset="utf-8">\n'
+        '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n'
+        "</head>\n<body>\n" + body + "\n</body>\n</html>\n", encoding="utf-8")
+    (out_dir / "picks.json").write_text(json.dumps({"date": day, "props": player_picks, "games": game_info},
+                                                   ensure_ascii=False, default=str), encoding="utf-8")

@@ -1,0 +1,79 @@
+# Picks NBA (bot de estadísticas)
+
+Cada día analiza la jornada de la NBA y publica una web con los props de jugador y de partido que se han cumplido en ~90% de los casos:
+
+- **Jugadores:** puntos, rebotes, asistencias, triples, robos, tapones y combinados (P+R+A, P+R, P+A, R+A). Tanto "X o más" como "menos de X.5".
+- **Partido:** probabilidad de ganador y líneas alternativas de total de puntos (más de / menos de) al ~90%.
+- **Contexto:** excluye a los lesionados ("Out"), marca a los dudosos y los back-to-back, avisa de bajas importantes de compañeros y de posibles palizas. Los días sin partidos indica cuándo es la próxima jornada.
+- **Historial:** al día siguiente corrige sus propios picks y muestra el % de acierto real.
+
+**Coste: 0 €.** Usa las APIs públicas de ESPN (sin clave), GitHub Actions y GitHub Pages (gratis en repositorios públicos).
+
+## Puesta en marcha (10 minutos, una sola vez)
+
+1. Crea una cuenta en [github.com](https://github.com) si no tienes.
+2. Crea un repositorio **público** nuevo (por ejemplo `nba-picks`). GitHub Pages es gratis solo en repos públicos.
+3. Sube todos los archivos de esta carpeta al repositorio. Puedes hacerlo desde la web con *Add file → Upload files*, arrastrando también las carpetas `.github`, `bot` y `data`.
+4. En el repositorio, ve a **Settings → Pages** y en *Source* elige **GitHub Actions**.
+5. Ve a **Settings → Actions → General → Workflow permissions** y marca **Read and write permissions**. Guarda.
+6. Ve a la pestaña **Actions**, elige *Picks NBA diarios*, pulsa **Run workflow** y espera unos 2 minutos.
+7. Tu web estará en `https://TU_USUARIO.github.io/nba-picks/`. Guárdala en favoritos del móvil.
+
+A partir de ahí se ejecuta sola 3 veces al día: 16:17, 22:47 y 00:23 (hora de Madrid). La última pasada recoge el parte de lesiones de justo antes de los partidos.
+
+> Si el repositorio pasa 60 días sin actividad, GitHub pausa las tareas programadas. Como el bot guarda datos cada día, eso no debería pasar.
+
+## Cómo leer la web
+
+| Columna | Significado |
+|---|---|
+| **Selección** | `15+` = 15 o más (formato "hitos" de bet365). `Menos de 6.5` = 6 o menos. |
+| **Prob.** | Probabilidad corregida por el modelo. No es el simple 9/10: tiene en cuenta muestra, minutos, rival y descanso. |
+| **Cuota mín.** | Cuota a partir de la cual la apuesta tiene valor. Si bet365 paga menos, a la larga pierdes dinero aunque aciertes mucho. |
+| **L10 / Temp.** | Veces que se habría cumplido en los últimos 10 partidos y en toda la temporada. |
+| **Últimos 10** | Valor real de cada partido (verde = cumplido, rojo = fallado), del más antiguo al más reciente. |
+
+## Ajustes (`config.toml`)
+
+Todo es configurable sin tocar código: umbrales (90% en los últimos 10, 85% en la temporada, probabilidad mínima 88%), minutos mínimos, qué estadísticas analizar, las líneas de cada mercado, si excluir a los dudosos, el peso de la línea de mercado en los partidos, etc. Edita el archivo desde la web de GitHub (icono del lápiz) y se aplicará en la siguiente ejecución.
+
+**Al empezar cada temporada nueva**, cambia `inicio_temporada` a la fecha del primer partido de temporada regular.
+
+## Fiabilidad (backtest)
+
+`python -m bot.backtest --desde 2026-11-06 --hasta 2026-11-25` simula el bot en jornadas pasadas, usando solo los datos previos a cada día:
+
+| | Picks | Acierto real | Prob. media del modelo |
+|---|---|---|---|
+| Props de jugador | 1.132 | **92,0%** | 90,9% |
+| Total alternativo "más de" | 147 | 90,5% | 90% |
+| Total alternativo "menos de" | 147 | 91,2% | 90% |
+| Favorito del partido | 147 | 67,3% | 67,7% |
+
+El backtest no conoce el parte de lesiones histórico (los que no jugaron cuentan como apuesta nula). Es una muestra de 3 semanas a principio de temporada, así que el historial real de la web es la referencia que irá contando.
+
+## Ejecutarlo en tu ordenador (opcional)
+
+```bash
+pip install -r requirements.txt
+python -m bot.main                     # jornada de hoy
+python -m bot.main --fecha 2026-12-01  # otra fecha
+```
+
+La web se genera en `site/index.html`.
+
+## Estructura
+
+```
+bot/espn.py      descarga de ESPN (calendario, box scores, lesiones, líneas DraftKings)
+bot/data.py      histórico de la temporada en data/*.csv (incremental)
+bot/props.py     análisis de props de jugador
+bot/games.py     ganador y totales (ratings ataque/defensa + mercado)
+bot/tracker.py   guarda picks y los corrige con el resultado real
+bot/report.py    genera la web
+bot/backtest.py  simulación en jornadas pasadas
+```
+
+## Aviso
+
+Esto es análisis estadístico, no una garantía ni un consejo financiero. Un 90% falla 1 de cada 10 veces, y en combinadas los fallos se multiplican: 5 selecciones al 90% salen juntas solo el 59% de las veces. Juega solo lo que puedas permitirte perder. +18.

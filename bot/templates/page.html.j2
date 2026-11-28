@@ -1,0 +1,310 @@
+<title>Picks NBA {{ day }}</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap">
+<style>
+/* Layout: hoja de scouting. Resumen arriba, una ficha por partido, historial al final. */
+:root {
+  --bg: #F3F5F8; --panel: #FFFFFF; --ink: #131A24; --muted: #5B6676; --line: #DCE1E8;
+  --accent: #D9531E; --accent-soft: #FBE7DD;
+  --good: #1E8A4C; --good-soft: #DDF2E5; --bad: #C2333A; --bad-soft: #F8E0E1; --warn: #9A6A00; --warn-soft: #FBF0D2;
+  --display: "Barlow Condensed", "Arial Narrow", "Roboto Condensed", sans-serif;
+  --body: "Barlow", "Segoe UI", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0E131B; --panel: #161D28; --ink: #E7ECF2; --muted: #93A0B2; --line: #283243;
+  --accent: #F2763F; --accent-soft: #3A2318;
+  --good: #4CC27E; --good-soft: #15301F; --bad: #F0686E; --bad-soft: #3A1B1E; --warn: #E3B341; --warn-soft: #33290F;
+  color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0E131B; --panel: #161D28; --ink: #E7ECF2; --muted: #93A0B2; --line: #283243;
+  --accent: #F2763F; --accent-soft: #3A2318;
+  --good: #4CC27E; --good-soft: #15301F; --bad: #F0686E; --bad-soft: #3A1B1E; --warn: #E3B341; --warn-soft: #33290F;
+  color-scheme: dark }
+*, *::before, *::after { box-sizing: border-box }
+body { background: var(--bg); color: var(--ink); font-family: var(--body); font-size: 15px; line-height: 1.45; margin: 0 }
+.wrap { max-width: 1120px; margin: 0 auto; padding-block: 28px 56px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 28px }
+h1, h2, h3 { font-family: var(--display); font-weight: 700; margin: 0; text-wrap: balance; letter-spacing: .01em }
+h1 { font-size: clamp(2.1rem, 5vw, 3rem); line-height: 1 }
+h2 { font-size: 1.6rem; line-height: 1.1 }
+h3 { font-size: 1.3rem }
+.num, td, .strip, .kpi b { font-variant-numeric: tabular-nums }
+.eyebrow { font-family: var(--display); font-weight: 600; text-transform: uppercase; letter-spacing: .12em; font-size: .8rem; color: var(--accent) }
+.muted { color: var(--muted) }
+.small { font-size: .85rem }
+
+header.top { display: flex; flex-wrap: wrap; gap: 16px 32px; align-items: end; justify-content: space-between }
+header.top .meta { display: grid; gap: 6px }
+.kpis { display: flex; flex-wrap: wrap; gap: 10px }
+.kpi { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 10px 14px; min-width: 120px }
+.kpi b { display: block; font-family: var(--display); font-size: 1.7rem; line-height: 1 }
+.kpi span { font-size: .78rem; color: var(--muted); text-transform: uppercase; letter-spacing: .06em }
+
+.filters { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; position: sticky; top: env(safe-area-inset-top, 0px);
+  z-index: 5; background: var(--bg); padding-block: 10px }
+.chip { font: 600 .85rem var(--body); border: 1px solid var(--line); background: var(--panel); color: var(--ink);
+  padding: 6px 12px; border-radius: 999px; cursor: pointer }
+.chip[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink) }
+.chip:focus-visible, input:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px }
+.filters input { font: inherit; padding: 6px 12px; border-radius: 999px; border: 1px solid var(--line); background: var(--panel); color: var(--ink); min-width: 0; width: 200px; max-width: 100% }
+
+.tbl-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 10px; background: var(--panel) }
+table { border-collapse: collapse; width: 100%; font-size: .92rem }
+th { font: 600 .72rem var(--body); text-transform: uppercase; letter-spacing: .07em; color: var(--muted); text-align: left;
+  padding: 10px 12px; border-bottom: 1px solid var(--line); white-space: nowrap }
+td { padding: 9px 12px; border-bottom: 1px solid var(--line); vertical-align: middle; white-space: nowrap }
+tr:last-child td { border-bottom: 0 }
+td.r, th.r { text-align: right }
+.player b { font-weight: 600 }
+.player .muted { font-size: .8rem }
+.sel { font-family: var(--display); font-weight: 700; font-size: 1.08rem; white-space: nowrap }
+.sel.over { color: var(--good) } .sel.under { color: var(--accent) }
+.prob { font-family: var(--display); font-weight: 700; font-size: 1.15rem }
+.bar { display: inline-block; width: 52px; height: 6px; border-radius: 3px; background: var(--line); vertical-align: middle; margin-left: 6px; overflow: hidden }
+.bar i { display: block; height: 100%; background: var(--good) }
+.strip { display: inline-flex; gap: 2px }
+.strip span { width: 22px; height: 22px; display: grid; place-items: center; font-size: .72rem; font-weight: 600; border-radius: 4px }
+.strip .h { background: var(--good-soft); color: var(--good) }
+.strip .m { background: var(--bad-soft); color: var(--bad) }
+.flag { display: inline-block; font-size: .72rem; font-weight: 600; padding: 2px 7px; border-radius: 999px; background: var(--warn-soft); color: var(--warn); margin: 1px 2px 1px 0 }
+.flag.info { background: var(--accent-soft); color: var(--accent) }
+
+.game { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; overflow: hidden }
+.game-head { display: grid; grid-template-columns: 1fr auto 1fr; gap: 12px; align-items: center; padding: 18px 20px; border-bottom: 1px solid var(--line) }
+.team { display: grid; gap: 2px; min-width: 0 }
+.team.home { text-align: right }
+.team .abbr { font-family: var(--display); font-weight: 700; font-size: 2rem; line-height: 1 }
+.team .nm { font-size: .85rem; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis }
+.vs { text-align: center; display: grid; gap: 2px }
+.vs .time { font-family: var(--display); font-weight: 700; font-size: 1.25rem }
+.game-body { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 }
+.cell { padding: 14px 20px; border-right: 1px solid var(--line); display: grid; gap: 6px; align-content: start; min-width: 0 }
+.cell:last-child { border-right: 0 }
+.cell .lbl { font: 600 .72rem var(--body); text-transform: uppercase; letter-spacing: .07em; color: var(--muted) }
+.wp { display: flex; height: 26px; border-radius: 6px; overflow: hidden; font: 700 .85rem var(--display) }
+.wp div { display: grid; place-items: center; color: #fff; min-width: 34px }
+.wp .a { background: #4B5B73 } .wp .h { background: var(--accent) }
+.pickbadge { font: 700 .8rem var(--display); letter-spacing: .05em; text-transform: uppercase; color: var(--good); background: var(--good-soft); padding: 2px 8px; border-radius: 6px; justify-self: start }
+.line-big { font-family: var(--display); font-weight: 700; font-size: 1.25rem }
+.game-props { border-top: 1px solid var(--line) }
+.game-props .tbl-wrap { border: 0; border-radius: 0 }
+.empty { padding: 14px 20px; color: var(--muted); font-size: .9rem }
+.notes { padding: 12px 20px; border-top: 1px solid var(--line); font-size: .85rem; color: var(--muted); display: grid; gap: 4px }
+.notes b { color: var(--ink); font-weight: 600 }
+
+.hist-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: 16px }
+.res-1 { color: var(--good); font-weight: 700 } .res-0 { color: var(--bad); font-weight: 700 } .res-nula { color: var(--muted) }
+.method { font-size: .9rem; color: var(--muted); max-width: 72ch; display: grid; gap: 8px }
+.method b { color: var(--ink) }
+.nogames { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 32px 24px; display: grid; gap: 8px }
+
+@media (max-width: 760px) {
+  .game-body { grid-template-columns: 1fr }
+  .cell { border-right: 0; border-bottom: 1px solid var(--line) }
+  .cell:last-child { border-bottom: 0 }
+  .hist-grid { grid-template-columns: 1fr }
+  .team .abbr { font-size: 1.6rem }
+  .game-head { padding: 14px 16px }
+  .filters { position: static }
+  .hide-sm { display: none }
+}
+@media (prefers-reduced-motion: no-preference) { .chip { transition: background .15s, color .15s } }
+</style>
+
+<div class="wrap">
+<header class="top">
+  <div class="meta">
+    <span class="eyebrow">Picks NBA · jornada del {{ day | fecha }}</span>
+    <h1>Lo que se cumple el {{ (cfg.umbrales.acierto_minimo_l10 * 100) | round | int }}% de las veces</h1>
+    <span class="muted small">Actualizado {{ generated }} · horas en {{ cfg.general.zona_horaria }} · solo estadísticas, sin cuotas de casas</span>
+  </div>
+  <div class="kpis">
+    <div class="kpi"><b>{{ slate | length }}</b><span>Partidos</span></div>
+    <div class="kpi"><b>{{ n_picks }}</b><span>Picks jugador</span></div>
+    {% if rec.global %}
+    <div class="kpi"><b>{{ rec.global.pct | pct }}</b><span>Acierto real ({{ rec.global.n }})</span></div>
+    {% endif %}
+  </div>
+</header>
+
+{% if not slate %}
+<section class="nogames">
+  <span class="eyebrow">Día libre</span>
+  <h2>Hoy no hay partidos de NBA</h2>
+  {% if next_day %}<p class="muted">La próxima jornada es el {{ next_day | fecha }}. El bot volverá a analizarla ese día.</p>{% endif %}
+</section>
+{% else %}
+
+{% if top %}
+<section style="display:grid; gap:12px">
+  <h2>Los más fiables de la noche</h2>
+  <div class="tbl-wrap">
+    <table>
+      <thead><tr><th>Jugador</th><th class="hide-sm">Partido</th><th>Selección</th><th class="r">Prob.</th><th class="r">Cuota mín.</th><th>Últimos 10 (antiguo → reciente)</th><th class="r hide-sm">Temp.</th></tr></thead>
+      <tbody>
+      {% for p in top %}
+        <tr>
+          <td class="player"><b>{{ p.player }}</b> <span class="muted">{{ p.team }}</span></td>
+          <td class="muted hide-sm">{{ p.matchup }}</td>
+          <td><span class="sel {{ p.direction }}">{{ p.label }}</span> <span class="muted small">{{ p.stat_name }}</span></td>
+          <td class="r"><span class="prob">{{ p.prob | pct }}</span></td>
+          <td class="r num">{{ p.prob | odds }}</td>
+          <td><span class="strip">{% for v in p.last10 %}<span class="{{ 'h' if p.last10_hit[loop.index0] else 'm' }}">{{ v }}</span>{% endfor %}</span></td>
+          <td class="r num hide-sm">{{ p.hS }}/{{ p.nS }}</td>
+        </tr>
+      {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  <p class="muted small">Prob. = probabilidad corregida por el modelo (no el simple X/10). Cuota mín. = cuota a partir de la cual la apuesta tendría valor según esa probabilidad: si bet365 paga menos, no compensa.</p>
+</section>
+{% endif %}
+
+<div class="filters" role="group" aria-label="Filtrar picks">
+  <button class="chip" type="button" data-f="all" aria-pressed="true" id="f-all">Todos</button>
+  {% for s in stats %}<button class="chip" type="button" data-f="{{ s }}" aria-pressed="false" id="f-{{ s }}">{{ stat_names[s] }}</button>{% endfor %}
+  <button class="chip" type="button" data-d="over" aria-pressed="false" id="d-over">Solo más de</button>
+  <button class="chip" type="button" data-d="under" aria-pressed="false" id="d-under">Solo menos de</button>
+  <input id="q" type="search" placeholder="Buscar jugador o equipo" aria-label="Buscar jugador o equipo">
+</div>
+
+{% for g in slate %}
+{% set info = gi[g.game_id] %}
+{% set c = ctx.get(g.game_id, {}) %}
+<article class="game" data-teams="{{ g.home }} {{ g.away }} {{ g.home_name }} {{ g.away_name }}">
+  <div class="game-head">
+    <div class="team"><span class="abbr">{{ g.away }}</span><span class="nm">{{ g.away_name }} · {{ g.away_record }}</span></div>
+    <div class="vs"><span class="time">{{ g.start_local.split(' ')[1] }}</span><span class="muted small">{{ g.start_local.split(' ')[0] }}{% if g.status != 'STATUS_SCHEDULED' %} · {{ g.status_text }}{% endif %}</span></div>
+    <div class="team home"><span class="abbr">{{ g.home }}</span><span class="nm">{{ g.home_name }} · {{ g.home_record }}</span></div>
+  </div>
+  <div class="game-body">
+    <div class="cell">
+      <span class="lbl">Ganador</span>
+      <div class="wp" role="img" aria-label="Probabilidad de victoria: {{ g.away }} {{ info.p_away | pct }}, {{ g.home }} {{ info.p_home | pct }}">
+        <div class="a" style="flex: {{ info.p_away }}">{{ info.p_away | pct }}</div>
+        <div class="h" style="flex: {{ info.p_home }}">{{ info.p_home | pct }}</div>
+      </div>
+      {% if info.is_pick %}<span class="pickbadge">Pick: gana {{ info.fav }} · {{ info.fav_p | pct }}</span>{% endif %}
+      <span class="muted small">Últimos 10: {{ g.away }} {{ info.away_hist.won }}-{{ info.away_hist.n - info.away_hist.won }} · {{ g.home }} {{ info.home_hist.won }}-{{ info.home_hist.n - info.home_hist.won }}
+      {% if g.market_details %}<br>Mercado ({{ g.market_provider }}): {{ g.market_details }}{% endif %}</span>
+    </div>
+    <div class="cell">
+      <span class="lbl">Total · más de ({{ info.p_over | pct }})</span>
+      <span class="line-big">Más de {{ info.over_line }}</span>
+      <span class="muted small">Previsto {{ info.total | round(1) }} pts{% if g.market_total %} · línea {{ g.market_total }}{% endif %}<br>
+      Partidos de {{ g.away }}: {{ info.away_hist.over }}/{{ info.away_hist.n }} · de {{ g.home }}: {{ info.home_hist.over }}/{{ info.home_hist.n }}</span>
+    </div>
+    <div class="cell">
+      <span class="lbl">Total · menos de ({{ info.p_under | pct }})</span>
+      <span class="line-big">Menos de {{ info.under_line }}</span>
+      <span class="muted small">Media últimos 10: {{ g.away }} {{ info.away_hist.avg_total | round(1) if info.away_hist.avg_total else '—' }} · {{ g.home }} {{ info.home_hist.avg_total | round(1) if info.home_hist.avg_total else '—' }}<br>
+      Partidos de {{ g.away }}: {{ info.away_hist.under }}/{{ info.away_hist.n }} · de {{ g.home }}: {{ info.home_hist.under }}/{{ info.home_hist.n }}</span>
+    </div>
+  </div>
+  {% set gp = by_game.get(g.game_id, []) %}
+  <div class="game-props">
+    {% if gp %}
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr><th>Jugador</th><th>Selección</th><th class="r">Prob.</th><th class="r">Cuota mín.</th><th class="r">L10</th><th class="r">Temp.</th><th>Últimos 10</th><th class="r">Media L10</th><th class="r">Previsto</th><th class="r">Min</th><th>Avisos</th></tr></thead>
+        <tbody>
+        {% for p in gp %}
+        <tr class="pk" data-stat="{{ p.stat }}" data-dir="{{ p.direction }}" data-q="{{ p.player | lower }} {{ p.team | lower }} {{ p.opp | lower }}">
+          <td class="player"><b>{{ p.player }}</b> <span class="muted">{{ p.team }} · {{ p.pos }}</span></td>
+          <td><span class="sel {{ p.direction }}">{{ p.label }}</span> <span class="muted small">{{ p.stat_name }}</span></td>
+          <td class="r"><span class="prob">{{ p.prob | pct }}</span><span class="bar"><i style="width: {{ (p.prob * 100) | round }}%"></i></span></td>
+          <td class="r num">{{ p.prob | odds }}</td>
+          <td class="r num">{{ p.h10 }}/{{ p.n10 }}</td>
+          <td class="r num">{{ p.hS }}/{{ p.nS }}</td>
+          <td><span class="strip">{% for v in p.last10 %}<span class="{{ 'h' if p.last10_hit[loop.index0] else 'm' }}">{{ v }}</span>{% endfor %}</span></td>
+          <td class="r num">{{ p.avg10 }}</td>
+          <td class="r num">{{ p.proj }}</td>
+          <td class="r num">{{ p.min10 }}</td>
+          <td>{% for f in p.flags %}<span class="flag{% if f.startswith('Sin ') %} info{% endif %}">{{ f }}</span>{% endfor %}</td>
+        </tr>
+        {% endfor %}
+        </tbody>
+      </table>
+    </div>
+    {% else %}
+    <p class="empty">Ningún jugador de este partido pasa los filtros de hoy.</p>
+    {% endif %}
+  </div>
+  {% set bh = c.get('bajas', {}) %}{% set dh = c.get('dudosos', {}) %}{% set b2 = c.get('b2b', {}) %}
+  <div class="notes">
+    <span><b>Bajas:</b> {{ g.away }}: {{ (bh.get(g.away_id) or ['ninguna']) | join(', ') }} · {{ g.home }}: {{ (bh.get(g.home_id) or ['ninguna']) | join(', ') }}</span>
+    {% if dh.get(g.away_id) or dh.get(g.home_id) %}<span><b>Dudosos:</b> {{ (dh.get(g.away_id, []) + dh.get(g.home_id, [])) | join(', ') }}</span>{% endif %}
+    {% if b2.get(g.away_id) or b2.get(g.home_id) %}<span><b>Back-to-back:</b> {% if b2.get(g.away_id) %}{{ g.away }} {% endif %}{% if b2.get(g.home_id) %}{{ g.home }}{% endif %} jugó ayer</span>{% endif %}
+  </div>
+</article>
+{% endfor %}
+{% endif %}
+
+<section style="display:grid; gap:12px" id="historial">
+  <h2>Historial de aciertos</h2>
+  {% if rec.global %}
+  <p class="muted small">El bot corrige solo los picks de días anteriores. Si el acierto real queda por debajo de la probabilidad media, el modelo es demasiado optimista y conviene subir los umbrales en <code>config.toml</code>.</p>
+  <div class="hist-grid">
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr><th>Mercado</th><th class="r">Picks</th><th class="r">Acierto</th><th class="r">Prob. media</th></tr></thead>
+        <tbody>
+          <tr><td><b>Todos</b></td><td class="r">{{ rec.global.n }}</td><td class="r"><b>{{ rec.global.pct | pct }}</b></td><td class="r">{{ rec.global.prob_media | pct }}</td></tr>
+          <tr><td>Últimos 7 días</td><td class="r">{{ rec.ult7.n }}</td><td class="r">{{ rec.ult7.pct | pct }}</td><td class="r">{{ rec.ult7.prob_media | pct }}</td></tr>
+          {% for m in rec.por_mercado %}<tr><td>{{ m.mercado }}</td><td class="r">{{ m.n }}</td><td class="r">{{ m.pct | pct }}</td><td class="r">{{ m.prob_media | pct }}</td></tr>{% endfor %}
+        </tbody>
+      </table>
+    </div>
+    <div class="tbl-wrap" style="max-height: 420px; overflow-y: auto">
+      <table>
+        <thead><tr><th>Fecha</th><th>Selección</th><th class="r">Real</th><th class="r">Resultado</th></tr></thead>
+        <tbody>
+        {% for r in rec.recientes %}
+          <tr><td class="muted">{{ r.date }}</td><td>{{ r.seleccion }} <span class="muted small">{{ r.partido }}</span></td><td class="r">{{ r.real }}</td>
+          <td class="r res-{{ r.resultado }}">{{ {'1': 'Acierto', '0': 'Fallo', 'nula': 'Nula'}[r.resultado | string] }}</td></tr>
+        {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </div>
+  {% else %}
+  <p class="muted">Todavía no hay picks corregidos. A partir de mañana aquí verás cuántos se han cumplido de verdad.</p>
+  {% endif %}
+</section>
+
+<section class="method">
+  <h3 style="color: var(--ink)">Cómo se calcula</h3>
+  <p><b>Filtro:</b> un pick sale si se cumplió al menos en el {{ (cfg.umbrales.acierto_minimo_l10*100)|round|int }}% de los últimos 10 partidos, en el {{ (cfg.umbrales.acierto_minimo_temporada*100)|round|int }}% de la temporada y la probabilidad corregida es de {{ (cfg.umbrales.probabilidad_minima*100)|round|int }}% o más. De cada estadística se muestra la línea más exigente que cumple.</p>
+  <p><b>Probabilidad corregida:</b> mitad acierto histórico ponderado (lo reciente pesa más, con suavizado para muestras cortas) y mitad modelo estadístico: ritmo por minuto × minutos previstos × lo que concede el rival, con menos minutos si es back-to-back o se prevé paliza.</p>
+  <p><b>Bajas:</b> se excluye a quien sale "Out" en el parte de ESPN y a quien lleva 2 partidos sin jugar sin explicación. Los dudosos salen marcados.</p>
+  <p><b>Partidos:</b> ganador y totales mezclan un modelo propio de ataque y defensa con la línea de DraftKings que publica ESPN. Las líneas de total son alternativas pensadas para cumplirse ~{{ (cfg.partidos.probabilidad_total*100)|round|int }}% de las veces.</p>
+  <p>Esto es análisis estadístico, no una garantía. Un 90% también falla 1 de cada 10 veces, y con cuotas muy bajas un solo fallo se come muchos aciertos. Juega con responsabilidad. Solo mayores de 18 años.</p>
+</section>
+</div>
+
+<script>
+(function () {
+  var stat = "all", dir = null, q = "";
+  var chips = document.querySelectorAll(".chip[data-f]"), dchips = document.querySelectorAll(".chip[data-d]");
+  function apply() {
+    document.querySelectorAll("article.game").forEach(function (g) {
+      var vis = 0, teamMatch = !q || (g.getAttribute("data-teams") || "").toLowerCase().indexOf(q) >= 0;
+      g.querySelectorAll("tr.pk").forEach(function (r) {
+        var ok = (stat === "all" || r.dataset.stat === stat) && (!dir || r.dataset.dir === dir) &&
+                 (!q || teamMatch || r.dataset.q.indexOf(q) >= 0);
+        r.hidden = !ok; if (ok) vis++;
+      });
+      g.hidden = !!q && !teamMatch && vis === 0;
+    });
+  }
+  chips.forEach(function (c) { c.addEventListener("click", function () {
+    stat = c.dataset.f; chips.forEach(function (x) { x.setAttribute("aria-pressed", x === c ? "true" : "false"); }); apply(); }); });
+  dchips.forEach(function (c) { c.addEventListener("click", function () {
+    dir = dir === c.dataset.d ? null : c.dataset.d;
+    dchips.forEach(function (x) { x.setAttribute("aria-pressed", x.dataset.d === dir ? "true" : "false"); }); apply(); }); });
+  var qi = document.getElementById("q");
+  if (qi) qi.addEventListener("input", function () { q = qi.value.trim().toLowerCase(); apply(); });
+})();
+</script>

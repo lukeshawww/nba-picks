@@ -1,0 +1,82 @@
+# ============================================================
+#  Configuración del bot de picks NBA
+#  Cambia estos valores y el bot los usará en la próxima ejecución.
+# ============================================================
+
+[general]
+# Zona horaria en la que quieres ver las horas de los partidos
+zona_horaria = "Europe/Madrid"
+# Fecha de inicio de la temporada regular (se usa la primera vez para descargar el histórico)
+inicio_temporada = "2026-10-20"
+
+[filtros_jugadores]
+# Partidos mínimos jugados esta temporada para analizar a un jugador
+partidos_minimos = 8
+# Minutos medios mínimos en los últimos 10 partidos
+minutos_minimos_l10 = 20
+# Excluir jugadores "Day-To-Day" / dudosos (si false, salen pero marcados con aviso)
+excluir_dudosos = false
+
+[umbrales]
+# Porcentaje mínimo de acierto en los últimos 10 partidos (0.9 = 9/10)
+acierto_minimo_l10 = 0.9
+# Porcentaje mínimo de acierto en toda la temporada
+acierto_minimo_temporada = 0.85
+# Probabilidad estimada mínima (modelo corregido) para que salga un pick
+probabilidad_minima = 0.88
+# Máximo de picks de jugador que se muestran por partido (los mejores)
+max_picks_por_partido = 12
+
+# Líneas "X o más" (estilo bet365 "Jugador - Puntos 15+"). Se elige la más alta que cumpla.
+[lineas_over]
+PTS = [10, 15, 20, 25, 30, 35, 40]
+REB = [4, 5, 6, 7, 8, 9, 10, 12, 14]
+AST = [3, 4, 5, 6, 7, 8, 10, 12]
+"3PM" = [1, 2, 3, 4, 5, 6]
+STL = [1, 2, 3]
+BLK = [1, 2, 3, 4]
+PRA = [15, 20, 25, 30, 35, 40, 45, 50]
+PR = [15, 20, 25, 30, 35, 40]
+PA = [15, 20, 25, 30, 35, 40]
+RA = [8, 10, 12, 15, 18, 20]
+
+# Líneas "Menos de X.5". Se elige la más baja que cumpla.
+[lineas_under]
+PTS = [9.5, 12.5, 14.5, 16.5, 19.5, 22.5, 24.5, 27.5, 29.5]
+REB = [2.5, 3.5, 4.5, 5.5, 6.5, 7.5, 8.5, 9.5]
+AST = [1.5, 2.5, 3.5, 4.5, 5.5, 6.5, 7.5]
+"3PM" = [0.5, 1.5, 2.5, 3.5]
+STL = [0.5, 1.5]
+BLK = [0.5, 1.5]
+PRA = [14.5, 19.5, 24.5, 29.5, 34.5]
+PR = [12.5, 16.5, 20.5, 24.5, 29.5]
+PA = [12.5, 16.5, 20.5, 24.5, 29.5]
+RA = [6.5, 8.5, 10.5, 12.5]
+
+[lineas_realistas]
+# Evita picks que bet365 no ofrece o que pagan ~1.01:
+# un "X o más" debe ser al menos este % de la media del jugador (0.5 = la mitad de su media)
+over_min_sobre_media = 0.5
+# un "menos de X.5" no puede estar más de este factor por encima de su media (1.4 = media +40%)
+under_max_sobre_media = 1.4
+# media mínima en la temporada para ofrecer un "menos de" en esa estadística
+# (nadie ofrece "menos de 0.5 triples" a un pívot que no tira)
+media_minima_under = { PTS = 8, REB = 3, AST = 2, "3PM" = 1.2, STL = 0.9, BLK = 0.9, PRA = 12, PR = 10, PA = 10, RA = 5 }
+# Probabilidad de que un jugador juegue muchos menos minutos de lo normal (lesión, faltas, paliza)
+riesgo_pocos_minutos = 0.05
+# En el backtest los "menos de" acertaron ~4 puntos menos de lo previsto: se resta esto a su probabilidad
+penalizacion_unders = 0.04
+
+[mercados]
+# Qué estadísticas analizar (quita las que no quieras)
+activos = ["PTS", "REB", "AST", "3PM", "STL", "BLK", "PRA", "PR", "PA", "RA"]
+# Analizar también "menos de" (unders)
+incluir_unders = true
+
+[partidos]
+# Probabilidad mínima para destacar ganador del partido como pick
+probabilidad_minima_ganador = 0.85
+# Probabilidad objetivo para calcular las líneas alternativas de total (más de / menos de)
+probabilidad_total = 0.90
+# Peso de la línea de mercado (DraftKings vía ESPN) frente al modelo propio (0-1)
+peso_mercado = 0.7

@@ -1,0 +1,98 @@
+"""Guarda los picks de cada día y los corrige cuando ya hay resultados (historial de aciertos)."""
+from __future__ import annotations
+
+import json
+from pathlib import Path
+
+import pandas as pd
+
+from .data import DATA
+from .props import COMBOS
+
+PICKS_DIR = DATA / "picks"
+HISTORY = DATA / "history.csv"
+HIST_COLS = ["date", "game_id", "partido", "tipo", "mercado", "seleccion", "prob", "resultado", "real"]
+
+
+def save_picks(day: str, payload: dict) -> None:
+    PICKS_DIR.mkdir(parents=True, exist_ok=True)
+    (PICKS_DIR / f"{day}.json").write_text(json.dumps(payload, ensure_ascii=False, indent=1))
+
+
+def grade(games: pd.DataFrame, players: pd.DataFrame, today: str) -> pd.DataFrame:
+    hist = pd.read_csv(HISTORY, dtype={"game_id": str}) if HISTORY.exists() else pd.DataFrame(columns=HIST_COLS)
+    graded_dates = set(hist["date"].astype(str))
+    gidx = games.set_index("game_id")
+    pl = players.copy()
+    for c, parts in COMBOS.items():
+        pl[c] = pl[parts].sum(axis=1)
+    pidx = pl.set_index(["game_id", "player_id"])
+
+    new = []
+    for f in sorted(PICKS_DIR.glob("*.json")) if PICKS_DIR.exists() else []:
+        day = f.stem
+        if day >= today or day in graded_dates:
+            continue
+        data = json.loads(f.read_text())
+        game_ids = {g["game_id"] for g in data.get("games", [])}
+        old_enough = (pd.Timestamp(today) - pd.Timestamp(day)).days >= 3
+        if not old_enough and not all(gid in gidx.index for gid in game_ids):
+            continue  # aún faltan resultados; se reintenta en la próxima ejecución
+
+        for p in data.get("props", []):
+            key = (p["game_id"], p["player_id"])
+            res, real = "nula", ""
+            if key in pidx.index:
+                row = pidx.loc[key]
+                if isinstance(row, pd.DataFrame):
+                    row = row.iloc[0]
+                if int(row["dnp"]) == 0:
+                    v = float(row[p["stat"]])
+                    real = int(v)
+                    res = int(v >= p["line"]) if p["direction"] == "over" else int(v < p["line"])
+            new.append({"date": day, "game_id": p["game_id"], "partido": p.get("matchup", ""), "tipo": "jugador",
+                        "mercado": p["stat_name"], "seleccion": f"{p['player']} {p['label']} {p['stat_name'].lower()}",
+                        "prob": p["prob"], "resultado": res, "real": real})
+
+        for gp in data.get("game_picks", []):
+            res, real = "nula", ""
+            if gp["game_id"] in gidx.index:
+                r = gidx.loc[gp["game_id"]]
+                total = r["home_pts"] + r["away_pts"]
+                if gp["market"] == "ganador":
+                    winner = r["home_id"] if r["home_pts"] > r["away_pts"] else r["away_id"]
+                    res, real = int(winner == gp["team_id"]), f"{int(r['away_pts'])}-{int(r['home_pts'])}"
+                elif gp["market"] == "over":
+                    res, real = int(total > gp["line"]), int(total)
+                elif gp["market"] == "under":
+                    res, real = int(total < gp["line"]), int(total)
+            new.append({"date": day, "game_id": gp["game_id"], "partido": gp.get("matchup", ""), "tipo": "partido",
+                        "mercado": {"ganador": "Ganador", "over": "Total (más de)", "under": "Total (menos de)"}[gp["market"]],
+                        "seleccion": gp["label"], "prob": gp["prob"], "resultado": res, "real": real})
+
+    if new:
+        hist = pd.concat([hist, pd.DataFrame(new, columns=HIST_COLS)], ignore_index=True)
+        hist.to_csv(HISTORY, index=False)
+    return hist
+
+
+def summary(hist: pd.DataFrame) -> dict:
+    if hist.empty:
+        return {"total": 0}
+    h = hist[hist["resultado"].astype(str) != "nula"].copy()
+    h["resultado"] = h["resultado"].astype(int)
+    out = {"total": len(h), "nulas": int((hist["resultado"].astype(str) == "nula").sum())}
+    if h.empty:
+        return out
+
+    def block(df):
+        return {"n": len(df), "aciertos": int(df["resultado"].sum()),
+                "pct": float(df["resultado"].mean()), "prob_media": float(df["prob"].mean())}
+
+    out["global"] = block(h)
+    out["por_mercado"] = sorted(({"mercado": m, **block(d)} for m, d in h.groupby("mercado")), key=lambda x: -x["n"])
+    days = sorted(h["date"].unique())
+    out["ult7"] = block(h[h["date"].isin(days[-7:])])
+    out["por_dia"] = [{"date": d, **block(h[h["date"] == d])} for d in days[-30:]]
+    out["recientes"] = hist.sort_values("date", ascending=False).head(60).to_dict("records")
+    return out
