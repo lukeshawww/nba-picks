@@ -45,23 +45,37 @@ Todo es configurable sin tocar código. Las líneas de cada mercado están en `[
 
 **Al empezar cada temporada nueva**, cambia `inicio_temporada` a la fecha del primer partido de temporada regular.
 
+## Cómo calcula la probabilidad
+
+Cada línea tiene tres señales:
+- el acierto reciente ponderado (lo reciente pesa más);
+- el acierto de la temporada;
+- un modelo estadístico: ritmo por minuto × minutos previstos × rival, con back-to-back y riesgo de paliza.
+
+El peso de cada señal **se aprende de los resultados reales**. Cada semana el bot evalúa todas las líneas de todos los jugadores en las jornadas pasadas (más de 170.000), cada una con los datos anteriores a su partido, y ajusta una calibración (`python -m bot.calibrate`).
+
+Validado con jornadas que el ajuste no había visto:
+- **Líneas fuertes:** la media 50/50 anterior se quedaba corta. Donde decía 92–96%, el acierto real fue del 98%. Ahora cuadra.
+- **Historial bueno pero modelo en contra:** un 9/10 de un jugador muy irregular **no es un 90%**. En esos casos el acierto real fue del ~76%.
+
+En los niveles valor y altos, el historial tiene que cuadrar con la probabilidad (`max_desacuerdo`). Así no salen líneas tipo 10/10 que la casa paga a ~1,05.
+
+## ¿Tiene valor en bet365?
+
+Cada pick muestra su **cuota justa** (1 / probabilidad). Escribe en el recuadro lo que paga bet365 y la web te dice si tiene valor (por ejemplo, "Valor +6%") o no. En la combinada, si rellenas todas las selecciones, calcula también la cuota total. Lo que escribes se guarda solo en tu navegador.
+
 ## Fiabilidad (backtest)
 
-`python -m bot.backtest --desde 2026-11-06 --hasta 2026-11-25` simula el bot en jornadas pasadas, usando solo los datos previos a cada día:
+`python -m bot.backtest --desde 2026-11-06 --hasta 2026-11-27` simula el bot en jornadas pasadas:
 
 | | Picks | Acierto real | Prob. media del modelo |
 |---|---|---|---|
-| Jugador · bajos | 1.464 | **91,5%** | 91,1% (cuota justa media 1,10) |
-| Jugador · valor | 1.418 | **75,9%** | 73,6% (cuota justa media 1,36) |
-| Jugador · altos | 1.422 | **54,4%** | 55,1% (cuota justa media 1,82) |
-| Combinada del día (cuota ≥5) | 21 jornadas | entre 2 y 7 de 21 según pequeños cambios de criterio | ~20% · sus selecciones aciertan ~75% |
-| Total alternativo "más de" | 147 | 90,5% | 90% |
-| Total alternativo "menos de" | 147 | 91,2% | 90% |
-| Favorito del partido | 147 | 67,3% | 67,7% |
+| Jugador · bajos | 1.612 | **92,1%** | 93,5% (cuota justa media 1,07) |
+| Jugador · valor | 1.409 | **72,2%** | 72,6% (cuota justa media 1,38) |
+| Jugador · altos | 1.423 | **57,1%** | 54,3% (cuota justa media 1,85) |
+| Combinada del día (cuota ≥5) | 21 jornadas | 3/21 | 18,9%; sus selecciones acertaron 75,4% (previsto 74,1%) |
 
-El backtest no conoce el parte de lesiones histórico (los que no jugaron cuentan como apuesta nula). Es una muestra de 3 semanas a principio de temporada, así que el historial real de la web es la referencia que irá contando.
-
-**Sobre la combinada:** a cuota justa el backtest gana dinero, pero con un margen de la casa de ~5% por selección habría perdido un 8%. Por eso solo hay que jugarla cuando bet365 paga la **cuota mín. total** o más. Si alguna selección sale peor, cámbiala por otra de valor del mismo partido.
+Nota: la calibración se ha aprendido con estas mismas jornadas, así que su validación honesta es la de la sección anterior. Con 3 semanas de datos, el número de combinadas acertadas es sobre todo suerte. El historial real de la web es la referencia que irá contando.
 
 ## Ejecutarlo en tu ordenador (opcional)
 

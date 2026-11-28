@@ -124,7 +124,7 @@ def explain(p: dict, g: dict, info: dict | None) -> list[str]:
     if p.get("key_out"):
         r.append(f"Baja en su equipo de {', '.join(p['key_out'][:2])}: más protagonismo para él.")
 
-    r.append(f"Probabilidad estimada {_pct(p['prob'])}: cuota mínima {1 / p['prob']:.2f}.")
+    r.append(f"Probabilidad estimada {_pct(p['prob'])}: cuota justa {1 / p['prob']:.2f}. Si bet365 paga eso o más, tiene valor.")
     return r
 
 

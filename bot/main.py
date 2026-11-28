@@ -87,6 +87,13 @@ def run(day: date | None = None) -> None:
     print("2) Corrigiendo picks anteriores...")
     hist = tracker.grade(games, players, today)
 
+    from . import calibrate, calibration
+    cal = calibration.load()
+    every = cfg["general"].get("recalibrar_cada_dias", 7)
+    if not cal or (datetime.now() - datetime.fromisoformat(cal["actualizado"])).days >= every:
+        print("2b) Recalibrando probabilidades con los resultados de la temporada...")
+        calibrate.main(False)
+
     print("3) Calendario, lesiones y líneas de hoy...")
     slate = parse_slate(espn.scoreboard(day.strftime("%Y%m%d")), tz)
     injuries = parse_injuries(espn.injuries())

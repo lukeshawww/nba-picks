@@ -8,6 +8,8 @@
 zona_horaria = "Europe/Madrid"
 # Fecha de inicio de la temporada regular (se usa la primera vez para descargar el histórico)
 inicio_temporada = "2026-10-20"
+# Cada cuántos días se reaprende la calibración de probabilidades con los resultados reales
+recalibrar_cada_dias = 7
 
 [filtros_jugadores]
 # Partidos mínimos jugados esta temporada para analizar a un jugador
@@ -80,7 +82,10 @@ acierto_minimo_l10 = 0.7  # al menos 7 de los últimos 10
 acierto_minimo_temporada = 0.65
 max_por_partido = 10
 max_por_jugador = 2
-# Corrección de calibración (puntos que se restan a la probabilidad), ajustada con backtest
+# Máxima diferencia entre el % histórico (temporada) y la probabilidad. Evita líneas tipo 10/10
+# con el modelo en contra, que la casa paga a ~1,05 aunque su probabilidad real sea ~75%.
+max_desacuerdo = 0.10
+# Corrección manual (solo se usa si no existe data/calibration.json)
 ajuste_over = 0.03
 
 [altos]
@@ -93,6 +98,7 @@ acierto_minimo_l10 = 0.5  # al menos 5 de los últimos 10
 acierto_minimo_temporada = 0.4
 max_por_partido = 10
 max_por_jugador = 2
+max_desacuerdo = 0.10
 ajuste_over = 0.0
 
 [combinada]

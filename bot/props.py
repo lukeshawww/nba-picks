@@ -20,6 +20,8 @@ import math
 import numpy as np
 import pandas as pd
 
+from . import calibration
+
 COMBOS = {"PRA": ["PTS", "REB", "AST"], "PR": ["PTS", "REB"], "PA": ["PTS", "AST"], "RA": ["REB", "AST"]}
 BASE_STATS = ["PTS", "REB", "AST", "STL", "BLK", "3PM"]
 Q1_STATS = ["PTS1Q"]
@@ -87,7 +89,10 @@ def team_last_games(games: pd.DataFrame) -> dict[str, list[tuple[str, str]]]:
 
 # ---------- análisis principal ----------
 def analyze(players: pd.DataFrame, games: pd.DataFrame, slate: list[dict], injuries: dict, cfg: dict,
-            today: str, played_yesterday: set[str] | None = None) -> tuple[list[dict], dict[str, dict]]:
+            today: str, played_yesterday: set[str] | None = None,
+            collect: list | None = None) -> tuple[list[dict], dict[str, dict]]:
+    """collect: si se pasa una lista, se añaden TODAS las líneas evaluadas (para calibrar)."""
+    cal = calibration.load()
     fj, um, lr = cfg["filtros_jugadores"], cfg["umbrales"], cfg["lineas_realistas"]
     band_tiers = [("valor", cfg.get("valor", {"activo": False})), ("alto", cfg.get("altos", {"activo": False}))]
     min_starter_1q = cfg["mercados"].get("titular_minimo_1q", 0.7)
@@ -215,11 +220,15 @@ def analyze(players: pd.DataFrame, games: pd.DataFrame, slate: list[dict], injur
                         n10 = min(10, len(s))
                         h10 = int(hit_mask[-n10:].sum())
                         p_emp = float(((w * hit_mask).sum() + 1) / (w.sum() + 2))
-                        return {
+                        r = {
                             "h10": h10, "n10": n10, "r10": h10 / n10,
                             "hS": int(hit_mask.sum()), "nS": len(s), "rS": float(hit_mask.mean()),
-                            "p_emp": p_emp, "p_model": p_model, "prob": 0.5 * p_emp + 0.5 * p_model - penalty,
+                            "p_emp": p_emp, "p_model": p_model,
                         }
+                        # probabilidad final: calibración aprendida de los resultados reales si existe;
+                        # si no, media simple de histórico y modelo
+                        r["prob"] = (calibration.apply(cal, r, stat) if cal else 0.5 * p_emp + 0.5 * p_model) - penalty
+                        return r
 
                     def ev_over(k):
                         return evaluate(s >= k, 1 - cdf(k - 1))
@@ -229,6 +238,10 @@ def analyze(players: pd.DataFrame, games: pd.DataFrame, slate: list[dict], injur
 
                     under_ok = with_unders and avg_s >= lr["media_minima_under"].get(stat, 0)
                     candidates = []
+                    if collect is not None:
+                        for k in over_lines.get(stat, []):
+                            collect.append({"game_id": g["game_id"], "player_id": pid, "stat": stat, "line": k,
+                                            "avg": avg_s, **ev_over(k)})
 
                     # --- nivel SEGURO (~90%): la línea más exigente que pasa los umbrales ---
                     def ok(r):
@@ -260,11 +273,16 @@ def analyze(players: pd.DataFrame, games: pd.DataFrame, slate: list[dict], injur
                         if under_ok:
                             opts += [("under", x, f"Menos de {x}", ev_under(x)) for x in under_lines.get(stat, [])]
                         for direction, line, label, r in opts:
-                            if direction == "over":  # calibración según backtest
+                            if direction == "over" and not cal:  # corrección manual solo sin calibración
                                 r = dict(r, prob=r["prob"] - tc.get("ajuste_over", 0.0))
                             if not (tc["prob_min"] <= r["prob"] <= tc["prob_max"]):
                                 continue
                             if r["r10"] < tc["acierto_minimo_l10"] or r["rS"] < tc["acierto_minimo_temporada"]:
+                                continue
+                            # el historial debe contar lo mismo que la probabilidad: un 10/10 con el modelo
+                            # en contra lo verá la casa como casi seguro y lo pagará ~1,05, no a la cuota buscada
+                            md = tc.get("max_desacuerdo")
+                            if md is not None and (abs(r["rS"] - r["prob"]) > md or abs(r["r10"] - r["prob"]) > md + 0.1):
                                 continue
                             d = abs(r["prob"] - tc["prob_objetivo"])
                             if best is None or d < best[0]:
