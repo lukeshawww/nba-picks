@@ -6,7 +6,9 @@ Para cada jugador que juega esta noche y cada estadística:
        - acierto ponderado (los partidos recientes pesan más) con suavizado bayesiano
        - modelo binomial negativo: ritmo por minuto x minutos previstos x rival
          (también tiene en cuenta los partidos seguidos, back-to-back)
-  3. Se queda con la línea más exigente que siga pasando los umbrales del config.
+  3. Dos niveles:
+       - SEGURO (~90%): la línea más exigente que siga pasando los umbrales del config.
+       - VALOR (cuota ~1,35-1,50): la línea cuya probabilidad está más cerca del objetivo (~74%).
 """
 from __future__ import annotations
 
@@ -27,25 +29,21 @@ HALF_LIFE = 12  # partidos: a los 12 partidos de antigüedad un partido pesa la 
 
 
 # ---------- distribuciones ----------
-def _nb_cdf(k: int, mu: float, var: float) -> float:
-    """P(X <= k) para una binomial negativa con media mu y varianza var (Poisson si var<=mu)."""
-    if k < 0:
-        return 0.0
+_LGF = np.array([math.lgamma(k + 1) for k in range(301)])  # log(k!)
+
+
+def _nb_cdf_arr(mu: float, var: float, kmax: int = 300) -> np.ndarray:
+    """Vector con P(X <= k) para k = 0..kmax (binomial negativa; Poisson si var<=mu)."""
     mu = max(mu, 1e-6)
+    k = np.arange(kmax + 1)
     if var <= mu * 1.0001:
-        term = math.exp(-mu)
-        total = term
-        for i in range(1, k + 1):
-            term *= mu / i
-            total += term
-        return min(total, 1.0)
-    r = mu * mu / (var - mu)
-    p = r / (r + mu)
-    total = 0.0
-    for i in range(0, k + 1):
-        total += math.exp(math.lgamma(i + r) - math.lgamma(i + 1) - math.lgamma(r)
-                          + r * math.log(p) + i * math.log(1 - p))
-    return min(total, 1.0)
+        logp = -mu + k * math.log(mu) - _LGF[: kmax + 1]
+    else:
+        r = mu * mu / (var - mu)
+        p = r / (r + mu)
+        lg = np.array([math.lgamma(i + r) for i in range(kmax + 1)])
+        logp = lg - _LGF[: kmax + 1] - math.lgamma(r) + r * math.log(p) + k * math.log(1 - p)
+    return np.minimum(np.cumsum(np.exp(logp)), 1.0)
 
 
 def _weights(n: int) -> np.ndarray:
@@ -86,6 +84,7 @@ def team_last_games(games: pd.DataFrame) -> dict[str, list[tuple[str, str]]]:
 def analyze(players: pd.DataFrame, games: pd.DataFrame, slate: list[dict], injuries: dict, cfg: dict,
             today: str, played_yesterday: set[str] | None = None) -> tuple[list[dict], dict[str, dict]]:
     fj, um, lr = cfg["filtros_jugadores"], cfg["umbrales"], cfg["lineas_realistas"]
+    vc = cfg.get("valor", {"activo": False})
     q_low = lr.get("riesgo_pocos_minutos", 0.05)
     stats = [s for s in cfg["mercados"]["activos"] if s in BASE_STATS or s in COMBOS]
     over_lines, under_lines = cfg["lineas_over"], cfg["lineas_under"]
@@ -181,16 +180,18 @@ def analyze(players: pd.DataFrame, games: pd.DataFrame, slate: list[dict], injur
                     mu = rate * proj_min * opp_f.get(opp_id, {}).get(stat, 1.0)
                     disp = var_w / mean_w if mean_w > 0 else 1.0
                     var = max(disp * mu, mu * 1.05)
-
                     avg_s = float(s.mean())
+                    # mezcla: partido normal / partido con pocos minutos (~40% de lo habitual)
+                    cdf_n = _nb_cdf_arr(mu, var)
+                    cdf_l = _nb_cdf_arr(0.4 * mu, max(0.4 * var, 0.42 * mu))
 
-                    def p_over(k):  # mezcla: partido normal / partido con pocos minutos (~40%)
-                        return ((1 - q_low) * (1 - _nb_cdf(int(k) - 1, mu, var))
-                                + q_low * (1 - _nb_cdf(int(k) - 1, 0.4 * mu, max(0.4 * var, 0.4 * mu * 1.05))))
-
-                    def p_under(x):
-                        return ((1 - q_low) * _nb_cdf(int(math.floor(x)), mu, var)
-                                + q_low * _nb_cdf(int(math.floor(x)), 0.4 * mu, max(0.4 * var, 0.4 * mu * 1.05)))
+                    def cdf(k):
+                        k = int(k)
+                        if k < 0:
+                            return 0.0
+                        if k >= len(cdf_n):
+                            return 1.0
+                        return float((1 - q_low) * cdf_n[k] + q_low * cdf_l[k])
 
                     def evaluate(hit_mask: np.ndarray, p_model: float, penalty: float = 0.0):
                         n10 = min(10, len(s))
@@ -202,30 +203,69 @@ def analyze(players: pd.DataFrame, games: pd.DataFrame, slate: list[dict], injur
                             "p_emp": p_emp, "p_model": p_model, "prob": 0.5 * p_emp + 0.5 * p_model - penalty,
                         }
 
+                    def ev_over(k):
+                        return evaluate(s >= k, 1 - cdf(k - 1))
+
+                    def ev_under(x):
+                        return evaluate(s < x, cdf(math.floor(x)), lr.get("penalizacion_unders", 0.0))
+
+                    under_ok = with_unders and avg_s >= lr["media_minima_under"].get(stat, 0)
+                    candidates = []
+
+                    # --- nivel SEGURO (~90%): la línea más exigente que pasa los umbrales ---
                     def ok(r):
                         return (r["r10"] >= um["acierto_minimo_l10"] and r["rS"] >= um["acierto_minimo_temporada"]
                                 and r["prob"] >= um["probabilidad_minima"])
 
-                    candidates = []
                     for k in sorted(over_lines.get(stat, []), reverse=True):  # la más alta primero
                         if k < lr["over_min_sobre_media"] * avg_s:
                             break  # línea demasiado fácil: la casa no la paga
-                        r = evaluate(s >= k, p_over(k))
+                        r = ev_over(k)
                         if ok(r):
-                            candidates.append(("over", k, f"{k}+", r))
+                            candidates.append(("seguro", "over", k, f"{k}+", r))
                             break
-                    if with_unders and avg_s >= lr["media_minima_under"].get(stat, 0):
+                    if under_ok:
                         for x in sorted(under_lines.get(stat, [])):  # la más baja primero
                             if x > lr["under_max_sobre_media"] * avg_s:
                                 break
-                            r = evaluate(s < x, p_under(x), lr.get("penalizacion_unders", 0.0))
+                            r = ev_under(x)
                             if ok(r):
-                                candidates.append(("under", x, f"Menos de {x}", r))
+                                candidates.append(("seguro", "under", x, f"Menos de {x}", r))
                                 break
 
-                    for direction, line, label, r in candidates:
+                    # --- nivel VALOR (cuota ~1,35-1,50): línea con probabilidad cercana al objetivo ---
+                    if vc.get("activo", True) and stat in vc.get("mercados", stats):
+                        best = None
+
+                        def consider(direction, line, label, r):
+                            nonlocal best
+                            if direction == "over":  # calibración según backtest
+                                r = dict(r, prob=r["prob"] - vc.get("ajuste_over", 0.0))
+                            if not (vc["prob_min"] <= r["prob"] <= vc["prob_max"]):
+                                return
+                            if r["r10"] < vc["acierto_minimo_l10"] or r["rS"] < vc["acierto_minimo_temporada"]:
+                                return
+                            d = abs(r["prob"] - vc["prob_objetivo"])
+                            if best is None or d < best[0]:
+                                best = (d, direction, line, label, r)
+
+                        # líneas realistas para esa cuota: cerca de la media del jugador y no por debajo
+                        # de la línea más baja que suele ofrecer la casa en ese mercado
+                        k_min = max(min(over_lines.get(stat, [1])), math.ceil(vc["over_min_sobre_media"] * avg_s), 1)
+                        for k in range(k_min, int(1.3 * avg_s) + 2):
+                            consider("over", k, f"{k}+", ev_over(k))
+                        if under_ok:
+                            x = math.floor(0.8 * avg_s) + 0.5
+                            while x <= vc["under_max_sobre_media"] * avg_s:
+                                consider("under", x, f"Menos de {x}", ev_under(x))
+                                x += 1
+                        if best:
+                            candidates.append(("valor",) + best[1:])
+
+                    for tier, direction, line, label, r in candidates:
                         last10 = s[-10:]
                         picks.append({
+                            "tier": tier,
                             "game_id": g["game_id"], "player_id": pid, "player": latest.loc[pid, "player"],
                             "team": g[f"{side}"], "team_id": tid, "opp": g["away" if side == "home" else "home"],
                             "pos": latest.loc[pid, "pos"], "stat": stat, "stat_name": NOMBRES[stat],
@@ -238,15 +278,22 @@ def analyze(players: pd.DataFrame, games: pd.DataFrame, slate: list[dict], injur
                         })
         context[g["game_id"]] = gctx
 
-    # máximo 3 picks por jugador y N por partido (los de mayor probabilidad)
-    picks.sort(key=lambda p: (-p["prob"], -p["r10"]))
-    per_player: dict[str, int] = {}
-    per_game: dict[str, int] = {}
+    # límites por jugador y por partido, por separado en cada nivel
     final = []
-    for p in picks:
-        if per_player.get(p["player_id"], 0) >= 3 or per_game.get(p["game_id"], 0) >= um["max_picks_por_partido"]:
-            continue
-        per_player[p["player_id"]] = per_player.get(p["player_id"], 0) + 1
-        per_game[p["game_id"]] = per_game.get(p["game_id"], 0) + 1
-        final.append(p)
+    limits = {"seguro": (3, um["max_picks_por_partido"]),
+              "valor": (vc.get("max_por_jugador", 2), vc.get("max_por_partido", 10))}
+    for tier, (max_pl, max_g) in limits.items():
+        tp = [p for p in picks if p["tier"] == tier]
+        if tier == "seguro":
+            tp.sort(key=lambda p: (-p["prob"], -p["r10"]))
+        else:  # los más consistentes primero (racha reciente y temporada)
+            tp.sort(key=lambda p: (-min(p["r10"], p["rS"]), -p["prob"]))
+        per_player: dict[str, int] = {}
+        per_game: dict[str, int] = {}
+        for p in tp:
+            if per_player.get(p["player_id"], 0) >= max_pl or per_game.get(p["game_id"], 0) >= max_g:
+                continue
+            per_player[p["player_id"]] = per_player.get(p["player_id"], 0) + 1
+            per_game[p["game_id"]] = per_game.get(p["game_id"], 0) + 1
+            final.append(p)
     return final, context

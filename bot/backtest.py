@@ -40,7 +40,7 @@ def run(start: date, end: date) -> None:
                 continue  # nula
             v = float(pidx.loc[key][p["stat"]])
             hit = v >= p["line"] if p["direction"] == "over" else v < p["line"]
-            rows.append({"date": day, "stat": p["stat"], "dir": p["direction"], "prob": p["prob"], "hit": int(hit)})
+            rows.append({"date": day, "tier": p.get("tier", "seguro"), "stat": p["stat"], "dir": p["direction"], "prob": p["prob"], "hit": int(hit)})
         gi = games_mod.analyze(gb, slate, {t: t in played_y for s in slate for t in (s["home_id"], s["away_id"])}, cfg, day)
         for r in g_today.itertuples():
             x = gi[r.game_id]
@@ -55,13 +55,16 @@ def run(start: date, end: date) -> None:
     if df.empty:
         print("Sin picks en el periodo")
         return
-    print("\n===== PROPS DE JUGADOR =====")
-    print(f"Picks válidos: {len(df)}  |  acierto real: {df.hit.mean():.1%}  |  prob. media del modelo: {df.prob.mean():.1%}")
-    print("\nPor dirección:\n", df.groupby("dir").agg(n=("hit", "size"), acierto=("hit", "mean"), prob=("prob", "mean")).round(3))
-    print("\nPor estadística:\n", df.groupby("stat").agg(n=("hit", "size"), acierto=("hit", "mean"), prob=("prob", "mean")).round(3))
-    df["tramo"] = pd.cut(df.prob, [0.85, 0.9, 0.93, 0.95, 1.0])
-    print("\nCalibración por tramo de probabilidad:\n",
-          df.groupby("tramo", observed=True).agg(n=("hit", "size"), acierto=("hit", "mean"), prob=("prob", "mean")).round(3))
+    agg = dict(n=("hit", "size"), acierto=("hit", "mean"), prob=("prob", "mean"))
+    for tier, t in df.groupby("tier"):
+        print(f"\n===== PROPS DE JUGADOR · nivel {tier.upper()} =====")
+        print(f"Picks válidos: {len(t)}  |  acierto real: {t.hit.mean():.1%}  |  prob. media del modelo: {t.prob.mean():.1%}"
+              f"  |  cuota justa media: {(1 / t.prob).mean():.2f}")
+        print("\nPor dirección:\n", t.groupby("dir").agg(**agg).round(3))
+        print("\nPor estadística:\n", t.groupby("stat").agg(**agg).round(3))
+        bins = [0.85, 0.9, 0.93, 0.95, 1.0] if tier == "seguro" else [0.6, 0.72, 0.76, 0.8]
+        print("\nCalibración por tramo:\n",
+              t.assign(tramo=pd.cut(t.prob, bins)).groupby("tramo", observed=True).agg(**agg).round(3))
     gdf = pd.DataFrame(grows)
     print("\n===== PARTIDOS (solo modelo propio; sin línea de mercado en el backtest) =====")
     print(f"Partidos: {len(gdf)} | favorito ganó: {gdf.fav_won.mean():.1%} (prob media {gdf.p_fav.mean():.1%})")

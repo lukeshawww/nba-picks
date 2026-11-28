@@ -34,14 +34,15 @@ def render(out_dir: Path, day: str, generated: str, slate, game_info, ctx, playe
     env.filters["fecha"] = _fecha_larga
     tpl = env.get_template("page.html.j2")
 
-    by_game = {}
+    by_game: dict[str, dict[str, list]] = {}
     for p in player_picks:
-        by_game.setdefault(p["game_id"], []).append(p)
+        by_game.setdefault(p["game_id"], {"seguro": [], "valor": []})[p.get("tier", "seguro")].append(p)
     stats = sorted({p["stat"] for p in player_picks}, key=lambda s: ["PTS", "REB", "AST", "3PM", "STL", "BLK", "PRA", "PR", "PA", "RA"].index(s))
     names = {p["stat"]: p["stat_name"] for p in player_picks}
 
     body = tpl.render(day=day, generated=generated, slate=slate, gi=game_info, ctx=ctx, by_game=by_game,
-                      top=player_picks[:15], n_picks=len(player_picks), stats=stats, stat_names=names,
+                      n_seguro=sum(1 for p in player_picks if p.get("tier") == "seguro"),
+                      n_valor=sum(1 for p in player_picks if p.get("tier") == "valor"), stats=stats, stat_names=names,
                       cfg=cfg, rec=record, next_day=next_day)
     out_dir.mkdir(parents=True, exist_ok=True)
     # fragmento (para vista previa) + documento completo (para GitHub Pages)

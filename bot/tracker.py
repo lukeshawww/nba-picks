@@ -11,7 +11,7 @@ from .props import COMBOS
 
 PICKS_DIR = DATA / "picks"
 HISTORY = DATA / "history.csv"
-HIST_COLS = ["date", "game_id", "partido", "tipo", "mercado", "seleccion", "prob", "resultado", "real"]
+HIST_COLS = ["date", "game_id", "partido", "tipo", "nivel", "mercado", "seleccion", "prob", "resultado", "real"]
 
 
 def save_picks(day: str, payload: dict) -> None:
@@ -21,6 +21,8 @@ def save_picks(day: str, payload: dict) -> None:
 
 def grade(games: pd.DataFrame, players: pd.DataFrame, today: str) -> pd.DataFrame:
     hist = pd.read_csv(HISTORY, dtype={"game_id": str}) if HISTORY.exists() else pd.DataFrame(columns=HIST_COLS)
+    if "nivel" not in hist.columns:
+        hist["nivel"] = "seguro"
     graded_dates = set(hist["date"].astype(str))
     gidx = games.set_index("game_id")
     pl = players.copy()
@@ -51,6 +53,7 @@ def grade(games: pd.DataFrame, players: pd.DataFrame, today: str) -> pd.DataFram
                     real = int(v)
                     res = int(v >= p["line"]) if p["direction"] == "over" else int(v < p["line"])
             new.append({"date": day, "game_id": p["game_id"], "partido": p.get("matchup", ""), "tipo": "jugador",
+                        "nivel": p.get("tier", "seguro"),
                         "mercado": p["stat_name"], "seleccion": f"{p['player']} {p['label']} {p['stat_name'].lower()}",
                         "prob": p["prob"], "resultado": res, "real": real})
 
@@ -67,6 +70,7 @@ def grade(games: pd.DataFrame, players: pd.DataFrame, today: str) -> pd.DataFram
                 elif gp["market"] == "under":
                     res, real = int(total < gp["line"]), int(total)
             new.append({"date": day, "game_id": gp["game_id"], "partido": gp.get("matchup", ""), "tipo": "partido",
+                        "nivel": "partido",
                         "mercado": {"ganador": "Ganador", "over": "Total (más de)", "under": "Total (menos de)"}[gp["market"]],
                         "seleccion": gp["label"], "prob": gp["prob"], "resultado": res, "real": real})
 
@@ -90,6 +94,8 @@ def summary(hist: pd.DataFrame) -> dict:
                 "pct": float(df["resultado"].mean()), "prob_media": float(df["prob"].mean())}
 
     out["global"] = block(h)
+    names = {"seguro": "Jugador · seguros (~90%)", "valor": "Jugador · valor (1,35-1,50)", "partido": "Partido"}
+    out["por_nivel"] = [{"nivel": names.get(n, n), **block(d)} for n, d in h.groupby(h["nivel"].fillna("seguro"))]
     out["por_mercado"] = sorted(({"mercado": m, **block(d)} for m, d in h.groupby("mercado")), key=lambda x: -x["n"])
     days = sorted(h["date"].unique())
     out["ult7"] = block(h[h["date"].isin(days[-7:])])

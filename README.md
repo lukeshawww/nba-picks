@@ -2,7 +2,11 @@
 
 Cada día analiza la jornada de la NBA y publica una web con los props de jugador y de partido que se han cumplido en ~90% de los casos:
 
-- **Jugadores:** puntos, rebotes, asistencias, triples, robos, tapones y combinados (P+R+A, P+R, P+A, R+A). Tanto "X o más" como "menos de X.5".
+- **Jugadores, en dos niveles:**
+  - **Seguros (~90%):** cuotas de ~1,05–1,15, ideales para combinar.
+  - **Valor (~75%):** líneas cerca de la media del jugador, pensadas para cuotas de **1,35–1,50**.
+  - Puntos, rebotes, asistencias, triples, robos, tapones y combinados (P+R+A, P+R, P+A, R+A), tanto "X o más" como "menos de X.5".
+- **Web por partidos:** la portada lista los partidos del día; al pulsar uno ves todo lo de ese partido (ganador, totales, bajas, seguros y valor).
 - **Partido:** probabilidad de ganador y líneas alternativas de total de puntos (más de / menos de) al ~90%.
 - **Contexto:** excluye a los lesionados ("Out"), marca a los dudosos y los back-to-back, avisa de bajas importantes de compañeros y de posibles palizas. Los días sin partidos indica cuándo es la próxima jornada.
 - **Historial:** al día siguiente corrige sus propios picks y muestra el % de acierto real.
@@ -35,7 +39,7 @@ A partir de ahí se ejecuta sola 3 veces al día: 16:17, 22:47 y 00:23 (hora de 
 
 ## Ajustes (`config.toml`)
 
-Todo es configurable sin tocar código: umbrales (90% en los últimos 10, 85% en la temporada, probabilidad mínima 88%), minutos mínimos, qué estadísticas analizar, las líneas de cada mercado, si excluir a los dudosos, el peso de la línea de mercado en los partidos, etc. Edita el archivo desde la web de GitHub (icono del lápiz) y se aplicará en la siguiente ejecución.
+Todo es configurable sin tocar código. En la sección `[valor]` puedes mover la probabilidad objetivo: `prob_objetivo = 0.70` da cuotas justas de ~1,43, y `0.78` de ~1,28. Además: umbrales (90% en los últimos 10, 85% en la temporada, probabilidad mínima 88%), minutos mínimos, qué estadísticas analizar, las líneas de cada mercado, si excluir a los dudosos, el peso de la línea de mercado en los partidos, etc. Edita el archivo desde la web de GitHub (icono del lápiz) y se aplicará en la siguiente ejecución.
 
 **Al empezar cada temporada nueva**, cambia `inicio_temporada` a la fecha del primer partido de temporada regular.
 
@@ -45,7 +49,8 @@ Todo es configurable sin tocar código: umbrales (90% en los últimos 10, 85% en
 
 | | Picks | Acierto real | Prob. media del modelo |
 |---|---|---|---|
-| Props de jugador | 1.132 | **92,0%** | 90,9% |
+| Props de jugador · seguros | 1.132 | **92,0%** | 90,9% |
+| Props de jugador · valor | 1.321 | **76,2%** | 74,4% (cuota justa media 1,34) |
 | Total alternativo "más de" | 147 | 90,5% | 90% |
 | Total alternativo "menos de" | 147 | 91,2% | 90% |
 | Favorito del partido | 147 | 67,3% | 67,7% |
