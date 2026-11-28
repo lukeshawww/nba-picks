@@ -41,7 +41,8 @@ def run(start: date, end: date) -> None:
             v = float(pidx.loc[key][p["stat"]])
             hit = v >= p["line"] if p["direction"] == "over" else v < p["line"]
             rows.append({"date": day, "tier": p.get("tier", "seguro"), "stat": p["stat"], "dir": p["direction"], "prob": p["prob"], "hit": int(hit)})
-        cb = combo.build(picks, slate, cfg)
+        gi = games_mod.analyze(gb, slate, {t: t in played_y for s in slate for t in (s["home_id"], s["away_id"])}, cfg, day)
+        cb = combo.build(picks, slate, cfg, gi)
         if cb:
             legs_ok, prob, cuota, void, nh = True, 1.0, 1.0, 0, 0
             for p in cb["legs"]:
@@ -57,7 +58,6 @@ def run(start: date, end: date) -> None:
                 cuota *= 1 / p["prob"]
             crows.append({"date": day, "legs": len(cb["legs"]), "void": void, "prob": prob, "cuota": cuota,
                           "win": int(legs_ok), "legs_hit": nh, "leg_p": prob ** (1 / max(1, len(cb["legs"]) - void))})
-        gi = games_mod.analyze(gb, slate, {t: t in played_y for s in slate for t in (s["home_id"], s["away_id"])}, cfg, day)
         for r in g_today.itertuples():
             x = gi[r.game_id]
             total = r.home_pts + r.away_pts

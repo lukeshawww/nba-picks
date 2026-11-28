@@ -7,7 +7,7 @@ Cada día analiza la jornada de la NBA y publica una web con los props de jugado
   - **Valor (~75%):** pensados para cuotas de **1,35–1,50**.
   - **Altos (~50%):** cuotas de ~1,70–2,50.
   - Estadísticas: puntos, **puntos en el 1er cuarto** (solo titulares, calculados con la jugada a jugada), rebotes, asistencias, triples, robos, tapones y combinados (P+R+A, P+R, P+A, R+A).
-- **Combinada del día:** solo con picks de valor, uno por partido (dos en jornadas cortas, de equipos contrarios), hasta superar **cuota 5**. Muestra la cuota mínima total, que es el producto de las cuotas de cada selección.
+- **Combinada del día** (apartado propio): para cada selección muestra sus últimos 10 partidos (rival, fecha, minutos) y **por qué se ha elegido**: racha, media frente a la línea, tendencia, minutos, rival, si el partido pinta igualado o es favorito, back-to-back y bajas. Solo con picks de valor, uno por partido (dos en jornadas cortas, de equipos contrarios), hasta superar **cuota 5**. Muestra la cuota mínima total, que es el producto de las cuotas de cada selección.
 - **Web por partidos:** la portada lista los partidos del día; al pulsar uno ves todo lo de ese partido (ganador, totales, bajas, seguros y valor).
 - **Partido:** probabilidad de ganador y líneas alternativas de total de puntos (más de / menos de) al ~90%.
 - **Contexto:** excluye a los lesionados ("Out"), marca a los dudosos y los back-to-back, avisa de bajas importantes de compañeros y de posibles palizas. Los días sin partidos indica cuándo es la próxima jornada.
@@ -54,7 +54,7 @@ Todo es configurable sin tocar código. Las líneas de cada mercado están en `[
 | Jugador · bajos | 1.464 | **91,5%** | 91,1% (cuota justa media 1,10) |
 | Jugador · valor | 1.418 | **75,9%** | 73,6% (cuota justa media 1,36) |
 | Jugador · altos | 1.422 | **54,4%** | 55,1% (cuota justa media 1,82) |
-| Combinada del día (cuota ≥5) | 21 jornadas | 2/21 | 20,4% · sus selecciones acertaron 75,0% (previsto 74,5%) |
+| Combinada del día (cuota ≥5) | 21 jornadas | entre 2 y 7 de 21 según pequeños cambios de criterio | ~20% · sus selecciones aciertan ~75% |
 | Total alternativo "más de" | 147 | 90,5% | 90% |
 | Total alternativo "menos de" | 147 | 91,2% | 90% |
 | Favorito del partido | 147 | 67,3% | 67,7% |

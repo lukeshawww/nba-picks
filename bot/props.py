@@ -272,6 +272,10 @@ def analyze(players: pd.DataFrame, games: pd.DataFrame, slate: list[dict], injur
                         if best:
                             candidates.append((tier_name,) + best[1:])
 
+                    tail = hs.tail(10)
+                    last10_games = [{"date": f"{str(d)[8:10]}/{str(d)[5:7]}",
+                                     "opp": o, "home": int(h), "min": int(round(m)), "v": int(v)}
+                                    for d, o, h, m, v in zip(tail["date"], tail["opp"], tail["home"], tail["min"], tail[stat])]
                     for tier, direction, line, label, r in candidates:
                         last10 = s[-10:]
                         picks.append({
@@ -285,6 +289,12 @@ def analyze(players: pd.DataFrame, games: pd.DataFrame, slate: list[dict], injur
                             "last10": [int(v) for v in last10],
                             "last10_hit": [bool(v >= line) if direction == "over" else bool(v < line) for v in last10],
                             "flags": flags, **{k: (round(v, 4) if isinstance(v, float) else v) for k, v in r.items()},
+                            # contexto para justificar el pick
+                            "last10_games": last10_games,
+                            "avg5": round(float(s[-5:].mean()), 1), "min5": round(float(smins[-5:].mean()), 1),
+                            "proj_min": round(float(proj_min), 1),
+                            "opp_factor": round(float(opp_f.get(opp_id, {}).get(stat, 1.0)), 3),
+                            "b2b": bool(b2b), "key_out": list(key_out), "starter_share": round(starter_share, 2),
                         })
         context[g["game_id"]] = gctx
 

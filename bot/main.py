@@ -114,7 +114,7 @@ def run(day: date | None = None) -> None:
     for p in player_picks:
         p["matchup"] = by_id[p["game_id"]]["matchup"]
 
-    combinada = combo.build(player_picks, slate, cfg) if slate else None
+    combinada = combo.build(player_picks, slate, cfg, game_info) if slate else None
 
     game_picks = []
     pmin = cfg["partidos"]["probabilidad_minima_ganador"]

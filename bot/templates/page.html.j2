@@ -97,6 +97,15 @@ header.top .meta { display: grid; gap: 6px }
 .leg .what a:hover { color: var(--accent) }
 .leg .odds { text-align: right; display: grid }
 .leg .odds b { font-family: var(--display); font-size: 1.2rem }
+.leg-why { grid-column: 1 / -1; display: grid; gap: 10px; padding-top: 6px }
+.glog { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 4px; max-width: 420px }
+.glog div { border-radius: 6px; padding: 4px 2px; text-align: center; display: grid; line-height: 1.15 }
+.glog div b { font-family: var(--display); font-size: 1.05rem }
+.glog div span { font-size: .66rem; opacity: .85 }
+.glog .h { background: var(--good-soft); color: var(--good) }
+.glog .m { background: var(--bad-soft); color: var(--bad) }
+.why { margin: 0; padding-left: 18px; display: grid; gap: 4px; font-size: .86rem; color: var(--muted); max-width: 70ch }
+.why li::marker { color: var(--value) }
 .combo-foot { padding: 12px 18px; border-top: 1px solid var(--line); font-size: .85rem; color: var(--muted); display: grid; gap: 4px }
 .combo-foot b { color: var(--ink) }
 
@@ -188,7 +197,7 @@ td.r, th.r { text-align: right }
       <span class="q">cuota mín. <b>{{ p.prob | odds }}</b></span>
     </div>
     <div class="detail">
-      <span class="strip" title="Últimos 10 partidos, del más antiguo al más reciente">{% for v in p.last10 %}<span class="{{ 'h' if p.last10_hit[loop.index0] else 'm' }}">{{ v }}</span>{% endfor %}</span>
+      <span class="strip" title="Últimos 10 partidos, del más antiguo al más reciente">{% for v in p.last10 %}{% set gx = p.last10_games[loop.index0] if p.last10_games and p.last10_games | length == p.last10 | length else none %}<span class="{{ 'h' if p.last10_hit[loop.index0] else 'm' }}"{% if gx %} title="{{ gx.date }} · {{ 'vs' if gx.home else '@' }} {{ gx.opp }} · {{ gx.min }} min"{% endif %}>{{ v }}</span>{% endfor %}</span>
       <span>L10 <b>{{ p.h10 }}/{{ p.n10 }}</b> · Temp. {{ p.hS }}/{{ p.nS }} · media {{ p.avgS }} · {{ p.min10 | round | int }} min</span>
       {% for f in p.flags %}<span class="flag{% if f.startswith('Sin ') %} info{% endif %}">{{ f }}</span>{% endfor %}
     </div>
@@ -304,6 +313,16 @@ td.r, th.r { text-align: right }
         <a href="#p-{{ l.game_id }}">{{ l.matchup }} · L10 {{ l.h10 }}/{{ l.n10 }} · temp. {{ l.hS }}/{{ l.nS }} →</a>
       </div>
       <div class="odds"><b>{{ l.prob | odds }}</b><span class="muted small">{{ l.prob | pct }}</span></div>
+      <div class="leg-why">
+        <div>
+          <span class="lbl">Últimos 10 partidos (antiguo → reciente)</span>
+          <div class="glog">{% for x in l.last10_games %}<div class="{{ 'h' if x.v >= l.line else 'm' }}" title="{{ x.date }} · {{ 'vs' if x.home else '@' }} {{ x.opp }} · {{ x.min }} min"><b>{{ x.v }}</b><span>{{ 'vs' if x.home else '@' }} {{ x.opp }}</span><span>{{ x.date }} · {{ x.min }}'</span></div>{% endfor %}</div>
+        </div>
+        <div>
+          <span class="lbl">Por qué este pick</span>
+          <ul class="why">{% for r in l.razones %}<li>{{ r }}</li>{% endfor %}</ul>
+        </div>
+      </div>
     </div>
     {% endfor %}
     <div class="combo-foot">
