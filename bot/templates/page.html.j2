@@ -8,7 +8,7 @@
   --bg: #F3F5F8; --panel: #FFFFFF; --ink: #131A24; --muted: #5B6676; --line: #DCE1E8;
   --accent: #D9531E; --accent-soft: #FBE7DD; --away: #4B5B73;
   --good: #1E8A4C; --good-soft: #DDF2E5; --bad: #C2333A; --bad-soft: #F8E0E1; --warn: #9A6A00; --warn-soft: #FBF0D2;
-  --value: #3B5BDB; --value-soft: #E3E9FD;
+  --value: #3B5BDB; --value-soft: #E3E9FD; --high: #A23BB5; --high-soft: #F6E3F9;
   --display: "Barlow Condensed", "Arial Narrow", "Roboto Condensed", sans-serif;
   --body: "Barlow", "Segoe UI", system-ui, sans-serif;
 }
@@ -16,13 +16,13 @@
   --bg: #0E131B; --panel: #161D28; --ink: #E7ECF2; --muted: #93A0B2; --line: #283243;
   --accent: #F2763F; --accent-soft: #3A2318; --away: #5D6F8C;
   --good: #4CC27E; --good-soft: #15301F; --bad: #F0686E; --bad-soft: #3A1B1E; --warn: #E3B341; --warn-soft: #33290F;
-  --value: #8EA6FF; --value-soft: #1C2647;
+  --value: #8EA6FF; --value-soft: #1C2647; --high: #DB8BEA; --high-soft: #35193B;
   color-scheme: dark } }
 :root[data-theme="dark"] {
   --bg: #0E131B; --panel: #161D28; --ink: #E7ECF2; --muted: #93A0B2; --line: #283243;
   --accent: #F2763F; --accent-soft: #3A2318; --away: #5D6F8C;
   --good: #4CC27E; --good-soft: #15301F; --bad: #F0686E; --bad-soft: #3A1B1E; --warn: #E3B341; --warn-soft: #33290F;
-  --value: #8EA6FF; --value-soft: #1C2647;
+  --value: #8EA6FF; --value-soft: #1C2647; --high: #DB8BEA; --high-soft: #35193B;
   color-scheme: dark }
 *, *::before, *::after { box-sizing: border-box }
 [hidden] { display: none !important }
@@ -70,6 +70,16 @@ header.top .meta { display: grid; gap: 6px }
 .wp { display: flex; height: 24px; border-radius: 6px; overflow: hidden; font: 700 .82rem var(--display) }
 .wp div { display: grid; place-items: center; color: #fff; min-width: 36px }
 .wp .a { background: var(--away) } .wp .h { background: var(--accent) }
+
+/* menú */
+.topnav { display: flex; gap: 4px; flex-wrap: wrap; margin-bottom: 20px; border-bottom: 1px solid var(--line) }
+.topnav a { text-decoration: none; font-weight: 600; padding: 8px 12px; color: var(--muted); border-bottom: 2px solid transparent; margin-bottom: -1px }
+.topnav a[aria-current="page"] { color: var(--ink); border-bottom-color: var(--accent) }
+.combo-teaser { display: flex; flex-wrap: wrap; gap: 8px 20px; align-items: center; justify-content: space-between; text-decoration: none;
+  background: var(--value-soft); border: 1px solid var(--value); border-radius: 14px; padding: 14px 18px }
+.combo-teaser b { font-family: var(--display); font-size: 1.5rem; color: var(--value) }
+.tag.alt { background: var(--high-soft); color: var(--high) }
+.tab[aria-selected="true"].t-alt { border-color: var(--high); background: var(--high-soft) }
 
 /* combinada */
 .combo { background: var(--panel); border: 1px solid var(--value); border-radius: 14px; overflow: hidden }
@@ -190,6 +200,11 @@ td.r, th.r { text-align: right }
 {% endmacro %}
 
 <div class="wrap">
+<nav class="topnav" aria-label="Secciones">
+  <a href="#inicio" data-nav="inicio">Partidos</a>
+  <a href="#combinada" data-nav="combinada">Combinada del día</a>
+  <a href="#historial" data-nav="historial">Historial</a>
+</nav>
 
 <!-- ======================= PORTADA ======================= -->
 <section class="view" id="inicio" data-view>
@@ -201,12 +216,72 @@ td.r, th.r { text-align: right }
     </div>
     <div class="kpis">
       <div class="kpi"><b>{{ slate | length }}</b><span>Partidos</span></div>
-      <div class="kpi"><b>{{ n_seguro }}</b><span>Seguros</span></div>
+      <div class="kpi"><b>{{ n_seguro }}</b><span>Bajos</span></div>
       <div class="kpi"><b>{{ n_valor }}</b><span>Valor</span></div>
+      <div class="kpi"><b>{{ n_alto }}</b><span>Altos</span></div>
       {% if rec.global %}<div class="kpi"><b>{{ rec.global.pct | pct }}</b><span>Acierto real</span></div>{% endif %}
     </div>
   </header>
 
+  {% if combo %}
+  <a class="combo-teaser" href="#combinada">
+    <span><span class="eyebrow" style="color: var(--value)">Combinada del día</span><br>{{ combo.legs | length }} selecciones de valor</span>
+    <span><b>{{ "%.2f" | format(combo.cuota_justa) }}</b> <span class="muted small">cuota mín. total</span></span>
+    <span class="tag val">Ver combinada →</span>
+  </a>
+  {% endif %}
+
+  {% if not slate %}
+  <div class="nogames">
+    <span class="eyebrow">Día libre</span>
+    <h2>Hoy no hay partidos de NBA</h2>
+    {% if next_day %}<p class="muted">La próxima jornada es el {{ next_day | fecha }}.</p>{% endif %}
+  </div>
+  {% else %}
+  <div class="games">
+    {% for g in slate %}{% set info = gi[g.game_id] %}{% set bg = by_game.get(g.game_id, {'seguro': [], 'valor': [], 'alto': []}) %}
+    <a class="gcard" href="#p-{{ g.game_id }}">
+      <div class="when"><b>{{ g.start_local.split(' ')[1] }}</b><span class="muted small">{% if g.status != 'STATUS_SCHEDULED' %}{{ g.status_text }}{% else %}{{ g.start_local.split(' ')[0] }}{% endif %}</span></div>
+      <div class="matchup">
+        <div class="t"><span class="abbr">{{ g.away }}</span><span class="nm">{{ g.away_name }}</span></div>
+        <span class="at">@</span>
+        <div class="t"><span class="abbr">{{ g.home }}</span><span class="nm">{{ g.home_name }}</span></div>
+      </div>
+      <div class="wp" role="img" aria-label="Probabilidad de victoria: {{ g.away }} {{ info.p_away | pct }}, {{ g.home }} {{ info.p_home | pct }}">
+        <div class="a" style="flex: {{ info.p_away }}">{{ info.p_away | pct }}</div><div class="h" style="flex: {{ info.p_home }}">{{ info.p_home | pct }}</div>
+      </div>
+      <div class="counts">
+        <span class="tag seg">{{ bg.seguro | length }} bajos</span>
+        <span class="tag val">{{ bg.valor | length }} valor</span>
+        <span class="tag alt">{{ bg.alto | length }} altos</span>
+        <span class="tag go">Ver partido →</span>
+      </div>
+    </a>
+    {% endfor %}
+  </div>
+  {% endif %}
+
+
+  <section class="method">
+    <h3 style="color: var(--ink)">Cómo leerlo</h3>
+    <p><b>Líneas:</b> los hitos "X o más" de bet365 (puntos de 5 en 5, rebotes 3-5-7-10-13…, asistencias 3-5-7-10-13, triples, robos y tapones de 1 en 1, combinados de 5 en 5, puntos en el 1er cuarto).</p>
+    <p><b>Bajos (~90%):</b> se han cumplido en al menos 9 de los últimos 10 partidos y casi toda la temporada. Cuotas ~1,05–1,15, ideales para combinar.</p>
+    <p><b>Valor (cuota ~1,35–1,50):</b> se cumplen ~3 de cada 4 veces. Mira la <b>cuota mín.</b>: apuesta solo si bet365 paga esa cuota o más. Si paga menos, a la larga pierdes aunque aciertes a menudo.</p>
+    <p><b>Altos (cuota ~1,70–2,50):</b> se cumplen ~la mitad de las veces. Para apuestas sueltas pequeñas, no para combinar.</p>
+    <p><b>Puntos 1er cuarto:</b> solo titulares. Se calculan con la jugada a jugada de cada partido de la temporada.</p>
+    <p><b>Combinada del día:</b> los picks de valor más consistentes, de partidos distintos y sin dudosos, hasta superar cuota {{ cfg.combinada.cuota_objetivo | default(5) }}. Sale ~1 de cada 5 jornadas.</p>
+    <p><b>Probabilidad:</b> mezcla el acierto histórico (lo reciente pesa más) con un modelo de ritmo por minuto × minutos previstos × rival, con menos minutos en back-to-back o si se prevé paliza. Calibrada con backtest. Excluye lesionados ("Out") y marca dudosos.</p>
+    <p>Análisis estadístico, no garantía. Juega con responsabilidad. +18.</p>
+  </section>
+</section>
+
+<!-- ======================= COMBINADA ======================= -->
+<section class="view" id="combinada" data-view>
+  <header class="top"><div class="meta">
+    <span class="eyebrow">Picks NBA · {{ day | fecha }}</span>
+    <h1>Combinada del día</h1>
+    <span class="muted small">Solo picks de valor, de partidos distintos, hasta superar cuota {{ cfg.combinada.cuota_objetivo | default(5) }}</span>
+  </div></header>
   {% if combo %}
   <section class="combo" aria-labelledby="combo-t">
     <div class="combo-head">
@@ -237,51 +312,13 @@ td.r, th.r { text-align: right }
       <span>Con esta probabilidad sale ~1 de cada {{ (1 / combo.prob) | round | int }} jornadas: apuesta siempre la misma cantidad pequeña. Si un jugador no juega, bet365 anula esa selección y la cuota baja.</span>
     </div>
   </section>
-  {% endif %}
-
-  {% if not slate %}
-  <div class="nogames">
-    <span class="eyebrow">Día libre</span>
-    <h2>Hoy no hay partidos de NBA</h2>
-    {% if next_day %}<p class="muted">La próxima jornada es el {{ next_day | fecha }}.</p>{% endif %}
-  </div>
   {% else %}
-  <div class="games">
-    {% for g in slate %}{% set info = gi[g.game_id] %}{% set bg = by_game.get(g.game_id, {'seguro': [], 'valor': []}) %}
-    <a class="gcard" href="#p-{{ g.game_id }}">
-      <div class="when"><b>{{ g.start_local.split(' ')[1] }}</b><span class="muted small">{% if g.status != 'STATUS_SCHEDULED' %}{{ g.status_text }}{% else %}{{ g.start_local.split(' ')[0] }}{% endif %}</span></div>
-      <div class="matchup">
-        <div class="t"><span class="abbr">{{ g.away }}</span><span class="nm">{{ g.away_name }}</span></div>
-        <span class="at">@</span>
-        <div class="t"><span class="abbr">{{ g.home }}</span><span class="nm">{{ g.home_name }}</span></div>
-      </div>
-      <div class="wp" role="img" aria-label="Probabilidad de victoria: {{ g.away }} {{ info.p_away | pct }}, {{ g.home }} {{ info.p_home | pct }}">
-        <div class="a" style="flex: {{ info.p_away }}">{{ info.p_away | pct }}</div><div class="h" style="flex: {{ info.p_home }}">{{ info.p_home | pct }}</div>
-      </div>
-      <div class="counts">
-        <span class="tag seg">{{ bg.seguro | length }} seguros</span>
-        <span class="tag val">{{ bg.valor | length }} valor</span>
-        <span class="tag go">Ver partido →</span>
-      </div>
-    </a>
-    {% endfor %}
-  </div>
+  <div class="nogames"><h2>Hoy no hay combinada</h2><p class="muted">No hay suficientes picks de valor en partidos que aún no han empezado.</p></div>
   {% endif %}
-
-  <div class="navrow"><a class="back" href="#historial">Ver historial de aciertos →</a></div>
-
-  <section class="method">
-    <h3 style="color: var(--ink)">Cómo leerlo</h3>
-    <p><b>Seguros (~90%):</b> se han cumplido en al menos 9 de los últimos 10 partidos y casi toda la temporada. Cuotas muy bajas, ideales para combinar.</p>
-    <p><b>Valor (cuota 1,35–1,50):</b> líneas cerca de la media del jugador que se cumplen ~3 de cada 4 veces. Mira la <b>cuota mín.</b>: apuesta solo si bet365 paga esa cuota o más. Si paga menos, a la larga pierdes aunque aciertes a menudo.</p>
-    <p><b>Combinada del día:</b> los picks de valor más consistentes, uno por partido y sin dudosos, hasta superar cuota {{ cfg.combinada.cuota_objetivo | default(5) }}. En el backtest de noviembre salió 5 de 20 jornadas (25%, previsto 20%).</p>
-    <p><b>Probabilidad:</b> mezcla el acierto histórico (lo reciente pesa más) con un modelo de ritmo por minuto × minutos previstos × rival, con menos minutos en back-to-back o si se prevé paliza. Calibrada con backtest. Excluye lesionados ("Out") y marca dudosos.</p>
-    <p>Análisis estadístico, no garantía. Juega con responsabilidad. +18.</p>
-  </section>
 </section>
 
 <!-- ======================= UN PARTIDO ======================= -->
-{% for g in slate %}{% set info = gi[g.game_id] %}{% set c = ctx.get(g.game_id, {}) %}{% set bg = by_game.get(g.game_id, {'seguro': [], 'valor': []}) %}
+{% for g in slate %}{% set info = gi[g.game_id] %}{% set c = ctx.get(g.game_id, {}) %}{% set bg = by_game.get(g.game_id, {'seguro': [], 'valor': [], 'alto': []}) %}
 <section class="view game-view" id="p-{{ g.game_id }}" data-view>
   <a class="back" href="#inicio">← Todos los partidos</a>
   <div class="ghead">
@@ -320,26 +357,28 @@ td.r, th.r { text-align: right }
   </div>
 
   <div class="tabs" role="tablist">
-    <button class="tab t-seg" type="button" role="tab" aria-selected="true" data-tab="seguro" id="tab-s-{{ g.game_id }}">Seguros · ~90% ({{ bg.seguro | length }})<small>cuota ~1,05–1,15</small></button>
-    <button class="tab t-val" type="button" role="tab" aria-selected="false" data-tab="valor" id="tab-v-{{ g.game_id }}">Valor ({{ bg.valor | length }})<small>cuota 1,35–1,50</small></button>
+    <button class="tab t-seg" type="button" role="tab" aria-selected="true" data-tab="seguro" id="tab-s-{{ g.game_id }}">Bajos · ~90% ({{ bg.seguro | length }})<small>cuota ~1,05–1,15</small></button>
+    <button class="tab t-val" type="button" role="tab" aria-selected="false" data-tab="valor" id="tab-v-{{ g.game_id }}">Valor · ~75% ({{ bg.valor | length }})<small>cuota ~1,35–1,50</small></button>
+    <button class="tab t-alt" type="button" role="tab" aria-selected="false" data-tab="alto" id="tab-a-{{ g.game_id }}">Altos · ~50% ({{ bg.alto | length }})<small>cuota ~1,70–2,50</small></button>
   </div>
-  {% set present = [] %}{% for p in bg.seguro + bg.valor %}{% if p.stat not in present %}{% set _ = present.append(p.stat) %}{% endif %}{% endfor %}
+  {% set present = [] %}{% for p in bg.seguro + bg.valor + bg.alto %}{% if p.stat not in present %}{% set _ = present.append(p.stat) %}{% endif %}{% endfor %}
   {% if present | length > 1 %}
   <div class="chips" role="group" aria-label="Filtrar por estadística">
     <button class="chip" type="button" aria-pressed="true" data-f="all" id="f-all-{{ g.game_id }}">Todas</button>
-    {% for s in ['PTS','REB','AST','3PM','STL','BLK','PRA','PR','PA','RA'] if s in present %}<button class="chip" type="button" aria-pressed="false" data-f="{{ s }}" id="f-{{ s }}-{{ g.game_id }}">{{ stat_names[s] }}</button>{% endfor %}
+    {% for s in ['PTS','PTS1Q','REB','AST','3PM','STL','BLK','PRA','PR','PA','RA'] if s in present %}<button class="chip" type="button" aria-pressed="false" data-f="{{ s }}" id="f-{{ s }}-{{ g.game_id }}">{{ stat_names[s] }}</button>{% endfor %}
   </div>
   {% endif %}
-  <p class="hint tier-hint" data-tier="seguro">Se han cumplido en 9 o 10 de los últimos 10 partidos. Línea "15+" = 15 o más. Verde en la racha = cumplido.</p>
-  <p class="hint tier-hint" data-tier="valor" hidden>Se cumplen ~3 de cada 4 veces. <b>Apuesta solo si bet365 paga la cuota mín. o más.</b> Si la línea exacta no está, busca la más parecida en la misma dirección.</p>
-  {{ picklist(bg.seguro, 'seguro') }}
+  <p class="hint tier-hint" data-tier="seguro">Se han cumplido en 9 o 10 de los últimos 10 partidos. "15+" = 15 o más. Verde en la racha = cumplido.</p>
+  <p class="hint tier-hint" data-tier="valor" hidden>Se cumplen ~3 de cada 4 veces. <b>Apuesta solo si bet365 paga la cuota mín. o más.</b></p>
+  <p class="hint tier-hint" data-tier="alto" hidden>Se cumplen ~la mitad de las veces. <b>Apuesta solo si bet365 paga la cuota mín. o más</b>, y con cantidades pequeñas: rachas de 4 o 5 fallos seguidos son normales.</p>
+  <div data-tier-wrap="seguro">{{ picklist(bg.seguro, 'seguro') }}</div>
   <div data-tier-wrap="valor" hidden>{{ picklist(bg.valor, 'valor') }}</div>
+  <div data-tier-wrap="alto" hidden>{{ picklist(bg.alto, 'alto') }}</div>
 </section>
 {% endfor %}
 
 <!-- ======================= HISTORIAL ======================= -->
 <section class="view" id="historial" data-view>
-  <a class="back" href="#inicio">← Todos los partidos</a>
   <h2>Historial de aciertos</h2>
   {% if rec.global %}
   <p class="hint">El bot corrige cada día los picks del anterior. Si el acierto real queda por debajo de la probabilidad media, el modelo es optimista y conviene subir los umbrales en <code>config.toml</code>.</p>
@@ -378,6 +417,10 @@ td.r, th.r { text-align: right }
     var id = (location.hash || "#inicio").slice(1), el = document.getElementById(id);
     if (!el || !el.hasAttribute("data-view")) id = "inicio";
     views.forEach(function (v) { v.hidden = v.id !== id; });
+    var sec = id.indexOf("p-") === 0 ? "inicio" : id;
+    document.querySelectorAll(".topnav a").forEach(function (a) {
+      if (a.dataset.nav === sec) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
+    });
     window.scrollTo(0, 0);
   }
   window.addEventListener("hashchange", route);
@@ -393,8 +436,7 @@ td.r, th.r { text-align: right }
         var tier = t.dataset.tab;
         gv.querySelectorAll(".tab").forEach(function (x) { x.setAttribute("aria-selected", x === t ? "true" : "false"); });
         gv.querySelectorAll(".tier-hint").forEach(function (h) { h.hidden = h.dataset.tier !== tier; });
-        gv.querySelector('.plist[data-tier="seguro"]').hidden = tier !== "seguro";
-        gv.querySelector('[data-tier-wrap="valor"]').hidden = tier !== "valor";
+        gv.querySelectorAll("[data-tier-wrap]").forEach(function (w) { w.hidden = w.dataset.tierWrap !== tier; });
       });
     });
     gv.querySelectorAll(".chip").forEach(function (c) {

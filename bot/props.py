@@ -6,9 +6,12 @@ Para cada jugador que juega esta noche y cada estadística:
        - acierto ponderado (los partidos recientes pesan más) con suavizado bayesiano
        - modelo binomial negativo: ritmo por minuto x minutos previstos x rival
          (también tiene en cuenta los partidos seguidos, back-to-back)
-  3. Dos niveles:
-       - SEGURO (~90%): la línea más exigente que siga pasando los umbrales del config.
-       - VALOR (cuota ~1,35-1,50): la línea cuya probabilidad está más cerca del objetivo (~74%).
+  3. Tres niveles, siempre sobre los hitos "X o más" que ofrece bet365 (ver config.toml):
+       - SEGURO / "bajos" (~90%): el hito más exigente que siga pasando los umbrales.
+       - VALOR (cuota ~1,35-1,50): el hito con probabilidad más cercana al objetivo (~74%).
+       - ALTO (cuota ~1,70-2,50): el hito con probabilidad más cercana al ~50%.
+  Puntos en el 1er cuarto (PTS1Q): solo titulares; el modelo usa la media por partido
+  (no el ritmo por minuto, porque los minutos del 1er cuarto apenas cambian).
 """
 from __future__ import annotations
 
@@ -19,10 +22,12 @@ import pandas as pd
 
 COMBOS = {"PRA": ["PTS", "REB", "AST"], "PR": ["PTS", "REB"], "PA": ["PTS", "AST"], "RA": ["REB", "AST"]}
 BASE_STATS = ["PTS", "REB", "AST", "STL", "BLK", "3PM"]
+Q1_STATS = ["PTS1Q"]
 
 NOMBRES = {
     "PTS": "Puntos", "REB": "Rebotes", "AST": "Asistencias", "3PM": "Triples", "STL": "Robos",
     "BLK": "Tapones", "PRA": "Pts+Reb+Ast", "PR": "Pts+Reb", "PA": "Pts+Ast", "RA": "Reb+Ast",
+    "PTS1Q": "Puntos 1er cuarto",
 }
 
 HALF_LIFE = 12  # partidos: a los 12 partidos de antigüedad un partido pesa la mitad
@@ -84,9 +89,11 @@ def team_last_games(games: pd.DataFrame) -> dict[str, list[tuple[str, str]]]:
 def analyze(players: pd.DataFrame, games: pd.DataFrame, slate: list[dict], injuries: dict, cfg: dict,
             today: str, played_yesterday: set[str] | None = None) -> tuple[list[dict], dict[str, dict]]:
     fj, um, lr = cfg["filtros_jugadores"], cfg["umbrales"], cfg["lineas_realistas"]
-    vc = cfg.get("valor", {"activo": False})
+    band_tiers = [("valor", cfg.get("valor", {"activo": False})), ("alto", cfg.get("altos", {"activo": False}))]
+    min_starter_1q = cfg["mercados"].get("titular_minimo_1q", 0.7)
     q_low = lr.get("riesgo_pocos_minutos", 0.05)
-    stats = [s for s in cfg["mercados"]["activos"] if s in BASE_STATS or s in COMBOS]
+    stats = [s for s in cfg["mercados"]["activos"] if s in BASE_STATS or s in COMBOS
+             or (s in Q1_STATS and s in players.columns)]
     over_lines, under_lines = cfg["lineas_over"], cfg["lineas_under"]
     with_unders = cfg["mercados"].get("incluir_unders", True)
 
@@ -95,7 +102,7 @@ def analyze(players: pd.DataFrame, games: pd.DataFrame, slate: list[dict], injur
     df = players[players["game_id"].isin(season_games)].copy()
     df = add_combos(df).sort_values(["date", "game_id"])
     played = df[df["dnp"] == 0]
-    opp_f = opponent_factors(played, BASE_STATS + list(COMBOS))
+    opp_f = opponent_factors(played, BASE_STATS + list(COMBOS) + [q for q in Q1_STATS if q in played.columns])
     team_games = team_last_games(games[games["season"] == season])
 
     # equipo actual de cada jugador = el de su partido más reciente
@@ -172,12 +179,23 @@ def analyze(players: pd.DataFrame, games: pd.DataFrame, slate: list[dict], injur
                 if abs(g.get("market_spread") or 0) >= 11:
                     proj_min *= 0.96
 
+                starter_share = float(hist["starter"].tail(10).mean())
                 for stat in stats:
-                    s = hist[stat].to_numpy(dtype=float)
-                    rate = float((w * s).sum() / max((w * mins).sum(), 1e-6))
+                    if stat in Q1_STATS and starter_share < min_starter_1q:
+                        continue  # el 1er cuarto solo tiene sentido para titulares
+                    hs = hist[hist[stat].notna()]
+                    if len(hs) < fj["partidos_minimos"]:
+                        continue
+                    s = hs[stat].to_numpy(dtype=float)
+                    w = _weights(len(hs))
+                    smins = hs["min"].to_numpy(dtype=float)
                     mean_w = float((w * s).sum() / w.sum())
                     var_w = float((w * (s - mean_w) ** 2).sum() / w.sum())
-                    mu = rate * proj_min * opp_f.get(opp_id, {}).get(stat, 1.0)
+                    if stat in Q1_STATS:
+                        mu = mean_w * opp_f.get(opp_id, {}).get(stat, 1.0)
+                    else:
+                        rate = float((w * s).sum() / max((w * smins).sum(), 1e-6))
+                        mu = rate * proj_min * opp_f.get(opp_id, {}).get(stat, 1.0)
                     disp = var_w / mean_w if mean_w > 0 else 1.0
                     var = max(disp * mu, mu * 1.05)
                     avg_s = float(s.mean())
@@ -233,34 +251,26 @@ def analyze(players: pd.DataFrame, games: pd.DataFrame, slate: list[dict], injur
                                 candidates.append(("seguro", "under", x, f"Menos de {x}", r))
                                 break
 
-                    # --- nivel VALOR (cuota ~1,35-1,50): línea con probabilidad cercana al objetivo ---
-                    if vc.get("activo", True) and stat in vc.get("mercados", stats):
+                    # --- niveles VALOR y ALTO: el hito con probabilidad más cercana al objetivo ---
+                    for tier_name, tc in band_tiers:
+                        if not tc.get("activo", True):
+                            continue
                         best = None
-
-                        def consider(direction, line, label, r):
-                            nonlocal best
+                        opts = [("over", k, f"{k}+", ev_over(k)) for k in over_lines.get(stat, [])]
+                        if under_ok:
+                            opts += [("under", x, f"Menos de {x}", ev_under(x)) for x in under_lines.get(stat, [])]
+                        for direction, line, label, r in opts:
                             if direction == "over":  # calibración según backtest
-                                r = dict(r, prob=r["prob"] - vc.get("ajuste_over", 0.0))
-                            if not (vc["prob_min"] <= r["prob"] <= vc["prob_max"]):
-                                return
-                            if r["r10"] < vc["acierto_minimo_l10"] or r["rS"] < vc["acierto_minimo_temporada"]:
-                                return
-                            d = abs(r["prob"] - vc["prob_objetivo"])
+                                r = dict(r, prob=r["prob"] - tc.get("ajuste_over", 0.0))
+                            if not (tc["prob_min"] <= r["prob"] <= tc["prob_max"]):
+                                continue
+                            if r["r10"] < tc["acierto_minimo_l10"] or r["rS"] < tc["acierto_minimo_temporada"]:
+                                continue
+                            d = abs(r["prob"] - tc["prob_objetivo"])
                             if best is None or d < best[0]:
                                 best = (d, direction, line, label, r)
-
-                        # líneas realistas para esa cuota: cerca de la media del jugador y no por debajo
-                        # de la línea más baja que suele ofrecer la casa en ese mercado
-                        k_min = max(min(over_lines.get(stat, [1])), math.ceil(vc["over_min_sobre_media"] * avg_s), 1)
-                        for k in range(k_min, int(1.3 * avg_s) + 2):
-                            consider("over", k, f"{k}+", ev_over(k))
-                        if under_ok:
-                            x = math.floor(0.8 * avg_s) + 0.5
-                            while x <= vc["under_max_sobre_media"] * avg_s:
-                                consider("under", x, f"Menos de {x}", ev_under(x))
-                                x += 1
                         if best:
-                            candidates.append(("valor",) + best[1:])
+                            candidates.append((tier_name,) + best[1:])
 
                     for tier, direction, line, label, r in candidates:
                         last10 = s[-10:]
@@ -271,7 +281,7 @@ def analyze(players: pd.DataFrame, games: pd.DataFrame, slate: list[dict], injur
                             "pos": latest.loc[pid, "pos"], "stat": stat, "stat_name": NOMBRES[stat],
                             "direction": direction, "line": line, "label": label,
                             "avg10": round(float(last10.mean()), 1), "avgS": round(float(s.mean()), 1),
-                            "proj": round(mu, 1), "min10": round(float(mins[-10:].mean()), 1),
+                            "proj": round(mu, 1), "min10": round(float(smins[-10:].mean()), 1),
                             "last10": [int(v) for v in last10],
                             "last10_hit": [bool(v >= line) if direction == "over" else bool(v < line) for v in last10],
                             "flags": flags, **{k: (round(v, 4) if isinstance(v, float) else v) for k, v in r.items()},
@@ -280,8 +290,9 @@ def analyze(players: pd.DataFrame, games: pd.DataFrame, slate: list[dict], injur
 
     # límites por jugador y por partido, por separado en cada nivel
     final = []
-    limits = {"seguro": (3, um["max_picks_por_partido"]),
-              "valor": (vc.get("max_por_jugador", 2), vc.get("max_por_partido", 10))}
+    limits = {"seguro": (3, um["max_picks_por_partido"])}
+    for tier_name, tc in band_tiers:
+        limits[tier_name] = (tc.get("max_por_jugador", 2), tc.get("max_por_partido", 10))
     for tier, (max_pl, max_g) in limits.items():
         tp = [p for p in picks if p["tier"] == tier]
         if tier == "seguro":

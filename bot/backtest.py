@@ -43,7 +43,7 @@ def run(start: date, end: date) -> None:
             rows.append({"date": day, "tier": p.get("tier", "seguro"), "stat": p["stat"], "dir": p["direction"], "prob": p["prob"], "hit": int(hit)})
         cb = combo.build(picks, slate, cfg)
         if cb:
-            legs_ok, prob, cuota, void = True, 1.0, 1.0, 0
+            legs_ok, prob, cuota, void, nh = True, 1.0, 1.0, 0, 0
             for p in cb["legs"]:
                 key = (p["game_id"], p["player_id"])
                 if key not in pidx.index or int(pidx.loc[key]["dnp"]) == 1:
@@ -52,10 +52,11 @@ def run(start: date, end: date) -> None:
                 v = float(pidx.loc[key][p["stat"]])
                 hit = v >= p["line"] if p["direction"] == "over" else v < p["line"]
                 legs_ok &= bool(hit)
+                nh += int(hit)
                 prob *= p["prob"]
                 cuota *= 1 / p["prob"]
             crows.append({"date": day, "legs": len(cb["legs"]), "void": void, "prob": prob, "cuota": cuota,
-                          "win": int(legs_ok), "legs_hit": None})
+                          "win": int(legs_ok), "legs_hit": nh, "leg_p": prob ** (1 / max(1, len(cb["legs"]) - void))})
         gi = games_mod.analyze(gb, slate, {t: t in played_y for s in slate for t in (s["home_id"], s["away_id"])}, cfg, day)
         for r in g_today.itertuples():
             x = gi[r.game_id]
@@ -77,7 +78,7 @@ def run(start: date, end: date) -> None:
               f"  |  cuota justa media: {(1 / t.prob).mean():.2f}")
         print("\nPor dirección:\n", t.groupby("dir").agg(**agg).round(3))
         print("\nPor estadística:\n", t.groupby("stat").agg(**agg).round(3))
-        bins = [0.85, 0.9, 0.93, 0.95, 1.0] if tier == "seguro" else [0.6, 0.72, 0.76, 0.8]
+        bins = {"seguro": [0.85, 0.9, 0.93, 0.95, 1.0], "valor": [0.6, 0.7, 0.74, 0.78, 0.82], "alto": [0.35, 0.45, 0.5, 0.55, 0.6]}[tier]
         print("\nCalibración por tramo:\n",
               t.assign(tramo=pd.cut(t.prob, bins)).groupby("tramo", observed=True).agg(**agg).round(3))
     cdf = pd.DataFrame(crows)
@@ -85,10 +86,12 @@ def run(start: date, end: date) -> None:
         print("\n===== COMBINADA DEL DÍA (picks de valor) =====")
         print(f"Jornadas: {len(cdf)} | selecciones medias: {cdf.legs.mean():.1f} | cuota justa media: {cdf.cuota.mean():.2f}")
         print(f"Combinadas acertadas: {cdf.win.sum()}/{len(cdf)} ({cdf.win.mean():.1%}) | prob. media prevista: {cdf.prob.mean():.1%}")
+        valid = (cdf.legs - cdf.void).sum()
+        print(f"Selecciones acertadas: {cdf.legs_hit.sum()}/{valid} ({cdf.legs_hit.sum() / valid:.1%}) | prob. media por selección: {cdf.leg_p.mean():.1%}")
         for margen, nombre in ((1.0, "a cuota justa"), (0.95, "con cuotas de casa (~5% menos por selección)")):
             pagos = [(r.cuota * margen ** (r.legs - r.void) if r.win else 0) - 1 for r in cdf.itertuples()]
             print(f"Beneficio apostando 1 u. cada día {nombre}: {sum(pagos):+.2f} u. ({sum(pagos) / len(cdf):+.1%} por apuesta)")
-        print(cdf[["date", "legs", "void", "cuota", "prob", "win"]].round(3).to_string(index=False))
+        print(cdf[["date", "legs", "void", "legs_hit", "cuota", "prob", "win"]].round(3).to_string(index=False))
     gdf = pd.DataFrame(grows)
     print("\n===== PARTIDOS (solo modelo propio; sin línea de mercado en el backtest) =====")
     print(f"Partidos: {len(gdf)} | favorito ganó: {gdf.fav_won.mean():.1%} (prob media {gdf.p_fav.mean():.1%})")

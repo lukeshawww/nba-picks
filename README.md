@@ -2,10 +2,11 @@
 
 Cada día analiza la jornada de la NBA y publica una web con los props de jugador y de partido que se han cumplido en ~90% de los casos:
 
-- **Jugadores, en dos niveles:**
-  - **Seguros (~90%):** cuotas de ~1,05–1,15, ideales para combinar.
-  - **Valor (~75%):** líneas cerca de la media del jugador, pensadas para cuotas de **1,35–1,50**.
-  - Puntos, rebotes, asistencias, triples, robos, tapones y combinados (P+R+A, P+R, P+A, R+A), tanto "X o más" como "menos de X.5".
+- **Jugadores, en tres niveles**, siempre con los hitos "X o más" de bet365 (puntos de 5 en 5; rebotes 3, 5, 7, 10, 13…; asistencias 3, 5, 7, 10, 13; triples, robos y tapones de 1 en 1; combinados de 5 en 5):
+  - **Bajos (~90%):** cuotas de ~1,05–1,15, ideales para combinar.
+  - **Valor (~75%):** pensados para cuotas de **1,35–1,50**.
+  - **Altos (~50%):** cuotas de ~1,70–2,50.
+  - Estadísticas: puntos, **puntos en el 1er cuarto** (solo titulares, calculados con la jugada a jugada), rebotes, asistencias, triples, robos, tapones y combinados (P+R+A, P+R, P+A, R+A).
 - **Combinada del día:** solo con picks de valor, uno por partido (dos en jornadas cortas, de equipos contrarios), hasta superar **cuota 5**. Muestra la cuota mínima total, que es el producto de las cuotas de cada selección.
 - **Web por partidos:** la portada lista los partidos del día; al pulsar uno ves todo lo de ese partido (ganador, totales, bajas, seguros y valor).
 - **Partido:** probabilidad de ganador y líneas alternativas de total de puntos (más de / menos de) al ~90%.
@@ -40,7 +41,7 @@ A partir de ahí se ejecuta sola 3 veces al día: 16:17, 22:47 y 00:23 (hora de 
 
 ## Ajustes (`config.toml`)
 
-Todo es configurable sin tocar código. En la sección `[valor]` puedes mover la probabilidad objetivo: `prob_objetivo = 0.70` da cuotas justas de ~1,43, y `0.78` de ~1,28. Además: umbrales (90% en los últimos 10, 85% en la temporada, probabilidad mínima 88%), minutos mínimos, qué estadísticas analizar, las líneas de cada mercado, si excluir a los dudosos, el peso de la línea de mercado en los partidos, etc. Edita el archivo desde la web de GitHub (icono del lápiz) y se aplicará en la siguiente ejecución.
+Todo es configurable sin tocar código. Las líneas de cada mercado están en `[lineas_over]`. Si ves en bet365 otros hitos (por ejemplo, los del 1er cuarto), cámbialos ahí. En `[valor]` y `[altos]` puedes mover la probabilidad objetivo: `prob_objetivo = 0.70` da cuotas justas de ~1,43, y `0.78` de ~1,28. Además: umbrales (90% en los últimos 10, 85% en la temporada, probabilidad mínima 88%), minutos mínimos, qué estadísticas analizar, las líneas de cada mercado, si excluir a los dudosos, el peso de la línea de mercado en los partidos, etc. Edita el archivo desde la web de GitHub (icono del lápiz) y se aplicará en la siguiente ejecución.
 
 **Al empezar cada temporada nueva**, cambia `inicio_temporada` a la fecha del primer partido de temporada regular.
 
@@ -50,9 +51,10 @@ Todo es configurable sin tocar código. En la sección `[valor]` puedes mover la
 
 | | Picks | Acierto real | Prob. media del modelo |
 |---|---|---|---|
-| Props de jugador · seguros | 1.132 | **92,0%** | 90,9% |
-| Props de jugador · valor | 1.321 | **76,2%** | 74,4% (cuota justa media 1,34) |
-| Combinada del día (cuota ≥5) | 20 jornadas | **5/20 (25%)** | 20,1% (cuota justa media 5,24) |
+| Jugador · bajos | 1.464 | **91,5%** | 91,1% (cuota justa media 1,10) |
+| Jugador · valor | 1.418 | **75,9%** | 73,6% (cuota justa media 1,36) |
+| Jugador · altos | 1.422 | **54,4%** | 55,1% (cuota justa media 1,82) |
+| Combinada del día (cuota ≥5) | 21 jornadas | 2/21 | 20,4% · sus selecciones acertaron 75,0% (previsto 74,5%) |
 | Total alternativo "más de" | 147 | 90,5% | 90% |
 | Total alternativo "menos de" | 147 | 91,2% | 90% |
 | Favorito del partido | 147 | 67,3% | 67,7% |

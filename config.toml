@@ -27,20 +27,22 @@ probabilidad_minima = 0.88
 # Máximo de picks de jugador que se muestran por partido (los mejores)
 max_picks_por_partido = 12
 
-# Líneas "X o más" (estilo bet365 "Jugador - Puntos 15+"). Se elige la más alta que cumpla.
+# Líneas "X o más" tal como las ofrece bet365 (hitos del jugador). Se elige la que mejor encaja en cada nivel.
 [lineas_over]
-PTS = [10, 15, 20, 25, 30, 35, 40]
-REB = [4, 5, 6, 7, 8, 9, 10, 12, 14]
-AST = [3, 4, 5, 6, 7, 8, 10, 12]
-"3PM" = [1, 2, 3, 4, 5, 6]
-STL = [1, 2, 3]
-BLK = [1, 2, 3, 4]
-PRA = [15, 20, 25, 30, 35, 40, 45, 50]
-PR = [15, 20, 25, 30, 35, 40]
-PA = [15, 20, 25, 30, 35, 40]
-RA = [8, 10, 12, 15, 18, 20]
+PTS = [5, 10, 15, 20, 25, 30, 35, 40, 45, 50]
+REB = [3, 5, 7, 10, 13, 15, 17, 20]
+AST = [3, 5, 7, 10, 13]
+"3PM" = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+STL = [1, 2, 3, 4, 5]
+BLK = [1, 2, 3, 4, 5]
+PRA = [5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55, 60, 65, 70]
+PR = [5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55, 60]
+PA = [5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55, 60]
+RA = [5, 10, 15, 20, 25]
+# Puntos en el 1er cuarto (solo titulares). Ajusta estas líneas a las que veas en bet365.
+PTS1Q = [2, 3, 4, 5, 6, 7, 8, 9, 10, 12]
 
-# Líneas "Menos de X.5". Se elige la más baja que cumpla.
+# Líneas "Menos de X.5" (solo se usan si incluir_unders = true en [mercados])
 [lineas_under]
 PTS = [9.5, 12.5, 14.5, 16.5, 19.5, 22.5, 24.5, 27.5, 29.5]
 REB = [2.5, 3.5, 4.5, 5.5, 6.5, 7.5, 8.5, 9.5]
@@ -61,29 +63,37 @@ over_min_sobre_media = 0.5
 under_max_sobre_media = 1.4
 # media mínima en la temporada para ofrecer un "menos de" en esa estadística
 # (nadie ofrece "menos de 0.5 triples" a un pívot que no tira)
-media_minima_under = { PTS = 8, REB = 3, AST = 2, "3PM" = 1.2, STL = 0.9, BLK = 0.9, PRA = 12, PR = 10, PA = 10, RA = 5 }
+media_minima_under = { PTS = 8, REB = 3, AST = 2, "3PM" = 1.2, STL = 0.9, BLK = 0.9, PRA = 12, PR = 10, PA = 10, RA = 5, PTS1Q = 3 }
 # Probabilidad de que un jugador juegue muchos menos minutos de lo normal (lesión, faltas, paliza)
 riesgo_pocos_minutos = 0.05
 # En el backtest los "menos de" acertaron ~4 puntos menos de lo previsto: se resta esto a su probabilidad
 penalizacion_unders = 0.04
 
 [valor]
-# Picks más arriesgados, pensados para cuotas de ~1,35 a 1,50.
-# Una cuota de 1,35-1,50 equivale a una probabilidad del 67-74%.
-# Se busca, para cada jugador y estadística, la línea con probabilidad más cercana al objetivo.
+# Picks pensados para cuotas de ~1,35 a 1,50 (probabilidad del 67-74%).
+# Para cada jugador y estadística se elige el hito con probabilidad más cercana al objetivo.
 activo = true
-prob_objetivo = 0.74      # cuota justa ~1,35
-prob_min = 0.68           # cuota justa máx. ~1,47
-prob_max = 0.80           # cuota justa mín. ~1,25
+prob_objetivo = 0.70      # cuota justa ~1,43
+prob_min = 0.64           # cuota justa máx. ~1,56
+prob_max = 0.76           # cuota justa mín. ~1,32
 acierto_minimo_l10 = 0.7  # al menos 7 de los últimos 10
 acierto_minimo_temporada = 0.65
 max_por_partido = 10
 max_por_jugador = 2
-# Líneas cerca de la media (las que la casa paga a ~1,35-1,50):
-over_min_sobre_media = 0.7   # "X o más" con X >= 70% de su media
-under_max_sobre_media = 1.3  # "menos de X.5" con X <= media +30%
-# En el backtest los "X o más" de este nivel acertaron ~5 puntos menos de lo previsto: se corrige
-ajuste_over = 0.05
+# Corrección de calibración (puntos que se restan a la probabilidad), ajustada con backtest
+ajuste_over = 0.03
+
+[altos]
+# Picks de cuota alta (~1,70 a 2,50): se cumplen aproximadamente la mitad de las veces.
+activo = true
+prob_objetivo = 0.50      # cuota justa ~2,00
+prob_min = 0.40           # cuota justa máx. ~2,50
+prob_max = 0.58           # cuota justa mín. ~1,72
+acierto_minimo_l10 = 0.5  # al menos 5 de los últimos 10
+acierto_minimo_temporada = 0.4
+max_por_partido = 10
+max_por_jugador = 2
+ajuste_over = 0.0
 
 [combinada]
 # Combinada diaria solo con picks de VALOR, uno por partido, hasta llegar a la cuota objetivo.
@@ -95,9 +105,11 @@ max_selecciones = 8
 
 [mercados]
 # Qué estadísticas analizar (quita las que no quieras)
-activos = ["PTS", "REB", "AST", "3PM", "STL", "BLK", "PRA", "PR", "PA", "RA"]
-# Analizar también "menos de" (unders)
-incluir_unders = true
+activos = ["PTS", "REB", "AST", "3PM", "STL", "BLK", "PRA", "PR", "PA", "RA", "PTS1Q"]
+# Analizar también "menos de" (unders). En bet365 los hitos de jugador son solo "X o más".
+incluir_unders = false
+# Puntos 1er cuarto: solo jugadores titulares en al menos este % de sus últimos 10 partidos
+titular_minimo_1q = 0.7
 
 [partidos]
 # Probabilidad mínima para destacar ganador del partido como pick

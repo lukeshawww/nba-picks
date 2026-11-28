@@ -25,7 +25,7 @@ GAME_COLS = ["game_id", "date", "season", "season_type", "home_id", "home", "awa
              "home_pts", "away_pts"]
 PLAYER_COLS = ["game_id", "date", "team_id", "team", "opp_id", "opp", "home", "player_id", "player",
                "pos", "starter", "dnp", "reason", "min", "PTS", "REB", "AST", "STL", "BLK", "3PM",
-               "TOV", "FGA", "FTA"]
+               "TOV", "FGA", "FTA", "PTS1Q"]
 
 
 def _num(v, default=0.0):
@@ -33,6 +33,23 @@ def _num(v, default=0.0):
         return float(str(v).replace("+", ""))
     except (TypeError, ValueError):
         return default
+
+
+def q1_points(ev: dict) -> dict[str, float] | None:
+    """Puntos de cada jugador en el 1er cuarto, sumando las jugadas de anotación (jugada a jugada).
+    Devuelve None si el partido no tiene jugada a jugada."""
+    plays = ev.get("plays") or []
+    if not plays:
+        return None
+    pts: dict[str, float] = {}
+    for p in plays:
+        if not p.get("scoringPlay") or (p.get("period") or {}).get("number") != 1:
+            continue
+        parts = p.get("participants") or []
+        if parts and parts[0].get("athlete", {}).get("id"):
+            aid = parts[0]["athlete"]["id"]
+            pts[aid] = pts.get(aid, 0.0) + float(p.get("scoreValue") or 0)
+    return pts
 
 
 def parse_summary(ev: dict, game_date: str) -> tuple[dict, list[dict]]:
@@ -46,6 +63,7 @@ def parse_summary(ev: dict, game_date: str) -> tuple[dict, list[dict]]:
         "away_id": teams["away"]["team"]["id"], "away": teams["away"]["team"]["abbreviation"],
         "home_pts": _num(teams["home"].get("score")), "away_pts": _num(teams["away"].get("score")),
     }
+    q1 = q1_points(ev)
     rows = []
     for block in ev.get("boxscore", {}).get("players", []):
         tid = block["team"]["id"]
@@ -73,6 +91,7 @@ def parse_summary(ev: dict, game_date: str) -> tuple[dict, list[dict]]:
                     "AST": _num(vals.get("assists")), "STL": _num(vals.get("steals")),
                     "BLK": _num(vals.get("blocks")), "3PM": _num(tp[0]),
                     "TOV": _num(vals.get("turnovers")), "FGA": _num(fg[-1]), "FTA": _num(ft[-1]),
+                    "PTS1Q": (0.0 if dnp else q1.get(ath["id"], 0.0)) if q1 is not None else None,
                 })
     return g, rows
 
@@ -87,6 +106,26 @@ def load() -> tuple[pd.DataFrame, pd.DataFrame]:
         games = pd.DataFrame(columns=GAME_COLS)
         players = pd.DataFrame(columns=PLAYER_COLS)
     return games, players
+
+
+def backfill_q1(games: pd.DataFrame, players: pd.DataFrame, verbose: bool = True) -> pd.DataFrame:
+    """Añade los puntos del 1er cuarto a partidos descargados antes de existir esa columna."""
+    if "PTS1Q" not in players.columns:
+        players["PTS1Q"] = float("nan")
+    missing = sorted(set(players.loc[players["PTS1Q"].isna() & (players["dnp"] == 0), "game_id"]))
+    if not missing:
+        return players
+    if verbose:
+        print(f"  Calculando puntos del 1er cuarto de {len(missing)} partidos...")
+    for i, gid in enumerate(missing):
+        q1 = q1_points(espn.summary(gid))
+        if q1 is None:
+            continue
+        m = players["game_id"] == gid
+        players.loc[m, "PTS1Q"] = [0.0 if d else q1.get(pid, 0.0) for pid, d in zip(players.loc[m, "player_id"], players.loc[m, "dnp"])]
+        time.sleep(0.1)
+    players.sort_values(["date", "game_id", "team", "player"]).to_csv(PLAYERS_CSV, index=False)
+    return players
 
 
 def update(season_start: date, through: date, verbose: bool = True) -> tuple[pd.DataFrame, pd.DataFrame]:
@@ -129,4 +168,5 @@ def update(season_start: date, through: date, verbose: bool = True) -> tuple[pd.
     if verbose:
         print(f"  +{len(new_g)} partidos nuevos (total {len(games)})")
     games, players = load()
+    players = backfill_q1(games, players, verbose)
     return games, players

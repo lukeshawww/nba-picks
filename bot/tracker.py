@@ -119,7 +119,7 @@ def summary(hist: pd.DataFrame) -> dict:
                 "pct": float(df["resultado"].mean()), "prob_media": float(df["prob"].mean())}
 
     out["global"] = block(h)
-    names = {"seguro": "Jugador · seguros (~90%)", "valor": "Jugador · valor (1,35-1,50)", "partido": "Partido", "combinada": "Combinada del día"}
+    names = {"seguro": "Jugador · bajos (~90%)", "valor": "Jugador · valor (1,35-1,50)", "alto": "Jugador · altos (~50%)", "partido": "Partido", "combinada": "Combinada del día"}
     out["por_nivel"] = [{"nivel": names.get(n, n), **block(d)} for n, d in h.groupby(h["nivel"].fillna("seguro"))]
     out["por_mercado"] = sorted(({"mercado": m, **block(d)} for m, d in h.groupby("mercado")), key=lambda x: -x["n"])
     days = sorted(h["date"].unique())
