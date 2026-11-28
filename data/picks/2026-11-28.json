@@ -1,6 +1,6 @@
 {
  "date": "2026-11-28",
- "generated": "2026-11-28T11:50:37.544214-05:00",
+ "generated": "2026-11-28T17:08:14.634132-05:00",
  "props": [
   {
    "tier": "seguro",
@@ -44,7 +44,9 @@
     true,
     true
    ],
-   "flags": [],
+   "flags": [
+    "Sin Anthony Davis"
+   ],
    "h10": 9,
    "n10": 10,
    "r10": 0.9,
@@ -131,7 +133,9 @@
    "proj_min": 36.0,
    "opp_factor": 1.001,
    "b2b": false,
-   "key_out": [],
+   "key_out": [
+    "Anthony Davis"
+   ],
    "starter_share": 1.0,
    "matchup": "ORL @ WSH"
   },
@@ -445,7 +449,9 @@
     true,
     true
    ],
-   "flags": [],
+   "flags": [
+    "Sin Anthony Davis"
+   ],
    "h10": 10,
    "n10": 10,
    "r10": 1.0,
@@ -532,7 +538,9 @@
    "proj_min": 36.0,
    "opp_factor": 0.994,
    "b2b": false,
-   "key_out": [],
+   "key_out": [
+    "Anthony Davis"
+   ],
    "starter_share": 1.0,
    "matchup": "ORL @ WSH"
   },
@@ -714,7 +722,7 @@
    "flags": [
     "2º partido seguido (back-to-back)",
     "Posible paliza: menos minutos",
-    "Sin Jaylen Brown, Joel Embiid, LeBron James"
+    "Sin Dean Wade, Jaylen Brown, Joel Embiid"
    ],
    "h10": 10,
    "n10": 10,
@@ -803,6 +811,7 @@
    "opp_factor": 0.975,
    "b2b": true,
    "key_out": [
+    "Dean Wade",
     "Jaylen Brown",
     "Joel Embiid",
     "LeBron James"
@@ -1122,7 +1131,9 @@
     true,
     true
    ],
-   "flags": [],
+   "flags": [
+    "Sin Anthony Davis"
+   ],
    "h10": 10,
    "n10": 10,
    "r10": 1.0,
@@ -1209,7 +1220,9 @@
    "proj_min": 36.3,
    "opp_factor": 0.994,
    "b2b": false,
-   "key_out": [],
+   "key_out": [
+    "Anthony Davis"
+   ],
    "starter_share": 1.0,
    "matchup": "ORL @ WSH"
   },
@@ -1796,7 +1809,7 @@
    "flags": [
     "2º partido seguido (back-to-back)",
     "Posible paliza: menos minutos",
-    "Sin Jaylen Brown, Joel Embiid, LeBron James"
+    "Sin Dean Wade, Jaylen Brown, Joel Embiid"
    ],
    "h10": 10,
    "n10": 10,
@@ -1885,6 +1898,7 @@
    "opp_factor": 0.984,
    "b2b": true,
    "key_out": [
+    "Dean Wade",
     "Jaylen Brown",
     "Joel Embiid",
     "LeBron James"
@@ -1934,7 +1948,9 @@
     true,
     true
    ],
-   "flags": [],
+   "flags": [
+    "Sin Anthony Black"
+   ],
    "h10": 10,
    "n10": 10,
    "r10": 1.0,
@@ -2021,7 +2037,9 @@
    "proj_min": 34.9,
    "opp_factor": 1.014,
    "b2b": false,
-   "key_out": [],
+   "key_out": [
+    "Anthony Black"
+   ],
    "starter_share": 1.0,
    "matchup": "ORL @ WSH"
   },
@@ -2470,7 +2488,9 @@
     true,
     true
    ],
-   "flags": [],
+   "flags": [
+    "Sin Anthony Black"
+   ],
    "h10": 10,
    "n10": 10,
    "r10": 1.0,
@@ -2557,7 +2577,9 @@
    "proj_min": 36.4,
    "opp_factor": 1.021,
    "b2b": false,
-   "key_out": [],
+   "key_out": [
+    "Anthony Black"
+   ],
    "starter_share": 1.0,
    "matchup": "ORL @ WSH"
   },
@@ -2873,7 +2895,9 @@
     true,
     true
    ],
-   "flags": [],
+   "flags": [
+    "Sin Anthony Black"
+   ],
    "h10": 10,
    "n10": 10,
    "r10": 1.0,
@@ -2960,7 +2984,9 @@
    "proj_min": 34.9,
    "opp_factor": 1.024,
    "b2b": false,
-   "key_out": [],
+   "key_out": [
+    "Anthony Black"
+   ],
    "starter_share": 1.0,
    "matchup": "ORL @ WSH"
   },
@@ -3006,7 +3032,9 @@
     true,
     true
    ],
-   "flags": [],
+   "flags": [
+    "Sin Anthony Davis"
+   ],
    "h10": 9,
    "n10": 10,
    "r10": 0.9,
@@ -3093,7 +3121,9 @@
    "proj_min": 36.0,
    "opp_factor": 0.991,
    "b2b": false,
-   "key_out": [],
+   "key_out": [
+    "Anthony Davis"
+   ],
    "starter_share": 1.0,
    "matchup": "ORL @ WSH"
   },
@@ -3139,7 +3169,9 @@
     true,
     true
    ],
-   "flags": [],
+   "flags": [
+    "Sin Anthony Black"
+   ],
    "h10": 10,
    "n10": 10,
    "r10": 1.0,
@@ -3226,7 +3258,9 @@
    "proj_min": 36.4,
    "opp_factor": 1.024,
    "b2b": false,
-   "key_out": [],
+   "key_out": [
+    "Anthony Black"
+   ],
    "starter_share": 1.0,
    "matchup": "ORL @ WSH"
   },
@@ -3275,7 +3309,7 @@
    "flags": [
     "2º partido seguido (back-to-back)",
     "Posible paliza: menos minutos",
-    "Sin Jaylen Brown, Joel Embiid, LeBron James"
+    "Sin Dean Wade, Jaylen Brown, Joel Embiid"
    ],
    "h10": 10,
    "n10": 10,
@@ -3364,145 +3398,13 @@
    "opp_factor": 0.975,
    "b2b": true,
    "key_out": [
+    "Dean Wade",
     "Jaylen Brown",
     "Joel Embiid",
     "LeBron James"
    ],
    "starter_share": 1.0,
    "matchup": "PHI @ HOU"
-  },
-  {
-   "tier": "seguro",
-   "game_id": "401910046",
-   "player_id": "6583",
-   "player": "Anthony Davis",
-   "team": "WSH",
-   "team_id": "27",
-   "opp": "ORL",
-   "pos": "F",
-   "stat": "PA",
-   "stat_name": "Pts+Ast",
-   "direction": "over",
-   "line": 15,
-   "label": "15+",
-   "avg10": 29.4,
-   "avgS": 27.6,
-   "proj": 28.3,
-   "min10": 34.6,
-   "last10": [
-    29,
-    45,
-    21,
-    34,
-    19,
-    23,
-    27,
-    39,
-    23,
-    34
-   ],
-   "last10_hit": [
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true
-   ],
-   "flags": [],
-   "h10": 10,
-   "n10": 10,
-   "r10": 1.0,
-   "hS": 16,
-   "nS": 17,
-   "rS": 0.9412,
-   "p_emp": 0.8919,
-   "p_model": 0.936,
-   "prob": 0.9361,
-   "last10_games": [
-    {
-     "date": "04/11",
-     "opp": "ATL",
-     "home": 1,
-     "min": 30,
-     "v": 29
-    },
-    {
-     "date": "09/11",
-     "opp": "DET",
-     "home": 0,
-     "min": 34,
-     "v": 45
-    },
-    {
-     "date": "11/11",
-     "opp": "IND",
-     "home": 0,
-     "min": 34,
-     "v": 21
-    },
-    {
-     "date": "12/11",
-     "opp": "DET",
-     "home": 1,
-     "min": 44,
-     "v": 34
-    },
-    {
-     "date": "15/11",
-     "opp": "HOU",
-     "home": 1,
-     "min": 31,
-     "v": 19
-    },
-    {
-     "date": "16/11",
-     "opp": "MEM",
-     "home": 1,
-     "min": 35,
-     "v": 23
-    },
-    {
-     "date": "18/11",
-     "opp": "TOR",
-     "home": 0,
-     "min": 34,
-     "v": 27
-    },
-    {
-     "date": "20/11",
-     "opp": "CHI",
-     "home": 0,
-     "min": 34,
-     "v": 39
-    },
-    {
-     "date": "22/11",
-     "opp": "ORL",
-     "home": 1,
-     "min": 33,
-     "v": 23
-    },
-    {
-     "date": "24/11",
-     "opp": "BOS",
-     "home": 1,
-     "min": 37,
-     "v": 34
-    }
-   ],
-   "avg5": 29.2,
-   "min5": 34.6,
-   "proj_min": 34.6,
-   "opp_factor": 1.001,
-   "b2b": false,
-   "key_out": [],
-   "starter_share": 1.0,
-   "matchup": "ORL @ WSH"
   },
   {
    "tier": "seguro",
@@ -3681,7 +3583,9 @@
     true,
     true
    ],
-   "flags": [],
+   "flags": [
+    "Sin Anthony Davis"
+   ],
    "h10": 10,
    "n10": 10,
    "r10": 1.0,
@@ -3768,7 +3672,9 @@
    "proj_min": 36.3,
    "opp_factor": 0.989,
    "b2b": false,
-   "key_out": [],
+   "key_out": [
+    "Anthony Davis"
+   ],
    "starter_share": 1.0,
    "matchup": "ORL @ WSH"
   },
@@ -4715,142 +4621,6 @@
   },
   {
    "tier": "seguro",
-   "game_id": "401910049",
-   "player_id": "3134907",
-   "player": "Kyle Kuzma",
-   "team": "MIL",
-   "team_id": "15",
-   "opp": "OKC",
-   "pos": "F",
-   "stat": "PRA",
-   "stat_name": "Pts+Reb+Ast",
-   "direction": "over",
-   "line": 10,
-   "label": "10+",
-   "avg10": 20.8,
-   "avgS": 19.9,
-   "proj": 19.7,
-   "min10": 29.0,
-   "last10": [
-    31,
-    13,
-    11,
-    20,
-    22,
-    32,
-    18,
-    26,
-    18,
-    17
-   ],
-   "last10_hit": [
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true
-   ],
-   "flags": [
-    "2º partido seguido (back-to-back)",
-    "Posible paliza: menos minutos"
-   ],
-   "h10": 10,
-   "n10": 10,
-   "r10": 1.0,
-   "hS": 18,
-   "nS": 19,
-   "rS": 0.9474,
-   "p_emp": 0.8919,
-   "p_model": 0.9241,
-   "prob": 0.9297,
-   "last10_games": [
-    {
-     "date": "08/11",
-     "opp": "BOS",
-     "home": 1,
-     "min": 31,
-     "v": 31
-    },
-    {
-     "date": "10/11",
-     "opp": "NY",
-     "home": 0,
-     "min": 26,
-     "v": 13
-    },
-    {
-     "date": "11/11",
-     "opp": "LAL",
-     "home": 1,
-     "min": 24,
-     "v": 11
-    },
-    {
-     "date": "13/11",
-     "opp": "ORL",
-     "home": 0,
-     "min": 31,
-     "v": 20
-    },
-    {
-     "date": "15/11",
-     "opp": "ATL",
-     "home": 1,
-     "min": 22,
-     "v": 22
-    },
-    {
-     "date": "18/11",
-     "opp": "MIA",
-     "home": 0,
-     "min": 30,
-     "v": 32
-    },
-    {
-     "date": "21/11",
-     "opp": "PHI",
-     "home": 0,
-     "min": 33,
-     "v": 18
-    },
-    {
-     "date": "23/11",
-     "opp": "TOR",
-     "home": 0,
-     "min": 32,
-     "v": 26
-    },
-    {
-     "date": "25/11",
-     "opp": "BKN",
-     "home": 1,
-     "min": 31,
-     "v": 18
-    },
-    {
-     "date": "27/11",
-     "opp": "DET",
-     "home": 0,
-     "min": 30,
-     "v": 17
-    }
-   ],
-   "avg5": 22.2,
-   "min5": 31.2,
-   "proj_min": 28.2,
-   "opp_factor": 0.994,
-   "b2b": true,
-   "key_out": [],
-   "starter_share": 1.0,
-   "matchup": "OKC @ MIL"
-  },
-  {
-   "tier": "seguro",
    "game_id": "401910050",
    "player_id": "4684740",
    "player": "Amen Thompson",
@@ -5029,7 +4799,7 @@
    "flags": [
     "2º partido seguido (back-to-back)",
     "Posible paliza: menos minutos",
-    "Sin Jaylen Brown, Joel Embiid, LeBron James"
+    "Sin Dean Wade, Jaylen Brown, Joel Embiid"
    ],
    "h10": 10,
    "n10": 10,
@@ -5118,145 +4888,13 @@
    "opp_factor": 0.975,
    "b2b": true,
    "key_out": [
+    "Dean Wade",
     "Jaylen Brown",
     "Joel Embiid",
     "LeBron James"
    ],
    "starter_share": 1.0,
    "matchup": "PHI @ HOU"
-  },
-  {
-   "tier": "seguro",
-   "game_id": "401910046",
-   "player_id": "6583",
-   "player": "Anthony Davis",
-   "team": "WSH",
-   "team_id": "27",
-   "opp": "ORL",
-   "pos": "F",
-   "stat": "PR",
-   "stat_name": "Pts+Reb",
-   "direction": "over",
-   "line": 20,
-   "label": "20+",
-   "avg10": 38.2,
-   "avgS": 35.7,
-   "proj": 36.2,
-   "min10": 34.6,
-   "last10": [
-    36,
-    57,
-    34,
-    45,
-    22,
-    27,
-    39,
-    47,
-    29,
-    46
-   ],
-   "last10_hit": [
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true
-   ],
-   "flags": [],
-   "h10": 10,
-   "n10": 10,
-   "r10": 1.0,
-   "hS": 16,
-   "nS": 17,
-   "rS": 0.9412,
-   "p_emp": 0.8919,
-   "p_model": 0.9303,
-   "prob": 0.9288,
-   "last10_games": [
-    {
-     "date": "04/11",
-     "opp": "ATL",
-     "home": 1,
-     "min": 30,
-     "v": 36
-    },
-    {
-     "date": "09/11",
-     "opp": "DET",
-     "home": 0,
-     "min": 34,
-     "v": 57
-    },
-    {
-     "date": "11/11",
-     "opp": "IND",
-     "home": 0,
-     "min": 34,
-     "v": 34
-    },
-    {
-     "date": "12/11",
-     "opp": "DET",
-     "home": 1,
-     "min": 44,
-     "v": 45
-    },
-    {
-     "date": "15/11",
-     "opp": "HOU",
-     "home": 1,
-     "min": 31,
-     "v": 22
-    },
-    {
-     "date": "16/11",
-     "opp": "MEM",
-     "home": 1,
-     "min": 35,
-     "v": 27
-    },
-    {
-     "date": "18/11",
-     "opp": "TOR",
-     "home": 0,
-     "min": 34,
-     "v": 39
-    },
-    {
-     "date": "20/11",
-     "opp": "CHI",
-     "home": 0,
-     "min": 34,
-     "v": 47
-    },
-    {
-     "date": "22/11",
-     "opp": "ORL",
-     "home": 1,
-     "min": 33,
-     "v": 29
-    },
-    {
-     "date": "24/11",
-     "opp": "BOS",
-     "home": 1,
-     "min": 37,
-     "v": 46
-    }
-   ],
-   "avg5": 37.6,
-   "min5": 34.6,
-   "proj_min": 34.6,
-   "opp_factor": 0.991,
-   "b2b": false,
-   "key_out": [],
-   "starter_share": 1.0,
-   "matchup": "ORL @ WSH"
   },
   {
    "tier": "seguro",
@@ -5570,7 +5208,9 @@
     true,
     true
    ],
-   "flags": [],
+   "flags": [
+    "Sin Anthony Davis"
+   ],
    "h10": 10,
    "n10": 10,
    "r10": 1.0,
@@ -5657,7 +5297,9 @@
    "proj_min": 36.3,
    "opp_factor": 0.997,
    "b2b": false,
-   "key_out": [],
+   "key_out": [
+    "Anthony Davis"
+   ],
    "starter_share": 1.0,
    "matchup": "ORL @ WSH"
   },
@@ -5706,7 +5348,7 @@
    "flags": [
     "2º partido seguido (back-to-back)",
     "Posible paliza: menos minutos",
-    "Sin Jaylen Brown, Joel Embiid, LeBron James"
+    "Sin Dean Wade, Jaylen Brown, Joel Embiid"
    ],
    "h10": 9,
    "n10": 10,
@@ -5795,6 +5437,7 @@
    "opp_factor": 0.986,
    "b2b": true,
    "key_out": [
+    "Dean Wade",
     "Jaylen Brown",
     "Joel Embiid",
     "LeBron James"
@@ -5982,7 +5625,8 @@
    ],
    "flags": [
     "2º partido seguido (back-to-back)",
-    "Posible paliza: menos minutos"
+    "Posible paliza: menos minutos",
+    "Sin Jaime Jaquez Jr., Kyle Kuzma, Tyler Herro"
    ],
    "h10": 9,
    "n10": 10,
@@ -6070,9 +5714,278 @@
    "proj_min": 22.0,
    "opp_factor": 0.994,
    "b2b": true,
-   "key_out": [],
+   "key_out": [
+    "Jaime Jaquez Jr.",
+    "Kyle Kuzma",
+    "Tyler Herro"
+   ],
    "starter_share": 0.5,
    "matchup": "OKC @ MIL"
+  },
+  {
+   "tier": "seguro",
+   "game_id": "401910046",
+   "player_id": "4277847",
+   "player": "Wendell Carter Jr.",
+   "team": "ORL",
+   "team_id": "19",
+   "opp": "WSH",
+   "pos": "C",
+   "stat": "REB",
+   "stat_name": "Rebotes",
+   "direction": "over",
+   "line": 5,
+   "label": "5+",
+   "avg10": 8.8,
+   "avgS": 8.8,
+   "proj": 8.9,
+   "min10": 32.4,
+   "last10": [
+    13,
+    11,
+    11,
+    7,
+    8,
+    3,
+    8,
+    8,
+    6,
+    13
+   ],
+   "last10_hit": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    true
+   ],
+   "flags": [
+    "Sin Anthony Black"
+   ],
+   "h10": 9,
+   "n10": 10,
+   "r10": 0.9,
+   "hS": 16,
+   "nS": 17,
+   "rS": 0.9412,
+   "p_emp": 0.8635,
+   "p_model": 0.9061,
+   "prob": 0.9194,
+   "last10_games": [
+    {
+     "date": "05/11",
+     "opp": "PHX",
+     "home": 0,
+     "min": 34,
+     "v": 13
+    },
+    {
+     "date": "07/11",
+     "opp": "GS",
+     "home": 0,
+     "min": 40,
+     "v": 11
+    },
+    {
+     "date": "10/11",
+     "opp": "SAC",
+     "home": 0,
+     "min": 33,
+     "v": 11
+    },
+    {
+     "date": "11/11",
+     "opp": "UTAH",
+     "home": 0,
+     "min": 28,
+     "v": 7
+    },
+    {
+     "date": "13/11",
+     "opp": "MIL",
+     "home": 1,
+     "min": 30,
+     "v": 8
+    },
+    {
+     "date": "16/11",
+     "opp": "BOS",
+     "home": 0,
+     "min": 28,
+     "v": 3
+    },
+    {
+     "date": "18/11",
+     "opp": "PHI",
+     "home": 1,
+     "min": 32,
+     "v": 8
+    },
+    {
+     "date": "20/11",
+     "opp": "BKN",
+     "home": 0,
+     "min": 35,
+     "v": 8
+    },
+    {
+     "date": "22/11",
+     "opp": "WSH",
+     "home": 0,
+     "min": 26,
+     "v": 6
+    },
+    {
+     "date": "24/11",
+     "opp": "DET",
+     "home": 1,
+     "min": 38,
+     "v": 13
+    }
+   ],
+   "avg5": 7.6,
+   "min5": 31.8,
+   "proj_min": 32.0,
+   "opp_factor": 1.034,
+   "b2b": false,
+   "key_out": [
+    "Anthony Black"
+   ],
+   "starter_share": 1.0,
+   "matchup": "ORL @ WSH"
+  },
+  {
+   "tier": "seguro",
+   "game_id": "401910046",
+   "player_id": "4432165",
+   "player": "Jalen Suggs",
+   "team": "ORL",
+   "team_id": "19",
+   "opp": "WSH",
+   "pos": "G",
+   "stat": "RA",
+   "stat_name": "Reb+Ast",
+   "direction": "over",
+   "line": 5,
+   "label": "5+",
+   "avg10": 9.0,
+   "avgS": 9.0,
+   "proj": 9.1,
+   "min10": 29.1,
+   "last10": [
+    8,
+    12,
+    12,
+    5,
+    10,
+    12,
+    8,
+    6,
+    8
+   ],
+   "last10_hit": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "flags": [
+    "Sin Anthony Black"
+   ],
+   "h10": 9,
+   "n10": 9,
+   "r10": 1.0,
+   "hS": 9,
+   "nS": 9,
+   "rS": 1.0,
+   "p_emp": 0.8916,
+   "p_model": 0.9122,
+   "prob": 0.9178,
+   "last10_games": [
+    {
+     "date": "21/10",
+     "opp": "ATL",
+     "home": 1,
+     "min": 32,
+     "v": 8
+    },
+    {
+     "date": "23/10",
+     "opp": "MIN",
+     "home": 1,
+     "min": 34,
+     "v": 12
+    },
+    {
+     "date": "25/10",
+     "opp": "NY",
+     "home": 0,
+     "min": 34,
+     "v": 12
+    },
+    {
+     "date": "13/11",
+     "opp": "MIL",
+     "home": 1,
+     "min": 21,
+     "v": 5
+    },
+    {
+     "date": "16/11",
+     "opp": "BOS",
+     "home": 0,
+     "min": 25,
+     "v": 10
+    },
+    {
+     "date": "18/11",
+     "opp": "PHI",
+     "home": 1,
+     "min": 31,
+     "v": 12
+    },
+    {
+     "date": "20/11",
+     "opp": "BKN",
+     "home": 0,
+     "min": 30,
+     "v": 8
+    },
+    {
+     "date": "22/11",
+     "opp": "WSH",
+     "home": 0,
+     "min": 22,
+     "v": 6
+    },
+    {
+     "date": "24/11",
+     "opp": "DET",
+     "home": 1,
+     "min": 33,
+     "v": 8
+    }
+   ],
+   "avg5": 8.8,
+   "min5": 28.2,
+   "proj_min": 28.6,
+   "opp_factor": 1.039,
+   "b2b": false,
+   "key_out": [
+    "Anthony Black"
+   ],
+   "starter_share": 0.89,
+   "matchup": "ORL @ WSH"
   },
   {
    "tier": "seguro",
@@ -6255,7 +6168,7 @@
    "flags": [
     "2º partido seguido (back-to-back)",
     "Posible paliza: menos minutos",
-    "Sin Jaylen Brown, Joel Embiid, LeBron James"
+    "Sin Dean Wade, Jaylen Brown, Joel Embiid"
    ],
    "h10": 10,
    "n10": 10,
@@ -6344,6 +6257,7 @@
    "opp_factor": 0.975,
    "b2b": true,
    "key_out": [
+    "Dean Wade",
     "Jaylen Brown",
     "Joel Embiid",
     "LeBron James"
@@ -7328,7 +7242,9 @@
     true,
     true
    ],
-   "flags": [],
+   "flags": [
+    "Dudoso: Day-To-Day"
+   ],
    "h10": 9,
    "n10": 10,
    "r10": 0.9,
@@ -7596,7 +7512,9 @@
     true,
     false
    ],
-   "flags": [],
+   "flags": [
+    "Sin Anthony Black"
+   ],
    "h10": 9,
    "n10": 10,
    "r10": 0.9,
@@ -7683,7 +7601,9 @@
    "proj_min": 36.4,
    "opp_factor": 1.017,
    "b2b": false,
-   "key_out": [],
+   "key_out": [
+    "Anthony Black"
+   ],
    "starter_share": 1.0,
    "matchup": "ORL @ WSH"
   },
@@ -7999,7 +7919,9 @@
     true,
     true
    ],
-   "flags": [],
+   "flags": [
+    "Sin Anthony Davis"
+   ],
    "h10": 8,
    "n10": 10,
    "r10": 0.8,
@@ -8086,145 +8008,11 @@
    "proj_min": 25.6,
    "opp_factor": 0.978,
    "b2b": false,
-   "key_out": [],
+   "key_out": [
+    "Anthony Davis"
+   ],
    "starter_share": 1.0,
    "matchup": "ORL @ WSH"
-  },
-  {
-   "tier": "valor",
-   "game_id": "401910049",
-   "player_id": "4395725",
-   "player": "Tyler Herro",
-   "team": "MIL",
-   "team_id": "15",
-   "opp": "OKC",
-   "pos": "G",
-   "stat": "AST",
-   "stat_name": "Asistencias",
-   "direction": "over",
-   "line": 3,
-   "label": "3+",
-   "avg10": 4.5,
-   "avgS": 4.5,
-   "proj": 4.5,
-   "min10": 32.0,
-   "last10": [
-    2,
-    7,
-    2,
-    3,
-    4,
-    3,
-    7,
-    8,
-    5,
-    4
-   ],
-   "last10_hit": [
-    false,
-    true,
-    false,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true
-   ],
-   "flags": [
-    "2º partido seguido (back-to-back)",
-    "Posible paliza: menos minutos"
-   ],
-   "h10": 8,
-   "n10": 10,
-   "r10": 0.8,
-   "hS": 15,
-   "nS": 19,
-   "rS": 0.7895,
-   "p_emp": 0.7708,
-   "p_model": 0.7601,
-   "prob": 0.7591,
-   "last10_games": [
-    {
-     "date": "08/11",
-     "opp": "BOS",
-     "home": 1,
-     "min": 27,
-     "v": 2
-    },
-    {
-     "date": "11/11",
-     "opp": "LAL",
-     "home": 1,
-     "min": 35,
-     "v": 7
-    },
-    {
-     "date": "13/11",
-     "opp": "ORL",
-     "home": 0,
-     "min": 34,
-     "v": 2
-    },
-    {
-     "date": "15/11",
-     "opp": "ATL",
-     "home": 1,
-     "min": 20,
-     "v": 3
-    },
-    {
-     "date": "18/11",
-     "opp": "MIA",
-     "home": 0,
-     "min": 24,
-     "v": 4
-    },
-    {
-     "date": "19/11",
-     "opp": "POR",
-     "home": 1,
-     "min": 31,
-     "v": 3
-    },
-    {
-     "date": "21/11",
-     "opp": "PHI",
-     "home": 0,
-     "min": 40,
-     "v": 7
-    },
-    {
-     "date": "23/11",
-     "opp": "TOR",
-     "home": 0,
-     "min": 37,
-     "v": 8
-    },
-    {
-     "date": "25/11",
-     "opp": "BKN",
-     "home": 1,
-     "min": 37,
-     "v": 5
-    },
-    {
-     "date": "27/11",
-     "opp": "DET",
-     "home": 0,
-     "min": 35,
-     "v": 4
-    }
-   ],
-   "avg5": 5.4,
-   "min5": 36.0,
-   "proj_min": 32.0,
-   "opp_factor": 0.986,
-   "b2b": true,
-   "key_out": [],
-   "starter_share": 1.0,
-   "matchup": "OKC @ MIL"
   },
   {
    "tier": "valor",
@@ -8633,141 +8421,6 @@
   },
   {
    "tier": "valor",
-   "game_id": "401910046",
-   "player_id": "4712849",
-   "player": "Anthony Black",
-   "team": "ORL",
-   "team_id": "19",
-   "opp": "WSH",
-   "pos": "G",
-   "stat": "PRA",
-   "stat_name": "Pts+Reb+Ast",
-   "direction": "over",
-   "line": 20,
-   "label": "20+",
-   "avg10": 25.2,
-   "avgS": 25.4,
-   "proj": 26.2,
-   "min10": 34.8,
-   "last10": [
-    23,
-    32,
-    38,
-    37,
-    12,
-    29,
-    23,
-    26,
-    21,
-    11
-   ],
-   "last10_hit": [
-    true,
-    true,
-    true,
-    true,
-    false,
-    true,
-    true,
-    true,
-    true,
-    false
-   ],
-   "flags": [
-    "Dudoso: Day-To-Day"
-   ],
-   "h10": 8,
-   "n10": 10,
-   "r10": 0.8,
-   "hS": 11,
-   "nS": 14,
-   "rS": 0.7857,
-   "p_emp": 0.7265,
-   "p_model": 0.7205,
-   "prob": 0.7542,
-   "last10_games": [
-    {
-     "date": "05/11",
-     "opp": "PHX",
-     "home": 0,
-     "min": 31,
-     "v": 23
-    },
-    {
-     "date": "07/11",
-     "opp": "GS",
-     "home": 0,
-     "min": 38,
-     "v": 32
-    },
-    {
-     "date": "10/11",
-     "opp": "SAC",
-     "home": 0,
-     "min": 33,
-     "v": 38
-    },
-    {
-     "date": "11/11",
-     "opp": "UTAH",
-     "home": 0,
-     "min": 39,
-     "v": 37
-    },
-    {
-     "date": "13/11",
-     "opp": "MIL",
-     "home": 1,
-     "min": 37,
-     "v": 12
-    },
-    {
-     "date": "16/11",
-     "opp": "BOS",
-     "home": 0,
-     "min": 33,
-     "v": 29
-    },
-    {
-     "date": "18/11",
-     "opp": "PHI",
-     "home": 1,
-     "min": 37,
-     "v": 23
-    },
-    {
-     "date": "20/11",
-     "opp": "BKN",
-     "home": 0,
-     "min": 37,
-     "v": 26
-    },
-    {
-     "date": "22/11",
-     "opp": "WSH",
-     "home": 0,
-     "min": 35,
-     "v": 21
-    },
-    {
-     "date": "24/11",
-     "opp": "DET",
-     "home": 1,
-     "min": 28,
-     "v": 11
-    }
-   ],
-   "avg5": 22.0,
-   "min5": 34.0,
-   "proj_min": 34.3,
-   "opp_factor": 1.024,
-   "b2b": false,
-   "key_out": [],
-   "starter_share": 1.0,
-   "matchup": "ORL @ WSH"
-  },
-  {
-   "tier": "valor",
    "game_id": "401910049",
    "player_id": "3133628",
    "player": "Myles Turner",
@@ -8810,7 +8463,8 @@
    ],
    "flags": [
     "2º partido seguido (back-to-back)",
-    "Posible paliza: menos minutos"
+    "Posible paliza: menos minutos",
+    "Sin Jaime Jaquez Jr., Kyle Kuzma, Tyler Herro"
    ],
    "h10": 8,
    "n10": 10,
@@ -8898,7 +8552,11 @@
    "proj_min": 24.2,
    "opp_factor": 0.994,
    "b2b": true,
-   "key_out": [],
+   "key_out": [
+    "Jaime Jaquez Jr.",
+    "Kyle Kuzma",
+    "Tyler Herro"
+   ],
    "starter_share": 1.0,
    "matchup": "OKC @ MIL"
   },
@@ -9210,7 +8868,9 @@
     true,
     false
    ],
-   "flags": [],
+   "flags": [
+    "Sin Anthony Black"
+   ],
    "h10": 7,
    "n10": 9,
    "r10": 0.7778,
@@ -9290,7 +8950,9 @@
    "proj_min": 28.6,
    "opp_factor": 1.021,
    "b2b": false,
-   "key_out": [],
+   "key_out": [
+    "Anthony Black"
+   ],
    "starter_share": 0.89,
    "matchup": "ORL @ WSH"
   },
@@ -9471,7 +9133,9 @@
     false,
     false
    ],
-   "flags": [],
+   "flags": [
+    "Sin Anthony Black"
+   ],
    "h10": 8,
    "n10": 10,
    "r10": 0.8,
@@ -9558,7 +9222,9 @@
    "proj_min": 16.6,
    "opp_factor": 1.02,
    "b2b": false,
-   "key_out": [],
+   "key_out": [
+    "Anthony Black"
+   ],
    "starter_share": 0.6,
    "matchup": "ORL @ WSH"
   },
@@ -9831,272 +9497,6 @@
    "key_out": [],
    "starter_share": 0.8,
    "matchup": "IND @ CHI"
-  },
-  {
-   "tier": "valor",
-   "game_id": "401910046",
-   "player_id": "6583",
-   "player": "Anthony Davis",
-   "team": "WSH",
-   "team_id": "27",
-   "opp": "ORL",
-   "pos": "F",
-   "stat": "PTS",
-   "stat_name": "Puntos",
-   "direction": "over",
-   "line": 20,
-   "label": "20+",
-   "avg10": 27.4,
-   "avgS": 25.6,
-   "proj": 26.2,
-   "min10": 34.6,
-   "last10": [
-    26,
-    44,
-    21,
-    30,
-    14,
-    23,
-    25,
-    36,
-    22,
-    33
-   ],
-   "last10_hit": [
-    true,
-    true,
-    true,
-    true,
-    false,
-    true,
-    true,
-    true,
-    true,
-    true
-   ],
-   "flags": [],
-   "h10": 9,
-   "n10": 10,
-   "r10": 0.9,
-   "hS": 13,
-   "nS": 17,
-   "rS": 0.7647,
-   "p_emp": 0.763,
-   "p_model": 0.7576,
-   "prob": 0.7339,
-   "last10_games": [
-    {
-     "date": "04/11",
-     "opp": "ATL",
-     "home": 1,
-     "min": 30,
-     "v": 26
-    },
-    {
-     "date": "09/11",
-     "opp": "DET",
-     "home": 0,
-     "min": 34,
-     "v": 44
-    },
-    {
-     "date": "11/11",
-     "opp": "IND",
-     "home": 0,
-     "min": 34,
-     "v": 21
-    },
-    {
-     "date": "12/11",
-     "opp": "DET",
-     "home": 1,
-     "min": 44,
-     "v": 30
-    },
-    {
-     "date": "15/11",
-     "opp": "HOU",
-     "home": 1,
-     "min": 31,
-     "v": 14
-    },
-    {
-     "date": "16/11",
-     "opp": "MEM",
-     "home": 1,
-     "min": 35,
-     "v": 23
-    },
-    {
-     "date": "18/11",
-     "opp": "TOR",
-     "home": 0,
-     "min": 34,
-     "v": 25
-    },
-    {
-     "date": "20/11",
-     "opp": "CHI",
-     "home": 0,
-     "min": 34,
-     "v": 36
-    },
-    {
-     "date": "22/11",
-     "opp": "ORL",
-     "home": 1,
-     "min": 33,
-     "v": 22
-    },
-    {
-     "date": "24/11",
-     "opp": "BOS",
-     "home": 1,
-     "min": 37,
-     "v": 33
-    }
-   ],
-   "avg5": 27.8,
-   "min5": 34.6,
-   "proj_min": 34.6,
-   "opp_factor": 0.997,
-   "b2b": false,
-   "key_out": [],
-   "starter_share": 1.0,
-   "matchup": "ORL @ WSH"
-  },
-  {
-   "tier": "valor",
-   "game_id": "401910046",
-   "player_id": "6583",
-   "player": "Anthony Davis",
-   "team": "WSH",
-   "team_id": "27",
-   "opp": "ORL",
-   "pos": "F",
-   "stat": "RA",
-   "stat_name": "Reb+Ast",
-   "direction": "over",
-   "line": 10,
-   "label": "10+",
-   "avg10": 12.8,
-   "avgS": 12.1,
-   "proj": 12.1,
-   "min10": 34.6,
-   "last10": [
-    13,
-    14,
-    13,
-    19,
-    13,
-    4,
-    16,
-    14,
-    8,
-    14
-   ],
-   "last10_hit": [
-    true,
-    true,
-    true,
-    true,
-    true,
-    false,
-    true,
-    true,
-    false,
-    true
-   ],
-   "flags": [],
-   "h10": 8,
-   "n10": 10,
-   "r10": 0.8,
-   "hS": 13,
-   "nS": 17,
-   "rS": 0.7647,
-   "p_emp": 0.7217,
-   "p_model": 0.7196,
-   "prob": 0.7338,
-   "last10_games": [
-    {
-     "date": "04/11",
-     "opp": "ATL",
-     "home": 1,
-     "min": 30,
-     "v": 13
-    },
-    {
-     "date": "09/11",
-     "opp": "DET",
-     "home": 0,
-     "min": 34,
-     "v": 14
-    },
-    {
-     "date": "11/11",
-     "opp": "IND",
-     "home": 0,
-     "min": 34,
-     "v": 13
-    },
-    {
-     "date": "12/11",
-     "opp": "DET",
-     "home": 1,
-     "min": 44,
-     "v": 19
-    },
-    {
-     "date": "15/11",
-     "opp": "HOU",
-     "home": 1,
-     "min": 31,
-     "v": 13
-    },
-    {
-     "date": "16/11",
-     "opp": "MEM",
-     "home": 1,
-     "min": 35,
-     "v": 4
-    },
-    {
-     "date": "18/11",
-     "opp": "TOR",
-     "home": 0,
-     "min": 34,
-     "v": 16
-    },
-    {
-     "date": "20/11",
-     "opp": "CHI",
-     "home": 0,
-     "min": 34,
-     "v": 14
-    },
-    {
-     "date": "22/11",
-     "opp": "ORL",
-     "home": 1,
-     "min": 33,
-     "v": 8
-    },
-    {
-     "date": "24/11",
-     "opp": "BOS",
-     "home": 1,
-     "min": 37,
-     "v": 14
-    }
-   ],
-   "avg5": 11.2,
-   "min5": 34.6,
-   "proj_min": 34.6,
-   "opp_factor": 0.989,
-   "b2b": false,
-   "key_out": [],
-   "starter_share": 1.0,
-   "matchup": "ORL @ WSH"
   },
   {
    "tier": "valor",
@@ -10410,7 +9810,9 @@
     true,
     true
    ],
-   "flags": [],
+   "flags": [
+    "Sin Anthony Black"
+   ],
    "h10": 8,
    "n10": 10,
    "r10": 0.8,
@@ -10497,7 +9899,9 @@
    "proj_min": 34.9,
    "opp_factor": 1.017,
    "b2b": false,
-   "key_out": [],
+   "key_out": [
+    "Anthony Black"
+   ],
    "starter_share": 1.0,
    "matchup": "ORL @ WSH"
   },
@@ -10543,7 +9947,9 @@
     false,
     true
    ],
-   "flags": [],
+   "flags": [
+    "Sin Anthony Black"
+   ],
    "h10": 8,
    "n10": 10,
    "r10": 0.8,
@@ -10630,7 +10036,9 @@
    "proj_min": 34.9,
    "opp_factor": 1.02,
    "b2b": false,
-   "key_out": [],
+   "key_out": [
+    "Anthony Black"
+   ],
    "starter_share": 1.0,
    "matchup": "ORL @ WSH"
   },
@@ -10887,277 +10295,6 @@
   {
    "tier": "valor",
    "game_id": "401910048",
-   "player_id": "4592829",
-   "player": "Quenton Jackson",
-   "team": "IND",
-   "team_id": "11",
-   "opp": "CHI",
-   "pos": "G",
-   "stat": "STL",
-   "stat_name": "Robos",
-   "direction": "over",
-   "line": 1,
-   "label": "1+",
-   "avg10": 1.5,
-   "avgS": 1.5,
-   "proj": 1.5,
-   "min10": 21.3,
-   "last10": [
-    0,
-    2,
-    1,
-    1,
-    1,
-    3,
-    2,
-    2,
-    0,
-    3
-   ],
-   "last10_hit": [
-    false,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    false,
-    true
-   ],
-   "flags": [
-    "2º partido seguido (back-to-back)"
-   ],
-   "h10": 8,
-   "n10": 10,
-   "r10": 0.8,
-   "hS": 14,
-   "nS": 19,
-   "rS": 0.7368,
-   "p_emp": 0.7185,
-   "p_model": 0.7528,
-   "prob": 0.7364,
-   "last10_games": [
-    {
-     "date": "07/11",
-     "opp": "DEN",
-     "home": 1,
-     "min": 17,
-     "v": 0
-    },
-    {
-     "date": "09/11",
-     "opp": "DAL",
-     "home": 0,
-     "min": 25,
-     "v": 2
-    },
-    {
-     "date": "11/11",
-     "opp": "WSH",
-     "home": 1,
-     "min": 21,
-     "v": 1
-    },
-    {
-     "date": "13/11",
-     "opp": "NY",
-     "home": 1,
-     "min": 20,
-     "v": 1
-    },
-    {
-     "date": "15/11",
-     "opp": "PHI",
-     "home": 0,
-     "min": 30,
-     "v": 1
-    },
-    {
-     "date": "18/11",
-     "opp": "HOU",
-     "home": 1,
-     "min": 22,
-     "v": 3
-    },
-    {
-     "date": "20/11",
-     "opp": "CLE",
-     "home": 0,
-     "min": 18,
-     "v": 2
-    },
-    {
-     "date": "22/11",
-     "opp": "NY",
-     "home": 0,
-     "min": 17,
-     "v": 2
-    },
-    {
-     "date": "23/11",
-     "opp": "OKC",
-     "home": 1,
-     "min": 20,
-     "v": 0
-    },
-    {
-     "date": "27/11",
-     "opp": "PHI",
-     "home": 1,
-     "min": 23,
-     "v": 3
-    }
-   ],
-   "avg5": 2.0,
-   "min5": 20.0,
-   "proj_min": 19.9,
-   "opp_factor": 1.063,
-   "b2b": true,
-   "key_out": [],
-   "starter_share": 0.2,
-   "matchup": "IND @ CHI"
-  },
-  {
-   "tier": "valor",
-   "game_id": "401910049",
-   "player_id": "3134907",
-   "player": "Kyle Kuzma",
-   "team": "MIL",
-   "team_id": "15",
-   "opp": "OKC",
-   "pos": "F",
-   "stat": "PRA",
-   "stat_name": "Pts+Reb+Ast",
-   "direction": "over",
-   "line": 15,
-   "label": "15+",
-   "avg10": 20.8,
-   "avgS": 19.9,
-   "proj": 19.7,
-   "min10": 29.0,
-   "last10": [
-    31,
-    13,
-    11,
-    20,
-    22,
-    32,
-    18,
-    26,
-    18,
-    17
-   ],
-   "last10_hit": [
-    true,
-    false,
-    false,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true
-   ],
-   "flags": [
-    "2º partido seguido (back-to-back)",
-    "Posible paliza: menos minutos"
-   ],
-   "h10": 8,
-   "n10": 10,
-   "r10": 0.8,
-   "hS": 14,
-   "nS": 19,
-   "rS": 0.7368,
-   "p_emp": 0.7407,
-   "p_model": 0.7387,
-   "prob": 0.7272,
-   "last10_games": [
-    {
-     "date": "08/11",
-     "opp": "BOS",
-     "home": 1,
-     "min": 31,
-     "v": 31
-    },
-    {
-     "date": "10/11",
-     "opp": "NY",
-     "home": 0,
-     "min": 26,
-     "v": 13
-    },
-    {
-     "date": "11/11",
-     "opp": "LAL",
-     "home": 1,
-     "min": 24,
-     "v": 11
-    },
-    {
-     "date": "13/11",
-     "opp": "ORL",
-     "home": 0,
-     "min": 31,
-     "v": 20
-    },
-    {
-     "date": "15/11",
-     "opp": "ATL",
-     "home": 1,
-     "min": 22,
-     "v": 22
-    },
-    {
-     "date": "18/11",
-     "opp": "MIA",
-     "home": 0,
-     "min": 30,
-     "v": 32
-    },
-    {
-     "date": "21/11",
-     "opp": "PHI",
-     "home": 0,
-     "min": 33,
-     "v": 18
-    },
-    {
-     "date": "23/11",
-     "opp": "TOR",
-     "home": 0,
-     "min": 32,
-     "v": 26
-    },
-    {
-     "date": "25/11",
-     "opp": "BKN",
-     "home": 1,
-     "min": 31,
-     "v": 18
-    },
-    {
-     "date": "27/11",
-     "opp": "DET",
-     "home": 0,
-     "min": 30,
-     "v": 17
-    }
-   ],
-   "avg5": 22.2,
-   "min5": 31.2,
-   "proj_min": 28.2,
-   "opp_factor": 0.994,
-   "b2b": true,
-   "key_out": [],
-   "starter_share": 1.0,
-   "matchup": "OKC @ MIL"
-  },
-  {
-   "tier": "valor",
-   "game_id": "401910048",
    "player_id": "4397189",
    "player": "Jalen Smith",
    "team": "CHI",
@@ -11333,7 +10470,9 @@
     true,
     true
    ],
-   "flags": [],
+   "flags": [
+    "Sin Anthony Black"
+   ],
    "h10": 8,
    "n10": 10,
    "r10": 0.8,
@@ -11420,7 +10559,9 @@
    "proj_min": 29.4,
    "opp_factor": 1.024,
    "b2b": false,
-   "key_out": [],
+   "key_out": [
+    "Anthony Black"
+   ],
    "starter_share": 0.2,
    "matchup": "ORL @ WSH"
   },
@@ -11689,6 +10830,143 @@
    "key_out": [],
    "starter_share": 1.0,
    "matchup": "BKN @ CHA"
+  },
+  {
+   "tier": "valor",
+   "game_id": "401910046",
+   "player_id": "5142718",
+   "player": "AJ Dybantsa",
+   "team": "WSH",
+   "team_id": "27",
+   "opp": "ORL",
+   "pos": "F",
+   "stat": "PTS",
+   "stat_name": "Puntos",
+   "direction": "over",
+   "line": 15,
+   "label": "15+",
+   "avg10": 17.4,
+   "avgS": 16.7,
+   "proj": 17.5,
+   "min10": 35.7,
+   "last10": [
+    19,
+    21,
+    13,
+    5,
+    16,
+    21,
+    23,
+    20,
+    16,
+    20
+   ],
+   "last10_hit": [
+    true,
+    true,
+    false,
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "flags": [
+    "Sin Anthony Davis"
+   ],
+   "h10": 8,
+   "n10": 10,
+   "r10": 0.8,
+   "hS": 11,
+   "nS": 15,
+   "rS": 0.7333,
+   "p_emp": 0.7188,
+   "p_model": 0.6776,
+   "prob": 0.675,
+   "last10_games": [
+    {
+     "date": "07/11",
+     "opp": "OKC",
+     "home": 0,
+     "min": 31,
+     "v": 19
+    },
+    {
+     "date": "09/11",
+     "opp": "DET",
+     "home": 0,
+     "min": 37,
+     "v": 21
+    },
+    {
+     "date": "11/11",
+     "opp": "IND",
+     "home": 0,
+     "min": 34,
+     "v": 13
+    },
+    {
+     "date": "12/11",
+     "opp": "DET",
+     "home": 1,
+     "min": 44,
+     "v": 5
+    },
+    {
+     "date": "15/11",
+     "opp": "HOU",
+     "home": 1,
+     "min": 30,
+     "v": 16
+    },
+    {
+     "date": "16/11",
+     "opp": "MEM",
+     "home": 1,
+     "min": 32,
+     "v": 21
+    },
+    {
+     "date": "18/11",
+     "opp": "TOR",
+     "home": 0,
+     "min": 38,
+     "v": 23
+    },
+    {
+     "date": "20/11",
+     "opp": "CHI",
+     "home": 0,
+     "min": 37,
+     "v": 20
+    },
+    {
+     "date": "22/11",
+     "opp": "ORL",
+     "home": 1,
+     "min": 33,
+     "v": 16
+    },
+    {
+     "date": "24/11",
+     "opp": "BOS",
+     "home": 1,
+     "min": 41,
+     "v": 20
+    }
+   ],
+   "avg5": 20.0,
+   "min5": 36.2,
+   "proj_min": 36.0,
+   "opp_factor": 0.997,
+   "b2b": false,
+   "key_out": [
+    "Anthony Davis"
+   ],
+   "starter_share": 1.0,
+   "matchup": "ORL @ WSH"
   },
   {
    "tier": "valor",
@@ -12270,7 +11548,9 @@
     false,
     true
    ],
-   "flags": [],
+   "flags": [
+    "Dudoso: Day-To-Day"
+   ],
    "h10": 8,
    "n10": 10,
    "r10": 0.8,
@@ -12903,6 +12183,143 @@
   },
   {
    "tier": "valor",
+   "game_id": "401910046",
+   "player_id": "4566434",
+   "player": "Franz Wagner",
+   "team": "ORL",
+   "team_id": "19",
+   "opp": "WSH",
+   "pos": "F",
+   "stat": "PTS",
+   "stat_name": "Puntos",
+   "direction": "over",
+   "line": 20,
+   "label": "20+",
+   "avg10": 27.0,
+   "avgS": 24.2,
+   "proj": 25.0,
+   "min10": 37.1,
+   "last10": [
+    15,
+    30,
+    33,
+    38,
+    35,
+    21,
+    27,
+    35,
+    16,
+    20
+   ],
+   "last10_hit": [
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true
+   ],
+   "flags": [
+    "Sin Anthony Black"
+   ],
+   "h10": 8,
+   "n10": 10,
+   "r10": 0.8,
+   "hS": 12,
+   "nS": 17,
+   "rS": 0.7059,
+   "p_emp": 0.6987,
+   "p_model": 0.7148,
+   "prob": 0.7142,
+   "last10_games": [
+    {
+     "date": "05/11",
+     "opp": "PHX",
+     "home": 0,
+     "min": 38,
+     "v": 15
+    },
+    {
+     "date": "07/11",
+     "opp": "GS",
+     "home": 0,
+     "min": 40,
+     "v": 30
+    },
+    {
+     "date": "10/11",
+     "opp": "SAC",
+     "home": 0,
+     "min": 38,
+     "v": 33
+    },
+    {
+     "date": "11/11",
+     "opp": "UTAH",
+     "home": 0,
+     "min": 39,
+     "v": 38
+    },
+    {
+     "date": "13/11",
+     "opp": "MIL",
+     "home": 1,
+     "min": 36,
+     "v": 35
+    },
+    {
+     "date": "16/11",
+     "opp": "BOS",
+     "home": 0,
+     "min": 38,
+     "v": 21
+    },
+    {
+     "date": "18/11",
+     "opp": "PHI",
+     "home": 1,
+     "min": 36,
+     "v": 27
+    },
+    {
+     "date": "20/11",
+     "opp": "BKN",
+     "home": 0,
+     "min": 36,
+     "v": 35
+    },
+    {
+     "date": "22/11",
+     "opp": "WSH",
+     "home": 0,
+     "min": 32,
+     "v": 16
+    },
+    {
+     "date": "24/11",
+     "opp": "DET",
+     "home": 1,
+     "min": 38,
+     "v": 20
+    }
+   ],
+   "avg5": 23.8,
+   "min5": 36.0,
+   "proj_min": 36.4,
+   "opp_factor": 1.014,
+   "b2b": false,
+   "key_out": [
+    "Anthony Black"
+   ],
+   "starter_share": 1.0,
+   "matchup": "ORL @ WSH"
+  },
+  {
+   "tier": "valor",
    "game_id": "401910048",
    "player_id": "3133603",
    "player": "Kelly Oubre Jr.",
@@ -13038,38 +12455,38 @@
   },
   {
    "tier": "valor",
-   "game_id": "401910049",
-   "player_id": "4395725",
-   "player": "Tyler Herro",
-   "team": "MIL",
-   "team_id": "15",
-   "opp": "OKC",
+   "game_id": "401910048",
+   "player_id": "4395712",
+   "player": "Andrew Nembhard",
+   "team": "IND",
+   "team_id": "11",
+   "opp": "CHI",
    "pos": "G",
-   "stat": "PTS",
-   "stat_name": "Puntos",
+   "stat": "PTS1Q",
+   "stat_name": "Puntos 1er cuarto",
    "direction": "over",
-   "line": 15,
-   "label": "15+",
-   "avg10": 22.0,
-   "avgS": 22.2,
-   "proj": 22.3,
-   "min10": 32.0,
+   "line": 2,
+   "label": "2+",
+   "avg10": 2.4,
+   "avgS": 3.7,
+   "proj": 3.5,
+   "min10": 32.8,
    "last10": [
-    13,
-    27,
-    18,
-    5,
-    8,
-    19,
-    50,
-    32,
-    28,
-    20
+    2,
+    6,
+    0,
+    0,
+    0,
+    4,
+    3,
+    3,
+    2,
+    4
    ],
    "last10_hit": [
+    true,
+    true,
     false,
-    true,
-    true,
     false,
     false,
     true,
@@ -13079,234 +12496,97 @@
     true
    ],
    "flags": [
-    "2º partido seguido (back-to-back)",
-    "Posible paliza: menos minutos"
+    "2º partido seguido (back-to-back)"
    ],
    "h10": 7,
    "n10": 10,
    "r10": 0.7,
-   "hS": 15,
-   "nS": 19,
-   "rS": 0.7895,
-   "p_emp": 0.7515,
-   "p_model": 0.7273,
-   "prob": 0.7543,
+   "hS": 12,
+   "nS": 15,
+   "rS": 0.8,
+   "p_emp": 0.7466,
+   "p_model": 0.7217,
+   "prob": 0.7598,
    "last10_games": [
     {
-     "date": "08/11",
-     "opp": "BOS",
+     "date": "01/11",
+     "opp": "BKN",
      "home": 1,
-     "min": 27,
-     "v": 13
+     "min": 35,
+     "v": 2
+    },
+    {
+     "date": "04/11",
+     "opp": "MEM",
+     "home": 0,
+     "min": 38,
+     "v": 6
+    },
+    {
+     "date": "07/11",
+     "opp": "DEN",
+     "home": 1,
+     "min": 31,
+     "v": 0
+    },
+    {
+     "date": "09/11",
+     "opp": "DAL",
+     "home": 0,
+     "min": 34,
+     "v": 0
     },
     {
      "date": "11/11",
-     "opp": "LAL",
+     "opp": "WSH",
      "home": 1,
-     "min": 35,
-     "v": 27
+     "min": 34,
+     "v": 0
     },
     {
      "date": "13/11",
-     "opp": "ORL",
-     "home": 0,
+     "opp": "NY",
+     "home": 1,
      "min": 34,
-     "v": 18
+     "v": 4
     },
     {
-     "date": "15/11",
-     "opp": "ATL",
-     "home": 1,
-     "min": 20,
-     "v": 5
-    },
-    {
-     "date": "18/11",
-     "opp": "MIA",
+     "date": "20/11",
+     "opp": "CLE",
      "home": 0,
-     "min": 24,
-     "v": 8
+     "min": 26,
+     "v": 3
     },
     {
-     "date": "19/11",
-     "opp": "POR",
-     "home": 1,
-     "min": 31,
-     "v": 19
-    },
-    {
-     "date": "21/11",
-     "opp": "PHI",
+     "date": "22/11",
+     "opp": "NY",
      "home": 0,
-     "min": 40,
-     "v": 50
+     "min": 32,
+     "v": 3
     },
     {
      "date": "23/11",
-     "opp": "TOR",
-     "home": 0,
-     "min": 37,
-     "v": 32
-    },
-    {
-     "date": "25/11",
-     "opp": "BKN",
+     "opp": "OKC",
      "home": 1,
-     "min": 37,
-     "v": 28
+     "min": 38,
+     "v": 2
     },
     {
      "date": "27/11",
-     "opp": "DET",
-     "home": 0,
-     "min": 35,
-     "v": 20
+     "opp": "PHI",
+     "home": 1,
+     "min": 26,
+     "v": 4
     }
    ],
-   "avg5": 29.8,
-   "min5": 36.0,
-   "proj_min": 32.0,
-   "opp_factor": 0.988,
+   "avg5": 3.2,
+   "min5": 31.2,
+   "proj_min": 30.9,
+   "opp_factor": 1.039,
    "b2b": true,
    "key_out": [],
    "starter_share": 1.0,
-   "matchup": "OKC @ MIL"
-  },
-  {
-   "tier": "valor",
-   "game_id": "401910049",
-   "player_id": "4432848",
-   "player": "Jaime Jaquez Jr.",
-   "team": "MIL",
-   "team_id": "15",
-   "opp": "OKC",
-   "pos": "F",
-   "stat": "PRA",
-   "stat_name": "Pts+Reb+Ast",
-   "direction": "over",
-   "line": 15,
-   "label": "15+",
-   "avg10": 21.2,
-   "avgS": 22.4,
-   "proj": 20.2,
-   "min10": 27.8,
-   "last10": [
-    24,
-    33,
-    32,
-    15,
-    17,
-    12,
-    10,
-    9,
-    30,
-    30
-   ],
-   "last10_hit": [
-    true,
-    true,
-    true,
-    true,
-    true,
-    false,
-    false,
-    false,
-    true,
-    true
-   ],
-   "flags": [
-    "2º partido seguido (back-to-back)",
-    "Posible paliza: menos minutos"
-   ],
-   "h10": 7,
-   "n10": 10,
-   "r10": 0.7,
-   "hS": 15,
-   "nS": 20,
-   "rS": 0.75,
-   "p_emp": 0.6844,
-   "p_model": 0.695,
-   "prob": 0.7541,
-   "last10_games": [
-    {
-     "date": "10/11",
-     "opp": "NY",
-     "home": 0,
-     "min": 25,
-     "v": 24
-    },
-    {
-     "date": "11/11",
-     "opp": "LAL",
-     "home": 1,
-     "min": 30,
-     "v": 33
-    },
-    {
-     "date": "13/11",
-     "opp": "ORL",
-     "home": 0,
-     "min": 28,
-     "v": 32
-    },
-    {
-     "date": "15/11",
-     "opp": "ATL",
-     "home": 1,
-     "min": 30,
-     "v": 15
-    },
-    {
-     "date": "18/11",
-     "opp": "MIA",
-     "home": 0,
-     "min": 23,
-     "v": 17
-    },
-    {
-     "date": "19/11",
-     "opp": "POR",
-     "home": 1,
-     "min": 22,
-     "v": 12
-    },
-    {
-     "date": "21/11",
-     "opp": "PHI",
-     "home": 0,
-     "min": 25,
-     "v": 10
-    },
-    {
-     "date": "23/11",
-     "opp": "TOR",
-     "home": 0,
-     "min": 25,
-     "v": 9
-    },
-    {
-     "date": "25/11",
-     "opp": "BKN",
-     "home": 1,
-     "min": 35,
-     "v": 30
-    },
-    {
-     "date": "27/11",
-     "opp": "DET",
-     "home": 0,
-     "min": 35,
-     "v": 30
-    }
-   ],
-   "avg5": 18.2,
-   "min5": 28.4,
-   "proj_min": 26.2,
-   "opp_factor": 0.994,
-   "b2b": true,
-   "key_out": [],
-   "starter_share": 0.5,
-   "matchup": "OKC @ MIL"
+   "matchup": "IND @ CHI"
   },
   {
    "tier": "valor",
@@ -13351,9 +12631,10 @@
     true
    ],
    "flags": [
+    "Dudoso: Day-To-Day",
     "2º partido seguido (back-to-back)",
     "Posible paliza: menos minutos",
-    "Sin Jaylen Brown, Joel Embiid, LeBron James"
+    "Sin Dean Wade, Jaylen Brown, Joel Embiid"
    ],
    "h10": 7,
    "n10": 10,
@@ -13442,12 +12723,295 @@
    "opp_factor": 0.957,
    "b2b": true,
    "key_out": [
+    "Dean Wade",
     "Jaylen Brown",
     "Joel Embiid",
     "LeBron James"
    ],
    "starter_share": 0.2,
    "matchup": "PHI @ HOU"
+  },
+  {
+   "tier": "valor",
+   "game_id": "401910049",
+   "player_id": "4591725",
+   "player": "Ryan Rollins",
+   "team": "MIL",
+   "team_id": "15",
+   "opp": "OKC",
+   "pos": "G",
+   "stat": "PA",
+   "stat_name": "Pts+Ast",
+   "direction": "over",
+   "line": 10,
+   "label": "10+",
+   "avg10": 12.4,
+   "avgS": 13.9,
+   "proj": 12.3,
+   "min10": 23.1,
+   "last10": [
+    11,
+    13,
+    16,
+    12,
+    10,
+    21,
+    9,
+    9,
+    5,
+    18
+   ],
+   "last10_hit": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    true
+   ],
+   "flags": [
+    "2º partido seguido (back-to-back)",
+    "Posible paliza: menos minutos",
+    "Sin Jaime Jaquez Jr., Kyle Kuzma, Tyler Herro"
+   ],
+   "h10": 7,
+   "n10": 10,
+   "r10": 0.7,
+   "hS": 14,
+   "nS": 18,
+   "rS": 0.7778,
+   "p_emp": 0.6932,
+   "p_model": 0.6733,
+   "prob": 0.7496,
+   "last10_games": [
+    {
+     "date": "06/11",
+     "opp": "TOR",
+     "home": 1,
+     "min": 14,
+     "v": 11
+    },
+    {
+     "date": "08/11",
+     "opp": "BOS",
+     "home": 1,
+     "min": 20,
+     "v": 13
+    },
+    {
+     "date": "10/11",
+     "opp": "NY",
+     "home": 0,
+     "min": 24,
+     "v": 16
+    },
+    {
+     "date": "11/11",
+     "opp": "LAL",
+     "home": 1,
+     "min": 24,
+     "v": 12
+    },
+    {
+     "date": "13/11",
+     "opp": "ORL",
+     "home": 0,
+     "min": 29,
+     "v": 10
+    },
+    {
+     "date": "19/11",
+     "opp": "POR",
+     "home": 1,
+     "min": 21,
+     "v": 21
+    },
+    {
+     "date": "21/11",
+     "opp": "PHI",
+     "home": 0,
+     "min": 28,
+     "v": 9
+    },
+    {
+     "date": "23/11",
+     "opp": "TOR",
+     "home": 0,
+     "min": 22,
+     "v": 9
+    },
+    {
+     "date": "25/11",
+     "opp": "BKN",
+     "home": 1,
+     "min": 19,
+     "v": 5
+    },
+    {
+     "date": "27/11",
+     "opp": "DET",
+     "home": 0,
+     "min": 30,
+     "v": 18
+    }
+   ],
+   "avg5": 12.4,
+   "min5": 24.0,
+   "proj_min": 22.0,
+   "opp_factor": 0.988,
+   "b2b": true,
+   "key_out": [
+    "Jaime Jaquez Jr.",
+    "Kyle Kuzma",
+    "Tyler Herro"
+   ],
+   "starter_share": 0.5,
+   "matchup": "OKC @ MIL"
+  },
+  {
+   "tier": "valor",
+   "game_id": "401910049",
+   "player_id": "5164559",
+   "player": "Nate Ament",
+   "team": "MIL",
+   "team_id": "15",
+   "opp": "OKC",
+   "pos": "F",
+   "stat": "PA",
+   "stat_name": "Pts+Ast",
+   "direction": "over",
+   "line": 5,
+   "label": "5+",
+   "avg10": 7.5,
+   "avgS": 7.8,
+   "proj": 7.8,
+   "min10": 20.8,
+   "last10": [
+    11,
+    3,
+    10,
+    6,
+    8,
+    18,
+    2,
+    8,
+    8,
+    1
+   ],
+   "last10_hit": [
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "flags": [
+    "2º partido seguido (back-to-back)",
+    "Posible paliza: menos minutos",
+    "Sin Jaime Jaquez Jr., Kyle Kuzma, Tyler Herro"
+   ],
+   "h10": 7,
+   "n10": 10,
+   "r10": 0.7,
+   "hS": 13,
+   "nS": 18,
+   "rS": 0.7222,
+   "p_emp": 0.6806,
+   "p_model": 0.7086,
+   "prob": 0.7495,
+   "last10_games": [
+    {
+     "date": "10/11",
+     "opp": "NY",
+     "home": 0,
+     "min": 22,
+     "v": 11
+    },
+    {
+     "date": "11/11",
+     "opp": "LAL",
+     "home": 1,
+     "min": 22,
+     "v": 3
+    },
+    {
+     "date": "13/11",
+     "opp": "ORL",
+     "home": 0,
+     "min": 22,
+     "v": 10
+    },
+    {
+     "date": "15/11",
+     "opp": "ATL",
+     "home": 1,
+     "min": 17,
+     "v": 6
+    },
+    {
+     "date": "18/11",
+     "opp": "MIA",
+     "home": 0,
+     "min": 17,
+     "v": 8
+    },
+    {
+     "date": "19/11",
+     "opp": "POR",
+     "home": 1,
+     "min": 35,
+     "v": 18
+    },
+    {
+     "date": "21/11",
+     "opp": "PHI",
+     "home": 0,
+     "min": 14,
+     "v": 2
+    },
+    {
+     "date": "23/11",
+     "opp": "TOR",
+     "home": 0,
+     "min": 25,
+     "v": 8
+    },
+    {
+     "date": "25/11",
+     "opp": "BKN",
+     "home": 1,
+     "min": 21,
+     "v": 8
+    },
+    {
+     "date": "27/11",
+     "opp": "DET",
+     "home": 0,
+     "min": 13,
+     "v": 1
+    }
+   ],
+   "avg5": 7.4,
+   "min5": 21.6,
+   "proj_min": 19.8,
+   "opp_factor": 0.988,
+   "b2b": true,
+   "key_out": [
+    "Jaime Jaquez Jr.",
+    "Kyle Kuzma",
+    "Tyler Herro"
+   ],
+   "starter_share": 0.2,
+   "matchup": "OKC @ MIL"
   },
   {
    "tier": "valor",
@@ -13719,6 +13283,143 @@
   },
   {
    "tier": "valor",
+   "game_id": "401910046",
+   "player_id": "5104155",
+   "player": "Bilal Coulibaly",
+   "team": "WSH",
+   "team_id": "27",
+   "opp": "ORL",
+   "pos": "G",
+   "stat": "PA",
+   "stat_name": "Pts+Ast",
+   "direction": "over",
+   "line": 5,
+   "label": "5+",
+   "avg10": 7.1,
+   "avgS": 7.8,
+   "proj": 7.3,
+   "min10": 23.2,
+   "last10": [
+    9,
+    0,
+    7,
+    4,
+    9,
+    11,
+    5,
+    2,
+    13,
+    11
+   ],
+   "last10_hit": [
+    true,
+    false,
+    true,
+    false,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true
+   ],
+   "flags": [
+    "Sin Anthony Davis"
+   ],
+   "h10": 7,
+   "n10": 10,
+   "r10": 0.7,
+   "hS": 13,
+   "nS": 18,
+   "rS": 0.7222,
+   "p_emp": 0.6913,
+   "p_model": 0.7043,
+   "prob": 0.7363,
+   "last10_games": [
+    {
+     "date": "06/11",
+     "opp": "ATL",
+     "home": 0,
+     "min": 24,
+     "v": 9
+    },
+    {
+     "date": "07/11",
+     "opp": "OKC",
+     "home": 0,
+     "min": 20,
+     "v": 0
+    },
+    {
+     "date": "11/11",
+     "opp": "IND",
+     "home": 0,
+     "min": 25,
+     "v": 7
+    },
+    {
+     "date": "12/11",
+     "opp": "DET",
+     "home": 1,
+     "min": 29,
+     "v": 4
+    },
+    {
+     "date": "15/11",
+     "opp": "HOU",
+     "home": 1,
+     "min": 21,
+     "v": 9
+    },
+    {
+     "date": "16/11",
+     "opp": "MEM",
+     "home": 1,
+     "min": 16,
+     "v": 11
+    },
+    {
+     "date": "18/11",
+     "opp": "TOR",
+     "home": 0,
+     "min": 26,
+     "v": 5
+    },
+    {
+     "date": "20/11",
+     "opp": "CHI",
+     "home": 0,
+     "min": 24,
+     "v": 2
+    },
+    {
+     "date": "22/11",
+     "opp": "ORL",
+     "home": 1,
+     "min": 25,
+     "v": 13
+    },
+    {
+     "date": "24/11",
+     "opp": "BOS",
+     "home": 1,
+     "min": 22,
+     "v": 11
+    }
+   ],
+   "avg5": 8.4,
+   "min5": 22.6,
+   "proj_min": 22.8,
+   "opp_factor": 1.001,
+   "b2b": false,
+   "key_out": [
+    "Anthony Davis"
+   ],
+   "starter_share": 0.1,
+   "matchup": "ORL @ WSH"
+  },
+  {
+   "tier": "valor",
    "game_id": "401910050",
    "player_id": "4431678",
    "player": "Tyrese Maxey",
@@ -13762,7 +13463,7 @@
    "flags": [
     "2º partido seguido (back-to-back)",
     "Posible paliza: menos minutos",
-    "Sin Jaylen Brown, Joel Embiid, LeBron James"
+    "Sin Dean Wade, Jaylen Brown, Joel Embiid"
    ],
    "h10": 7,
    "n10": 10,
@@ -13851,12 +13552,289 @@
    "opp_factor": 0.986,
    "b2b": true,
    "key_out": [
+    "Dean Wade",
     "Jaylen Brown",
     "Joel Embiid",
     "LeBron James"
    ],
    "starter_share": 1.0,
    "matchup": "PHI @ HOU"
+  },
+  {
+   "tier": "valor",
+   "game_id": "401910049",
+   "player_id": "5164559",
+   "player": "Nate Ament",
+   "team": "MIL",
+   "team_id": "15",
+   "opp": "OKC",
+   "pos": "F",
+   "stat": "PTS",
+   "stat_name": "Puntos",
+   "direction": "over",
+   "line": 5,
+   "label": "5+",
+   "avg10": 6.8,
+   "avgS": 7.2,
+   "proj": 7.2,
+   "min10": 20.8,
+   "last10": [
+    10,
+    2,
+    9,
+    5,
+    7,
+    18,
+    2,
+    7,
+    8,
+    0
+   ],
+   "last10_hit": [
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "flags": [
+    "2º partido seguido (back-to-back)",
+    "Posible paliza: menos minutos",
+    "Sin Jaime Jaquez Jr., Kyle Kuzma, Tyler Herro"
+   ],
+   "h10": 7,
+   "n10": 10,
+   "r10": 0.7,
+   "hS": 13,
+   "nS": 18,
+   "rS": 0.7222,
+   "p_emp": 0.6806,
+   "p_model": 0.654,
+   "prob": 0.6921,
+   "last10_games": [
+    {
+     "date": "10/11",
+     "opp": "NY",
+     "home": 0,
+     "min": 22,
+     "v": 10
+    },
+    {
+     "date": "11/11",
+     "opp": "LAL",
+     "home": 1,
+     "min": 22,
+     "v": 2
+    },
+    {
+     "date": "13/11",
+     "opp": "ORL",
+     "home": 0,
+     "min": 22,
+     "v": 9
+    },
+    {
+     "date": "15/11",
+     "opp": "ATL",
+     "home": 1,
+     "min": 17,
+     "v": 5
+    },
+    {
+     "date": "18/11",
+     "opp": "MIA",
+     "home": 0,
+     "min": 17,
+     "v": 7
+    },
+    {
+     "date": "19/11",
+     "opp": "POR",
+     "home": 1,
+     "min": 35,
+     "v": 18
+    },
+    {
+     "date": "21/11",
+     "opp": "PHI",
+     "home": 0,
+     "min": 14,
+     "v": 2
+    },
+    {
+     "date": "23/11",
+     "opp": "TOR",
+     "home": 0,
+     "min": 25,
+     "v": 7
+    },
+    {
+     "date": "25/11",
+     "opp": "BKN",
+     "home": 1,
+     "min": 21,
+     "v": 8
+    },
+    {
+     "date": "27/11",
+     "opp": "DET",
+     "home": 0,
+     "min": 13,
+     "v": 0
+    }
+   ],
+   "avg5": 7.0,
+   "min5": 21.6,
+   "proj_min": 19.8,
+   "opp_factor": 0.988,
+   "b2b": true,
+   "key_out": [
+    "Jaime Jaquez Jr.",
+    "Kyle Kuzma",
+    "Tyler Herro"
+   ],
+   "starter_share": 0.2,
+   "matchup": "OKC @ MIL"
+  },
+  {
+   "tier": "valor",
+   "game_id": "401910049",
+   "player_id": "4432185",
+   "player": "Micah Peavy",
+   "team": "OKC",
+   "team_id": "25",
+   "opp": "MIL",
+   "pos": "G",
+   "stat": "REB",
+   "stat_name": "Rebotes",
+   "direction": "over",
+   "line": 3,
+   "label": "3+",
+   "avg10": 4.2,
+   "avgS": 3.7,
+   "proj": 4.1,
+   "min10": 20.2,
+   "last10": [
+    9,
+    4,
+    3,
+    2,
+    3,
+    3,
+    2,
+    6,
+    3,
+    7
+   ],
+   "last10_hit": [
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true
+   ],
+   "flags": [
+    "Posible paliza: menos minutos"
+   ],
+   "h10": 8,
+   "n10": 10,
+   "r10": 0.8,
+   "hS": 9,
+   "nS": 13,
+   "rS": 0.6923,
+   "p_emp": 0.6864,
+   "p_model": 0.707,
+   "prob": 0.675,
+   "last10_games": [
+    {
+     "date": "04/11",
+     "opp": "CLE",
+     "home": 1,
+     "min": 26,
+     "v": 9
+    },
+    {
+     "date": "06/11",
+     "opp": "MEM",
+     "home": 0,
+     "min": 18,
+     "v": 4
+    },
+    {
+     "date": "07/11",
+     "opp": "WSH",
+     "home": 1,
+     "min": 23,
+     "v": 3
+    },
+    {
+     "date": "10/11",
+     "opp": "POR",
+     "home": 0,
+     "min": 21,
+     "v": 2
+    },
+    {
+     "date": "11/11",
+     "opp": "POR",
+     "home": 0,
+     "min": 12,
+     "v": 3
+    },
+    {
+     "date": "15/11",
+     "opp": "SAC",
+     "home": 0,
+     "min": 13,
+     "v": 3
+    },
+    {
+     "date": "20/11",
+     "opp": "NO",
+     "home": 1,
+     "min": 9,
+     "v": 2
+    },
+    {
+     "date": "22/11",
+     "opp": "MIA",
+     "home": 0,
+     "min": 31,
+     "v": 6
+    },
+    {
+     "date": "23/11",
+     "opp": "IND",
+     "home": 0,
+     "min": 24,
+     "v": 3
+    },
+    {
+     "date": "25/11",
+     "opp": "MIN",
+     "home": 1,
+     "min": 25,
+     "v": 7
+    }
+   ],
+   "avg5": 4.2,
+   "min5": 20.4,
+   "proj_min": 19.5,
+   "opp_factor": 1.043,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 0.3,
+   "matchup": "OKC @ MIL"
   },
   {
    "tier": "valor",
@@ -14173,7 +14151,7 @@
    "flags": [
     "2º partido seguido (back-to-back)",
     "Posible paliza: menos minutos",
-    "Sin Jaylen Brown, Joel Embiid, LeBron James"
+    "Sin Dean Wade, Jaylen Brown, Joel Embiid"
    ],
    "h10": 7,
    "n10": 10,
@@ -14262,6 +14240,7 @@
    "opp_factor": 0.975,
    "b2b": true,
    "key_out": [
+    "Dean Wade",
     "Jaylen Brown",
     "Joel Embiid",
     "LeBron James"
@@ -14716,7 +14695,9 @@
     false,
     true
    ],
-   "flags": [],
+   "flags": [
+    "Sin Anthony Black"
+   ],
    "h10": 7,
    "n10": 10,
    "r10": 0.7,
@@ -14803,7 +14784,9 @@
    "proj_min": 34.9,
    "opp_factor": 0.985,
    "b2b": false,
-   "key_out": [],
+   "key_out": [
+    "Anthony Black"
+   ],
    "starter_share": 1.0,
    "matchup": "ORL @ WSH"
   },
@@ -15522,7 +15505,8 @@
    ],
    "flags": [
     "2º partido seguido (back-to-back)",
-    "Posible paliza: menos minutos"
+    "Posible paliza: menos minutos",
+    "Sin Jaime Jaquez Jr., Kyle Kuzma, Tyler Herro"
    ],
    "h10": 6,
    "n10": 10,
@@ -15610,7 +15594,11 @@
    "proj_min": 19.8,
    "opp_factor": 0.994,
    "b2b": true,
-   "key_out": [],
+   "key_out": [
+    "Jaime Jaquez Jr.",
+    "Kyle Kuzma",
+    "Tyler Herro"
+   ],
    "starter_share": 0.2,
    "matchup": "OKC @ MIL"
   },
@@ -16059,7 +16047,9 @@
     true,
     true
    ],
-   "flags": [],
+   "flags": [
+    "Sin Anthony Davis"
+   ],
    "h10": 7,
    "n10": 10,
    "r10": 0.7,
@@ -16146,145 +16136,11 @@
    "proj_min": 36.0,
    "opp_factor": 1.001,
    "b2b": false,
-   "key_out": [],
+   "key_out": [
+    "Anthony Davis"
+   ],
    "starter_share": 1.0,
    "matchup": "ORL @ WSH"
-  },
-  {
-   "tier": "alto",
-   "game_id": "401910049",
-   "player_id": "4432848",
-   "player": "Jaime Jaquez Jr.",
-   "team": "MIL",
-   "team_id": "15",
-   "opp": "OKC",
-   "pos": "F",
-   "stat": "PA",
-   "stat_name": "Pts+Ast",
-   "direction": "over",
-   "line": 15,
-   "label": "15+",
-   "avg10": 16.8,
-   "avgS": 17.4,
-   "proj": 15.6,
-   "min10": 27.8,
-   "last10": [
-    19,
-    28,
-    26,
-    10,
-    15,
-    11,
-    10,
-    5,
-    25,
-    19
-   ],
-   "last10_hit": [
-    true,
-    true,
-    true,
-    false,
-    true,
-    false,
-    false,
-    false,
-    true,
-    true
-   ],
-   "flags": [
-    "2º partido seguido (back-to-back)",
-    "Posible paliza: menos minutos"
-   ],
-   "h10": 6,
-   "n10": 10,
-   "r10": 0.6,
-   "hS": 13,
-   "nS": 20,
-   "rS": 0.65,
-   "p_emp": 0.6032,
-   "p_model": 0.4914,
-   "prob": 0.5565,
-   "last10_games": [
-    {
-     "date": "10/11",
-     "opp": "NY",
-     "home": 0,
-     "min": 25,
-     "v": 19
-    },
-    {
-     "date": "11/11",
-     "opp": "LAL",
-     "home": 1,
-     "min": 30,
-     "v": 28
-    },
-    {
-     "date": "13/11",
-     "opp": "ORL",
-     "home": 0,
-     "min": 28,
-     "v": 26
-    },
-    {
-     "date": "15/11",
-     "opp": "ATL",
-     "home": 1,
-     "min": 30,
-     "v": 10
-    },
-    {
-     "date": "18/11",
-     "opp": "MIA",
-     "home": 0,
-     "min": 23,
-     "v": 15
-    },
-    {
-     "date": "19/11",
-     "opp": "POR",
-     "home": 1,
-     "min": 22,
-     "v": 11
-    },
-    {
-     "date": "21/11",
-     "opp": "PHI",
-     "home": 0,
-     "min": 25,
-     "v": 10
-    },
-    {
-     "date": "23/11",
-     "opp": "TOR",
-     "home": 0,
-     "min": 25,
-     "v": 5
-    },
-    {
-     "date": "25/11",
-     "opp": "BKN",
-     "home": 1,
-     "min": 35,
-     "v": 25
-    },
-    {
-     "date": "27/11",
-     "opp": "DET",
-     "home": 0,
-     "min": 35,
-     "v": 19
-    }
-   ],
-   "avg5": 14.0,
-   "min5": 28.4,
-   "proj_min": 26.2,
-   "opp_factor": 0.988,
-   "b2b": true,
-   "key_out": [],
-   "starter_share": 0.5,
-   "matchup": "OKC @ MIL"
   },
   {
    "tier": "alto",
@@ -16328,7 +16184,9 @@
     true,
     true
    ],
-   "flags": [],
+   "flags": [
+    "Sin Anthony Davis"
+   ],
    "h10": 7,
    "n10": 10,
    "r10": 0.7,
@@ -16415,7 +16273,9 @@
    "proj_min": 36.0,
    "opp_factor": 0.973,
    "b2b": false,
-   "key_out": [],
+   "key_out": [
+    "Anthony Davis"
+   ],
    "starter_share": 1.0,
    "matchup": "ORL @ WSH"
   },
@@ -16463,7 +16323,8 @@
    ],
    "flags": [
     "2º partido seguido (back-to-back)",
-    "Posible paliza: menos minutos"
+    "Posible paliza: menos minutos",
+    "Sin Jaime Jaquez Jr., Kyle Kuzma, Tyler Herro"
    ],
    "h10": 6,
    "n10": 10,
@@ -16551,275 +16412,13 @@
    "proj_min": 19.8,
    "opp_factor": 0.996,
    "b2b": true,
-   "key_out": [],
+   "key_out": [
+    "Jaime Jaquez Jr.",
+    "Kyle Kuzma",
+    "Tyler Herro"
+   ],
    "starter_share": 0.2,
    "matchup": "OKC @ MIL"
-  },
-  {
-   "tier": "alto",
-   "game_id": "401910046",
-   "player_id": "6583",
-   "player": "Anthony Davis",
-   "team": "WSH",
-   "team_id": "27",
-   "opp": "ORL",
-   "pos": "F",
-   "stat": "PTS",
-   "stat_name": "Puntos",
-   "direction": "over",
-   "line": 25,
-   "label": "25+",
-   "avg10": 27.4,
-   "avgS": 25.6,
-   "proj": 26.2,
-   "min10": 34.6,
-   "last10": [
-    26,
-    44,
-    21,
-    30,
-    14,
-    23,
-    25,
-    36,
-    22,
-    33
-   ],
-   "last10_hit": [
-    true,
-    true,
-    false,
-    true,
-    false,
-    false,
-    true,
-    true,
-    false,
-    true
-   ],
-   "flags": [],
-   "h10": 6,
-   "n10": 10,
-   "r10": 0.6,
-   "hS": 10,
-   "nS": 17,
-   "rS": 0.5882,
-   "p_emp": 0.58,
-   "p_model": 0.5271,
-   "prob": 0.5562,
-   "last10_games": [
-    {
-     "date": "04/11",
-     "opp": "ATL",
-     "home": 1,
-     "min": 30,
-     "v": 26
-    },
-    {
-     "date": "09/11",
-     "opp": "DET",
-     "home": 0,
-     "min": 34,
-     "v": 44
-    },
-    {
-     "date": "11/11",
-     "opp": "IND",
-     "home": 0,
-     "min": 34,
-     "v": 21
-    },
-    {
-     "date": "12/11",
-     "opp": "DET",
-     "home": 1,
-     "min": 44,
-     "v": 30
-    },
-    {
-     "date": "15/11",
-     "opp": "HOU",
-     "home": 1,
-     "min": 31,
-     "v": 14
-    },
-    {
-     "date": "16/11",
-     "opp": "MEM",
-     "home": 1,
-     "min": 35,
-     "v": 23
-    },
-    {
-     "date": "18/11",
-     "opp": "TOR",
-     "home": 0,
-     "min": 34,
-     "v": 25
-    },
-    {
-     "date": "20/11",
-     "opp": "CHI",
-     "home": 0,
-     "min": 34,
-     "v": 36
-    },
-    {
-     "date": "22/11",
-     "opp": "ORL",
-     "home": 1,
-     "min": 33,
-     "v": 22
-    },
-    {
-     "date": "24/11",
-     "opp": "BOS",
-     "home": 1,
-     "min": 37,
-     "v": 33
-    }
-   ],
-   "avg5": 27.8,
-   "min5": 34.6,
-   "proj_min": 34.6,
-   "opp_factor": 0.997,
-   "b2b": false,
-   "key_out": [],
-   "starter_share": 1.0,
-   "matchup": "ORL @ WSH"
-  },
-  {
-   "tier": "alto",
-   "game_id": "401910046",
-   "player_id": "6583",
-   "player": "Anthony Davis",
-   "team": "WSH",
-   "team_id": "27",
-   "opp": "ORL",
-   "pos": "F",
-   "stat": "PR",
-   "stat_name": "Pts+Reb",
-   "direction": "over",
-   "line": 35,
-   "label": "35+",
-   "avg10": 38.2,
-   "avgS": 35.7,
-   "proj": 36.2,
-   "min10": 34.6,
-   "last10": [
-    36,
-    57,
-    34,
-    45,
-    22,
-    27,
-    39,
-    47,
-    29,
-    46
-   ],
-   "last10_hit": [
-    true,
-    true,
-    false,
-    true,
-    false,
-    false,
-    true,
-    true,
-    false,
-    true
-   ],
-   "flags": [],
-   "h10": 6,
-   "n10": 10,
-   "r10": 0.6,
-   "hS": 10,
-   "nS": 17,
-   "rS": 0.5882,
-   "p_emp": 0.58,
-   "p_model": 0.5129,
-   "prob": 0.5418,
-   "last10_games": [
-    {
-     "date": "04/11",
-     "opp": "ATL",
-     "home": 1,
-     "min": 30,
-     "v": 36
-    },
-    {
-     "date": "09/11",
-     "opp": "DET",
-     "home": 0,
-     "min": 34,
-     "v": 57
-    },
-    {
-     "date": "11/11",
-     "opp": "IND",
-     "home": 0,
-     "min": 34,
-     "v": 34
-    },
-    {
-     "date": "12/11",
-     "opp": "DET",
-     "home": 1,
-     "min": 44,
-     "v": 45
-    },
-    {
-     "date": "15/11",
-     "opp": "HOU",
-     "home": 1,
-     "min": 31,
-     "v": 22
-    },
-    {
-     "date": "16/11",
-     "opp": "MEM",
-     "home": 1,
-     "min": 35,
-     "v": 27
-    },
-    {
-     "date": "18/11",
-     "opp": "TOR",
-     "home": 0,
-     "min": 34,
-     "v": 39
-    },
-    {
-     "date": "20/11",
-     "opp": "CHI",
-     "home": 0,
-     "min": 34,
-     "v": 47
-    },
-    {
-     "date": "22/11",
-     "opp": "ORL",
-     "home": 1,
-     "min": 33,
-     "v": 29
-    },
-    {
-     "date": "24/11",
-     "opp": "BOS",
-     "home": 1,
-     "min": 37,
-     "v": 46
-    }
-   ],
-   "avg5": 37.6,
-   "min5": 34.6,
-   "proj_min": 34.6,
-   "opp_factor": 0.991,
-   "b2b": false,
-   "key_out": [],
-   "starter_share": 1.0,
-   "matchup": "ORL @ WSH"
   },
   {
    "tier": "alto",
@@ -16955,141 +16554,6 @@
    "key_out": [],
    "starter_share": 0.1,
    "matchup": "PHI @ HOU"
-  },
-  {
-   "tier": "alto",
-   "game_id": "401910048",
-   "player_id": "4592829",
-   "player": "Quenton Jackson",
-   "team": "IND",
-   "team_id": "11",
-   "opp": "CHI",
-   "pos": "G",
-   "stat": "PR",
-   "stat_name": "Pts+Reb",
-   "direction": "over",
-   "line": 10,
-   "label": "10+",
-   "avg10": 11.0,
-   "avgS": 12.4,
-   "proj": 11.7,
-   "min10": 21.3,
-   "last10": [
-    10,
-    15,
-    6,
-    8,
-    21,
-    17,
-    5,
-    3,
-    12,
-    13
-   ],
-   "last10_hit": [
-    true,
-    true,
-    false,
-    false,
-    true,
-    true,
-    false,
-    false,
-    true,
-    true
-   ],
-   "flags": [
-    "2º partido seguido (back-to-back)"
-   ],
-   "h10": 6,
-   "n10": 10,
-   "r10": 0.6,
-   "hS": 11,
-   "nS": 19,
-   "rS": 0.5789,
-   "p_emp": 0.5859,
-   "p_model": 0.5429,
-   "prob": 0.5602,
-   "last10_games": [
-    {
-     "date": "07/11",
-     "opp": "DEN",
-     "home": 1,
-     "min": 17,
-     "v": 10
-    },
-    {
-     "date": "09/11",
-     "opp": "DAL",
-     "home": 0,
-     "min": 25,
-     "v": 15
-    },
-    {
-     "date": "11/11",
-     "opp": "WSH",
-     "home": 1,
-     "min": 21,
-     "v": 6
-    },
-    {
-     "date": "13/11",
-     "opp": "NY",
-     "home": 1,
-     "min": 20,
-     "v": 8
-    },
-    {
-     "date": "15/11",
-     "opp": "PHI",
-     "home": 0,
-     "min": 30,
-     "v": 21
-    },
-    {
-     "date": "18/11",
-     "opp": "HOU",
-     "home": 1,
-     "min": 22,
-     "v": 17
-    },
-    {
-     "date": "20/11",
-     "opp": "CLE",
-     "home": 0,
-     "min": 18,
-     "v": 5
-    },
-    {
-     "date": "22/11",
-     "opp": "NY",
-     "home": 0,
-     "min": 17,
-     "v": 3
-    },
-    {
-     "date": "23/11",
-     "opp": "OKC",
-     "home": 1,
-     "min": 20,
-     "v": 12
-    },
-    {
-     "date": "27/11",
-     "opp": "PHI",
-     "home": 1,
-     "min": 23,
-     "v": 13
-    }
-   ],
-   "avg5": 10.0,
-   "min5": 20.0,
-   "proj_min": 19.9,
-   "opp_factor": 1.038,
-   "b2b": true,
-   "key_out": [],
-   "starter_share": 0.2,
-   "matchup": "IND @ CHI"
   },
   {
    "tier": "alto",
@@ -17271,7 +16735,7 @@
    "flags": [
     "2º partido seguido (back-to-back)",
     "Posible paliza: menos minutos",
-    "Sin Jaylen Brown, Joel Embiid, LeBron James"
+    "Sin Dean Wade, Jaylen Brown, Joel Embiid"
    ],
    "h10": 7,
    "n10": 10,
@@ -17360,148 +16824,13 @@
    "opp_factor": 0.975,
    "b2b": true,
    "key_out": [
+    "Dean Wade",
     "Jaylen Brown",
     "Joel Embiid",
     "LeBron James"
    ],
    "starter_share": 1.0,
    "matchup": "PHI @ HOU"
-  },
-  {
-   "tier": "alto",
-   "game_id": "401910049",
-   "player_id": "3134907",
-   "player": "Kyle Kuzma",
-   "team": "MIL",
-   "team_id": "15",
-   "opp": "OKC",
-   "pos": "F",
-   "stat": "PA",
-   "stat_name": "Pts+Ast",
-   "direction": "over",
-   "line": 15,
-   "label": "15+",
-   "avg10": 16.7,
-   "avgS": 14.9,
-   "proj": 15.0,
-   "min10": 29.0,
-   "last10": [
-    27,
-    8,
-    10,
-    16,
-    16,
-    27,
-    13,
-    21,
-    15,
-    14
-   ],
-   "last10_hit": [
-    true,
-    false,
-    false,
-    true,
-    true,
-    true,
-    false,
-    true,
-    true,
-    false
-   ],
-   "flags": [
-    "2º partido seguido (back-to-back)",
-    "Posible paliza: menos minutos"
-   ],
-   "h10": 6,
-   "n10": 10,
-   "r10": 0.6,
-   "hS": 11,
-   "nS": 19,
-   "rS": 0.5789,
-   "p_emp": 0.5698,
-   "p_model": 0.4718,
-   "prob": 0.5071,
-   "last10_games": [
-    {
-     "date": "08/11",
-     "opp": "BOS",
-     "home": 1,
-     "min": 31,
-     "v": 27
-    },
-    {
-     "date": "10/11",
-     "opp": "NY",
-     "home": 0,
-     "min": 26,
-     "v": 8
-    },
-    {
-     "date": "11/11",
-     "opp": "LAL",
-     "home": 1,
-     "min": 24,
-     "v": 10
-    },
-    {
-     "date": "13/11",
-     "opp": "ORL",
-     "home": 0,
-     "min": 31,
-     "v": 16
-    },
-    {
-     "date": "15/11",
-     "opp": "ATL",
-     "home": 1,
-     "min": 22,
-     "v": 16
-    },
-    {
-     "date": "18/11",
-     "opp": "MIA",
-     "home": 0,
-     "min": 30,
-     "v": 27
-    },
-    {
-     "date": "21/11",
-     "opp": "PHI",
-     "home": 0,
-     "min": 33,
-     "v": 13
-    },
-    {
-     "date": "23/11",
-     "opp": "TOR",
-     "home": 0,
-     "min": 32,
-     "v": 21
-    },
-    {
-     "date": "25/11",
-     "opp": "BKN",
-     "home": 1,
-     "min": 31,
-     "v": 15
-    },
-    {
-     "date": "27/11",
-     "opp": "DET",
-     "home": 0,
-     "min": 30,
-     "v": 14
-    }
-   ],
-   "avg5": 18.0,
-   "min5": 31.2,
-   "proj_min": 28.2,
-   "opp_factor": 0.988,
-   "b2b": true,
-   "key_out": [],
-   "starter_share": 1.0,
-   "matchup": "OKC @ MIL"
   },
   {
    "tier": "alto",
@@ -17548,7 +16877,7 @@
    "flags": [
     "2º partido seguido (back-to-back)",
     "Posible paliza: menos minutos",
-    "Sin Jaylen Brown, Joel Embiid, LeBron James"
+    "Sin Dean Wade, Jaylen Brown, Joel Embiid"
    ],
    "h10": 7,
    "n10": 10,
@@ -17637,6 +16966,7 @@
    "opp_factor": 0.957,
    "b2b": true,
    "key_out": [
+    "Dean Wade",
     "Jaylen Brown",
     "Joel Embiid",
     "LeBron James"
@@ -17913,141 +17243,6 @@
    "key_out": [],
    "starter_share": 1.0,
    "matchup": "IND @ CHI"
-  },
-  {
-   "tier": "alto",
-   "game_id": "401910046",
-   "player_id": "4712849",
-   "player": "Anthony Black",
-   "team": "ORL",
-   "team_id": "19",
-   "opp": "WSH",
-   "pos": "G",
-   "stat": "BLK",
-   "stat_name": "Tapones",
-   "direction": "over",
-   "line": 1,
-   "label": "1+",
-   "avg10": 1.0,
-   "avgS": 0.9,
-   "proj": 0.8,
-   "min10": 34.8,
-   "last10": [
-    0,
-    3,
-    0,
-    0,
-    2,
-    1,
-    1,
-    2,
-    0,
-    1
-   ],
-   "last10_hit": [
-    false,
-    true,
-    false,
-    false,
-    true,
-    true,
-    true,
-    true,
-    false,
-    true
-   ],
-   "flags": [
-    "Dudoso: Day-To-Day"
-   ],
-   "h10": 6,
-   "n10": 10,
-   "r10": 0.6,
-   "hS": 8,
-   "nS": 14,
-   "rS": 0.5714,
-   "p_emp": 0.5837,
-   "p_model": 0.5485,
-   "prob": 0.5136,
-   "last10_games": [
-    {
-     "date": "05/11",
-     "opp": "PHX",
-     "home": 0,
-     "min": 31,
-     "v": 0
-    },
-    {
-     "date": "07/11",
-     "opp": "GS",
-     "home": 0,
-     "min": 38,
-     "v": 3
-    },
-    {
-     "date": "10/11",
-     "opp": "SAC",
-     "home": 0,
-     "min": 33,
-     "v": 0
-    },
-    {
-     "date": "11/11",
-     "opp": "UTAH",
-     "home": 0,
-     "min": 39,
-     "v": 0
-    },
-    {
-     "date": "13/11",
-     "opp": "MIL",
-     "home": 1,
-     "min": 37,
-     "v": 2
-    },
-    {
-     "date": "16/11",
-     "opp": "BOS",
-     "home": 0,
-     "min": 33,
-     "v": 1
-    },
-    {
-     "date": "18/11",
-     "opp": "PHI",
-     "home": 1,
-     "min": 37,
-     "v": 1
-    },
-    {
-     "date": "20/11",
-     "opp": "BKN",
-     "home": 0,
-     "min": 37,
-     "v": 2
-    },
-    {
-     "date": "22/11",
-     "opp": "WSH",
-     "home": 0,
-     "min": 35,
-     "v": 0
-    },
-    {
-     "date": "24/11",
-     "opp": "DET",
-     "home": 1,
-     "min": 28,
-     "v": 1
-    }
-   ],
-   "avg5": 1.0,
-   "min5": 34.0,
-   "proj_min": 34.3,
-   "opp_factor": 0.92,
-   "b2b": false,
-   "key_out": [],
-   "starter_share": 1.0,
-   "matchup": "ORL @ WSH"
   },
   {
    "tier": "alto",
@@ -18359,7 +17554,9 @@
     false,
     false
    ],
-   "flags": [],
+   "flags": [
+    "Sin Anthony Black"
+   ],
    "h10": 5,
    "n10": 9,
    "r10": 0.5556,
@@ -18439,7 +17636,9 @@
    "proj_min": 28.6,
    "opp_factor": 0.985,
    "b2b": false,
-   "key_out": [],
+   "key_out": [
+    "Anthony Black"
+   ],
    "starter_share": 0.89,
    "matchup": "ORL @ WSH"
   },
@@ -18483,7 +17682,9 @@
     true,
     false
    ],
-   "flags": [],
+   "flags": [
+    "Sin Anthony Black"
+   ],
    "h10": 5,
    "n10": 9,
    "r10": 0.5556,
@@ -18563,7 +17764,9 @@
    "proj_min": 28.6,
    "opp_factor": 1.017,
    "b2b": false,
-   "key_out": [],
+   "key_out": [
+    "Anthony Black"
+   ],
    "starter_share": 0.89,
    "matchup": "ORL @ WSH"
   },
@@ -19013,7 +18216,7 @@
    "flags": [
     "2º partido seguido (back-to-back)",
     "Posible paliza: menos minutos",
-    "Sin Jaylen Brown, Joel Embiid, LeBron James"
+    "Sin Dean Wade, Jaylen Brown, Joel Embiid"
    ],
    "h10": 7,
    "n10": 10,
@@ -19102,6 +18305,7 @@
    "opp_factor": 0.984,
    "b2b": true,
    "key_out": [
+    "Dean Wade",
     "Jaylen Brown",
     "Joel Embiid",
     "LeBron James"
@@ -19153,7 +18357,8 @@
    ],
    "flags": [
     "2º partido seguido (back-to-back)",
-    "Posible paliza: menos minutos"
+    "Posible paliza: menos minutos",
+    "Sin Jaime Jaquez Jr., Kyle Kuzma, Tyler Herro"
    ],
    "h10": 7,
    "n10": 10,
@@ -19241,7 +18446,11 @@
    "proj_min": 20.5,
    "opp_factor": 0.994,
    "b2b": true,
-   "key_out": [],
+   "key_out": [
+    "Jaime Jaquez Jr.",
+    "Kyle Kuzma",
+    "Tyler Herro"
+   ],
    "starter_share": 0.2,
    "matchup": "OKC @ MIL"
   },
@@ -19289,7 +18498,8 @@
    ],
    "flags": [
     "2º partido seguido (back-to-back)",
-    "Posible paliza: menos minutos"
+    "Posible paliza: menos minutos",
+    "Sin Jaime Jaquez Jr., Kyle Kuzma, Tyler Herro"
    ],
    "h10": 6,
    "n10": 10,
@@ -19377,7 +18587,11 @@
    "proj_min": 24.4,
    "opp_factor": 0.92,
    "b2b": true,
-   "key_out": [],
+   "key_out": [
+    "Jaime Jaquez Jr.",
+    "Kyle Kuzma",
+    "Tyler Herro"
+   ],
    "starter_share": 0.6,
    "matchup": "OKC @ MIL"
   },
@@ -19784,149 +18998,6 @@
   },
   {
    "tier": "alto",
-   "game_id": "401910050",
-   "player_id": "3912848",
-   "player": "Dean Wade",
-   "team": "PHI",
-   "team_id": "20",
-   "opp": "HOU",
-   "pos": "F",
-   "stat": "3PM",
-   "stat_name": "Triples",
-   "direction": "over",
-   "line": 1,
-   "label": "1+",
-   "avg10": 1.1,
-   "avgS": 0.9,
-   "proj": 0.9,
-   "min10": 26.2,
-   "last10": [
-    2,
-    0,
-    0,
-    0,
-    2,
-    2,
-    3,
-    1,
-    0,
-    1
-   ],
-   "last10_hit": [
-    true,
-    false,
-    false,
-    false,
-    true,
-    true,
-    true,
-    true,
-    false,
-    true
-   ],
-   "flags": [
-    "Dudoso: Day-To-Day",
-    "No jugó el último partido",
-    "2º partido seguido (back-to-back)",
-    "Posible paliza: menos minutos",
-    "Sin Jaylen Brown, Joel Embiid, LeBron James"
-   ],
-   "h10": 6,
-   "n10": 10,
-   "r10": 0.6,
-   "hS": 8,
-   "nS": 15,
-   "rS": 0.5333,
-   "p_emp": 0.5506,
-   "p_model": 0.5838,
-   "prob": 0.5784,
-   "last10_games": [
-    {
-     "date": "02/11",
-     "opp": "CHI",
-     "home": 1,
-     "min": 23,
-     "v": 2
-    },
-    {
-     "date": "04/11",
-     "opp": "DET",
-     "home": 0,
-     "min": 22,
-     "v": 0
-    },
-    {
-     "date": "06/11",
-     "opp": "CLE",
-     "home": 0,
-     "min": 21,
-     "v": 0
-    },
-    {
-     "date": "08/11",
-     "opp": "CHI",
-     "home": 0,
-     "min": 18,
-     "v": 0
-    },
-    {
-     "date": "10/11",
-     "opp": "BOS",
-     "home": 1,
-     "min": 23,
-     "v": 2
-    },
-    {
-     "date": "12/11",
-     "opp": "TOR",
-     "home": 1,
-     "min": 34,
-     "v": 2
-    },
-    {
-     "date": "15/11",
-     "opp": "IND",
-     "home": 1,
-     "min": 35,
-     "v": 3
-    },
-    {
-     "date": "16/11",
-     "opp": "BKN",
-     "home": 0,
-     "min": 32,
-     "v": 1
-    },
-    {
-     "date": "23/11",
-     "opp": "POR",
-     "home": 1,
-     "min": 28,
-     "v": 0
-    },
-    {
-     "date": "25/11",
-     "opp": "MIA",
-     "home": 1,
-     "min": 26,
-     "v": 1
-    }
-   ],
-   "avg5": 1.4,
-   "min5": 31.0,
-   "proj_min": 27.1,
-   "opp_factor": 0.957,
-   "b2b": true,
-   "key_out": [
-    "Jaylen Brown",
-    "Joel Embiid",
-    "LeBron James"
-   ],
-   "starter_share": 0.2,
-   "matchup": "PHI @ HOU"
-  },
-  {
-   "tier": "alto",
    "game_id": "401910047",
    "player_id": "4433249",
    "player": "Moussa Diabate",
@@ -20196,149 +19267,6 @@
   },
   {
    "tier": "alto",
-   "game_id": "401910050",
-   "player_id": "3912848",
-   "player": "Dean Wade",
-   "team": "PHI",
-   "team_id": "20",
-   "opp": "HOU",
-   "pos": "F",
-   "stat": "PTS",
-   "stat_name": "Puntos",
-   "direction": "over",
-   "line": 5,
-   "label": "5+",
-   "avg10": 5.2,
-   "avgS": 4.7,
-   "proj": 4.8,
-   "min10": 26.2,
-   "last10": [
-    8,
-    3,
-    0,
-    0,
-    8,
-    6,
-    12,
-    8,
-    2,
-    5
-   ],
-   "last10_hit": [
-    true,
-    false,
-    false,
-    false,
-    true,
-    true,
-    true,
-    true,
-    false,
-    true
-   ],
-   "flags": [
-    "Dudoso: Day-To-Day",
-    "No jugó el último partido",
-    "2º partido seguido (back-to-back)",
-    "Posible paliza: menos minutos",
-    "Sin Jaylen Brown, Joel Embiid, LeBron James"
-   ],
-   "h10": 6,
-   "n10": 10,
-   "r10": 0.6,
-   "hS": 8,
-   "nS": 15,
-   "rS": 0.5333,
-   "p_emp": 0.5506,
-   "p_model": 0.4349,
-   "prob": 0.4426,
-   "last10_games": [
-    {
-     "date": "02/11",
-     "opp": "CHI",
-     "home": 1,
-     "min": 23,
-     "v": 8
-    },
-    {
-     "date": "04/11",
-     "opp": "DET",
-     "home": 0,
-     "min": 22,
-     "v": 3
-    },
-    {
-     "date": "06/11",
-     "opp": "CLE",
-     "home": 0,
-     "min": 21,
-     "v": 0
-    },
-    {
-     "date": "08/11",
-     "opp": "CHI",
-     "home": 0,
-     "min": 18,
-     "v": 0
-    },
-    {
-     "date": "10/11",
-     "opp": "BOS",
-     "home": 1,
-     "min": 23,
-     "v": 8
-    },
-    {
-     "date": "12/11",
-     "opp": "TOR",
-     "home": 1,
-     "min": 34,
-     "v": 6
-    },
-    {
-     "date": "15/11",
-     "opp": "IND",
-     "home": 1,
-     "min": 35,
-     "v": 12
-    },
-    {
-     "date": "16/11",
-     "opp": "BKN",
-     "home": 0,
-     "min": 32,
-     "v": 8
-    },
-    {
-     "date": "23/11",
-     "opp": "POR",
-     "home": 1,
-     "min": 28,
-     "v": 2
-    },
-    {
-     "date": "25/11",
-     "opp": "MIA",
-     "home": 1,
-     "min": 26,
-     "v": 5
-    }
-   ],
-   "avg5": 6.6,
-   "min5": 31.0,
-   "proj_min": 27.1,
-   "opp_factor": 0.986,
-   "b2b": true,
-   "key_out": [
-    "Jaylen Brown",
-    "Joel Embiid",
-    "LeBron James"
-   ],
-   "starter_share": 0.2,
-   "matchup": "PHI @ HOU"
-  },
-  {
-   "tier": "alto",
    "game_id": "401910046",
    "player_id": "4566434",
    "player": "Franz Wagner",
@@ -20379,7 +19307,9 @@
     false,
     true
    ],
-   "flags": [],
+   "flags": [
+    "Sin Anthony Black"
+   ],
    "h10": 6,
    "n10": 10,
    "r10": 0.6,
@@ -20466,7 +19396,9 @@
    "proj_min": 36.4,
    "opp_factor": 1.039,
    "b2b": false,
-   "key_out": [],
+   "key_out": [
+    "Anthony Black"
+   ],
    "starter_share": 1.0,
    "matchup": "ORL @ WSH"
   },
@@ -20608,47 +19540,46 @@
   {
    "tier": "alto",
    "game_id": "401910049",
-   "player_id": "3134907",
-   "player": "Kyle Kuzma",
-   "team": "MIL",
-   "team_id": "15",
-   "opp": "OKC",
-   "pos": "F",
-   "stat": "3PM",
-   "stat_name": "Triples",
+   "player_id": "3133626",
+   "player": "Kenrich Williams",
+   "team": "OKC",
+   "team_id": "25",
+   "opp": "MIL",
+   "pos": "G",
+   "stat": "PRA",
+   "stat_name": "Pts+Reb+Ast",
    "direction": "over",
-   "line": 2,
-   "label": "2+",
-   "avg10": 2.4,
-   "avgS": 1.8,
-   "proj": 2.1,
-   "min10": 29.0,
+   "line": 15,
+   "label": "15+",
+   "avg10": 16.4,
+   "avgS": 14.1,
+   "proj": 16.8,
+   "min10": 25.0,
    "last10": [
-    6,
-    1,
-    1,
-    1,
-    3,
-    2,
-    2,
-    2,
-    3,
-    3
+    15,
+    5,
+    15,
+    20,
+    13,
+    16,
+    12,
+    18,
+    31,
+    19
    ],
    "last10_hit": [
     true,
     false,
+    true,
+    true,
     false,
+    true,
     false,
-    true,
-    true,
-    true,
     true,
     true,
     true
    ],
    "flags": [
-    "2º partido seguido (back-to-back)",
     "Posible paliza: menos minutos"
    ],
    "h10": 7,
@@ -20657,88 +19588,88 @@
    "hS": 10,
    "nS": 19,
    "rS": 0.5263,
-   "p_emp": 0.5825,
-   "p_model": 0.595,
-   "prob": 0.5457,
+   "p_emp": 0.5839,
+   "p_model": 0.5612,
+   "prob": 0.5309,
    "last10_games": [
     {
-     "date": "08/11",
-     "opp": "BOS",
+     "date": "07/11",
+     "opp": "WSH",
      "home": 1,
-     "min": 31,
-     "v": 6
+     "min": 23,
+     "v": 15
     },
     {
      "date": "10/11",
-     "opp": "NY",
+     "opp": "POR",
      "home": 0,
-     "min": 26,
-     "v": 1
+     "min": 19,
+     "v": 5
     },
     {
      "date": "11/11",
-     "opp": "LAL",
-     "home": 1,
-     "min": 24,
-     "v": 1
+     "opp": "POR",
+     "home": 0,
+     "min": 26,
+     "v": 15
     },
     {
      "date": "13/11",
-     "opp": "ORL",
+     "opp": "LAC",
      "home": 0,
-     "min": 31,
-     "v": 1
+     "min": 35,
+     "v": 20
     },
     {
      "date": "15/11",
-     "opp": "ATL",
-     "home": 1,
-     "min": 22,
-     "v": 3
+     "opp": "SAC",
+     "home": 0,
+     "min": 19,
+     "v": 13
     },
     {
      "date": "18/11",
-     "opp": "MIA",
-     "home": 0,
-     "min": 30,
-     "v": 2
+     "opp": "ATL",
+     "home": 1,
+     "min": 23,
+     "v": 16
     },
     {
-     "date": "21/11",
-     "opp": "PHI",
+     "date": "20/11",
+     "opp": "NO",
+     "home": 1,
+     "min": 28,
+     "v": 12
+    },
+    {
+     "date": "22/11",
+     "opp": "MIA",
      "home": 0,
-     "min": 33,
-     "v": 2
+     "min": 26,
+     "v": 18
     },
     {
      "date": "23/11",
-     "opp": "TOR",
+     "opp": "IND",
      "home": 0,
-     "min": 32,
-     "v": 2
+     "min": 26,
+     "v": 31
     },
     {
      "date": "25/11",
-     "opp": "BKN",
+     "opp": "MIN",
      "home": 1,
-     "min": 31,
-     "v": 3
-    },
-    {
-     "date": "27/11",
-     "opp": "DET",
-     "home": 0,
-     "min": 30,
-     "v": 3
+     "min": 25,
+     "v": 19
     }
    ],
-   "avg5": 2.4,
-   "min5": 31.2,
-   "proj_min": 28.2,
-   "opp_factor": 1.071,
-   "b2b": true,
+   "avg5": 19.2,
+   "min5": 25.6,
+   "proj_min": 24.3,
+   "opp_factor": 1.032,
+   "b2b": false,
    "key_out": [],
-   "starter_share": 1.0,
+   "starter_share": 0.5,
    "matchup": "OKC @ MIL"
   },
   {
@@ -20783,7 +19714,9 @@
     false,
     true
    ],
-   "flags": [],
+   "flags": [
+    "Sin Anthony Davis"
+   ],
    "h10": 6,
    "n10": 10,
    "r10": 0.6,
@@ -20870,9 +19803,281 @@
    "proj_min": 36.3,
    "opp_factor": 1.061,
    "b2b": false,
-   "key_out": [],
+   "key_out": [
+    "Anthony Davis"
+   ],
    "starter_share": 1.0,
    "matchup": "ORL @ WSH"
+  },
+  {
+   "tier": "alto",
+   "game_id": "401910050",
+   "player_id": "3202",
+   "player": "Kevin Durant",
+   "team": "HOU",
+   "team_id": "10",
+   "opp": "PHI",
+   "pos": "F",
+   "stat": "PRA",
+   "stat_name": "Pts+Reb+Ast",
+   "direction": "over",
+   "line": 30,
+   "label": "30+",
+   "avg10": 32.5,
+   "avgS": 30.8,
+   "proj": 29.3,
+   "min10": 33.3,
+   "last10": [
+    34,
+    43,
+    29,
+    31,
+    34,
+    27,
+    26,
+    24,
+    45,
+    32
+   ],
+   "last10_hit": [
+    true,
+    true,
+    false,
+    true,
+    true,
+    false,
+    false,
+    false,
+    true,
+    true
+   ],
+   "flags": [
+    "Posible paliza: menos minutos"
+   ],
+   "h10": 6,
+   "n10": 10,
+   "r10": 0.6,
+   "hS": 10,
+   "nS": 19,
+   "rS": 0.5263,
+   "p_emp": 0.5223,
+   "p_model": 0.4435,
+   "prob": 0.4762,
+   "last10_games": [
+    {
+     "date": "07/11",
+     "opp": "PHX",
+     "home": 0,
+     "min": 38,
+     "v": 34
+    },
+    {
+     "date": "09/11",
+     "opp": "DEN",
+     "home": 1,
+     "min": 36,
+     "v": 43
+    },
+    {
+     "date": "11/11",
+     "opp": "GS",
+     "home": 1,
+     "min": 34,
+     "v": 29
+    },
+    {
+     "date": "13/11",
+     "opp": "UTAH",
+     "home": 1,
+     "min": 33,
+     "v": 31
+    },
+    {
+     "date": "15/11",
+     "opp": "WSH",
+     "home": 0,
+     "min": 30,
+     "v": 34
+    },
+    {
+     "date": "16/11",
+     "opp": "MIA",
+     "home": 0,
+     "min": 29,
+     "v": 27
+    },
+    {
+     "date": "18/11",
+     "opp": "IND",
+     "home": 0,
+     "min": 32,
+     "v": 26
+    },
+    {
+     "date": "20/11",
+     "opp": "DEN",
+     "home": 0,
+     "min": 35,
+     "v": 24
+    },
+    {
+     "date": "23/11",
+     "opp": "LAC",
+     "home": 1,
+     "min": 33,
+     "v": 45
+    },
+    {
+     "date": "25/11",
+     "opp": "PHX",
+     "home": 1,
+     "min": 33,
+     "v": 32
+    }
+   ],
+   "avg5": 30.8,
+   "min5": 32.4,
+   "proj_min": 31.4,
+   "opp_factor": 0.999,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 1.0,
+   "matchup": "PHI @ HOU"
+  },
+  {
+   "tier": "alto",
+   "game_id": "401910050",
+   "player_id": "3202",
+   "player": "Kevin Durant",
+   "team": "HOU",
+   "team_id": "10",
+   "opp": "PHI",
+   "pos": "F",
+   "stat": "PA",
+   "stat_name": "Pts+Ast",
+   "direction": "over",
+   "line": 25,
+   "label": "25+",
+   "avg10": 26.5,
+   "avgS": 25.2,
+   "proj": 23.8,
+   "min10": 33.3,
+   "last10": [
+    24,
+    31,
+    25,
+    28,
+    30,
+    25,
+    24,
+    20,
+    36,
+    22
+   ],
+   "last10_hit": [
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    true,
+    false
+   ],
+   "flags": [
+    "Posible paliza: menos minutos"
+   ],
+   "h10": 6,
+   "n10": 10,
+   "r10": 0.6,
+   "hS": 10,
+   "nS": 19,
+   "rS": 0.5263,
+   "p_emp": 0.5127,
+   "p_model": 0.407,
+   "prob": 0.4498,
+   "last10_games": [
+    {
+     "date": "07/11",
+     "opp": "PHX",
+     "home": 0,
+     "min": 38,
+     "v": 24
+    },
+    {
+     "date": "09/11",
+     "opp": "DEN",
+     "home": 1,
+     "min": 36,
+     "v": 31
+    },
+    {
+     "date": "11/11",
+     "opp": "GS",
+     "home": 1,
+     "min": 34,
+     "v": 25
+    },
+    {
+     "date": "13/11",
+     "opp": "UTAH",
+     "home": 1,
+     "min": 33,
+     "v": 28
+    },
+    {
+     "date": "15/11",
+     "opp": "WSH",
+     "home": 0,
+     "min": 30,
+     "v": 30
+    },
+    {
+     "date": "16/11",
+     "opp": "MIA",
+     "home": 0,
+     "min": 29,
+     "v": 25
+    },
+    {
+     "date": "18/11",
+     "opp": "IND",
+     "home": 0,
+     "min": 32,
+     "v": 24
+    },
+    {
+     "date": "20/11",
+     "opp": "DEN",
+     "home": 0,
+     "min": 35,
+     "v": 20
+    },
+    {
+     "date": "23/11",
+     "opp": "LAC",
+     "home": 1,
+     "min": 33,
+     "v": 36
+    },
+    {
+     "date": "25/11",
+     "opp": "PHX",
+     "home": 1,
+     "min": 33,
+     "v": 22
+    }
+   ],
+   "avg5": 25.4,
+   "min5": 32.4,
+   "proj_min": 31.4,
+   "opp_factor": 0.993,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 1.0,
+   "matchup": "PHI @ HOU"
   },
   {
    "tier": "alto",
@@ -21008,6 +20213,808 @@
    "key_out": [],
    "starter_share": 0.8,
    "matchup": "IND @ CHI"
+  },
+  {
+   "tier": "alto",
+   "game_id": "401910048",
+   "player_id": "4278067",
+   "player": "Nic Claxton",
+   "team": "CHI",
+   "team_id": "4",
+   "opp": "IND",
+   "pos": "C",
+   "stat": "PA",
+   "stat_name": "Pts+Ast",
+   "direction": "over",
+   "line": 10,
+   "label": "10+",
+   "avg10": 10.2,
+   "avgS": 10.2,
+   "proj": 10.6,
+   "min10": 22.0,
+   "last10": [
+    8,
+    18,
+    4,
+    9,
+    15,
+    12,
+    6,
+    10
+   ],
+   "last10_hit": [
+    false,
+    true,
+    false,
+    false,
+    true,
+    true,
+    false,
+    true
+   ],
+   "flags": [],
+   "h10": 4,
+   "n10": 8,
+   "r10": 0.5,
+   "hS": 4,
+   "nS": 8,
+   "rS": 0.5,
+   "p_emp": 0.5166,
+   "p_model": 0.5412,
+   "prob": 0.5736,
+   "last10_games": [
+    {
+     "date": "08/11",
+     "opp": "PHI",
+     "home": 1,
+     "min": 18,
+     "v": 8
+    },
+    {
+     "date": "11/11",
+     "opp": "SA",
+     "home": 1,
+     "min": 16,
+     "v": 18
+    },
+    {
+     "date": "13/11",
+     "opp": "ATL",
+     "home": 1,
+     "min": 22,
+     "v": 4
+    },
+    {
+     "date": "16/11",
+     "opp": "CLE",
+     "home": 0,
+     "min": 17,
+     "v": 9
+    },
+    {
+     "date": "18/11",
+     "opp": "BKN",
+     "home": 0,
+     "min": 22,
+     "v": 15
+    },
+    {
+     "date": "20/11",
+     "opp": "WSH",
+     "home": 1,
+     "min": 29,
+     "v": 12
+    },
+    {
+     "date": "23/11",
+     "opp": "CLE",
+     "home": 1,
+     "min": 23,
+     "v": 6
+    },
+    {
+     "date": "25/11",
+     "opp": "CHA",
+     "home": 0,
+     "min": 29,
+     "v": 10
+    }
+   ],
+   "avg5": 10.4,
+   "min5": 24.0,
+   "proj_min": 23.2,
+   "opp_factor": 1.01,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 0.25,
+   "matchup": "IND @ CHI"
+  },
+  {
+   "tier": "alto",
+   "game_id": "401910046",
+   "player_id": "5160992",
+   "player": "Alex Sarr",
+   "team": "WSH",
+   "team_id": "27",
+   "opp": "ORL",
+   "pos": "C",
+   "stat": "PR",
+   "stat_name": "Pts+Reb",
+   "direction": "over",
+   "line": 15,
+   "label": "15+",
+   "avg10": 18.6,
+   "avgS": 17.6,
+   "proj": 16.7,
+   "min10": 27.2,
+   "last10": [
+    29,
+    12,
+    13,
+    39,
+    34,
+    10,
+    15,
+    6,
+    19,
+    9
+   ],
+   "last10_hit": [
+    true,
+    false,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false
+   ],
+   "flags": [
+    "Sin Anthony Davis"
+   ],
+   "h10": 5,
+   "n10": 10,
+   "r10": 0.5,
+   "hS": 10,
+   "nS": 18,
+   "rS": 0.5556,
+   "p_emp": 0.534,
+   "p_model": 0.514,
+   "prob": 0.5689,
+   "last10_games": [
+    {
+     "date": "07/11",
+     "opp": "OKC",
+     "home": 0,
+     "min": 28,
+     "v": 29
+    },
+    {
+     "date": "09/11",
+     "opp": "DET",
+     "home": 0,
+     "min": 25,
+     "v": 12
+    },
+    {
+     "date": "11/11",
+     "opp": "IND",
+     "home": 0,
+     "min": 25,
+     "v": 13
+    },
+    {
+     "date": "12/11",
+     "opp": "DET",
+     "home": 1,
+     "min": 44,
+     "v": 39
+    },
+    {
+     "date": "15/11",
+     "opp": "HOU",
+     "home": 1,
+     "min": 27,
+     "v": 34
+    },
+    {
+     "date": "16/11",
+     "opp": "MEM",
+     "home": 1,
+     "min": 31,
+     "v": 10
+    },
+    {
+     "date": "18/11",
+     "opp": "TOR",
+     "home": 0,
+     "min": 22,
+     "v": 15
+    },
+    {
+     "date": "20/11",
+     "opp": "CHI",
+     "home": 0,
+     "min": 20,
+     "v": 6
+    },
+    {
+     "date": "22/11",
+     "opp": "ORL",
+     "home": 1,
+     "min": 26,
+     "v": 19
+    },
+    {
+     "date": "24/11",
+     "opp": "BOS",
+     "home": 1,
+     "min": 24,
+     "v": 9
+    }
+   ],
+   "avg5": 11.8,
+   "min5": 24.6,
+   "proj_min": 25.6,
+   "opp_factor": 0.991,
+   "b2b": false,
+   "key_out": [
+    "Anthony Davis"
+   ],
+   "starter_share": 1.0,
+   "matchup": "ORL @ WSH"
+  },
+  {
+   "tier": "alto",
+   "game_id": "401910049",
+   "player_id": "4222252",
+   "player": "Isaiah Hartenstein",
+   "team": "OKC",
+   "team_id": "25",
+   "opp": "MIL",
+   "pos": "C",
+   "stat": "PTS1Q",
+   "stat_name": "Puntos 1er cuarto",
+   "direction": "over",
+   "line": 2,
+   "label": "2+",
+   "avg10": 2.5,
+   "avgS": 2.6,
+   "proj": 2.3,
+   "min10": 26.3,
+   "last10": [
+    0,
+    2,
+    12,
+    6,
+    0,
+    0,
+    3,
+    0,
+    0,
+    2
+   ],
+   "last10_hit": [
+    false,
+    true,
+    true,
+    true,
+    false,
+    false,
+    true,
+    false,
+    false,
+    true
+   ],
+   "flags": [
+    "Posible paliza: menos minutos"
+   ],
+   "h10": 5,
+   "n10": 10,
+   "r10": 0.5,
+   "hS": 12,
+   "nS": 19,
+   "rS": 0.6316,
+   "p_emp": 0.565,
+   "p_model": 0.4555,
+   "prob": 0.5475,
+   "last10_games": [
+    {
+     "date": "07/11",
+     "opp": "WSH",
+     "home": 1,
+     "min": 18,
+     "v": 0
+    },
+    {
+     "date": "10/11",
+     "opp": "POR",
+     "home": 0,
+     "min": 24,
+     "v": 2
+    },
+    {
+     "date": "11/11",
+     "opp": "POR",
+     "home": 0,
+     "min": 34,
+     "v": 12
+    },
+    {
+     "date": "13/11",
+     "opp": "LAC",
+     "home": 0,
+     "min": 30,
+     "v": 6
+    },
+    {
+     "date": "15/11",
+     "opp": "SAC",
+     "home": 0,
+     "min": 18,
+     "v": 0
+    },
+    {
+     "date": "18/11",
+     "opp": "ATL",
+     "home": 1,
+     "min": 27,
+     "v": 0
+    },
+    {
+     "date": "20/11",
+     "opp": "NO",
+     "home": 1,
+     "min": 28,
+     "v": 3
+    },
+    {
+     "date": "22/11",
+     "opp": "MIA",
+     "home": 0,
+     "min": 23,
+     "v": 0
+    },
+    {
+     "date": "23/11",
+     "opp": "IND",
+     "home": 0,
+     "min": 30,
+     "v": 0
+    },
+    {
+     "date": "25/11",
+     "opp": "MIN",
+     "home": 1,
+     "min": 31,
+     "v": 2
+    }
+   ],
+   "avg5": 1.0,
+   "min5": 27.8,
+   "proj_min": 26.1,
+   "opp_factor": 0.964,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 1.0,
+   "matchup": "OKC @ MIL"
+  },
+  {
+   "tier": "alto",
+   "game_id": "401910049",
+   "player_id": "5105623",
+   "player": "Kel'el Ware",
+   "team": "MIL",
+   "team_id": "15",
+   "opp": "OKC",
+   "pos": "C",
+   "stat": "3PM",
+   "stat_name": "Triples",
+   "direction": "over",
+   "line": 1,
+   "label": "1+",
+   "avg10": 0.9,
+   "avgS": 0.8,
+   "proj": 0.9,
+   "min10": 21.2,
+   "last10": [
+    0,
+    0,
+    2,
+    1,
+    1,
+    2,
+    0,
+    1,
+    1,
+    1
+   ],
+   "last10_hit": [
+    false,
+    false,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true
+   ],
+   "flags": [
+    "2º partido seguido (back-to-back)",
+    "Posible paliza: menos minutos",
+    "Sin Jaime Jaquez Jr., Kyle Kuzma, Tyler Herro"
+   ],
+   "h10": 7,
+   "n10": 10,
+   "r10": 0.7,
+   "hS": 10,
+   "nS": 20,
+   "rS": 0.5,
+   "p_emp": 0.5579,
+   "p_model": 0.5624,
+   "prob": 0.5131,
+   "last10_games": [
+    {
+     "date": "10/11",
+     "opp": "NY",
+     "home": 0,
+     "min": 17,
+     "v": 0
+    },
+    {
+     "date": "11/11",
+     "opp": "LAL",
+     "home": 1,
+     "min": 23,
+     "v": 0
+    },
+    {
+     "date": "13/11",
+     "opp": "ORL",
+     "home": 0,
+     "min": 17,
+     "v": 2
+    },
+    {
+     "date": "15/11",
+     "opp": "ATL",
+     "home": 1,
+     "min": 25,
+     "v": 1
+    },
+    {
+     "date": "18/11",
+     "opp": "MIA",
+     "home": 0,
+     "min": 17,
+     "v": 1
+    },
+    {
+     "date": "19/11",
+     "opp": "POR",
+     "home": 1,
+     "min": 26,
+     "v": 2
+    },
+    {
+     "date": "21/11",
+     "opp": "PHI",
+     "home": 0,
+     "min": 22,
+     "v": 0
+    },
+    {
+     "date": "23/11",
+     "opp": "TOR",
+     "home": 0,
+     "min": 23,
+     "v": 1
+    },
+    {
+     "date": "25/11",
+     "opp": "BKN",
+     "home": 1,
+     "min": 22,
+     "v": 1
+    },
+    {
+     "date": "27/11",
+     "opp": "DET",
+     "home": 0,
+     "min": 20,
+     "v": 1
+    }
+   ],
+   "avg5": 1.0,
+   "min5": 22.6,
+   "proj_min": 20.5,
+   "opp_factor": 1.071,
+   "b2b": true,
+   "key_out": [
+    "Jaime Jaquez Jr.",
+    "Kyle Kuzma",
+    "Tyler Herro"
+   ],
+   "starter_share": 0.2,
+   "matchup": "OKC @ MIL"
+  },
+  {
+   "tier": "alto",
+   "game_id": "401910046",
+   "player_id": "5160992",
+   "player": "Alex Sarr",
+   "team": "WSH",
+   "team_id": "27",
+   "opp": "ORL",
+   "pos": "C",
+   "stat": "PTS",
+   "stat_name": "Puntos",
+   "direction": "over",
+   "line": 10,
+   "label": "10+",
+   "avg10": 11.8,
+   "avgS": 11.0,
+   "proj": 10.6,
+   "min10": 27.2,
+   "last10": [
+    15,
+    4,
+    5,
+    30,
+    25,
+    6,
+    13,
+    3,
+    10,
+    7
+   ],
+   "last10_hit": [
+    true,
+    false,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false
+   ],
+   "flags": [
+    "Sin Anthony Davis"
+   ],
+   "h10": 5,
+   "n10": 10,
+   "r10": 0.5,
+   "hS": 10,
+   "nS": 18,
+   "rS": 0.5556,
+   "p_emp": 0.5374,
+   "p_model": 0.4625,
+   "prob": 0.5117,
+   "last10_games": [
+    {
+     "date": "07/11",
+     "opp": "OKC",
+     "home": 0,
+     "min": 28,
+     "v": 15
+    },
+    {
+     "date": "09/11",
+     "opp": "DET",
+     "home": 0,
+     "min": 25,
+     "v": 4
+    },
+    {
+     "date": "11/11",
+     "opp": "IND",
+     "home": 0,
+     "min": 25,
+     "v": 5
+    },
+    {
+     "date": "12/11",
+     "opp": "DET",
+     "home": 1,
+     "min": 44,
+     "v": 30
+    },
+    {
+     "date": "15/11",
+     "opp": "HOU",
+     "home": 1,
+     "min": 27,
+     "v": 25
+    },
+    {
+     "date": "16/11",
+     "opp": "MEM",
+     "home": 1,
+     "min": 31,
+     "v": 6
+    },
+    {
+     "date": "18/11",
+     "opp": "TOR",
+     "home": 0,
+     "min": 22,
+     "v": 13
+    },
+    {
+     "date": "20/11",
+     "opp": "CHI",
+     "home": 0,
+     "min": 20,
+     "v": 3
+    },
+    {
+     "date": "22/11",
+     "opp": "ORL",
+     "home": 1,
+     "min": 26,
+     "v": 10
+    },
+    {
+     "date": "24/11",
+     "opp": "BOS",
+     "home": 1,
+     "min": 24,
+     "v": 7
+    }
+   ],
+   "avg5": 7.8,
+   "min5": 24.6,
+   "proj_min": 25.6,
+   "opp_factor": 0.997,
+   "b2b": false,
+   "key_out": [
+    "Anthony Davis"
+   ],
+   "starter_share": 1.0,
+   "matchup": "ORL @ WSH"
+  },
+  {
+   "tier": "alto",
+   "game_id": "401910046",
+   "player_id": "5239561",
+   "player": "Jase Richardson",
+   "team": "ORL",
+   "team_id": "19",
+   "opp": "WSH",
+   "pos": "G",
+   "stat": "PTS",
+   "stat_name": "Puntos",
+   "direction": "over",
+   "line": 5,
+   "label": "5+",
+   "avg10": 5.3,
+   "avgS": 5.2,
+   "proj": 4.6,
+   "min10": 20.0,
+   "last10": [
+    10,
+    4,
+    4,
+    9,
+    10,
+    2,
+    6,
+    6,
+    2,
+    0
+   ],
+   "last10_hit": [
+    true,
+    false,
+    false,
+    true,
+    true,
+    false,
+    true,
+    true,
+    false,
+    false
+   ],
+   "flags": [
+    "Sin Anthony Black"
+   ],
+   "h10": 5,
+   "n10": 10,
+   "r10": 0.5,
+   "hS": 7,
+   "nS": 13,
+   "rS": 0.5385,
+   "p_emp": 0.5148,
+   "p_model": 0.4242,
+   "prob": 0.4776,
+   "last10_games": [
+    {
+     "date": "28/10",
+     "opp": "TOR",
+     "home": 0,
+     "min": 14,
+     "v": 10
+    },
+    {
+     "date": "30/10",
+     "opp": "TOR",
+     "home": 0,
+     "min": 33,
+     "v": 4
+    },
+    {
+     "date": "01/11",
+     "opp": "BOS",
+     "home": 1,
+     "min": 26,
+     "v": 4
+    },
+    {
+     "date": "02/11",
+     "opp": "WSH",
+     "home": 1,
+     "min": 29,
+     "v": 9
+    },
+    {
+     "date": "05/11",
+     "opp": "PHX",
+     "home": 0,
+     "min": 26,
+     "v": 10
+    },
+    {
+     "date": "07/11",
+     "opp": "GS",
+     "home": 0,
+     "min": 30,
+     "v": 2
+    },
+    {
+     "date": "10/11",
+     "opp": "SAC",
+     "home": 0,
+     "min": 15,
+     "v": 6
+    },
+    {
+     "date": "11/11",
+     "opp": "UTAH",
+     "home": 0,
+     "min": 20,
+     "v": 6
+    },
+    {
+     "date": "22/11",
+     "opp": "WSH",
+     "home": 0,
+     "min": 6,
+     "v": 2
+    },
+    {
+     "date": "24/11",
+     "opp": "DET",
+     "home": 1,
+     "min": 1,
+     "v": 0
+    }
+   ],
+   "avg5": 3.2,
+   "min5": 14.4,
+   "proj_min": 16.6,
+   "opp_factor": 1.014,
+   "b2b": false,
+   "key_out": [
+    "Anthony Black"
+   ],
+   "starter_share": 0.6,
+   "matchup": "ORL @ WSH"
   }
  ],
  "games": [
@@ -21032,17 +21039,17 @@
    "game_id": "401910046",
    "matchup": "ORL @ WSH",
    "market": "over",
-   "line": 193.5,
-   "label": "Más de 193.5 puntos",
-   "prob": 0.9078
+   "line": 194.5,
+   "label": "Más de 194.5 puntos",
+   "prob": 0.9053
   },
   {
    "game_id": "401910046",
    "matchup": "ORL @ WSH",
    "market": "under",
-   "line": 246.5,
-   "label": "Menos de 246.5 puntos",
-   "prob": 0.9038
+   "line": 247.5,
+   "label": "Menos de 247.5 puntos",
+   "prob": 0.9063
   },
   {
    "game_id": "401910047",
@@ -21050,47 +21057,47 @@
    "market": "over",
    "line": 187.5,
    "label": "Más de 187.5 puntos",
-   "prob": 0.9065
+   "prob": 0.9006
   },
   {
    "game_id": "401910047",
    "matchup": "BKN @ CHA",
    "market": "under",
-   "line": 240.5,
-   "label": "Menos de 240.5 puntos",
-   "prob": 0.9052
+   "line": 239.5,
+   "label": "Menos de 239.5 puntos",
+   "prob": 0.9026
   },
   {
    "game_id": "401910048",
    "matchup": "IND @ CHI",
    "market": "over",
-   "line": 207.5,
-   "label": "Más de 207.5 puntos",
-   "prob": 0.908
+   "line": 206.5,
+   "label": "Más de 206.5 puntos",
+   "prob": 0.9046
   },
   {
    "game_id": "401910048",
    "matchup": "IND @ CHI",
    "market": "under",
-   "line": 260.5,
-   "label": "Menos de 260.5 puntos",
-   "prob": 0.9037
+   "line": 259.5,
+   "label": "Menos de 259.5 puntos",
+   "prob": 0.907
   },
   {
    "game_id": "401910049",
    "matchup": "OKC @ MIL",
    "market": "over",
-   "line": 201.5,
-   "label": "Más de 201.5 puntos",
-   "prob": 0.9007
+   "line": 196.5,
+   "label": "Más de 196.5 puntos",
+   "prob": 0.9074
   },
   {
    "game_id": "401910049",
    "matchup": "OKC @ MIL",
    "market": "under",
-   "line": 253.5,
-   "label": "Menos de 253.5 puntos",
-   "prob": 0.9025
+   "line": 249.5,
+   "label": "Menos de 249.5 puntos",
+   "prob": 0.9042
   },
   {
    "game_id": "401910050",
@@ -21153,7 +21160,9 @@
      true,
      false
     ],
-    "flags": [],
+    "flags": [
+     "Sin Anthony Black"
+    ],
     "h10": 9,
     "n10": 10,
     "r10": 0.9,
@@ -21240,18 +21249,21 @@
     "proj_min": 36.4,
     "opp_factor": 1.017,
     "b2b": false,
-    "key_out": [],
+    "key_out": [
+     "Anthony Black"
+    ],
     "starter_share": 1.0,
     "matchup": "ORL @ WSH",
     "start_local": "28/11 23:00",
-    "team_margin": 2.224900320894049,
+    "team_margin": 4.324900320894032,
     "razones": [
      "Ha llegado a 4 o más en 9 de sus últimos 10 partidos y en 14 de 17 esta temporada.",
      "Fallo reciente: 2 en casa ante DET (24/11, 38 min).",
      "Media en puntos 1er cuarto: 3.8 en los últimos 5, 5.3 en los últimos 10 y 5.2 en la temporada. La línea (4+) queda 1.3 por debajo de su media reciente. Ojo: en los últimos 5 está por debajo de la línea; tendencia a la baja.",
      "Titular en el 100% de sus últimos 10 partidos: juega el 1er cuarto completo o casi.",
      "WSH concede puntos 1er cuarto en la media de la liga: rival neutro.",
-     "Partido previsto igualado (ORL +2.2): no se espera que los titulares descansen al final.",
+     "ORL es favorito por ~4 puntos.",
+     "Baja en su equipo de Anthony Black: más protagonismo para él.",
      "Probabilidad estimada 73%: cuota justa 1.36. Si bet365 paga eso o más, tiene valor."
     ]
    },
@@ -21297,7 +21309,9 @@
      true,
      true
     ],
-    "flags": [],
+    "flags": [
+     "Sin Anthony Davis"
+    ],
     "h10": 8,
     "n10": 10,
     "r10": 0.8,
@@ -21384,18 +21398,21 @@
     "proj_min": 25.6,
     "opp_factor": 0.978,
     "b2b": false,
-    "key_out": [],
+    "key_out": [
+     "Anthony Davis"
+    ],
     "starter_share": 1.0,
     "matchup": "ORL @ WSH",
     "start_local": "28/11 23:00",
-    "team_margin": -2.224900320894049,
+    "team_margin": -4.324900320894032,
     "razones": [
      "Ha llegado a 3 o más en 8 de sus últimos 10 partidos y en 15 de 18 esta temporada.",
      "Fallos recientes: 2 en DET (09/11, 25 min), 0 en casa ante MEM (16/11, 31 min).",
      "Media en puntos 1er cuarto: 3.2 en los últimos 5, 5.0 en los últimos 10 y 5.1 en la temporada. La línea (3+) queda 2.0 por debajo de su media reciente. Tendencia algo a la baja en los últimos 5.",
      "Titular en el 100% de sus últimos 10 partidos: juega el 1er cuarto completo o casi.",
      "ORL concede un 4% menos de puntos 1er cuarto que la media: rival exigente, ya descontado en la probabilidad.",
-     "Partido previsto igualado (WSH -2.2): no se espera que los titulares descansen al final.",
+     "WSH parte como no favorito por ~4 puntos.",
+     "Baja en su equipo de Anthony Davis: más protagonismo para él.",
      "Probabilidad estimada 74%: cuota justa 1.36. Si bet365 paga eso o más, tiene valor."
     ]
    },
@@ -21534,14 +21551,14 @@
     "starter_share": 1.0,
     "matchup": "BKN @ CHA",
     "start_local": "29/11 00:00",
-    "team_margin": -5.480607341856822,
+    "team_margin": -5.48060734185683,
     "razones": [
      "Ha llegado a 2 o más en 8 de sus últimos 10 partidos y en 14 de 17 esta temporada.",
      "Fallos recientes: 1 en casa ante CHI (18/11, 27 min), 0 en MIN (23/11, 31 min).",
      "Media en triples: 1.8 en los últimos 5, 2.6 en los últimos 10 y 2.9 en la temporada. La línea (2+) queda 0.6 por debajo de su media reciente. Ojo: en los últimos 5 está por debajo de la línea; tendencia a la baja.",
      "Minutos: 31 de media en los últimos 5; el modelo prevé 31 esta noche.",
      "CHA concede un 9% más de triples que la media de la liga: rival favorable.",
-     "BKN parte como no favorito por ~5 puntos. Ritmo bajo: total previsto 214 puntos, menos posesiones.",
+     "BKN parte como no favorito por ~5 puntos. Ritmo bajo: total previsto 213 puntos, menos posesiones.",
      "Juega el segundo de dos días seguidos: el modelo le resta un 3% de minutos.",
      "Probabilidad estimada 75%: cuota justa 1.33. Si bet365 paga eso o más, tiene valor."
     ]
@@ -21681,7 +21698,7 @@
     "starter_share": 1.0,
     "matchup": "OKC @ MIL",
     "start_local": "29/11 02:00",
-    "team_margin": 11.712000822400006,
+    "team_margin": 11.712000822399997,
     "razones": [
      "Ha llegado a 3 o más en 9 de sus últimos 10 partidos y en 15 de 19 esta temporada.",
      "Fallo reciente: 2 en SAC (15/11, 18 min).",
@@ -21695,145 +21712,148 @@
    {
     "tier": "valor",
     "game_id": "401910048",
-    "player_id": "4395626",
-    "player": "Tre Jones",
-    "team": "CHI",
-    "team_id": "4",
-    "opp": "IND",
+    "player_id": "3133603",
+    "player": "Kelly Oubre Jr.",
+    "team": "IND",
+    "team_id": "11",
+    "opp": "CHI",
     "pos": "G",
-    "stat": "PRA",
-    "stat_name": "Pts+Reb+Ast",
+    "stat": "PTS1Q",
+    "stat_name": "Puntos 1er cuarto",
     "direction": "over",
-    "line": 15,
-    "label": "15+",
-    "avg10": 18.1,
-    "avgS": 17.6,
-    "proj": 18.8,
-    "min10": 20.4,
+    "line": 2,
+    "label": "2+",
+    "avg10": 3.0,
+    "avgS": 3.1,
+    "proj": 3.1,
+    "min10": 25.0,
     "last10": [
-     8,
-     17,
-     8,
-     20,
-     24,
-     18,
-     20,
-     15,
-     29,
-     22
+     2,
+     3,
+     6,
+     2,
+     7,
+     0,
+     4,
+     4,
+     0,
+     2
     ],
     "last10_hit": [
+     true,
+     true,
+     true,
+     true,
+     true,
      false,
      true,
+     true,
      false,
-     true,
-     true,
-     true,
-     true,
-     true,
-     true,
      true
     ],
-    "flags": [],
+    "flags": [
+     "2º partido seguido (back-to-back)"
+    ],
     "h10": 8,
     "n10": 10,
     "r10": 0.8,
-    "hS": 14,
-    "nS": 18,
-    "rS": 0.7778,
-    "p_emp": 0.7605,
-    "p_model": 0.7326,
-    "prob": 0.7335,
+    "hS": 13,
+    "nS": 17,
+    "rS": 0.7647,
+    "p_emp": 0.7217,
+    "p_model": 0.7114,
+    "prob": 0.7399,
     "last10_games": [
      {
-      "date": "08/11",
-      "opp": "PHI",
+      "date": "07/11",
+      "opp": "DEN",
       "home": 1,
-      "min": 14,
-      "v": 8
+      "min": 16,
+      "v": 2
+     },
+     {
+      "date": "09/11",
+      "opp": "DAL",
+      "home": 0,
+      "min": 23,
+      "v": 3
      },
      {
       "date": "11/11",
-      "opp": "SA",
+      "opp": "WSH",
       "home": 1,
-      "min": 28,
-      "v": 17
+      "min": 34,
+      "v": 6
      },
      {
       "date": "13/11",
-      "opp": "ATL",
+      "opp": "NY",
       "home": 1,
-      "min": 15,
-      "v": 8
+      "min": 30,
+      "v": 2
      },
      {
-      "date": "14/11",
-      "opp": "MIN",
+      "date": "15/11",
+      "opp": "PHI",
       "home": 0,
-      "min": 24,
-      "v": 20
-     },
-     {
-      "date": "16/11",
-      "opp": "CLE",
-      "home": 0,
-      "min": 23,
-      "v": 24
+      "min": 29,
+      "v": 7
      },
      {
       "date": "18/11",
-      "opp": "BKN",
-      "home": 0,
-      "min": 16,
-      "v": 18
+      "opp": "HOU",
+      "home": 1,
+      "min": 23,
+      "v": 0
      },
      {
       "date": "20/11",
-      "opp": "WSH",
-      "home": 1,
-      "min": 25,
-      "v": 20
+      "opp": "CLE",
+      "home": 0,
+      "min": 23,
+      "v": 4
      },
      {
       "date": "22/11",
-      "opp": "DEN",
-      "home": 1,
-      "min": 12,
-      "v": 15
+      "opp": "NY",
+      "home": 0,
+      "min": 27,
+      "v": 4
      },
      {
       "date": "23/11",
-      "opp": "CLE",
+      "opp": "OKC",
       "home": 1,
-      "min": 27,
-      "v": 29
+      "min": 28,
+      "v": 0
      },
      {
-      "date": "25/11",
-      "opp": "CHA",
-      "home": 0,
-      "min": 20,
-      "v": 22
+      "date": "27/11",
+      "opp": "PHI",
+      "home": 1,
+      "min": 17,
+      "v": 2
      }
     ],
-    "avg5": 20.8,
-    "min5": 20.0,
-    "proj_min": 20.2,
-    "opp_factor": 1.015,
-    "b2b": false,
+    "avg5": 2.0,
+    "min5": 23.6,
+    "proj_min": 23.4,
+    "opp_factor": 1.039,
+    "b2b": true,
     "key_out": [],
-    "starter_share": 0.0,
+    "starter_share": 0.8,
     "matchup": "IND @ CHI",
     "start_local": "29/11 02:00",
-    "team_margin": 2.775752917313602,
+    "team_margin": 0.024247082686393417,
     "razones": [
-     "Ha llegado a 15 o más en 8 de sus últimos 10 partidos y en 14 de 18 esta temporada.",
-     "Fallos recientes: 8 en casa ante PHI (08/11, 14 min), 8 en casa ante ATL (13/11, 15 min).",
-     "Media en pts+reb+ast: 20.8 en los últimos 5, 18.1 en los últimos 10 y 17.6 en la temporada. La línea (15+) queda 3.1 por debajo de su media reciente.",
-     "Minutos: 20 de media en los últimos 5; el modelo prevé 20 esta noche.",
-     "IND concede pts+reb+ast en la media de la liga: rival neutro.",
-     "Partido previsto igualado (CHI +2.8): no se espera que los titulares descansen al final. Ritmo alto: total previsto 234 puntos, más posesiones.",
-     "Probabilidad estimada 73%: cuota justa 1.36. Si bet365 paga eso o más, tiene valor."
+     "Ha llegado a 2 o más en 8 de sus últimos 10 partidos y en 13 de 17 esta temporada.",
+     "Fallos recientes: 0 en casa ante HOU (18/11, 23 min), 0 en casa ante OKC (23/11, 28 min).",
+     "Media en puntos 1er cuarto: 2.0 en los últimos 5, 3.0 en los últimos 10 y 3.1 en la temporada. La línea (2+) queda 1.0 por debajo de su media reciente. Tendencia algo a la baja en los últimos 5.",
+     "Titular en el 80% de sus últimos 10 partidos: juega el 1er cuarto completo o casi.",
+     "CHI concede un 8% más de puntos 1er cuarto que la media de la liga: rival favorable.",
+     "Partido previsto igualado (IND +0.0): no se espera que los titulares descansen al final. Ritmo alto: total previsto 233 puntos, más posesiones.",
+     "Juega el segundo de dos días seguidos: el modelo le resta un 3% de minutos.",
+     "Probabilidad estimada 74%: cuota justa 1.35. Si bet365 paga eso o más, tiene valor."
     ]
    },
    {
@@ -21971,7 +21991,7 @@
     "starter_share": 1.0,
     "matchup": "PHI @ HOU",
     "start_local": "29/11 02:30",
-    "team_margin": 11.65540673688579,
+    "team_margin": 11.6554067368858,
     "razones": [
      "Ha llegado a 10 o más en 8 de sus últimos 10 partidos y en 16 de 19 esta temporada.",
      "Fallos recientes: 6 en casa ante UTAH (13/11, 24 min), 9 en WSH (15/11, 28 min).",
@@ -21983,8 +22003,8 @@
     ]
    }
   ],
-  "prob": 0.16457597423566872,
-  "cuota_justa": 6.076221056227957,
+  "prob": 0.1660119472896677,
+  "cuota_justa": 6.023662852741191,
   "alcanza_objetivo": true,
   "objetivo": 5.0
  }
