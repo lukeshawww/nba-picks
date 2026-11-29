@@ -6,6 +6,8 @@ from pathlib import Path
 
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
+from . import odds as odds_mod
+
 TEMPLATES = Path(__file__).resolve().parent / "templates"
 
 DIAS = ["lunes", "martes", "miércoles", "jueves", "viernes", "sábado", "domingo"]
@@ -32,6 +34,8 @@ def render(out_dir: Path, day: str, generated: str, slate, game_info, ctx, playe
     env = Environment(loader=FileSystemLoader(TEMPLATES), autoescape=select_autoescape(["html", "j2"]))
     env.filters["pct"] = _pct
     env.filters["odds"] = _odds
+    rc = odds_mod.recorte(cfg)
+    env.filters["book"] = lambda p: "—" if not p else f"{odds_mod.book(p, rc):.2f}"
     env.filters["fecha"] = _fecha_larga
     tpl = env.get_template("page.html.j2")
 

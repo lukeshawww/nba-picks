@@ -11,6 +11,13 @@ inicio_temporada = "2026-10-20"
 # Cada cuántos días se reaprende la calibración de probabilidades con los resultados reales
 recalibrar_cada_dias = 7
 
+[casa]
+# bet365 paga menos que la cuota justa (1 / probabilidad): se queda parte de la ganancia.
+# Cuota estimada en bet365 = 1 + (cuota justa - 1) x (1 - recorte).
+# Con 0.20: justa 1,38 -> bet365 ~1,30. Si ves que bet365 paga sistemáticamente más o menos
+# que la estimación de la web, ajusta este número.
+recorte = 0.20
+
 [filtros_jugadores]
 # Partidos mínimos jugados esta temporada para analizar a un jugador
 partidos_minimos = 8
@@ -75,9 +82,10 @@ penalizacion_unders = 0.04
 # Picks pensados para cuotas de ~1,35 a 1,50 (probabilidad del 67-74%).
 # Para cada jugador y estadística se elige el hito con probabilidad más cercana al objetivo.
 activo = true
-prob_objetivo = 0.70      # cuota justa ~1,43
-prob_min = 0.64           # cuota justa máx. ~1,56
-prob_max = 0.76           # cuota justa mín. ~1,32
+# Rango de cuota ESTIMADA EN BET365 (ver [casa]); de ahí se deduce la probabilidad buscada
+cuota_min = 1.35
+cuota_max = 1.50
+cuota_objetivo = 1.42
 acierto_minimo_l10 = 0.7  # al menos 7 de los últimos 10
 acierto_minimo_temporada = 0.65
 max_por_partido = 10
@@ -91,9 +99,9 @@ ajuste_over = 0.03
 [altos]
 # Picks de cuota alta (~1,70 a 2,50): se cumplen aproximadamente la mitad de las veces.
 activo = true
-prob_objetivo = 0.50      # cuota justa ~2,00
-prob_min = 0.40           # cuota justa máx. ~2,50
-prob_max = 0.58           # cuota justa mín. ~1,72
+cuota_min = 1.70
+cuota_max = 2.50
+cuota_objetivo = 2.00
 acierto_minimo_l10 = 0.5  # al menos 5 de los últimos 10
 acierto_minimo_temporada = 0.4
 max_por_partido = 10
@@ -102,7 +110,8 @@ max_desacuerdo = 0.10
 ajuste_over = 0.0
 
 [combinada]
-# Combinada diaria solo con picks de VALOR, uno por partido, hasta llegar a la cuota objetivo.
+# Combinada diaria solo con picks de VALOR, uno por partido, hasta llegar a la cuota objetivo
+# (cuota total ESTIMADA EN BET365).
 # Las cuotas se multiplican: 1,35 x 1,35 = 1,82. Para cuota 5 suelen hacer falta 5-6 selecciones.
 activa = true
 cuota_objetivo = 5.0

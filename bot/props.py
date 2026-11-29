@@ -20,7 +20,7 @@ import math
 import numpy as np
 import pandas as pd
 
-from . import calibration
+from . import calibration, odds
 
 COMBOS = {"PRA": ["PTS", "REB", "AST"], "PR": ["PTS", "REB"], "PA": ["PTS", "AST"], "RA": ["REB", "AST"]}
 BASE_STATS = ["PTS", "REB", "AST", "STL", "BLK", "3PM"]
@@ -96,6 +96,8 @@ def analyze(players: pd.DataFrame, games: pd.DataFrame, slate: list[dict], injur
     fj, um, lr = cfg["filtros_jugadores"], cfg["umbrales"], cfg["lineas_realistas"]
     band_tiers = [("valor", cfg.get("valor", {"activo": False})), ("alto", cfg.get("altos", {"activo": False}))]
     min_starter_1q = cfg["mercados"].get("titular_minimo_1q", 0.7)
+    rc = odds.recorte(cfg)
+    bands = {name: odds.band(tc, rc) for name, tc in band_tiers if tc.get("activo", True)}
     q_low = lr.get("riesgo_pocos_minutos", 0.05)
     stats = [s for s in cfg["mercados"]["activos"] if s in BASE_STATS or s in COMBOS
              or (s in Q1_STATS and s in players.columns)]
@@ -275,7 +277,8 @@ def analyze(players: pd.DataFrame, games: pd.DataFrame, slate: list[dict], injur
                         for direction, line, label, r in opts:
                             if direction == "over" and not cal:  # corrección manual solo sin calibración
                                 r = dict(r, prob=r["prob"] - tc.get("ajuste_over", 0.0))
-                            if not (tc["prob_min"] <= r["prob"] <= tc["prob_max"]):
+                            pmin, pmax, ptarget = bands[tier_name]
+                            if not (pmin <= r["prob"] <= pmax):
                                 continue
                             if r["r10"] < tc["acierto_minimo_l10"] or r["rS"] < tc["acierto_minimo_temporada"]:
                                 continue
@@ -284,7 +287,7 @@ def analyze(players: pd.DataFrame, games: pd.DataFrame, slate: list[dict], injur
                             md = tc.get("max_desacuerdo")
                             if md is not None and (abs(r["rS"] - r["prob"]) > md or abs(r["r10"] - r["prob"]) > md + 0.1):
                                 continue
-                            d = abs(r["prob"] - tc["prob_objetivo"])
+                            d = abs(r["prob"] - ptarget)
                             if best is None or d < best[0]:
                                 best = (d, direction, line, label, r)
                         if best:

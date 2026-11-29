@@ -25,7 +25,7 @@ Cada día analiza la jornada de la NBA y publica una web con los props de jugado
 6. Ve a la pestaña **Actions**, elige *Picks NBA diarios*, pulsa **Run workflow** y espera unos 2 minutos.
 7. Tu web estará en `https://TU_USUARIO.github.io/nba-picks/`. Guárdala en favoritos del móvil.
 
-A partir de ahí se ejecuta sola 3 veces al día: 16:17, 22:47 y 00:23 (hora de Madrid). La última pasada recoge el parte de lesiones de justo antes de los partidos.
+A partir de ahí se ejecuta sola **cada hora, de 11:17 a 04:17** (hora de Madrid). Cada pasada recoge las lesiones de última hora para los partidos que aún no han empezado. Los picks de los partidos ya empezados no cambian, y la combinada se cierra en cuanto empieza su primer partido.
 
 > Si el repositorio pasa 60 días sin actividad, GitHub pausa las tareas programadas. Como el bot guarda datos cada día, eso no debería pasar.
 
@@ -62,7 +62,11 @@ En los niveles valor y altos, el historial tiene que cuadrar con la probabilidad
 
 ## ¿Tiene valor en bet365?
 
-Cada pick muestra su **cuota justa** (1 / probabilidad). Escribe en el recuadro lo que paga bet365 y la web te dice si tiene valor (por ejemplo, "Valor +6%") o no. En la combinada, si rellenas todas las selecciones, calcula también la cuota total. Lo que escribes se guarda solo en tu navegador.
+Cada pick muestra dos cuotas:
+- **≈ bet365:** lo que calculo que pagará bet365. La casa se queda parte de la ganancia: `1 + (justa − 1) × (1 − recorte)`, con `recorte = 0.20` en `[casa]` de `config.toml`. Si ves que bet365 paga sistemáticamente más o menos que esta estimación, ajusta ese número.
+- **Justa:** 1 / probabilidad.
+
+Los niveles se eligen por la cuota estimada en bet365: valor 1,35–1,50, altos 1,70–2,50 y combinada ≥5 en total. Escribe en el recuadro lo que paga bet365 y la web te dice si tiene valor (por ejemplo, "Valor +6%") o no. En la combinada, si rellenas todas las selecciones, calcula también la cuota total. Lo que escribes se guarda solo en tu navegador.
 
 ## Fiabilidad (backtest)
 

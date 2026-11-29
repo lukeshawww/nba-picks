@@ -14,9 +14,37 @@ HISTORY = DATA / "history.csv"
 HIST_COLS = ["date", "game_id", "partido", "tipo", "nivel", "mercado", "seleccion", "prob", "resultado", "real"]
 
 
-def save_picks(day: str, payload: dict) -> None:
+def save_picks(day: str, payload: dict, started: set[str]) -> dict:
+    """Guarda los picks del día partido a partido y devuelve la versión guardada.
+
+    - Partidos que aún no han empezado: se actualizan (lesiones de última hora, etc.).
+    - Partidos ya empezados: se mantienen los picks que se guardaron antes de empezar.
+    - Combinada: se congela en cuanto empieza el partido de alguna de sus selecciones.
+    Solo se escribe el archivo si algo ha cambiado (así no hay commits vacíos cada hora).
+    """
     PICKS_DIR.mkdir(parents=True, exist_ok=True)
-    (PICKS_DIR / f"{day}.json").write_text(json.dumps(payload, ensure_ascii=False, indent=1))
+    path = PICKS_DIR / f"{day}.json"
+    old = json.loads(path.read_text()) if path.exists() else None
+    merged = dict(payload)
+    if old:
+        def mix(key):
+            kept = [x for x in old.get(key, []) if x["game_id"] in started]
+            kept_ids = {x["game_id"] for x in kept}
+            return kept + [x for x in payload.get(key, []) if x["game_id"] not in kept_ids]
+        merged["props"] = mix("props")
+        merged["game_picks"] = mix("game_picks")
+        ids = {g["game_id"] for g in old.get("games", [])} | {g["game_id"] for g in payload.get("games", [])}
+        merged["games"] = [{"game_id": i} for i in sorted(ids)]
+        oc = old.get("combinada")
+        if oc and any(l["game_id"] in started for l in oc.get("legs", [])):
+            merged["combinada"] = {**oc, "bloqueada": True}
+
+    def body(d):
+        return json.dumps({k: v for k, v in (d or {}).items() if k != "generated"}, sort_keys=True, ensure_ascii=False)
+
+    if body(merged) != body(old):
+        path.write_text(json.dumps(merged, ensure_ascii=False, indent=1))
+    return merged
 
 
 def grade(games: pd.DataFrame, players: pd.DataFrame, today: str) -> pd.DataFrame:

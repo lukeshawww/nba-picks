@@ -139,14 +139,15 @@ def run(day: date | None = None) -> None:
         game_picks.append({"game_id": g["game_id"], "matchup": g["matchup"], "market": "under", "line": gi["under_line"],
                            "label": f"Menos de {gi['under_line']} puntos", "prob": round(gi["p_under"], 4)})
 
-    # solo se guardan/actualizan los picks si los partidos aún no han empezado
-    started = [g for g in slate if g["status"] != "STATUS_SCHEDULED"]
-    if slate and not started:
-        tracker.save_picks(today, {"date": today, "generated": now_et.isoformat(), "props": player_picks,
-                                   "games": [{"game_id": g["game_id"]} for g in slate], "game_picks": game_picks,
-                                   "combinada": combinada})
-    elif started:
-        print(f"   {len(started)} partidos ya empezados: no se sobrescriben los picks guardados")
+    # guardado partido a partido: lo ya empezado no cambia, lo pendiente se actualiza
+    started = {g["game_id"] for g in slate if g["status"] != "STATUS_SCHEDULED"}
+    if slate:
+        saved = tracker.save_picks(today, {"date": today, "generated": now_et.isoformat(), "props": player_picks,
+                                           "games": [{"game_id": g["game_id"]} for g in slate],
+                                           "game_picks": game_picks, "combinada": combinada}, started)
+        player_picks, combinada = saved["props"], saved.get("combinada")
+        if started:
+            print(f"   {len(started)} partidos ya empezados: se mantienen sus picks guardados")
 
     print("6) Generando web...")
     report.render(

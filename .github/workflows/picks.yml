@@ -2,10 +2,11 @@ name: Picks NBA diarios
 
 on:
   schedule:
-    # Horas en UTC (Madrid = UTC+1 en invierno). GitHub puede retrasar unos minutos cada ejecución.
-    - cron: "17 15 * * *"   # 16:17 Madrid · 10:17 Nueva York: primera versión del día
-    - cron: "47 21 * * *"   # 22:47 Madrid · 16:47 Nueva York: tras el parte de lesiones de la tarde
-    - cron: "23 23 * * *"   # 00:23 Madrid · 18:23 Nueva York: justo antes de los partidos de las 19:00
+    # Cada hora, de 11:17 a 04:17 hora de Madrid (10-03 UTC). GitHub puede retrasar o saltarse
+    # alguna ejecución; con una cada hora, la web siempre está al día. Los picks de los partidos
+    # ya empezados no cambian y la combinada se cierra cuando empieza su primer partido.
+    - cron: "17 10-23 * * *"
+    - cron: "17 0-3 * * *"
   workflow_dispatch: {}     # botón "Run workflow" para lanzarlo a mano
 
 permissions:

@@ -20,6 +20,8 @@ from __future__ import annotations
 
 import math
 
+from . import odds
+
 AVISOS_GRAVES = ("Dudoso", "No jugó")
 
 
@@ -50,7 +52,7 @@ def _pct(x: float) -> str:
     return f"{round(100 * x)}%"
 
 
-def explain(p: dict, g: dict, info: dict | None) -> list[str]:
+def explain(p: dict, g: dict, info: dict | None, rc: float = 0.0) -> list[str]:
     """Razones en lenguaje natural para una selección."""
     stat = p["stat_name"].lower()
     line = p["line"]
@@ -124,7 +126,8 @@ def explain(p: dict, g: dict, info: dict | None) -> list[str]:
     if p.get("key_out"):
         r.append(f"Baja en su equipo de {', '.join(p['key_out'][:2])}: más protagonismo para él.")
 
-    r.append(f"Probabilidad estimada {_pct(p['prob'])}: cuota justa {1 / p['prob']:.2f}. Si bet365 paga eso o más, tiene valor.")
+    r.append(f"Probabilidad estimada {_pct(p['prob'])}: cuota justa {1 / p['prob']:.2f} "
+             f"(bet365 la pagará sobre {odds.book(p['prob'], rc):.2f}). Tiene valor si bet365 paga la justa o más.")
     return r
 
 
@@ -133,7 +136,8 @@ def build(player_picks: list[dict], slate: list[dict], cfg: dict, game_info: dic
     if not cc.get("activa", True):
         return None
     game_info = game_info or {}
-    objetivo = cc.get("cuota_objetivo", 5.0)
+    objetivo = cc.get("cuota_objetivo", 5.0)  # cuota total estimada en bet365
+    rc = odds.recorte(cfg)
     max_legs = cc.get("max_selecciones", 8)
     min_legs = cc.get("min_selecciones", 3)
     abiertos = {g["game_id"] for g in slate if g.get("status", "STATUS_SCHEDULED") == "STATUS_SCHEDULED"}
@@ -160,7 +164,7 @@ def build(player_picks: list[dict], slate: list[dict], cfg: dict, game_info: dic
             legs.append(p)
             players_used.add(p["player_id"])
             teams_used.setdefault(p["game_id"], set()).add(p["team_id"])
-            cuota *= 1 / p["prob"]
+            cuota *= odds.book(p["prob"], rc)
         if done():
             break
 
@@ -173,8 +177,9 @@ def build(player_picks: list[dict], slate: list[dict], cfg: dict, game_info: dic
         info = game_info.get(p["game_id"])
         tm = _team_margin(p, g, info)
         out_legs.append({**p, "start_local": g.get("start_local", ""), "matchup": g.get("matchup", p.get("matchup", "")),
-                         "team_margin": tm, "razones": explain(p, g, info)})
+                         "team_margin": tm, "razones": explain(p, g, info, rc)})
+    cuota_casa = math.prod(odds.book(p["prob"], rc) for p in legs)
     return {
-        "legs": out_legs, "prob": prob, "cuota_justa": 1 / prob,
-        "alcanza_objetivo": (1 / prob) >= objetivo, "objetivo": objetivo,
+        "legs": out_legs, "prob": prob, "cuota_justa": 1 / prob, "cuota_casa": cuota_casa,
+        "alcanza_objetivo": cuota_casa >= objetivo, "objetivo": objetivo,
     }
