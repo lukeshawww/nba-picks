@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "generated": "2026-11-29T14:24:44.962769-05:00",
+ "generated": "2026-11-29T20:55:20.984642-05:00",
  "props": [
   {
    "tier": "seguro",
@@ -2143,143 +2143,6 @@
    ],
    "starter_share": 1.0,
    "matchup": "ORL @ DET"
-  },
-  {
-   "tier": "seguro",
-   "game_id": "401910060",
-   "player_id": "4431671",
-   "player": "Jaden McDaniels",
-   "team": "MIN",
-   "team_id": "16",
-   "opp": "SAC",
-   "pos": "F",
-   "stat": "PTS",
-   "stat_name": "Puntos",
-   "direction": "over",
-   "line": 10,
-   "label": "10+",
-   "avg10": 20.6,
-   "avgS": 18.9,
-   "proj": 20.6,
-   "min10": 33.8,
-   "last10": [
-    16,
-    16,
-    18,
-    13,
-    22,
-    17,
-    25,
-    34,
-    32,
-    13
-   ],
-   "last10_hit": [
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true
-   ],
-   "flags": [
-    "Sin LaMelo Ball"
-   ],
-   "h10": 10,
-   "n10": 10,
-   "r10": 1.0,
-   "hS": 20,
-   "nS": 20,
-   "rS": 1.0,
-   "p_emp": 0.9296,
-   "p_model": 0.9369,
-   "prob": 0.9549,
-   "last10_games": [
-    {
-     "date": "08/11",
-     "opp": "UTAH",
-     "home": 1,
-     "min": 33,
-     "v": 16
-    },
-    {
-     "date": "12/11",
-     "opp": "DAL",
-     "home": 1,
-     "min": 25,
-     "v": 16
-    },
-    {
-     "date": "14/11",
-     "opp": "CHI",
-     "home": 1,
-     "min": 37,
-     "v": 18
-    },
-    {
-     "date": "16/11",
-     "opp": "POR",
-     "home": 1,
-     "min": 31,
-     "v": 13
-    },
-    {
-     "date": "17/11",
-     "opp": "POR",
-     "home": 1,
-     "min": 37,
-     "v": 22
-    },
-    {
-     "date": "19/11",
-     "opp": "NY",
-     "home": 1,
-     "min": 39,
-     "v": 17
-    },
-    {
-     "date": "21/11",
-     "opp": "MEM",
-     "home": 1,
-     "min": 36,
-     "v": 25
-    },
-    {
-     "date": "23/11",
-     "opp": "BKN",
-     "home": 1,
-     "min": 34,
-     "v": 34
-    },
-    {
-     "date": "25/11",
-     "opp": "OKC",
-     "home": 0,
-     "min": 37,
-     "v": 32
-    },
-    {
-     "date": "27/11",
-     "opp": "MEM",
-     "home": 1,
-     "min": 29,
-     "v": 13
-    }
-   ],
-   "avg5": 24.2,
-   "min5": 35.0,
-   "proj_min": 34.5,
-   "opp_factor": 1.03,
-   "b2b": false,
-   "key_out": [
-    "LaMelo Ball"
-   ],
-   "starter_share": 1.0,
-   "matchup": "MIN @ SAC"
   },
   {
    "tier": "seguro",
@@ -4560,143 +4423,6 @@
   },
   {
    "tier": "seguro",
-   "game_id": "401910060",
-   "player_id": "4431671",
-   "player": "Jaden McDaniels",
-   "team": "MIN",
-   "team_id": "16",
-   "opp": "SAC",
-   "pos": "F",
-   "stat": "PR",
-   "stat_name": "Pts+Reb",
-   "direction": "over",
-   "line": 15,
-   "label": "15+",
-   "avg10": 27.4,
-   "avgS": 25.3,
-   "proj": 27.3,
-   "min10": 33.8,
-   "last10": [
-    22,
-    25,
-    23,
-    19,
-    27,
-    21,
-    30,
-    44,
-    42,
-    21
-   ],
-   "last10_hit": [
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true
-   ],
-   "flags": [
-    "Sin LaMelo Ball"
-   ],
-   "h10": 10,
-   "n10": 10,
-   "r10": 1.0,
-   "hS": 20,
-   "nS": 20,
-   "rS": 1.0,
-   "p_emp": 0.9296,
-   "p_model": 0.9275,
-   "prob": 0.9478,
-   "last10_games": [
-    {
-     "date": "08/11",
-     "opp": "UTAH",
-     "home": 1,
-     "min": 33,
-     "v": 22
-    },
-    {
-     "date": "12/11",
-     "opp": "DAL",
-     "home": 1,
-     "min": 25,
-     "v": 25
-    },
-    {
-     "date": "14/11",
-     "opp": "CHI",
-     "home": 1,
-     "min": 37,
-     "v": 23
-    },
-    {
-     "date": "16/11",
-     "opp": "POR",
-     "home": 1,
-     "min": 31,
-     "v": 19
-    },
-    {
-     "date": "17/11",
-     "opp": "POR",
-     "home": 1,
-     "min": 37,
-     "v": 27
-    },
-    {
-     "date": "19/11",
-     "opp": "NY",
-     "home": 1,
-     "min": 39,
-     "v": 21
-    },
-    {
-     "date": "21/11",
-     "opp": "MEM",
-     "home": 1,
-     "min": 36,
-     "v": 30
-    },
-    {
-     "date": "23/11",
-     "opp": "BKN",
-     "home": 1,
-     "min": 34,
-     "v": 44
-    },
-    {
-     "date": "25/11",
-     "opp": "OKC",
-     "home": 0,
-     "min": 37,
-     "v": 42
-    },
-    {
-     "date": "27/11",
-     "opp": "MEM",
-     "home": 1,
-     "min": 29,
-     "v": 21
-    }
-   ],
-   "avg5": 31.6,
-   "min5": 35.0,
-   "proj_min": 34.5,
-   "opp_factor": 1.021,
-   "b2b": false,
-   "key_out": [
-    "LaMelo Ball"
-   ],
-   "starter_share": 1.0,
-   "matchup": "MIN @ SAC"
-  },
-  {
-   "tier": "seguro",
    "game_id": "401910052",
    "player_id": "5037871",
    "player": "Dylan Harper",
@@ -5364,143 +5090,6 @@
   },
   {
    "tier": "seguro",
-   "game_id": "401910060",
-   "player_id": "4433247",
-   "player": "Jonathan Kuminga",
-   "team": "MIN",
-   "team_id": "16",
-   "opp": "SAC",
-   "pos": "F",
-   "stat": "PR",
-   "stat_name": "Pts+Reb",
-   "direction": "over",
-   "line": 10,
-   "label": "10+",
-   "avg10": 19.0,
-   "avgS": 18.7,
-   "proj": 20.2,
-   "min10": 31.7,
-   "last10": [
-    25,
-    4,
-    22,
-    14,
-    22,
-    26,
-    20,
-    20,
-    12,
-    25
-   ],
-   "last10_hit": [
-    true,
-    false,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true
-   ],
-   "flags": [
-    "Sin LaMelo Ball"
-   ],
-   "h10": 9,
-   "n10": 10,
-   "r10": 0.9,
-   "hS": 17,
-   "nS": 19,
-   "rS": 0.8947,
-   "p_emp": 0.8485,
-   "p_model": 0.9391,
-   "prob": 0.9455,
-   "last10_games": [
-    {
-     "date": "06/11",
-     "opp": "NO",
-     "home": 0,
-     "min": 34,
-     "v": 25
-    },
-    {
-     "date": "08/11",
-     "opp": "UTAH",
-     "home": 1,
-     "min": 25,
-     "v": 4
-    },
-    {
-     "date": "12/11",
-     "opp": "DAL",
-     "home": 1,
-     "min": 24,
-     "v": 22
-    },
-    {
-     "date": "14/11",
-     "opp": "CHI",
-     "home": 1,
-     "min": 35,
-     "v": 14
-    },
-    {
-     "date": "16/11",
-     "opp": "POR",
-     "home": 1,
-     "min": 29,
-     "v": 22
-    },
-    {
-     "date": "19/11",
-     "opp": "NY",
-     "home": 1,
-     "min": 35,
-     "v": 26
-    },
-    {
-     "date": "21/11",
-     "opp": "MEM",
-     "home": 1,
-     "min": 37,
-     "v": 20
-    },
-    {
-     "date": "23/11",
-     "opp": "BKN",
-     "home": 1,
-     "min": 26,
-     "v": 20
-    },
-    {
-     "date": "25/11",
-     "opp": "OKC",
-     "home": 0,
-     "min": 32,
-     "v": 12
-    },
-    {
-     "date": "27/11",
-     "opp": "MEM",
-     "home": 1,
-     "min": 40,
-     "v": 25
-    }
-   ],
-   "avg5": 20.6,
-   "min5": 34.0,
-   "proj_min": 33.1,
-   "opp_factor": 1.021,
-   "b2b": false,
-   "key_out": [
-    "LaMelo Ball"
-   ],
-   "starter_share": 1.0,
-   "matchup": "MIN @ SAC"
-  },
-  {
-   "tier": "seguro",
    "game_id": "401910054",
    "player_id": "3908809",
    "player": "Donovan Mitchell",
@@ -5900,144 +5489,6 @@
   },
   {
    "tier": "seguro",
-   "game_id": "401910060",
-   "player_id": "3032976",
-   "player": "Rudy Gobert",
-   "team": "MIN",
-   "team_id": "16",
-   "opp": "SAC",
-   "pos": "C",
-   "stat": "PRA",
-   "stat_name": "Pts+Reb+Ast",
-   "direction": "over",
-   "line": 10,
-   "label": "10+",
-   "avg10": 19.2,
-   "avgS": 19.9,
-   "proj": 20.8,
-   "min10": 29.6,
-   "last10": [
-    27,
-    16,
-    15,
-    36,
-    6,
-    16,
-    20,
-    16,
-    16,
-    24
-   ],
-   "last10_hit": [
-    true,
-    true,
-    true,
-    true,
-    false,
-    true,
-    true,
-    true,
-    true,
-    true
-   ],
-   "flags": [
-    "Dudoso: Day-To-Day",
-    "Sin LaMelo Ball"
-   ],
-   "h10": 9,
-   "n10": 10,
-   "r10": 0.9,
-   "hS": 17,
-   "nS": 19,
-   "rS": 0.8947,
-   "p_emp": 0.8418,
-   "p_model": 0.9336,
-   "prob": 0.9433,
-   "last10_games": [
-    {
-     "date": "08/11",
-     "opp": "UTAH",
-     "home": 1,
-     "min": 31,
-     "v": 27
-    },
-    {
-     "date": "12/11",
-     "opp": "DAL",
-     "home": 1,
-     "min": 23,
-     "v": 16
-    },
-    {
-     "date": "14/11",
-     "opp": "CHI",
-     "home": 1,
-     "min": 27,
-     "v": 15
-    },
-    {
-     "date": "16/11",
-     "opp": "POR",
-     "home": 1,
-     "min": 32,
-     "v": 36
-    },
-    {
-     "date": "17/11",
-     "opp": "POR",
-     "home": 1,
-     "min": 22,
-     "v": 6
-    },
-    {
-     "date": "19/11",
-     "opp": "NY",
-     "home": 1,
-     "min": 35,
-     "v": 16
-    },
-    {
-     "date": "21/11",
-     "opp": "MEM",
-     "home": 1,
-     "min": 32,
-     "v": 20
-    },
-    {
-     "date": "23/11",
-     "opp": "BKN",
-     "home": 1,
-     "min": 27,
-     "v": 16
-    },
-    {
-     "date": "25/11",
-     "opp": "OKC",
-     "home": 0,
-     "min": 32,
-     "v": 16
-    },
-    {
-     "date": "27/11",
-     "opp": "MEM",
-     "home": 1,
-     "min": 35,
-     "v": 24
-    }
-   ],
-   "avg5": 18.4,
-   "min5": 32.2,
-   "proj_min": 31.2,
-   "opp_factor": 1.021,
-   "b2b": false,
-   "key_out": [
-    "LaMelo Ball"
-   ],
-   "starter_share": 1.0,
-   "matchup": "MIN @ SAC"
-  },
-  {
-   "tier": "seguro",
    "game_id": "401910052",
    "player_id": "4065648",
    "player": "Jayson Tatum",
@@ -6301,139 +5752,6 @@
    "key_out": [],
    "starter_share": 1.0,
    "matchup": "PHX @ UTAH"
-  },
-  {
-   "tier": "seguro",
-   "game_id": "401910060",
-   "player_id": "3155942",
-   "player": "Domantas Sabonis",
-   "team": "SAC",
-   "team_id": "23",
-   "opp": "MIN",
-   "pos": "F",
-   "stat": "RA",
-   "stat_name": "Reb+Ast",
-   "direction": "over",
-   "line": 10,
-   "label": "10+",
-   "avg10": 17.0,
-   "avgS": 18.8,
-   "proj": 17.2,
-   "min10": 31.5,
-   "last10": [
-    18,
-    17,
-    7,
-    17,
-    16,
-    21,
-    17,
-    21,
-    20,
-    16
-   ],
-   "last10_hit": [
-    true,
-    true,
-    false,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true
-   ],
-   "flags": [],
-   "h10": 9,
-   "n10": 10,
-   "r10": 0.9,
-   "hS": 16,
-   "nS": 17,
-   "rS": 0.9412,
-   "p_emp": 0.8731,
-   "p_model": 0.9293,
-   "prob": 0.9399,
-   "last10_games": [
-    {
-     "date": "04/11",
-     "opp": "LAL",
-     "home": 1,
-     "min": 35,
-     "v": 18
-    },
-    {
-     "date": "06/11",
-     "opp": "SA",
-     "home": 1,
-     "min": 31,
-     "v": 17
-    },
-    {
-     "date": "10/11",
-     "opp": "ORL",
-     "home": 1,
-     "min": 24,
-     "v": 7
-    },
-    {
-     "date": "13/11",
-     "opp": "POR",
-     "home": 1,
-     "min": 35,
-     "v": 17
-    },
-    {
-     "date": "15/11",
-     "opp": "OKC",
-     "home": 1,
-     "min": 29,
-     "v": 16
-    },
-    {
-     "date": "18/11",
-     "opp": "PHX",
-     "home": 1,
-     "min": 24,
-     "v": 21
-    },
-    {
-     "date": "20/11",
-     "opp": "LAL",
-     "home": 0,
-     "min": 38,
-     "v": 17
-    },
-    {
-     "date": "21/11",
-     "opp": "BOS",
-     "home": 1,
-     "min": 32,
-     "v": 21
-    },
-    {
-     "date": "23/11",
-     "opp": "SA",
-     "home": 1,
-     "min": 30,
-     "v": 20
-    },
-    {
-     "date": "25/11",
-     "opp": "GS",
-     "home": 0,
-     "min": 37,
-     "v": 16
-    }
-   ],
-   "avg5": 19.0,
-   "min5": 32.2,
-   "proj_min": 31.9,
-   "opp_factor": 0.973,
-   "b2b": false,
-   "key_out": [],
-   "starter_share": 1.0,
-   "matchup": "MIN @ SAC"
   },
   {
    "tier": "seguro",
@@ -7501,139 +6819,6 @@
   },
   {
    "tier": "seguro",
-   "game_id": "401910060",
-   "player_id": "5142620",
-   "player": "Darius Acuff Jr.",
-   "team": "SAC",
-   "team_id": "23",
-   "opp": "MIN",
-   "pos": "G",
-   "stat": "PR",
-   "stat_name": "Pts+Reb",
-   "direction": "over",
-   "line": 15,
-   "label": "15+",
-   "avg10": 26.7,
-   "avgS": 27.9,
-   "proj": 26.3,
-   "min10": 36.1,
-   "last10": [
-    25,
-    37,
-    33,
-    21,
-    26,
-    40,
-    19,
-    27,
-    13,
-    26
-   ],
-   "last10_hit": [
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    false,
-    true
-   ],
-   "flags": [],
-   "h10": 9,
-   "n10": 10,
-   "r10": 0.9,
-   "hS": 17,
-   "nS": 18,
-   "rS": 0.9444,
-   "p_emp": 0.8562,
-   "p_model": 0.9068,
-   "prob": 0.9359,
-   "last10_games": [
-    {
-     "date": "06/11",
-     "opp": "SA",
-     "home": 1,
-     "min": 33,
-     "v": 25
-    },
-    {
-     "date": "08/11",
-     "opp": "MIA",
-     "home": 1,
-     "min": 39,
-     "v": 37
-    },
-    {
-     "date": "10/11",
-     "opp": "ORL",
-     "home": 1,
-     "min": 40,
-     "v": 33
-    },
-    {
-     "date": "13/11",
-     "opp": "POR",
-     "home": 1,
-     "min": 35,
-     "v": 21
-    },
-    {
-     "date": "15/11",
-     "opp": "OKC",
-     "home": 1,
-     "min": 33,
-     "v": 26
-    },
-    {
-     "date": "18/11",
-     "opp": "PHX",
-     "home": 1,
-     "min": 35,
-     "v": 40
-    },
-    {
-     "date": "20/11",
-     "opp": "LAL",
-     "home": 0,
-     "min": 36,
-     "v": 19
-    },
-    {
-     "date": "21/11",
-     "opp": "BOS",
-     "home": 1,
-     "min": 40,
-     "v": 27
-    },
-    {
-     "date": "23/11",
-     "opp": "SA",
-     "home": 1,
-     "min": 33,
-     "v": 13
-    },
-    {
-     "date": "25/11",
-     "opp": "GS",
-     "home": 0,
-     "min": 37,
-     "v": 26
-    }
-   ],
-   "avg5": 25.0,
-   "min5": 36.2,
-   "proj_min": 36.2,
-   "opp_factor": 0.973,
-   "b2b": false,
-   "key_out": [],
-   "starter_share": 1.0,
-   "matchup": "MIN @ SAC"
-  },
-  {
-   "tier": "seguro",
    "game_id": "401910059",
    "player_id": "6589",
    "player": "Draymond Green",
@@ -8163,143 +7348,6 @@
    "key_out": [],
    "starter_share": 0.4,
    "matchup": "LAL @ MEM"
-  },
-  {
-   "tier": "seguro",
-   "game_id": "401910060",
-   "player_id": "4397002",
-   "player": "Ayo Dosunmu",
-   "team": "MIN",
-   "team_id": "16",
-   "opp": "SAC",
-   "pos": "G",
-   "stat": "PRA",
-   "stat_name": "Pts+Reb+Ast",
-   "direction": "over",
-   "line": 15,
-   "label": "15+",
-   "avg10": 26.4,
-   "avgS": 26.5,
-   "proj": 28.0,
-   "min10": 32.7,
-   "last10": [
-    31,
-    21,
-    28,
-    15,
-    39,
-    14,
-    23,
-    31,
-    23,
-    39
-   ],
-   "last10_hit": [
-    true,
-    true,
-    true,
-    true,
-    true,
-    false,
-    true,
-    true,
-    true,
-    true
-   ],
-   "flags": [
-    "Sin LaMelo Ball"
-   ],
-   "h10": 9,
-   "n10": 10,
-   "r10": 0.9,
-   "hS": 18,
-   "nS": 20,
-   "rS": 0.9,
-   "p_emp": 0.8458,
-   "p_model": 0.9212,
-   "prob": 0.9334,
-   "last10_games": [
-    {
-     "date": "08/11",
-     "opp": "UTAH",
-     "home": 1,
-     "min": 30,
-     "v": 31
-    },
-    {
-     "date": "12/11",
-     "opp": "DAL",
-     "home": 1,
-     "min": 27,
-     "v": 21
-    },
-    {
-     "date": "14/11",
-     "opp": "CHI",
-     "home": 1,
-     "min": 33,
-     "v": 28
-    },
-    {
-     "date": "16/11",
-     "opp": "POR",
-     "home": 1,
-     "min": 30,
-     "v": 15
-    },
-    {
-     "date": "17/11",
-     "opp": "POR",
-     "home": 1,
-     "min": 39,
-     "v": 39
-    },
-    {
-     "date": "19/11",
-     "opp": "NY",
-     "home": 1,
-     "min": 32,
-     "v": 14
-    },
-    {
-     "date": "21/11",
-     "opp": "MEM",
-     "home": 1,
-     "min": 34,
-     "v": 23
-    },
-    {
-     "date": "23/11",
-     "opp": "BKN",
-     "home": 1,
-     "min": 30,
-     "v": 31
-    },
-    {
-     "date": "25/11",
-     "opp": "OKC",
-     "home": 0,
-     "min": 35,
-     "v": 23
-    },
-    {
-     "date": "27/11",
-     "opp": "MEM",
-     "home": 1,
-     "min": 37,
-     "v": 39
-    }
-   ],
-   "avg5": 26.0,
-   "min5": 33.6,
-   "proj_min": 33.2,
-   "opp_factor": 1.021,
-   "b2b": false,
-   "key_out": [
-    "LaMelo Ball"
-   ],
-   "starter_share": 1.0,
-   "matchup": "MIN @ SAC"
   },
   {
    "tier": "seguro",
@@ -9771,139 +8819,6 @@
    "key_out": [],
    "starter_share": 1.0,
    "matchup": "DEN @ TOR"
-  },
-  {
-   "tier": "seguro",
-   "game_id": "401910060",
-   "player_id": "5142620",
-   "player": "Darius Acuff Jr.",
-   "team": "SAC",
-   "team_id": "23",
-   "opp": "MIN",
-   "pos": "G",
-   "stat": "PRA",
-   "stat_name": "Pts+Reb+Ast",
-   "direction": "over",
-   "line": 20,
-   "label": "20+",
-   "avg10": 34.2,
-   "avgS": 35.2,
-   "proj": 33.4,
-   "min10": 36.1,
-   "last10": [
-    33,
-    47,
-    39,
-    27,
-    32,
-    46,
-    31,
-    35,
-    17,
-    35
-   ],
-   "last10_hit": [
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    false,
-    true
-   ],
-   "flags": [],
-   "h10": 9,
-   "n10": 10,
-   "r10": 0.9,
-   "hS": 16,
-   "nS": 18,
-   "rS": 0.8889,
-   "p_emp": 0.8285,
-   "p_model": 0.9128,
-   "prob": 0.9272,
-   "last10_games": [
-    {
-     "date": "06/11",
-     "opp": "SA",
-     "home": 1,
-     "min": 33,
-     "v": 33
-    },
-    {
-     "date": "08/11",
-     "opp": "MIA",
-     "home": 1,
-     "min": 39,
-     "v": 47
-    },
-    {
-     "date": "10/11",
-     "opp": "ORL",
-     "home": 1,
-     "min": 40,
-     "v": 39
-    },
-    {
-     "date": "13/11",
-     "opp": "POR",
-     "home": 1,
-     "min": 35,
-     "v": 27
-    },
-    {
-     "date": "15/11",
-     "opp": "OKC",
-     "home": 1,
-     "min": 33,
-     "v": 32
-    },
-    {
-     "date": "18/11",
-     "opp": "PHX",
-     "home": 1,
-     "min": 35,
-     "v": 46
-    },
-    {
-     "date": "20/11",
-     "opp": "LAL",
-     "home": 0,
-     "min": 36,
-     "v": 31
-    },
-    {
-     "date": "21/11",
-     "opp": "BOS",
-     "home": 1,
-     "min": 40,
-     "v": 35
-    },
-    {
-     "date": "23/11",
-     "opp": "SA",
-     "home": 1,
-     "min": 33,
-     "v": 17
-    },
-    {
-     "date": "25/11",
-     "opp": "GS",
-     "home": 0,
-     "min": 37,
-     "v": 35
-    }
-   ],
-   "avg5": 32.8,
-   "min5": 36.2,
-   "proj_min": 36.2,
-   "opp_factor": 0.971,
-   "b2b": false,
-   "key_out": [],
-   "starter_share": 1.0,
-   "matchup": "MIN @ SAC"
   },
   {
    "tier": "seguro",
@@ -11638,139 +10553,6 @@
   },
   {
    "tier": "seguro",
-   "game_id": "401910060",
-   "player_id": "3155942",
-   "player": "Domantas Sabonis",
-   "team": "SAC",
-   "team_id": "23",
-   "opp": "MIN",
-   "pos": "F",
-   "stat": "REB",
-   "stat_name": "Rebotes",
-   "direction": "over",
-   "line": 7,
-   "label": "7+",
-   "avg10": 12.4,
-   "avgS": 13.3,
-   "proj": 12.3,
-   "min10": 31.5,
-   "last10": [
-    17,
-    12,
-    2,
-    12,
-    13,
-    13,
-    16,
-    17,
-    12,
-    10
-   ],
-   "last10_hit": [
-    true,
-    true,
-    false,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true
-   ],
-   "flags": [],
-   "h10": 9,
-   "n10": 10,
-   "r10": 0.9,
-   "hS": 16,
-   "nS": 17,
-   "rS": 0.9412,
-   "p_emp": 0.8731,
-   "p_model": 0.9128,
-   "prob": 0.9196,
-   "last10_games": [
-    {
-     "date": "04/11",
-     "opp": "LAL",
-     "home": 1,
-     "min": 35,
-     "v": 17
-    },
-    {
-     "date": "06/11",
-     "opp": "SA",
-     "home": 1,
-     "min": 31,
-     "v": 12
-    },
-    {
-     "date": "10/11",
-     "opp": "ORL",
-     "home": 1,
-     "min": 24,
-     "v": 2
-    },
-    {
-     "date": "13/11",
-     "opp": "POR",
-     "home": 1,
-     "min": 35,
-     "v": 12
-    },
-    {
-     "date": "15/11",
-     "opp": "OKC",
-     "home": 1,
-     "min": 29,
-     "v": 13
-    },
-    {
-     "date": "18/11",
-     "opp": "PHX",
-     "home": 1,
-     "min": 24,
-     "v": 13
-    },
-    {
-     "date": "20/11",
-     "opp": "LAL",
-     "home": 0,
-     "min": 38,
-     "v": 16
-    },
-    {
-     "date": "21/11",
-     "opp": "BOS",
-     "home": 1,
-     "min": 32,
-     "v": 17
-    },
-    {
-     "date": "23/11",
-     "opp": "SA",
-     "home": 1,
-     "min": 30,
-     "v": 12
-    },
-    {
-     "date": "25/11",
-     "opp": "GS",
-     "home": 0,
-     "min": 37,
-     "v": 10
-    }
-   ],
-   "avg5": 13.6,
-   "min5": 32.2,
-   "proj_min": 31.9,
-   "opp_factor": 0.982,
-   "b2b": false,
-   "key_out": [],
-   "starter_share": 1.0,
-   "matchup": "MIN @ SAC"
-  },
-  {
-   "tier": "seguro",
    "game_id": "401910057",
    "player_id": "3064290",
    "player": "Aaron Gordon",
@@ -12037,139 +10819,6 @@
   },
   {
    "tier": "seguro",
-   "game_id": "401910060",
-   "player_id": "3155942",
-   "player": "Domantas Sabonis",
-   "team": "SAC",
-   "team_id": "23",
-   "opp": "MIN",
-   "pos": "F",
-   "stat": "PR",
-   "stat_name": "Pts+Reb",
-   "direction": "over",
-   "line": 15,
-   "label": "15+",
-   "avg10": 27.8,
-   "avgS": 28.5,
-   "proj": 26.8,
-   "min10": 31.5,
-   "last10": [
-    33,
-    29,
-    2,
-    33,
-    24,
-    21,
-    35,
-    32,
-    32,
-    37
-   ],
-   "last10_hit": [
-    true,
-    true,
-    false,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true
-   ],
-   "flags": [],
-   "h10": 9,
-   "n10": 10,
-   "r10": 0.9,
-   "hS": 16,
-   "nS": 17,
-   "rS": 0.9412,
-   "p_emp": 0.8731,
-   "p_model": 0.9005,
-   "prob": 0.9179,
-   "last10_games": [
-    {
-     "date": "04/11",
-     "opp": "LAL",
-     "home": 1,
-     "min": 35,
-     "v": 33
-    },
-    {
-     "date": "06/11",
-     "opp": "SA",
-     "home": 1,
-     "min": 31,
-     "v": 29
-    },
-    {
-     "date": "10/11",
-     "opp": "ORL",
-     "home": 1,
-     "min": 24,
-     "v": 2
-    },
-    {
-     "date": "13/11",
-     "opp": "POR",
-     "home": 1,
-     "min": 35,
-     "v": 33
-    },
-    {
-     "date": "15/11",
-     "opp": "OKC",
-     "home": 1,
-     "min": 29,
-     "v": 24
-    },
-    {
-     "date": "18/11",
-     "opp": "PHX",
-     "home": 1,
-     "min": 24,
-     "v": 21
-    },
-    {
-     "date": "20/11",
-     "opp": "LAL",
-     "home": 0,
-     "min": 38,
-     "v": 35
-    },
-    {
-     "date": "21/11",
-     "opp": "BOS",
-     "home": 1,
-     "min": 32,
-     "v": 32
-    },
-    {
-     "date": "23/11",
-     "opp": "SA",
-     "home": 1,
-     "min": 30,
-     "v": 32
-    },
-    {
-     "date": "25/11",
-     "opp": "GS",
-     "home": 0,
-     "min": 37,
-     "v": 37
-    }
-   ],
-   "avg5": 31.4,
-   "min5": 32.2,
-   "proj_min": 31.9,
-   "opp_factor": 0.973,
-   "b2b": false,
-   "key_out": [],
-   "starter_share": 1.0,
-   "matchup": "MIN @ SAC"
-  },
-  {
-   "tier": "seguro",
    "game_id": "401910058",
    "player_id": "4395628",
    "player": "Zion Williamson",
@@ -12303,142 +10952,6 @@
   },
   {
    "tier": "seguro",
-   "game_id": "401910060",
-   "player_id": "3064440",
-   "player": "Zach LaVine",
-   "team": "SAC",
-   "team_id": "23",
-   "opp": "MIN",
-   "pos": "G",
-   "stat": "PRA",
-   "stat_name": "Pts+Reb+Ast",
-   "direction": "over",
-   "line": 15,
-   "label": "15+",
-   "avg10": 25.0,
-   "avgS": 26.7,
-   "proj": 25.4,
-   "min10": 32.3,
-   "last10": [
-    28,
-    26,
-    21,
-    21,
-    36,
-    21,
-    25,
-    30,
-    16,
-    26
-   ],
-   "last10_hit": [
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true
-   ],
-   "flags": [
-    "Dudoso: Day-To-Day",
-    "No jugó el último partido"
-   ],
-   "h10": 10,
-   "n10": 10,
-   "r10": 1.0,
-   "hS": 15,
-   "nS": 16,
-   "rS": 0.9375,
-   "p_emp": 0.8775,
-   "p_model": 0.9126,
-   "prob": 0.9168,
-   "last10_games": [
-    {
-     "date": "02/11",
-     "opp": "DAL",
-     "home": 0,
-     "min": 28,
-     "v": 28
-    },
-    {
-     "date": "04/11",
-     "opp": "LAL",
-     "home": 1,
-     "min": 35,
-     "v": 26
-    },
-    {
-     "date": "06/11",
-     "opp": "SA",
-     "home": 1,
-     "min": 35,
-     "v": 21
-    },
-    {
-     "date": "08/11",
-     "opp": "MIA",
-     "home": 1,
-     "min": 25,
-     "v": 21
-    },
-    {
-     "date": "10/11",
-     "opp": "ORL",
-     "home": 1,
-     "min": 33,
-     "v": 36
-    },
-    {
-     "date": "13/11",
-     "opp": "POR",
-     "home": 1,
-     "min": 36,
-     "v": 21
-    },
-    {
-     "date": "18/11",
-     "opp": "PHX",
-     "home": 1,
-     "min": 32,
-     "v": 25
-    },
-    {
-     "date": "20/11",
-     "opp": "LAL",
-     "home": 0,
-     "min": 39,
-     "v": 30
-    },
-    {
-     "date": "21/11",
-     "opp": "BOS",
-     "home": 1,
-     "min": 30,
-     "v": 16
-    },
-    {
-     "date": "23/11",
-     "opp": "SA",
-     "home": 1,
-     "min": 30,
-     "v": 26
-    }
-   ],
-   "avg5": 23.6,
-   "min5": 33.4,
-   "proj_min": 33.0,
-   "opp_factor": 0.971,
-   "b2b": false,
-   "key_out": [],
-   "starter_share": 1.0,
-   "matchup": "MIN @ SAC"
-  },
-  {
-   "tier": "seguro",
    "game_id": "401910057",
    "player_id": "3134908",
    "player": "Jakob Poeltl",
@@ -12569,143 +11082,6 @@
    "key_out": [],
    "starter_share": 0.8,
    "matchup": "DEN @ TOR"
-  },
-  {
-   "tier": "seguro",
-   "game_id": "401910060",
-   "player_id": "4432847",
-   "player": "Terrence Shannon Jr.",
-   "team": "MIN",
-   "team_id": "16",
-   "opp": "SAC",
-   "pos": "G",
-   "stat": "PRA",
-   "stat_name": "Pts+Reb+Ast",
-   "direction": "over",
-   "line": 10,
-   "label": "10+",
-   "avg10": 20.2,
-   "avgS": 19.4,
-   "proj": 20.6,
-   "min10": 24.1,
-   "last10": [
-    11,
-    12,
-    20,
-    43,
-    17,
-    17,
-    22,
-    23,
-    13,
-    24
-   ],
-   "last10_hit": [
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true
-   ],
-   "flags": [
-    "Sin LaMelo Ball"
-   ],
-   "h10": 10,
-   "n10": 10,
-   "r10": 1.0,
-   "hS": 16,
-   "nS": 17,
-   "rS": 0.9412,
-   "p_emp": 0.8812,
-   "p_model": 0.9106,
-   "prob": 0.9164,
-   "last10_games": [
-    {
-     "date": "08/11",
-     "opp": "UTAH",
-     "home": 1,
-     "min": 18,
-     "v": 11
-    },
-    {
-     "date": "12/11",
-     "opp": "DAL",
-     "home": 1,
-     "min": 21,
-     "v": 12
-    },
-    {
-     "date": "14/11",
-     "opp": "CHI",
-     "home": 1,
-     "min": 22,
-     "v": 20
-    },
-    {
-     "date": "16/11",
-     "opp": "POR",
-     "home": 1,
-     "min": 35,
-     "v": 43
-    },
-    {
-     "date": "17/11",
-     "opp": "POR",
-     "home": 1,
-     "min": 24,
-     "v": 17
-    },
-    {
-     "date": "19/11",
-     "opp": "NY",
-     "home": 1,
-     "min": 21,
-     "v": 17
-    },
-    {
-     "date": "21/11",
-     "opp": "MEM",
-     "home": 1,
-     "min": 26,
-     "v": 22
-    },
-    {
-     "date": "23/11",
-     "opp": "BKN",
-     "home": 1,
-     "min": 24,
-     "v": 23
-    },
-    {
-     "date": "25/11",
-     "opp": "OKC",
-     "home": 0,
-     "min": 20,
-     "v": 13
-    },
-    {
-     "date": "27/11",
-     "opp": "MEM",
-     "home": 1,
-     "min": 30,
-     "v": 24
-    }
-   ],
-   "avg5": 19.8,
-   "min5": 24.2,
-   "proj_min": 24.2,
-   "opp_factor": 1.021,
-   "b2b": false,
-   "key_out": [
-    "LaMelo Ball"
-   ],
-   "starter_share": 0.1,
-   "matchup": "MIN @ SAC"
   },
   {
    "tier": "seguro",
@@ -16483,143 +14859,6 @@
   },
   {
    "tier": "valor",
-   "game_id": "401910060",
-   "player_id": "4397002",
-   "player": "Ayo Dosunmu",
-   "team": "MIN",
-   "team_id": "16",
-   "opp": "SAC",
-   "pos": "G",
-   "stat": "REB",
-   "stat_name": "Rebotes",
-   "direction": "over",
-   "line": 3,
-   "label": "3+",
-   "avg10": 3.5,
-   "avgS": 4.2,
-   "proj": 4.1,
-   "min10": 32.7,
-   "last10": [
-    4,
-    2,
-    4,
-    5,
-    4,
-    4,
-    2,
-    3,
-    3,
-    4
-   ],
-   "last10_hit": [
-    true,
-    false,
-    true,
-    true,
-    true,
-    true,
-    false,
-    true,
-    true,
-    true
-   ],
-   "flags": [
-    "Sin LaMelo Ball"
-   ],
-   "h10": 8,
-   "n10": 10,
-   "r10": 0.8,
-   "hS": 15,
-   "nS": 20,
-   "rS": 0.75,
-   "p_emp": 0.7213,
-   "p_model": 0.6937,
-   "prob": 0.6827,
-   "last10_games": [
-    {
-     "date": "08/11",
-     "opp": "UTAH",
-     "home": 1,
-     "min": 30,
-     "v": 4
-    },
-    {
-     "date": "12/11",
-     "opp": "DAL",
-     "home": 1,
-     "min": 27,
-     "v": 2
-    },
-    {
-     "date": "14/11",
-     "opp": "CHI",
-     "home": 1,
-     "min": 33,
-     "v": 4
-    },
-    {
-     "date": "16/11",
-     "opp": "POR",
-     "home": 1,
-     "min": 30,
-     "v": 5
-    },
-    {
-     "date": "17/11",
-     "opp": "POR",
-     "home": 1,
-     "min": 39,
-     "v": 4
-    },
-    {
-     "date": "19/11",
-     "opp": "NY",
-     "home": 1,
-     "min": 32,
-     "v": 4
-    },
-    {
-     "date": "21/11",
-     "opp": "MEM",
-     "home": 1,
-     "min": 34,
-     "v": 2
-    },
-    {
-     "date": "23/11",
-     "opp": "BKN",
-     "home": 1,
-     "min": 30,
-     "v": 3
-    },
-    {
-     "date": "25/11",
-     "opp": "OKC",
-     "home": 0,
-     "min": 35,
-     "v": 3
-    },
-    {
-     "date": "27/11",
-     "opp": "MEM",
-     "home": 1,
-     "min": 37,
-     "v": 4
-    }
-   ],
-   "avg5": 3.2,
-   "min5": 33.6,
-   "proj_min": 33.2,
-   "opp_factor": 0.997,
-   "b2b": false,
-   "key_out": [
-    "LaMelo Ball"
-   ],
-   "starter_share": 1.0,
-   "matchup": "MIN @ SAC"
-  },
-  {
-   "tier": "valor",
    "game_id": "401910052",
    "player_id": "5104157",
    "player": "Victor Wembanyama",
@@ -17016,139 +15255,6 @@
    "key_out": [],
    "starter_share": 0.2,
    "matchup": "DEN @ TOR"
-  },
-  {
-   "tier": "valor",
-   "game_id": "401910060",
-   "player_id": "5142620",
-   "player": "Darius Acuff Jr.",
-   "team": "SAC",
-   "team_id": "23",
-   "opp": "MIN",
-   "pos": "G",
-   "stat": "PTS1Q",
-   "stat_name": "Puntos 1er cuarto",
-   "direction": "over",
-   "line": 3,
-   "label": "3+",
-   "avg10": 4.7,
-   "avgS": 4.6,
-   "proj": 4.3,
-   "min10": 36.1,
-   "last10": [
-    5,
-    10,
-    4,
-    0,
-    6,
-    10,
-    4,
-    4,
-    0,
-    4
-   ],
-   "last10_hit": [
-    true,
-    true,
-    true,
-    false,
-    true,
-    true,
-    true,
-    true,
-    false,
-    true
-   ],
-   "flags": [],
-   "h10": 8,
-   "n10": 10,
-   "r10": 0.8,
-   "hS": 13,
-   "nS": 18,
-   "rS": 0.7222,
-   "p_emp": 0.7,
-   "p_model": 0.6451,
-   "prob": 0.6595,
-   "last10_games": [
-    {
-     "date": "06/11",
-     "opp": "SA",
-     "home": 1,
-     "min": 33,
-     "v": 5
-    },
-    {
-     "date": "08/11",
-     "opp": "MIA",
-     "home": 1,
-     "min": 39,
-     "v": 10
-    },
-    {
-     "date": "10/11",
-     "opp": "ORL",
-     "home": 1,
-     "min": 40,
-     "v": 4
-    },
-    {
-     "date": "13/11",
-     "opp": "POR",
-     "home": 1,
-     "min": 35,
-     "v": 0
-    },
-    {
-     "date": "15/11",
-     "opp": "OKC",
-     "home": 1,
-     "min": 33,
-     "v": 6
-    },
-    {
-     "date": "18/11",
-     "opp": "PHX",
-     "home": 1,
-     "min": 35,
-     "v": 10
-    },
-    {
-     "date": "20/11",
-     "opp": "LAL",
-     "home": 0,
-     "min": 36,
-     "v": 4
-    },
-    {
-     "date": "21/11",
-     "opp": "BOS",
-     "home": 1,
-     "min": 40,
-     "v": 4
-    },
-    {
-     "date": "23/11",
-     "opp": "SA",
-     "home": 1,
-     "min": 33,
-     "v": 0
-    },
-    {
-     "date": "25/11",
-     "opp": "GS",
-     "home": 0,
-     "min": 37,
-     "v": 4
-    }
-   ],
-   "avg5": 4.4,
-   "min5": 36.2,
-   "proj_min": 36.2,
-   "opp_factor": 0.971,
-   "b2b": false,
-   "key_out": [],
-   "starter_share": 1.0,
-   "matchup": "MIN @ SAC"
   },
   {
    "tier": "valor",
@@ -18627,143 +16733,6 @@
   },
   {
    "tier": "valor",
-   "game_id": "401910060",
-   "player_id": "3136196",
-   "player": "Trey Lyles",
-   "team": "MIN",
-   "team_id": "16",
-   "opp": "SAC",
-   "pos": "F",
-   "stat": "3PM",
-   "stat_name": "Triples",
-   "direction": "over",
-   "line": 1,
-   "label": "1+",
-   "avg10": 1.2,
-   "avgS": 1.1,
-   "proj": 1.2,
-   "min10": 20.3,
-   "last10": [
-    1,
-    0,
-    0,
-    2,
-    2,
-    2,
-    1,
-    0,
-    3,
-    1
-   ],
-   "last10_hit": [
-    true,
-    false,
-    false,
-    true,
-    true,
-    true,
-    true,
-    false,
-    true,
-    true
-   ],
-   "flags": [
-    "Sin LaMelo Ball"
-   ],
-   "h10": 7,
-   "n10": 10,
-   "r10": 0.7,
-   "hS": 15,
-   "nS": 20,
-   "rS": 0.75,
-   "p_emp": 0.7126,
-   "p_model": 0.6697,
-   "prob": 0.6851,
-   "last10_games": [
-    {
-     "date": "08/11",
-     "opp": "UTAH",
-     "home": 1,
-     "min": 21,
-     "v": 1
-    },
-    {
-     "date": "12/11",
-     "opp": "DAL",
-     "home": 1,
-     "min": 15,
-     "v": 0
-    },
-    {
-     "date": "14/11",
-     "opp": "CHI",
-     "home": 1,
-     "min": 19,
-     "v": 0
-    },
-    {
-     "date": "16/11",
-     "opp": "POR",
-     "home": 1,
-     "min": 19,
-     "v": 2
-    },
-    {
-     "date": "17/11",
-     "opp": "POR",
-     "home": 1,
-     "min": 31,
-     "v": 2
-    },
-    {
-     "date": "19/11",
-     "opp": "NY",
-     "home": 1,
-     "min": 16,
-     "v": 2
-    },
-    {
-     "date": "21/11",
-     "opp": "MEM",
-     "home": 1,
-     "min": 12,
-     "v": 1
-    },
-    {
-     "date": "23/11",
-     "opp": "BKN",
-     "home": 1,
-     "min": 24,
-     "v": 0
-    },
-    {
-     "date": "25/11",
-     "opp": "OKC",
-     "home": 0,
-     "min": 23,
-     "v": 3
-    },
-    {
-     "date": "27/11",
-     "opp": "MEM",
-     "home": 1,
-     "min": 23,
-     "v": 1
-    }
-   ],
-   "avg5": 1.4,
-   "min5": 19.6,
-   "proj_min": 19.9,
-   "opp_factor": 1.026,
-   "b2b": false,
-   "key_out": [
-    "LaMelo Ball"
-   ],
-   "starter_share": 0.0,
-   "matchup": "MIN @ SAC"
-  },
-  {
-   "tier": "valor",
    "game_id": "401910055",
    "player_id": "3908845",
    "player": "John Collins",
@@ -19964,272 +17933,6 @@
    "key_out": [],
    "starter_share": 1.0,
    "matchup": "PHX @ UTAH"
-  },
-  {
-   "tier": "valor",
-   "game_id": "401910060",
-   "player_id": "5142620",
-   "player": "Darius Acuff Jr.",
-   "team": "SAC",
-   "team_id": "23",
-   "opp": "MIN",
-   "pos": "G",
-   "stat": "PTS",
-   "stat_name": "Puntos",
-   "direction": "over",
-   "line": 20,
-   "label": "20+",
-   "avg10": 23.5,
-   "avgS": 24.4,
-   "proj": 23.0,
-   "min10": 36.1,
-   "last10": [
-    22,
-    32,
-    29,
-    17,
-    26,
-    36,
-    18,
-    21,
-    12,
-    22
-   ],
-   "last10_hit": [
-    true,
-    true,
-    true,
-    false,
-    true,
-    true,
-    false,
-    true,
-    false,
-    true
-   ],
-   "flags": [],
-   "h10": 7,
-   "n10": 10,
-   "r10": 0.7,
-   "hS": 13,
-   "nS": 18,
-   "rS": 0.7222,
-   "p_emp": 0.681,
-   "p_model": 0.6289,
-   "prob": 0.6668,
-   "last10_games": [
-    {
-     "date": "06/11",
-     "opp": "SA",
-     "home": 1,
-     "min": 33,
-     "v": 22
-    },
-    {
-     "date": "08/11",
-     "opp": "MIA",
-     "home": 1,
-     "min": 39,
-     "v": 32
-    },
-    {
-     "date": "10/11",
-     "opp": "ORL",
-     "home": 1,
-     "min": 40,
-     "v": 29
-    },
-    {
-     "date": "13/11",
-     "opp": "POR",
-     "home": 1,
-     "min": 35,
-     "v": 17
-    },
-    {
-     "date": "15/11",
-     "opp": "OKC",
-     "home": 1,
-     "min": 33,
-     "v": 26
-    },
-    {
-     "date": "18/11",
-     "opp": "PHX",
-     "home": 1,
-     "min": 35,
-     "v": 36
-    },
-    {
-     "date": "20/11",
-     "opp": "LAL",
-     "home": 0,
-     "min": 36,
-     "v": 18
-    },
-    {
-     "date": "21/11",
-     "opp": "BOS",
-     "home": 1,
-     "min": 40,
-     "v": 21
-    },
-    {
-     "date": "23/11",
-     "opp": "SA",
-     "home": 1,
-     "min": 33,
-     "v": 12
-    },
-    {
-     "date": "25/11",
-     "opp": "GS",
-     "home": 0,
-     "min": 37,
-     "v": 22
-    }
-   ],
-   "avg5": 21.8,
-   "min5": 36.2,
-   "proj_min": 36.2,
-   "opp_factor": 0.97,
-   "b2b": false,
-   "key_out": [],
-   "starter_share": 1.0,
-   "matchup": "MIN @ SAC"
-  },
-  {
-   "tier": "valor",
-   "game_id": "401910060",
-   "player_id": "3155942",
-   "player": "Domantas Sabonis",
-   "team": "SAC",
-   "team_id": "23",
-   "opp": "MIN",
-   "pos": "F",
-   "stat": "PTS1Q",
-   "stat_name": "Puntos 1er cuarto",
-   "direction": "over",
-   "line": 4,
-   "label": "4+",
-   "avg10": 5.2,
-   "avgS": 5.5,
-   "proj": 5.4,
-   "min10": 31.5,
-   "last10": [
-    2,
-    4,
-    0,
-    8,
-    2,
-    4,
-    8,
-    4,
-    10,
-    10
-   ],
-   "last10_hit": [
-    false,
-    true,
-    false,
-    true,
-    false,
-    true,
-    true,
-    true,
-    true,
-    true
-   ],
-   "flags": [],
-   "h10": 7,
-   "n10": 10,
-   "r10": 0.7,
-   "hS": 12,
-   "nS": 17,
-   "rS": 0.7059,
-   "p_emp": 0.6925,
-   "p_model": 0.6507,
-   "prob": 0.6666,
-   "last10_games": [
-    {
-     "date": "04/11",
-     "opp": "LAL",
-     "home": 1,
-     "min": 35,
-     "v": 2
-    },
-    {
-     "date": "06/11",
-     "opp": "SA",
-     "home": 1,
-     "min": 31,
-     "v": 4
-    },
-    {
-     "date": "10/11",
-     "opp": "ORL",
-     "home": 1,
-     "min": 24,
-     "v": 0
-    },
-    {
-     "date": "13/11",
-     "opp": "POR",
-     "home": 1,
-     "min": 35,
-     "v": 8
-    },
-    {
-     "date": "15/11",
-     "opp": "OKC",
-     "home": 1,
-     "min": 29,
-     "v": 2
-    },
-    {
-     "date": "18/11",
-     "opp": "PHX",
-     "home": 1,
-     "min": 24,
-     "v": 4
-    },
-    {
-     "date": "20/11",
-     "opp": "LAL",
-     "home": 0,
-     "min": 38,
-     "v": 8
-    },
-    {
-     "date": "21/11",
-     "opp": "BOS",
-     "home": 1,
-     "min": 32,
-     "v": 4
-    },
-    {
-     "date": "23/11",
-     "opp": "SA",
-     "home": 1,
-     "min": 30,
-     "v": 10
-    },
-    {
-     "date": "25/11",
-     "opp": "GS",
-     "home": 0,
-     "min": 37,
-     "v": 10
-    }
-   ],
-   "avg5": 7.2,
-   "min5": 32.2,
-   "proj_min": 31.9,
-   "opp_factor": 0.971,
-   "b2b": false,
-   "key_out": [],
-   "starter_share": 1.0,
-   "matchup": "MIN @ SAC"
   },
   {
    "tier": "valor",
@@ -21837,139 +19540,6 @@
   },
   {
    "tier": "valor",
-   "game_id": "401910060",
-   "player_id": "4065732",
-   "player": "De'Andre Hunter",
-   "team": "SAC",
-   "team_id": "23",
-   "opp": "MIN",
-   "pos": "F",
-   "stat": "PTS1Q",
-   "stat_name": "Puntos 1er cuarto",
-   "direction": "over",
-   "line": 3,
-   "label": "3+",
-   "avg10": 4.2,
-   "avgS": 4.0,
-   "proj": 3.9,
-   "min10": 37.1,
-   "last10": [
-    2,
-    8,
-    5,
-    7,
-    0,
-    3,
-    3,
-    7,
-    6,
-    1
-   ],
-   "last10_hit": [
-    false,
-    true,
-    true,
-    true,
-    false,
-    true,
-    true,
-    true,
-    true,
-    false
-   ],
-   "flags": [],
-   "h10": 7,
-   "n10": 10,
-   "r10": 0.7,
-   "hS": 11,
-   "nS": 16,
-   "rS": 0.6875,
-   "p_emp": 0.6657,
-   "p_model": 0.6339,
-   "prob": 0.6597,
-   "last10_games": [
-    {
-     "date": "02/11",
-     "opp": "DAL",
-     "home": 0,
-     "min": 36,
-     "v": 2
-    },
-    {
-     "date": "04/11",
-     "opp": "LAL",
-     "home": 1,
-     "min": 38,
-     "v": 8
-    },
-    {
-     "date": "08/11",
-     "opp": "MIA",
-     "home": 1,
-     "min": 31,
-     "v": 5
-    },
-    {
-     "date": "10/11",
-     "opp": "ORL",
-     "home": 1,
-     "min": 34,
-     "v": 7
-    },
-    {
-     "date": "13/11",
-     "opp": "POR",
-     "home": 1,
-     "min": 42,
-     "v": 0
-    },
-    {
-     "date": "18/11",
-     "opp": "PHX",
-     "home": 1,
-     "min": 35,
-     "v": 3
-    },
-    {
-     "date": "20/11",
-     "opp": "LAL",
-     "home": 0,
-     "min": 37,
-     "v": 3
-    },
-    {
-     "date": "21/11",
-     "opp": "BOS",
-     "home": 1,
-     "min": 41,
-     "v": 7
-    },
-    {
-     "date": "23/11",
-     "opp": "SA",
-     "home": 1,
-     "min": 38,
-     "v": 6
-    },
-    {
-     "date": "25/11",
-     "opp": "GS",
-     "home": 0,
-     "min": 39,
-     "v": 1
-    }
-   ],
-   "avg5": 4.0,
-   "min5": 38.0,
-   "proj_min": 37.6,
-   "opp_factor": 0.971,
-   "b2b": false,
-   "key_out": [],
-   "starter_share": 1.0,
-   "matchup": "MIN @ SAC"
-  },
-  {
-   "tier": "valor",
    "game_id": "401910057",
    "player_id": "3134908",
    "player": "Jakob Poeltl",
@@ -22233,139 +19803,6 @@
    "key_out": [],
    "starter_share": 1.0,
    "matchup": "BOS @ SA"
-  },
-  {
-   "tier": "valor",
-   "game_id": "401910060",
-   "player_id": "4065732",
-   "player": "De'Andre Hunter",
-   "team": "SAC",
-   "team_id": "23",
-   "opp": "MIN",
-   "pos": "F",
-   "stat": "PA",
-   "stat_name": "Pts+Ast",
-   "direction": "over",
-   "line": 15,
-   "label": "15+",
-   "avg10": 18.8,
-   "avgS": 17.4,
-   "proj": 18.9,
-   "min10": 37.1,
-   "last10": [
-    8,
-    16,
-    15,
-    17,
-    26,
-    11,
-    32,
-    22,
-    23,
-    18
-   ],
-   "last10_hit": [
-    false,
-    true,
-    true,
-    true,
-    true,
-    false,
-    true,
-    true,
-    true,
-    true
-   ],
-   "flags": [],
-   "h10": 8,
-   "n10": 10,
-   "r10": 0.8,
-   "hS": 11,
-   "nS": 16,
-   "rS": 0.6875,
-   "p_emp": 0.7077,
-   "p_model": 0.6678,
-   "prob": 0.6438,
-   "last10_games": [
-    {
-     "date": "02/11",
-     "opp": "DAL",
-     "home": 0,
-     "min": 36,
-     "v": 8
-    },
-    {
-     "date": "04/11",
-     "opp": "LAL",
-     "home": 1,
-     "min": 38,
-     "v": 16
-    },
-    {
-     "date": "08/11",
-     "opp": "MIA",
-     "home": 1,
-     "min": 31,
-     "v": 15
-    },
-    {
-     "date": "10/11",
-     "opp": "ORL",
-     "home": 1,
-     "min": 34,
-     "v": 17
-    },
-    {
-     "date": "13/11",
-     "opp": "POR",
-     "home": 1,
-     "min": 42,
-     "v": 26
-    },
-    {
-     "date": "18/11",
-     "opp": "PHX",
-     "home": 1,
-     "min": 35,
-     "v": 11
-    },
-    {
-     "date": "20/11",
-     "opp": "LAL",
-     "home": 0,
-     "min": 37,
-     "v": 32
-    },
-    {
-     "date": "21/11",
-     "opp": "BOS",
-     "home": 1,
-     "min": 41,
-     "v": 22
-    },
-    {
-     "date": "23/11",
-     "opp": "SA",
-     "home": 1,
-     "min": 38,
-     "v": 23
-    },
-    {
-     "date": "25/11",
-     "opp": "GS",
-     "home": 0,
-     "min": 39,
-     "v": 18
-    }
-   ],
-   "avg5": 21.2,
-   "min5": 38.0,
-   "proj_min": 37.6,
-   "opp_factor": 0.967,
-   "b2b": false,
-   "key_out": [],
-   "starter_share": 1.0,
-   "matchup": "MIN @ SAC"
   },
   {
    "tier": "valor",
@@ -23176,143 +20613,6 @@
    "key_out": [],
    "starter_share": 1.0,
    "matchup": "LAL @ MEM"
-  },
-  {
-   "tier": "valor",
-   "game_id": "401910060",
-   "player_id": "4433247",
-   "player": "Jonathan Kuminga",
-   "team": "MIN",
-   "team_id": "16",
-   "opp": "SAC",
-   "pos": "F",
-   "stat": "PRA",
-   "stat_name": "Pts+Reb+Ast",
-   "direction": "over",
-   "line": 20,
-   "label": "20+",
-   "avg10": 21.4,
-   "avgS": 21.4,
-   "proj": 22.9,
-   "min10": 31.7,
-   "last10": [
-    29,
-    4,
-    27,
-    17,
-    23,
-    29,
-    22,
-    24,
-    13,
-    26
-   ],
-   "last10_hit": [
-    true,
-    false,
-    true,
-    false,
-    true,
-    true,
-    true,
-    true,
-    false,
-    true
-   ],
-   "flags": [
-    "Sin LaMelo Ball"
-   ],
-   "h10": 7,
-   "n10": 10,
-   "r10": 0.7,
-   "hS": 13,
-   "nS": 19,
-   "rS": 0.6842,
-   "p_emp": 0.6754,
-   "p_model": 0.6231,
-   "prob": 0.6366,
-   "last10_games": [
-    {
-     "date": "06/11",
-     "opp": "NO",
-     "home": 0,
-     "min": 34,
-     "v": 29
-    },
-    {
-     "date": "08/11",
-     "opp": "UTAH",
-     "home": 1,
-     "min": 25,
-     "v": 4
-    },
-    {
-     "date": "12/11",
-     "opp": "DAL",
-     "home": 1,
-     "min": 24,
-     "v": 27
-    },
-    {
-     "date": "14/11",
-     "opp": "CHI",
-     "home": 1,
-     "min": 35,
-     "v": 17
-    },
-    {
-     "date": "16/11",
-     "opp": "POR",
-     "home": 1,
-     "min": 29,
-     "v": 23
-    },
-    {
-     "date": "19/11",
-     "opp": "NY",
-     "home": 1,
-     "min": 35,
-     "v": 29
-    },
-    {
-     "date": "21/11",
-     "opp": "MEM",
-     "home": 1,
-     "min": 37,
-     "v": 22
-    },
-    {
-     "date": "23/11",
-     "opp": "BKN",
-     "home": 1,
-     "min": 26,
-     "v": 24
-    },
-    {
-     "date": "25/11",
-     "opp": "OKC",
-     "home": 0,
-     "min": 32,
-     "v": 13
-    },
-    {
-     "date": "27/11",
-     "opp": "MEM",
-     "home": 1,
-     "min": 40,
-     "v": 26
-    }
-   ],
-   "avg5": 22.8,
-   "min5": 34.0,
-   "proj_min": 33.1,
-   "opp_factor": 1.021,
-   "b2b": false,
-   "key_out": [
-    "LaMelo Ball"
-   ],
-   "starter_share": 1.0,
-   "matchup": "MIN @ SAC"
   },
   {
    "tier": "valor",
@@ -25316,280 +22616,6 @@
    "matchup": "NO @ POR"
   },
   {
-   "tier": "valor",
-   "game_id": "401910060",
-   "player_id": "3136196",
-   "player": "Trey Lyles",
-   "team": "MIN",
-   "team_id": "16",
-   "opp": "SAC",
-   "pos": "F",
-   "stat": "PRA",
-   "stat_name": "Pts+Reb+Ast",
-   "direction": "over",
-   "line": 10,
-   "label": "10+",
-   "avg10": 12.4,
-   "avgS": 11.7,
-   "proj": 12.4,
-   "min10": 20.3,
-   "last10": [
-    17,
-    2,
-    8,
-    13,
-    19,
-    14,
-    7,
-    14,
-    20,
-    10
-   ],
-   "last10_hit": [
-    true,
-    false,
-    false,
-    true,
-    true,
-    true,
-    false,
-    true,
-    true,
-    true
-   ],
-   "flags": [
-    "Sin LaMelo Ball"
-   ],
-   "h10": 7,
-   "n10": 10,
-   "r10": 0.7,
-   "hS": 13,
-   "nS": 20,
-   "rS": 0.65,
-   "p_emp": 0.6571,
-   "p_model": 0.644,
-   "prob": 0.6483,
-   "last10_games": [
-    {
-     "date": "08/11",
-     "opp": "UTAH",
-     "home": 1,
-     "min": 21,
-     "v": 17
-    },
-    {
-     "date": "12/11",
-     "opp": "DAL",
-     "home": 1,
-     "min": 15,
-     "v": 2
-    },
-    {
-     "date": "14/11",
-     "opp": "CHI",
-     "home": 1,
-     "min": 19,
-     "v": 8
-    },
-    {
-     "date": "16/11",
-     "opp": "POR",
-     "home": 1,
-     "min": 19,
-     "v": 13
-    },
-    {
-     "date": "17/11",
-     "opp": "POR",
-     "home": 1,
-     "min": 31,
-     "v": 19
-    },
-    {
-     "date": "19/11",
-     "opp": "NY",
-     "home": 1,
-     "min": 16,
-     "v": 14
-    },
-    {
-     "date": "21/11",
-     "opp": "MEM",
-     "home": 1,
-     "min": 12,
-     "v": 7
-    },
-    {
-     "date": "23/11",
-     "opp": "BKN",
-     "home": 1,
-     "min": 24,
-     "v": 14
-    },
-    {
-     "date": "25/11",
-     "opp": "OKC",
-     "home": 0,
-     "min": 23,
-     "v": 20
-    },
-    {
-     "date": "27/11",
-     "opp": "MEM",
-     "home": 1,
-     "min": 23,
-     "v": 10
-    }
-   ],
-   "avg5": 13.0,
-   "min5": 19.6,
-   "proj_min": 19.9,
-   "opp_factor": 1.021,
-   "b2b": false,
-   "key_out": [
-    "LaMelo Ball"
-   ],
-   "starter_share": 0.0,
-   "matchup": "MIN @ SAC"
-  },
-  {
-   "tier": "valor",
-   "game_id": "401910060",
-   "player_id": "4397002",
-   "player": "Ayo Dosunmu",
-   "team": "MIN",
-   "team_id": "16",
-   "opp": "SAC",
-   "pos": "G",
-   "stat": "PA",
-   "stat_name": "Pts+Ast",
-   "direction": "over",
-   "line": 20,
-   "label": "20+",
-   "avg10": 22.9,
-   "avgS": 22.2,
-   "proj": 23.9,
-   "min10": 32.7,
-   "last10": [
-    27,
-    19,
-    24,
-    10,
-    35,
-    10,
-    21,
-    28,
-    20,
-    35
-   ],
-   "last10_hit": [
-    true,
-    false,
-    true,
-    false,
-    true,
-    false,
-    true,
-    true,
-    true,
-    true
-   ],
-   "flags": [
-    "Sin LaMelo Ball"
-   ],
-   "h10": 7,
-   "n10": 10,
-   "r10": 0.7,
-   "hS": 13,
-   "nS": 20,
-   "rS": 0.65,
-   "p_emp": 0.6704,
-   "p_model": 0.6533,
-   "prob": 0.6479,
-   "last10_games": [
-    {
-     "date": "08/11",
-     "opp": "UTAH",
-     "home": 1,
-     "min": 30,
-     "v": 27
-    },
-    {
-     "date": "12/11",
-     "opp": "DAL",
-     "home": 1,
-     "min": 27,
-     "v": 19
-    },
-    {
-     "date": "14/11",
-     "opp": "CHI",
-     "home": 1,
-     "min": 33,
-     "v": 24
-    },
-    {
-     "date": "16/11",
-     "opp": "POR",
-     "home": 1,
-     "min": 30,
-     "v": 10
-    },
-    {
-     "date": "17/11",
-     "opp": "POR",
-     "home": 1,
-     "min": 39,
-     "v": 35
-    },
-    {
-     "date": "19/11",
-     "opp": "NY",
-     "home": 1,
-     "min": 32,
-     "v": 10
-    },
-    {
-     "date": "21/11",
-     "opp": "MEM",
-     "home": 1,
-     "min": 34,
-     "v": 21
-    },
-    {
-     "date": "23/11",
-     "opp": "BKN",
-     "home": 1,
-     "min": 30,
-     "v": 28
-    },
-    {
-     "date": "25/11",
-     "opp": "OKC",
-     "home": 0,
-     "min": 35,
-     "v": 20
-    },
-    {
-     "date": "27/11",
-     "opp": "MEM",
-     "home": 1,
-     "min": 37,
-     "v": 35
-    }
-   ],
-   "avg5": 22.8,
-   "min5": 33.6,
-   "proj_min": 33.2,
-   "opp_factor": 1.028,
-   "b2b": false,
-   "key_out": [
-    "LaMelo Ball"
-   ],
-   "starter_share": 1.0,
-   "matchup": "MIN @ SAC"
-  },
-  {
    "tier": "alto",
    "game_id": "401910059",
    "player_id": "6589",
@@ -27059,139 +24085,6 @@
    ],
    "starter_share": 1.0,
    "matchup": "NO @ POR"
-  },
-  {
-   "tier": "alto",
-   "game_id": "401910060",
-   "player_id": "4065732",
-   "player": "De'Andre Hunter",
-   "team": "SAC",
-   "team_id": "23",
-   "opp": "MIN",
-   "pos": "F",
-   "stat": "PTS",
-   "stat_name": "Puntos",
-   "direction": "over",
-   "line": 15,
-   "label": "15+",
-   "avg10": 16.0,
-   "avgS": 15.2,
-   "proj": 16.5,
-   "min10": 37.1,
-   "last10": [
-    6,
-    14,
-    14,
-    15,
-    24,
-    7,
-    30,
-    20,
-    15,
-    15
-   ],
-   "last10_hit": [
-    false,
-    false,
-    false,
-    true,
-    true,
-    false,
-    true,
-    true,
-    true,
-    true
-   ],
-   "flags": [],
-   "h10": 6,
-   "n10": 10,
-   "r10": 0.6,
-   "hS": 9,
-   "nS": 16,
-   "rS": 0.5625,
-   "p_emp": 0.6059,
-   "p_model": 0.5329,
-   "prob": 0.5148,
-   "last10_games": [
-    {
-     "date": "02/11",
-     "opp": "DAL",
-     "home": 0,
-     "min": 36,
-     "v": 6
-    },
-    {
-     "date": "04/11",
-     "opp": "LAL",
-     "home": 1,
-     "min": 38,
-     "v": 14
-    },
-    {
-     "date": "08/11",
-     "opp": "MIA",
-     "home": 1,
-     "min": 31,
-     "v": 14
-    },
-    {
-     "date": "10/11",
-     "opp": "ORL",
-     "home": 1,
-     "min": 34,
-     "v": 15
-    },
-    {
-     "date": "13/11",
-     "opp": "POR",
-     "home": 1,
-     "min": 42,
-     "v": 24
-    },
-    {
-     "date": "18/11",
-     "opp": "PHX",
-     "home": 1,
-     "min": 35,
-     "v": 7
-    },
-    {
-     "date": "20/11",
-     "opp": "LAL",
-     "home": 0,
-     "min": 37,
-     "v": 30
-    },
-    {
-     "date": "21/11",
-     "opp": "BOS",
-     "home": 1,
-     "min": 41,
-     "v": 20
-    },
-    {
-     "date": "23/11",
-     "opp": "SA",
-     "home": 1,
-     "min": 38,
-     "v": 15
-    },
-    {
-     "date": "25/11",
-     "opp": "GS",
-     "home": 0,
-     "min": 39,
-     "v": 15
-    }
-   ],
-   "avg5": 17.4,
-   "min5": 38.0,
-   "proj_min": 37.6,
-   "opp_factor": 0.97,
-   "b2b": false,
-   "key_out": [],
-   "starter_share": 1.0,
-   "matchup": "MIN @ SAC"
   },
   {
    "tier": "alto",
@@ -30938,139 +27831,6 @@
   },
   {
    "tier": "alto",
-   "game_id": "401910060",
-   "player_id": "4065732",
-   "player": "De'Andre Hunter",
-   "team": "SAC",
-   "team_id": "23",
-   "opp": "MIN",
-   "pos": "F",
-   "stat": "PTS1Q",
-   "stat_name": "Puntos 1er cuarto",
-   "direction": "over",
-   "line": 4,
-   "label": "4+",
-   "avg10": 4.2,
-   "avgS": 4.0,
-   "proj": 3.9,
-   "min10": 37.1,
-   "last10": [
-    2,
-    8,
-    5,
-    7,
-    0,
-    3,
-    3,
-    7,
-    6,
-    1
-   ],
-   "last10_hit": [
-    false,
-    true,
-    true,
-    true,
-    false,
-    false,
-    false,
-    true,
-    true,
-    false
-   ],
-   "flags": [],
-   "h10": 5,
-   "n10": 10,
-   "r10": 0.5,
-   "hS": 8,
-   "nS": 16,
-   "rS": 0.5,
-   "p_emp": 0.4934,
-   "p_model": 0.4741,
-   "prob": 0.5255,
-   "last10_games": [
-    {
-     "date": "02/11",
-     "opp": "DAL",
-     "home": 0,
-     "min": 36,
-     "v": 2
-    },
-    {
-     "date": "04/11",
-     "opp": "LAL",
-     "home": 1,
-     "min": 38,
-     "v": 8
-    },
-    {
-     "date": "08/11",
-     "opp": "MIA",
-     "home": 1,
-     "min": 31,
-     "v": 5
-    },
-    {
-     "date": "10/11",
-     "opp": "ORL",
-     "home": 1,
-     "min": 34,
-     "v": 7
-    },
-    {
-     "date": "13/11",
-     "opp": "POR",
-     "home": 1,
-     "min": 42,
-     "v": 0
-    },
-    {
-     "date": "18/11",
-     "opp": "PHX",
-     "home": 1,
-     "min": 35,
-     "v": 3
-    },
-    {
-     "date": "20/11",
-     "opp": "LAL",
-     "home": 0,
-     "min": 37,
-     "v": 3
-    },
-    {
-     "date": "21/11",
-     "opp": "BOS",
-     "home": 1,
-     "min": 41,
-     "v": 7
-    },
-    {
-     "date": "23/11",
-     "opp": "SA",
-     "home": 1,
-     "min": 38,
-     "v": 6
-    },
-    {
-     "date": "25/11",
-     "opp": "GS",
-     "home": 0,
-     "min": 39,
-     "v": 1
-    }
-   ],
-   "avg5": 4.0,
-   "min5": 38.0,
-   "proj_min": 37.6,
-   "opp_factor": 0.971,
-   "b2b": false,
-   "key_out": [],
-   "starter_share": 1.0,
-   "matchup": "MIN @ SAC"
-  },
-  {
-   "tier": "alto",
    "game_id": "401910057",
    "player_id": "3134908",
    "player": "Jakob Poeltl",
@@ -32668,143 +29428,6 @@
    "key_out": [],
    "starter_share": 1.0,
    "matchup": "MIA @ CLE"
-  },
-  {
-   "tier": "alto",
-   "game_id": "401910060",
-   "player_id": "3136196",
-   "player": "Trey Lyles",
-   "team": "MIN",
-   "team_id": "16",
-   "opp": "SAC",
-   "pos": "F",
-   "stat": "RA",
-   "stat_name": "Reb+Ast",
-   "direction": "over",
-   "line": 5,
-   "label": "5+",
-   "avg10": 5.7,
-   "avgS": 5.3,
-   "proj": 5.6,
-   "min10": 20.3,
-   "last10": [
-    8,
-    0,
-    3,
-    4,
-    11,
-    6,
-    4,
-    5,
-    11,
-    5
-   ],
-   "last10_hit": [
-    true,
-    false,
-    false,
-    false,
-    true,
-    true,
-    false,
-    true,
-    true,
-    true
-   ],
-   "flags": [
-    "Sin LaMelo Ball"
-   ],
-   "h10": 6,
-   "n10": 10,
-   "r10": 0.6,
-   "hS": 10,
-   "nS": 20,
-   "rS": 0.5,
-   "p_emp": 0.5426,
-   "p_model": 0.5302,
-   "prob": 0.5101,
-   "last10_games": [
-    {
-     "date": "08/11",
-     "opp": "UTAH",
-     "home": 1,
-     "min": 21,
-     "v": 8
-    },
-    {
-     "date": "12/11",
-     "opp": "DAL",
-     "home": 1,
-     "min": 15,
-     "v": 0
-    },
-    {
-     "date": "14/11",
-     "opp": "CHI",
-     "home": 1,
-     "min": 19,
-     "v": 3
-    },
-    {
-     "date": "16/11",
-     "opp": "POR",
-     "home": 1,
-     "min": 19,
-     "v": 4
-    },
-    {
-     "date": "17/11",
-     "opp": "POR",
-     "home": 1,
-     "min": 31,
-     "v": 11
-    },
-    {
-     "date": "19/11",
-     "opp": "NY",
-     "home": 1,
-     "min": 16,
-     "v": 6
-    },
-    {
-     "date": "21/11",
-     "opp": "MEM",
-     "home": 1,
-     "min": 12,
-     "v": 4
-    },
-    {
-     "date": "23/11",
-     "opp": "BKN",
-     "home": 1,
-     "min": 24,
-     "v": 5
-    },
-    {
-     "date": "25/11",
-     "opp": "OKC",
-     "home": 0,
-     "min": 23,
-     "v": 11
-    },
-    {
-     "date": "27/11",
-     "opp": "MEM",
-     "home": 1,
-     "min": 23,
-     "v": 5
-    }
-   ],
-   "avg5": 6.2,
-   "min5": 19.6,
-   "proj_min": 19.9,
-   "opp_factor": 1.005,
-   "b2b": false,
-   "key_out": [
-    "LaMelo Ball"
-   ],
-   "starter_share": 0.0,
-   "matchup": "MIN @ SAC"
   },
   {
    "tier": "alto",
@@ -37491,6 +34114,3963 @@
   },
   {
    "tier": "alto",
+   "game_id": "401910057",
+   "player_id": "4431767",
+   "player": "Christian Braun",
+   "team": "DEN",
+   "team_id": "7",
+   "opp": "TOR",
+   "pos": "G",
+   "stat": "3PM",
+   "stat_name": "Triples",
+   "direction": "over",
+   "line": 2,
+   "label": "2+",
+   "avg10": 1.7,
+   "avgS": 1.8,
+   "proj": 1.8,
+   "min10": 32.4,
+   "last10": [
+    0,
+    0,
+    2,
+    1,
+    2,
+    1,
+    3,
+    3,
+    3,
+    2
+   ],
+   "last10_hit": [
+    false,
+    false,
+    true,
+    false,
+    true,
+    false,
+    true,
+    true,
+    true,
+    true
+   ],
+   "flags": [],
+   "h10": 6,
+   "n10": 10,
+   "r10": 0.6,
+   "hS": 8,
+   "nS": 17,
+   "rS": 0.4706,
+   "p_emp": 0.5375,
+   "p_model": 0.504,
+   "prob": 0.4563,
+   "last10_games": [
+    {
+     "date": "07/11",
+     "opp": "IND",
+     "home": 0,
+     "min": 29,
+     "v": 0
+    },
+    {
+     "date": "09/11",
+     "opp": "HOU",
+     "home": 0,
+     "min": 32,
+     "v": 0
+    },
+    {
+     "date": "11/11",
+     "opp": "MEM",
+     "home": 0,
+     "min": 37,
+     "v": 2
+    },
+    {
+     "date": "14/11",
+     "opp": "NO",
+     "home": 0,
+     "min": 28,
+     "v": 1
+    },
+    {
+     "date": "16/11",
+     "opp": "PHX",
+     "home": 1,
+     "min": 33,
+     "v": 2
+    },
+    {
+     "date": "18/11",
+     "opp": "BOS",
+     "home": 1,
+     "min": 35,
+     "v": 1
+    },
+    {
+     "date": "20/11",
+     "opp": "HOU",
+     "home": 1,
+     "min": 31,
+     "v": 3
+    },
+    {
+     "date": "22/11",
+     "opp": "CHI",
+     "home": 0,
+     "min": 38,
+     "v": 3
+    },
+    {
+     "date": "24/11",
+     "opp": "DAL",
+     "home": 1,
+     "min": 29,
+     "v": 3
+    },
+    {
+     "date": "27/11",
+     "opp": "UTAH",
+     "home": 0,
+     "min": 32,
+     "v": 2
+    }
+   ],
+   "avg5": 2.4,
+   "min5": 33.0,
+   "proj_min": 32.8,
+   "opp_factor": 0.97,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 1.0,
+   "matchup": "DEN @ TOR"
+  },
+  {
+   "tier": "alto",
+   "game_id": "401910056",
+   "player_id": "4701230",
+   "player": "Jalen Johnson",
+   "team": "ATL",
+   "team_id": "1",
+   "opp": "NY",
+   "pos": "F",
+   "stat": "PRA",
+   "stat_name": "Pts+Reb+Ast",
+   "direction": "over",
+   "line": 35,
+   "label": "35+",
+   "avg10": 34.2,
+   "avgS": 35.5,
+   "proj": 33.7,
+   "min10": 34.7,
+   "last10": [
+    32,
+    24,
+    43,
+    26,
+    48,
+    30,
+    39,
+    38,
+    23,
+    39
+   ],
+   "last10_hit": [
+    false,
+    false,
+    true,
+    false,
+    true,
+    false,
+    true,
+    true,
+    false,
+    true
+   ],
+   "flags": [],
+   "h10": 5,
+   "n10": 10,
+   "r10": 0.5,
+   "hS": 7,
+   "nS": 15,
+   "rS": 0.4667,
+   "p_emp": 0.4944,
+   "p_model": 0.4132,
+   "prob": 0.4306,
+   "last10_games": [
+    {
+     "date": "29/10",
+     "opp": "CLE",
+     "home": 1,
+     "min": 34,
+     "v": 32
+    },
+    {
+     "date": "31/10",
+     "opp": "NO",
+     "home": 0,
+     "min": 28,
+     "v": 24
+    },
+    {
+     "date": "07/11",
+     "opp": "BKN",
+     "home": 1,
+     "min": 36,
+     "v": 43
+    },
+    {
+     "date": "09/11",
+     "opp": "LAL",
+     "home": 1,
+     "min": 38,
+     "v": 26
+    },
+    {
+     "date": "13/11",
+     "opp": "CHI",
+     "home": 0,
+     "min": 40,
+     "v": 48
+    },
+    {
+     "date": "15/11",
+     "opp": "MIL",
+     "home": 0,
+     "min": 35,
+     "v": 30
+    },
+    {
+     "date": "18/11",
+     "opp": "OKC",
+     "home": 0,
+     "min": 34,
+     "v": 39
+    },
+    {
+     "date": "20/11",
+     "opp": "CHA",
+     "home": 1,
+     "min": 36,
+     "v": 38
+    },
+    {
+     "date": "22/11",
+     "opp": "DET",
+     "home": 1,
+     "min": 30,
+     "v": 23
+    },
+    {
+     "date": "27/11",
+     "opp": "BOS",
+     "home": 0,
+     "min": 36,
+     "v": 39
+    }
+   ],
+   "avg5": 33.8,
+   "min5": 34.2,
+   "proj_min": 34.4,
+   "opp_factor": 0.959,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 1.0,
+   "matchup": "ATL @ NY"
+  },
+  {
+   "tier": "alto",
+   "game_id": "401910056",
+   "player_id": "4397020",
+   "player": "Luguentz Dort",
+   "team": "ATL",
+   "team_id": "1",
+   "opp": "NY",
+   "pos": "G",
+   "stat": "3PM",
+   "stat_name": "Triples",
+   "direction": "over",
+   "line": 2,
+   "label": "2+",
+   "avg10": 1.7,
+   "avgS": 1.6,
+   "proj": 1.6,
+   "min10": 25.3,
+   "last10": [
+    2,
+    5,
+    1,
+    1,
+    1,
+    0,
+    3,
+    0,
+    2,
+    2
+   ],
+   "last10_hit": [
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    true,
+    false,
+    true,
+    true
+   ],
+   "flags": [],
+   "h10": 5,
+   "n10": 10,
+   "r10": 0.5,
+   "hS": 8,
+   "nS": 18,
+   "rS": 0.4444,
+   "p_emp": 0.4747,
+   "p_model": 0.4596,
+   "prob": 0.4569,
+   "last10_games": [
+    {
+     "date": "04/11",
+     "opp": "WSH",
+     "home": 0,
+     "min": 31,
+     "v": 2
+    },
+    {
+     "date": "06/11",
+     "opp": "WSH",
+     "home": 1,
+     "min": 32,
+     "v": 5
+    },
+    {
+     "date": "07/11",
+     "opp": "BKN",
+     "home": 1,
+     "min": 20,
+     "v": 1
+    },
+    {
+     "date": "09/11",
+     "opp": "LAL",
+     "home": 1,
+     "min": 18,
+     "v": 1
+    },
+    {
+     "date": "13/11",
+     "opp": "CHI",
+     "home": 0,
+     "min": 20,
+     "v": 1
+    },
+    {
+     "date": "15/11",
+     "opp": "MIL",
+     "home": 0,
+     "min": 18,
+     "v": 0
+    },
+    {
+     "date": "18/11",
+     "opp": "OKC",
+     "home": 0,
+     "min": 31,
+     "v": 3
+    },
+    {
+     "date": "20/11",
+     "opp": "CHA",
+     "home": 1,
+     "min": 23,
+     "v": 0
+    },
+    {
+     "date": "22/11",
+     "opp": "DET",
+     "home": 1,
+     "min": 31,
+     "v": 2
+    },
+    {
+     "date": "27/11",
+     "opp": "BOS",
+     "home": 0,
+     "min": 29,
+     "v": 2
+    }
+   ],
+   "avg5": 1.4,
+   "min5": 26.4,
+   "proj_min": 26.0,
+   "opp_factor": 0.972,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 0.2,
+   "matchup": "ATL @ NY"
+  },
+  {
+   "tier": "alto",
+   "game_id": "401910056",
+   "player_id": "4869342",
+   "player": "Dyson Daniels",
+   "team": "ATL",
+   "team_id": "1",
+   "opp": "NY",
+   "pos": "G",
+   "stat": "PRA",
+   "stat_name": "Pts+Reb+Ast",
+   "direction": "over",
+   "line": 25,
+   "label": "25+",
+   "avg10": 25.5,
+   "avgS": 22.8,
+   "proj": 23.4,
+   "min10": 34.2,
+   "last10": [
+    32,
+    34,
+    26,
+    24,
+    19,
+    24,
+    24,
+    29,
+    27,
+    16
+   ],
+   "last10_hit": [
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    true,
+    true,
+    false
+   ],
+   "flags": [],
+   "h10": 5,
+   "n10": 10,
+   "r10": 0.5,
+   "hS": 8,
+   "nS": 18,
+   "rS": 0.4444,
+   "p_emp": 0.4378,
+   "p_model": 0.389,
+   "prob": 0.4401,
+   "last10_games": [
+    {
+     "date": "04/11",
+     "opp": "WSH",
+     "home": 0,
+     "min": 34,
+     "v": 32
+    },
+    {
+     "date": "06/11",
+     "opp": "WSH",
+     "home": 1,
+     "min": 35,
+     "v": 34
+    },
+    {
+     "date": "07/11",
+     "opp": "BKN",
+     "home": 1,
+     "min": 31,
+     "v": 26
+    },
+    {
+     "date": "09/11",
+     "opp": "LAL",
+     "home": 1,
+     "min": 31,
+     "v": 24
+    },
+    {
+     "date": "13/11",
+     "opp": "CHI",
+     "home": 0,
+     "min": 36,
+     "v": 19
+    },
+    {
+     "date": "15/11",
+     "opp": "MIL",
+     "home": 0,
+     "min": 27,
+     "v": 24
+    },
+    {
+     "date": "18/11",
+     "opp": "OKC",
+     "home": 0,
+     "min": 37,
+     "v": 24
+    },
+    {
+     "date": "20/11",
+     "opp": "CHA",
+     "home": 1,
+     "min": 35,
+     "v": 29
+    },
+    {
+     "date": "22/11",
+     "opp": "DET",
+     "home": 1,
+     "min": 39,
+     "v": 27
+    },
+    {
+     "date": "27/11",
+     "opp": "BOS",
+     "home": 0,
+     "min": 37,
+     "v": 16
+    }
+   ],
+   "avg5": 24.0,
+   "min5": 35.0,
+   "proj_min": 34.7,
+   "opp_factor": 0.959,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 1.0,
+   "matchup": "ATL @ NY"
+  },
+  {
+   "tier": "seguro",
+   "game_id": "401910060",
+   "player_id": "4431671",
+   "player": "Jaden McDaniels",
+   "team": "MIN",
+   "team_id": "16",
+   "opp": "SAC",
+   "pos": "F",
+   "stat": "PTS",
+   "stat_name": "Puntos",
+   "direction": "over",
+   "line": 10,
+   "label": "10+",
+   "avg10": 20.6,
+   "avgS": 18.9,
+   "proj": 20.6,
+   "min10": 33.8,
+   "last10": [
+    16,
+    16,
+    18,
+    13,
+    22,
+    17,
+    25,
+    34,
+    32,
+    13
+   ],
+   "last10_hit": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "flags": [
+    "Sin LaMelo Ball"
+   ],
+   "h10": 10,
+   "n10": 10,
+   "r10": 1.0,
+   "hS": 20,
+   "nS": 20,
+   "rS": 1.0,
+   "p_emp": 0.9296,
+   "p_model": 0.9369,
+   "prob": 0.9549,
+   "last10_games": [
+    {
+     "date": "08/11",
+     "opp": "UTAH",
+     "home": 1,
+     "min": 33,
+     "v": 16
+    },
+    {
+     "date": "12/11",
+     "opp": "DAL",
+     "home": 1,
+     "min": 25,
+     "v": 16
+    },
+    {
+     "date": "14/11",
+     "opp": "CHI",
+     "home": 1,
+     "min": 37,
+     "v": 18
+    },
+    {
+     "date": "16/11",
+     "opp": "POR",
+     "home": 1,
+     "min": 31,
+     "v": 13
+    },
+    {
+     "date": "17/11",
+     "opp": "POR",
+     "home": 1,
+     "min": 37,
+     "v": 22
+    },
+    {
+     "date": "19/11",
+     "opp": "NY",
+     "home": 1,
+     "min": 39,
+     "v": 17
+    },
+    {
+     "date": "21/11",
+     "opp": "MEM",
+     "home": 1,
+     "min": 36,
+     "v": 25
+    },
+    {
+     "date": "23/11",
+     "opp": "BKN",
+     "home": 1,
+     "min": 34,
+     "v": 34
+    },
+    {
+     "date": "25/11",
+     "opp": "OKC",
+     "home": 0,
+     "min": 37,
+     "v": 32
+    },
+    {
+     "date": "27/11",
+     "opp": "MEM",
+     "home": 1,
+     "min": 29,
+     "v": 13
+    }
+   ],
+   "avg5": 24.2,
+   "min5": 35.0,
+   "proj_min": 34.5,
+   "opp_factor": 1.03,
+   "b2b": false,
+   "key_out": [
+    "LaMelo Ball"
+   ],
+   "starter_share": 1.0,
+   "matchup": "MIN @ SAC"
+  },
+  {
+   "tier": "seguro",
+   "game_id": "401910060",
+   "player_id": "4431671",
+   "player": "Jaden McDaniels",
+   "team": "MIN",
+   "team_id": "16",
+   "opp": "SAC",
+   "pos": "F",
+   "stat": "PR",
+   "stat_name": "Pts+Reb",
+   "direction": "over",
+   "line": 15,
+   "label": "15+",
+   "avg10": 27.4,
+   "avgS": 25.3,
+   "proj": 27.3,
+   "min10": 33.8,
+   "last10": [
+    22,
+    25,
+    23,
+    19,
+    27,
+    21,
+    30,
+    44,
+    42,
+    21
+   ],
+   "last10_hit": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "flags": [
+    "Sin LaMelo Ball"
+   ],
+   "h10": 10,
+   "n10": 10,
+   "r10": 1.0,
+   "hS": 20,
+   "nS": 20,
+   "rS": 1.0,
+   "p_emp": 0.9296,
+   "p_model": 0.9275,
+   "prob": 0.9478,
+   "last10_games": [
+    {
+     "date": "08/11",
+     "opp": "UTAH",
+     "home": 1,
+     "min": 33,
+     "v": 22
+    },
+    {
+     "date": "12/11",
+     "opp": "DAL",
+     "home": 1,
+     "min": 25,
+     "v": 25
+    },
+    {
+     "date": "14/11",
+     "opp": "CHI",
+     "home": 1,
+     "min": 37,
+     "v": 23
+    },
+    {
+     "date": "16/11",
+     "opp": "POR",
+     "home": 1,
+     "min": 31,
+     "v": 19
+    },
+    {
+     "date": "17/11",
+     "opp": "POR",
+     "home": 1,
+     "min": 37,
+     "v": 27
+    },
+    {
+     "date": "19/11",
+     "opp": "NY",
+     "home": 1,
+     "min": 39,
+     "v": 21
+    },
+    {
+     "date": "21/11",
+     "opp": "MEM",
+     "home": 1,
+     "min": 36,
+     "v": 30
+    },
+    {
+     "date": "23/11",
+     "opp": "BKN",
+     "home": 1,
+     "min": 34,
+     "v": 44
+    },
+    {
+     "date": "25/11",
+     "opp": "OKC",
+     "home": 0,
+     "min": 37,
+     "v": 42
+    },
+    {
+     "date": "27/11",
+     "opp": "MEM",
+     "home": 1,
+     "min": 29,
+     "v": 21
+    }
+   ],
+   "avg5": 31.6,
+   "min5": 35.0,
+   "proj_min": 34.5,
+   "opp_factor": 1.021,
+   "b2b": false,
+   "key_out": [
+    "LaMelo Ball"
+   ],
+   "starter_share": 1.0,
+   "matchup": "MIN @ SAC"
+  },
+  {
+   "tier": "seguro",
+   "game_id": "401910060",
+   "player_id": "4433247",
+   "player": "Jonathan Kuminga",
+   "team": "MIN",
+   "team_id": "16",
+   "opp": "SAC",
+   "pos": "F",
+   "stat": "PR",
+   "stat_name": "Pts+Reb",
+   "direction": "over",
+   "line": 10,
+   "label": "10+",
+   "avg10": 19.0,
+   "avgS": 18.7,
+   "proj": 20.2,
+   "min10": 31.7,
+   "last10": [
+    25,
+    4,
+    22,
+    14,
+    22,
+    26,
+    20,
+    20,
+    12,
+    25
+   ],
+   "last10_hit": [
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "flags": [
+    "Sin LaMelo Ball"
+   ],
+   "h10": 9,
+   "n10": 10,
+   "r10": 0.9,
+   "hS": 17,
+   "nS": 19,
+   "rS": 0.8947,
+   "p_emp": 0.8485,
+   "p_model": 0.9391,
+   "prob": 0.9455,
+   "last10_games": [
+    {
+     "date": "06/11",
+     "opp": "NO",
+     "home": 0,
+     "min": 34,
+     "v": 25
+    },
+    {
+     "date": "08/11",
+     "opp": "UTAH",
+     "home": 1,
+     "min": 25,
+     "v": 4
+    },
+    {
+     "date": "12/11",
+     "opp": "DAL",
+     "home": 1,
+     "min": 24,
+     "v": 22
+    },
+    {
+     "date": "14/11",
+     "opp": "CHI",
+     "home": 1,
+     "min": 35,
+     "v": 14
+    },
+    {
+     "date": "16/11",
+     "opp": "POR",
+     "home": 1,
+     "min": 29,
+     "v": 22
+    },
+    {
+     "date": "19/11",
+     "opp": "NY",
+     "home": 1,
+     "min": 35,
+     "v": 26
+    },
+    {
+     "date": "21/11",
+     "opp": "MEM",
+     "home": 1,
+     "min": 37,
+     "v": 20
+    },
+    {
+     "date": "23/11",
+     "opp": "BKN",
+     "home": 1,
+     "min": 26,
+     "v": 20
+    },
+    {
+     "date": "25/11",
+     "opp": "OKC",
+     "home": 0,
+     "min": 32,
+     "v": 12
+    },
+    {
+     "date": "27/11",
+     "opp": "MEM",
+     "home": 1,
+     "min": 40,
+     "v": 25
+    }
+   ],
+   "avg5": 20.6,
+   "min5": 34.0,
+   "proj_min": 33.1,
+   "opp_factor": 1.021,
+   "b2b": false,
+   "key_out": [
+    "LaMelo Ball"
+   ],
+   "starter_share": 1.0,
+   "matchup": "MIN @ SAC"
+  },
+  {
+   "tier": "seguro",
+   "game_id": "401910060",
+   "player_id": "3032976",
+   "player": "Rudy Gobert",
+   "team": "MIN",
+   "team_id": "16",
+   "opp": "SAC",
+   "pos": "C",
+   "stat": "PRA",
+   "stat_name": "Pts+Reb+Ast",
+   "direction": "over",
+   "line": 10,
+   "label": "10+",
+   "avg10": 19.2,
+   "avgS": 19.9,
+   "proj": 20.8,
+   "min10": 29.6,
+   "last10": [
+    27,
+    16,
+    15,
+    36,
+    6,
+    16,
+    20,
+    16,
+    16,
+    24
+   ],
+   "last10_hit": [
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "flags": [
+    "Sin LaMelo Ball"
+   ],
+   "h10": 9,
+   "n10": 10,
+   "r10": 0.9,
+   "hS": 17,
+   "nS": 19,
+   "rS": 0.8947,
+   "p_emp": 0.8418,
+   "p_model": 0.9336,
+   "prob": 0.9433,
+   "last10_games": [
+    {
+     "date": "08/11",
+     "opp": "UTAH",
+     "home": 1,
+     "min": 31,
+     "v": 27
+    },
+    {
+     "date": "12/11",
+     "opp": "DAL",
+     "home": 1,
+     "min": 23,
+     "v": 16
+    },
+    {
+     "date": "14/11",
+     "opp": "CHI",
+     "home": 1,
+     "min": 27,
+     "v": 15
+    },
+    {
+     "date": "16/11",
+     "opp": "POR",
+     "home": 1,
+     "min": 32,
+     "v": 36
+    },
+    {
+     "date": "17/11",
+     "opp": "POR",
+     "home": 1,
+     "min": 22,
+     "v": 6
+    },
+    {
+     "date": "19/11",
+     "opp": "NY",
+     "home": 1,
+     "min": 35,
+     "v": 16
+    },
+    {
+     "date": "21/11",
+     "opp": "MEM",
+     "home": 1,
+     "min": 32,
+     "v": 20
+    },
+    {
+     "date": "23/11",
+     "opp": "BKN",
+     "home": 1,
+     "min": 27,
+     "v": 16
+    },
+    {
+     "date": "25/11",
+     "opp": "OKC",
+     "home": 0,
+     "min": 32,
+     "v": 16
+    },
+    {
+     "date": "27/11",
+     "opp": "MEM",
+     "home": 1,
+     "min": 35,
+     "v": 24
+    }
+   ],
+   "avg5": 18.4,
+   "min5": 32.2,
+   "proj_min": 31.2,
+   "opp_factor": 1.021,
+   "b2b": false,
+   "key_out": [
+    "LaMelo Ball"
+   ],
+   "starter_share": 1.0,
+   "matchup": "MIN @ SAC"
+  },
+  {
+   "tier": "seguro",
+   "game_id": "401910060",
+   "player_id": "3155942",
+   "player": "Domantas Sabonis",
+   "team": "SAC",
+   "team_id": "23",
+   "opp": "MIN",
+   "pos": "F",
+   "stat": "RA",
+   "stat_name": "Reb+Ast",
+   "direction": "over",
+   "line": 10,
+   "label": "10+",
+   "avg10": 17.0,
+   "avgS": 18.8,
+   "proj": 17.2,
+   "min10": 31.5,
+   "last10": [
+    18,
+    17,
+    7,
+    17,
+    16,
+    21,
+    17,
+    21,
+    20,
+    16
+   ],
+   "last10_hit": [
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "flags": [
+    "Sin Zach LaVine"
+   ],
+   "h10": 9,
+   "n10": 10,
+   "r10": 0.9,
+   "hS": 16,
+   "nS": 17,
+   "rS": 0.9412,
+   "p_emp": 0.8731,
+   "p_model": 0.9293,
+   "prob": 0.9399,
+   "last10_games": [
+    {
+     "date": "04/11",
+     "opp": "LAL",
+     "home": 1,
+     "min": 35,
+     "v": 18
+    },
+    {
+     "date": "06/11",
+     "opp": "SA",
+     "home": 1,
+     "min": 31,
+     "v": 17
+    },
+    {
+     "date": "10/11",
+     "opp": "ORL",
+     "home": 1,
+     "min": 24,
+     "v": 7
+    },
+    {
+     "date": "13/11",
+     "opp": "POR",
+     "home": 1,
+     "min": 35,
+     "v": 17
+    },
+    {
+     "date": "15/11",
+     "opp": "OKC",
+     "home": 1,
+     "min": 29,
+     "v": 16
+    },
+    {
+     "date": "18/11",
+     "opp": "PHX",
+     "home": 1,
+     "min": 24,
+     "v": 21
+    },
+    {
+     "date": "20/11",
+     "opp": "LAL",
+     "home": 0,
+     "min": 38,
+     "v": 17
+    },
+    {
+     "date": "21/11",
+     "opp": "BOS",
+     "home": 1,
+     "min": 32,
+     "v": 21
+    },
+    {
+     "date": "23/11",
+     "opp": "SA",
+     "home": 1,
+     "min": 30,
+     "v": 20
+    },
+    {
+     "date": "25/11",
+     "opp": "GS",
+     "home": 0,
+     "min": 37,
+     "v": 16
+    }
+   ],
+   "avg5": 19.0,
+   "min5": 32.2,
+   "proj_min": 31.9,
+   "opp_factor": 0.973,
+   "b2b": false,
+   "key_out": [
+    "Zach LaVine"
+   ],
+   "starter_share": 1.0,
+   "matchup": "MIN @ SAC"
+  },
+  {
+   "tier": "seguro",
+   "game_id": "401910060",
+   "player_id": "5142620",
+   "player": "Darius Acuff Jr.",
+   "team": "SAC",
+   "team_id": "23",
+   "opp": "MIN",
+   "pos": "G",
+   "stat": "PR",
+   "stat_name": "Pts+Reb",
+   "direction": "over",
+   "line": 15,
+   "label": "15+",
+   "avg10": 26.7,
+   "avgS": 27.9,
+   "proj": 26.3,
+   "min10": 36.1,
+   "last10": [
+    25,
+    37,
+    33,
+    21,
+    26,
+    40,
+    19,
+    27,
+    13,
+    26
+   ],
+   "last10_hit": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true
+   ],
+   "flags": [
+    "Sin Zach LaVine"
+   ],
+   "h10": 9,
+   "n10": 10,
+   "r10": 0.9,
+   "hS": 17,
+   "nS": 18,
+   "rS": 0.9444,
+   "p_emp": 0.8562,
+   "p_model": 0.9068,
+   "prob": 0.9359,
+   "last10_games": [
+    {
+     "date": "06/11",
+     "opp": "SA",
+     "home": 1,
+     "min": 33,
+     "v": 25
+    },
+    {
+     "date": "08/11",
+     "opp": "MIA",
+     "home": 1,
+     "min": 39,
+     "v": 37
+    },
+    {
+     "date": "10/11",
+     "opp": "ORL",
+     "home": 1,
+     "min": 40,
+     "v": 33
+    },
+    {
+     "date": "13/11",
+     "opp": "POR",
+     "home": 1,
+     "min": 35,
+     "v": 21
+    },
+    {
+     "date": "15/11",
+     "opp": "OKC",
+     "home": 1,
+     "min": 33,
+     "v": 26
+    },
+    {
+     "date": "18/11",
+     "opp": "PHX",
+     "home": 1,
+     "min": 35,
+     "v": 40
+    },
+    {
+     "date": "20/11",
+     "opp": "LAL",
+     "home": 0,
+     "min": 36,
+     "v": 19
+    },
+    {
+     "date": "21/11",
+     "opp": "BOS",
+     "home": 1,
+     "min": 40,
+     "v": 27
+    },
+    {
+     "date": "23/11",
+     "opp": "SA",
+     "home": 1,
+     "min": 33,
+     "v": 13
+    },
+    {
+     "date": "25/11",
+     "opp": "GS",
+     "home": 0,
+     "min": 37,
+     "v": 26
+    }
+   ],
+   "avg5": 25.0,
+   "min5": 36.2,
+   "proj_min": 36.2,
+   "opp_factor": 0.973,
+   "b2b": false,
+   "key_out": [
+    "Zach LaVine"
+   ],
+   "starter_share": 1.0,
+   "matchup": "MIN @ SAC"
+  },
+  {
+   "tier": "seguro",
+   "game_id": "401910060",
+   "player_id": "4397002",
+   "player": "Ayo Dosunmu",
+   "team": "MIN",
+   "team_id": "16",
+   "opp": "SAC",
+   "pos": "G",
+   "stat": "PRA",
+   "stat_name": "Pts+Reb+Ast",
+   "direction": "over",
+   "line": 15,
+   "label": "15+",
+   "avg10": 26.4,
+   "avgS": 26.5,
+   "proj": 28.0,
+   "min10": 32.7,
+   "last10": [
+    31,
+    21,
+    28,
+    15,
+    39,
+    14,
+    23,
+    31,
+    23,
+    39
+   ],
+   "last10_hit": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    true
+   ],
+   "flags": [
+    "Sin LaMelo Ball"
+   ],
+   "h10": 9,
+   "n10": 10,
+   "r10": 0.9,
+   "hS": 18,
+   "nS": 20,
+   "rS": 0.9,
+   "p_emp": 0.8458,
+   "p_model": 0.9212,
+   "prob": 0.9334,
+   "last10_games": [
+    {
+     "date": "08/11",
+     "opp": "UTAH",
+     "home": 1,
+     "min": 30,
+     "v": 31
+    },
+    {
+     "date": "12/11",
+     "opp": "DAL",
+     "home": 1,
+     "min": 27,
+     "v": 21
+    },
+    {
+     "date": "14/11",
+     "opp": "CHI",
+     "home": 1,
+     "min": 33,
+     "v": 28
+    },
+    {
+     "date": "16/11",
+     "opp": "POR",
+     "home": 1,
+     "min": 30,
+     "v": 15
+    },
+    {
+     "date": "17/11",
+     "opp": "POR",
+     "home": 1,
+     "min": 39,
+     "v": 39
+    },
+    {
+     "date": "19/11",
+     "opp": "NY",
+     "home": 1,
+     "min": 32,
+     "v": 14
+    },
+    {
+     "date": "21/11",
+     "opp": "MEM",
+     "home": 1,
+     "min": 34,
+     "v": 23
+    },
+    {
+     "date": "23/11",
+     "opp": "BKN",
+     "home": 1,
+     "min": 30,
+     "v": 31
+    },
+    {
+     "date": "25/11",
+     "opp": "OKC",
+     "home": 0,
+     "min": 35,
+     "v": 23
+    },
+    {
+     "date": "27/11",
+     "opp": "MEM",
+     "home": 1,
+     "min": 37,
+     "v": 39
+    }
+   ],
+   "avg5": 26.0,
+   "min5": 33.6,
+   "proj_min": 33.2,
+   "opp_factor": 1.021,
+   "b2b": false,
+   "key_out": [
+    "LaMelo Ball"
+   ],
+   "starter_share": 1.0,
+   "matchup": "MIN @ SAC"
+  },
+  {
+   "tier": "seguro",
+   "game_id": "401910060",
+   "player_id": "5142620",
+   "player": "Darius Acuff Jr.",
+   "team": "SAC",
+   "team_id": "23",
+   "opp": "MIN",
+   "pos": "G",
+   "stat": "PRA",
+   "stat_name": "Pts+Reb+Ast",
+   "direction": "over",
+   "line": 20,
+   "label": "20+",
+   "avg10": 34.2,
+   "avgS": 35.2,
+   "proj": 33.4,
+   "min10": 36.1,
+   "last10": [
+    33,
+    47,
+    39,
+    27,
+    32,
+    46,
+    31,
+    35,
+    17,
+    35
+   ],
+   "last10_hit": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true
+   ],
+   "flags": [
+    "Sin Zach LaVine"
+   ],
+   "h10": 9,
+   "n10": 10,
+   "r10": 0.9,
+   "hS": 16,
+   "nS": 18,
+   "rS": 0.8889,
+   "p_emp": 0.8285,
+   "p_model": 0.9128,
+   "prob": 0.9272,
+   "last10_games": [
+    {
+     "date": "06/11",
+     "opp": "SA",
+     "home": 1,
+     "min": 33,
+     "v": 33
+    },
+    {
+     "date": "08/11",
+     "opp": "MIA",
+     "home": 1,
+     "min": 39,
+     "v": 47
+    },
+    {
+     "date": "10/11",
+     "opp": "ORL",
+     "home": 1,
+     "min": 40,
+     "v": 39
+    },
+    {
+     "date": "13/11",
+     "opp": "POR",
+     "home": 1,
+     "min": 35,
+     "v": 27
+    },
+    {
+     "date": "15/11",
+     "opp": "OKC",
+     "home": 1,
+     "min": 33,
+     "v": 32
+    },
+    {
+     "date": "18/11",
+     "opp": "PHX",
+     "home": 1,
+     "min": 35,
+     "v": 46
+    },
+    {
+     "date": "20/11",
+     "opp": "LAL",
+     "home": 0,
+     "min": 36,
+     "v": 31
+    },
+    {
+     "date": "21/11",
+     "opp": "BOS",
+     "home": 1,
+     "min": 40,
+     "v": 35
+    },
+    {
+     "date": "23/11",
+     "opp": "SA",
+     "home": 1,
+     "min": 33,
+     "v": 17
+    },
+    {
+     "date": "25/11",
+     "opp": "GS",
+     "home": 0,
+     "min": 37,
+     "v": 35
+    }
+   ],
+   "avg5": 32.8,
+   "min5": 36.2,
+   "proj_min": 36.2,
+   "opp_factor": 0.971,
+   "b2b": false,
+   "key_out": [
+    "Zach LaVine"
+   ],
+   "starter_share": 1.0,
+   "matchup": "MIN @ SAC"
+  },
+  {
+   "tier": "seguro",
+   "game_id": "401910060",
+   "player_id": "3155942",
+   "player": "Domantas Sabonis",
+   "team": "SAC",
+   "team_id": "23",
+   "opp": "MIN",
+   "pos": "F",
+   "stat": "REB",
+   "stat_name": "Rebotes",
+   "direction": "over",
+   "line": 7,
+   "label": "7+",
+   "avg10": 12.4,
+   "avgS": 13.3,
+   "proj": 12.3,
+   "min10": 31.5,
+   "last10": [
+    17,
+    12,
+    2,
+    12,
+    13,
+    13,
+    16,
+    17,
+    12,
+    10
+   ],
+   "last10_hit": [
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "flags": [
+    "Sin Zach LaVine"
+   ],
+   "h10": 9,
+   "n10": 10,
+   "r10": 0.9,
+   "hS": 16,
+   "nS": 17,
+   "rS": 0.9412,
+   "p_emp": 0.8731,
+   "p_model": 0.9128,
+   "prob": 0.9196,
+   "last10_games": [
+    {
+     "date": "04/11",
+     "opp": "LAL",
+     "home": 1,
+     "min": 35,
+     "v": 17
+    },
+    {
+     "date": "06/11",
+     "opp": "SA",
+     "home": 1,
+     "min": 31,
+     "v": 12
+    },
+    {
+     "date": "10/11",
+     "opp": "ORL",
+     "home": 1,
+     "min": 24,
+     "v": 2
+    },
+    {
+     "date": "13/11",
+     "opp": "POR",
+     "home": 1,
+     "min": 35,
+     "v": 12
+    },
+    {
+     "date": "15/11",
+     "opp": "OKC",
+     "home": 1,
+     "min": 29,
+     "v": 13
+    },
+    {
+     "date": "18/11",
+     "opp": "PHX",
+     "home": 1,
+     "min": 24,
+     "v": 13
+    },
+    {
+     "date": "20/11",
+     "opp": "LAL",
+     "home": 0,
+     "min": 38,
+     "v": 16
+    },
+    {
+     "date": "21/11",
+     "opp": "BOS",
+     "home": 1,
+     "min": 32,
+     "v": 17
+    },
+    {
+     "date": "23/11",
+     "opp": "SA",
+     "home": 1,
+     "min": 30,
+     "v": 12
+    },
+    {
+     "date": "25/11",
+     "opp": "GS",
+     "home": 0,
+     "min": 37,
+     "v": 10
+    }
+   ],
+   "avg5": 13.6,
+   "min5": 32.2,
+   "proj_min": 31.9,
+   "opp_factor": 0.982,
+   "b2b": false,
+   "key_out": [
+    "Zach LaVine"
+   ],
+   "starter_share": 1.0,
+   "matchup": "MIN @ SAC"
+  },
+  {
+   "tier": "seguro",
+   "game_id": "401910060",
+   "player_id": "3155942",
+   "player": "Domantas Sabonis",
+   "team": "SAC",
+   "team_id": "23",
+   "opp": "MIN",
+   "pos": "F",
+   "stat": "PR",
+   "stat_name": "Pts+Reb",
+   "direction": "over",
+   "line": 15,
+   "label": "15+",
+   "avg10": 27.8,
+   "avgS": 28.5,
+   "proj": 26.8,
+   "min10": 31.5,
+   "last10": [
+    33,
+    29,
+    2,
+    33,
+    24,
+    21,
+    35,
+    32,
+    32,
+    37
+   ],
+   "last10_hit": [
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "flags": [
+    "Sin Zach LaVine"
+   ],
+   "h10": 9,
+   "n10": 10,
+   "r10": 0.9,
+   "hS": 16,
+   "nS": 17,
+   "rS": 0.9412,
+   "p_emp": 0.8731,
+   "p_model": 0.9005,
+   "prob": 0.9179,
+   "last10_games": [
+    {
+     "date": "04/11",
+     "opp": "LAL",
+     "home": 1,
+     "min": 35,
+     "v": 33
+    },
+    {
+     "date": "06/11",
+     "opp": "SA",
+     "home": 1,
+     "min": 31,
+     "v": 29
+    },
+    {
+     "date": "10/11",
+     "opp": "ORL",
+     "home": 1,
+     "min": 24,
+     "v": 2
+    },
+    {
+     "date": "13/11",
+     "opp": "POR",
+     "home": 1,
+     "min": 35,
+     "v": 33
+    },
+    {
+     "date": "15/11",
+     "opp": "OKC",
+     "home": 1,
+     "min": 29,
+     "v": 24
+    },
+    {
+     "date": "18/11",
+     "opp": "PHX",
+     "home": 1,
+     "min": 24,
+     "v": 21
+    },
+    {
+     "date": "20/11",
+     "opp": "LAL",
+     "home": 0,
+     "min": 38,
+     "v": 35
+    },
+    {
+     "date": "21/11",
+     "opp": "BOS",
+     "home": 1,
+     "min": 32,
+     "v": 32
+    },
+    {
+     "date": "23/11",
+     "opp": "SA",
+     "home": 1,
+     "min": 30,
+     "v": 32
+    },
+    {
+     "date": "25/11",
+     "opp": "GS",
+     "home": 0,
+     "min": 37,
+     "v": 37
+    }
+   ],
+   "avg5": 31.4,
+   "min5": 32.2,
+   "proj_min": 31.9,
+   "opp_factor": 0.973,
+   "b2b": false,
+   "key_out": [
+    "Zach LaVine"
+   ],
+   "starter_share": 1.0,
+   "matchup": "MIN @ SAC"
+  },
+  {
+   "tier": "seguro",
+   "game_id": "401910060",
+   "player_id": "4432847",
+   "player": "Terrence Shannon Jr.",
+   "team": "MIN",
+   "team_id": "16",
+   "opp": "SAC",
+   "pos": "G",
+   "stat": "PRA",
+   "stat_name": "Pts+Reb+Ast",
+   "direction": "over",
+   "line": 10,
+   "label": "10+",
+   "avg10": 20.2,
+   "avgS": 19.4,
+   "proj": 20.6,
+   "min10": 24.1,
+   "last10": [
+    11,
+    12,
+    20,
+    43,
+    17,
+    17,
+    22,
+    23,
+    13,
+    24
+   ],
+   "last10_hit": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "flags": [
+    "Sin LaMelo Ball"
+   ],
+   "h10": 10,
+   "n10": 10,
+   "r10": 1.0,
+   "hS": 16,
+   "nS": 17,
+   "rS": 0.9412,
+   "p_emp": 0.8812,
+   "p_model": 0.9106,
+   "prob": 0.9164,
+   "last10_games": [
+    {
+     "date": "08/11",
+     "opp": "UTAH",
+     "home": 1,
+     "min": 18,
+     "v": 11
+    },
+    {
+     "date": "12/11",
+     "opp": "DAL",
+     "home": 1,
+     "min": 21,
+     "v": 12
+    },
+    {
+     "date": "14/11",
+     "opp": "CHI",
+     "home": 1,
+     "min": 22,
+     "v": 20
+    },
+    {
+     "date": "16/11",
+     "opp": "POR",
+     "home": 1,
+     "min": 35,
+     "v": 43
+    },
+    {
+     "date": "17/11",
+     "opp": "POR",
+     "home": 1,
+     "min": 24,
+     "v": 17
+    },
+    {
+     "date": "19/11",
+     "opp": "NY",
+     "home": 1,
+     "min": 21,
+     "v": 17
+    },
+    {
+     "date": "21/11",
+     "opp": "MEM",
+     "home": 1,
+     "min": 26,
+     "v": 22
+    },
+    {
+     "date": "23/11",
+     "opp": "BKN",
+     "home": 1,
+     "min": 24,
+     "v": 23
+    },
+    {
+     "date": "25/11",
+     "opp": "OKC",
+     "home": 0,
+     "min": 20,
+     "v": 13
+    },
+    {
+     "date": "27/11",
+     "opp": "MEM",
+     "home": 1,
+     "min": 30,
+     "v": 24
+    }
+   ],
+   "avg5": 19.8,
+   "min5": 24.2,
+   "proj_min": 24.2,
+   "opp_factor": 1.021,
+   "b2b": false,
+   "key_out": [
+    "LaMelo Ball"
+   ],
+   "starter_share": 0.1,
+   "matchup": "MIN @ SAC"
+  },
+  {
+   "tier": "seguro",
+   "game_id": "401910060",
+   "player_id": "3032976",
+   "player": "Rudy Gobert",
+   "team": "MIN",
+   "team_id": "16",
+   "opp": "SAC",
+   "pos": "C",
+   "stat": "PR",
+   "stat_name": "Pts+Reb",
+   "direction": "over",
+   "line": 10,
+   "label": "10+",
+   "avg10": 16.9,
+   "avgS": 18.1,
+   "proj": 18.7,
+   "min10": 29.6,
+   "last10": [
+    25,
+    15,
+    11,
+    33,
+    4,
+    16,
+    18,
+    13,
+    16,
+    18
+   ],
+   "last10_hit": [
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "flags": [
+    "Sin LaMelo Ball"
+   ],
+   "h10": 9,
+   "n10": 10,
+   "r10": 0.9,
+   "hS": 17,
+   "nS": 19,
+   "rS": 0.8947,
+   "p_emp": 0.8418,
+   "p_model": 0.8979,
+   "prob": 0.9099,
+   "last10_games": [
+    {
+     "date": "08/11",
+     "opp": "UTAH",
+     "home": 1,
+     "min": 31,
+     "v": 25
+    },
+    {
+     "date": "12/11",
+     "opp": "DAL",
+     "home": 1,
+     "min": 23,
+     "v": 15
+    },
+    {
+     "date": "14/11",
+     "opp": "CHI",
+     "home": 1,
+     "min": 27,
+     "v": 11
+    },
+    {
+     "date": "16/11",
+     "opp": "POR",
+     "home": 1,
+     "min": 32,
+     "v": 33
+    },
+    {
+     "date": "17/11",
+     "opp": "POR",
+     "home": 1,
+     "min": 22,
+     "v": 4
+    },
+    {
+     "date": "19/11",
+     "opp": "NY",
+     "home": 1,
+     "min": 35,
+     "v": 16
+    },
+    {
+     "date": "21/11",
+     "opp": "MEM",
+     "home": 1,
+     "min": 32,
+     "v": 18
+    },
+    {
+     "date": "23/11",
+     "opp": "BKN",
+     "home": 1,
+     "min": 27,
+     "v": 13
+    },
+    {
+     "date": "25/11",
+     "opp": "OKC",
+     "home": 0,
+     "min": 32,
+     "v": 16
+    },
+    {
+     "date": "27/11",
+     "opp": "MEM",
+     "home": 1,
+     "min": 35,
+     "v": 18
+    }
+   ],
+   "avg5": 16.2,
+   "min5": 32.2,
+   "proj_min": 31.2,
+   "opp_factor": 1.021,
+   "b2b": false,
+   "key_out": [
+    "LaMelo Ball"
+   ],
+   "starter_share": 1.0,
+   "matchup": "MIN @ SAC"
+  },
+  {
+   "tier": "valor",
+   "game_id": "401910060",
+   "player_id": "4397002",
+   "player": "Ayo Dosunmu",
+   "team": "MIN",
+   "team_id": "16",
+   "opp": "SAC",
+   "pos": "G",
+   "stat": "REB",
+   "stat_name": "Rebotes",
+   "direction": "over",
+   "line": 3,
+   "label": "3+",
+   "avg10": 3.5,
+   "avgS": 4.2,
+   "proj": 4.1,
+   "min10": 32.7,
+   "last10": [
+    4,
+    2,
+    4,
+    5,
+    4,
+    4,
+    2,
+    3,
+    3,
+    4
+   ],
+   "last10_hit": [
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true
+   ],
+   "flags": [
+    "Sin LaMelo Ball"
+   ],
+   "h10": 8,
+   "n10": 10,
+   "r10": 0.8,
+   "hS": 15,
+   "nS": 20,
+   "rS": 0.75,
+   "p_emp": 0.7213,
+   "p_model": 0.6937,
+   "prob": 0.6827,
+   "last10_games": [
+    {
+     "date": "08/11",
+     "opp": "UTAH",
+     "home": 1,
+     "min": 30,
+     "v": 4
+    },
+    {
+     "date": "12/11",
+     "opp": "DAL",
+     "home": 1,
+     "min": 27,
+     "v": 2
+    },
+    {
+     "date": "14/11",
+     "opp": "CHI",
+     "home": 1,
+     "min": 33,
+     "v": 4
+    },
+    {
+     "date": "16/11",
+     "opp": "POR",
+     "home": 1,
+     "min": 30,
+     "v": 5
+    },
+    {
+     "date": "17/11",
+     "opp": "POR",
+     "home": 1,
+     "min": 39,
+     "v": 4
+    },
+    {
+     "date": "19/11",
+     "opp": "NY",
+     "home": 1,
+     "min": 32,
+     "v": 4
+    },
+    {
+     "date": "21/11",
+     "opp": "MEM",
+     "home": 1,
+     "min": 34,
+     "v": 2
+    },
+    {
+     "date": "23/11",
+     "opp": "BKN",
+     "home": 1,
+     "min": 30,
+     "v": 3
+    },
+    {
+     "date": "25/11",
+     "opp": "OKC",
+     "home": 0,
+     "min": 35,
+     "v": 3
+    },
+    {
+     "date": "27/11",
+     "opp": "MEM",
+     "home": 1,
+     "min": 37,
+     "v": 4
+    }
+   ],
+   "avg5": 3.2,
+   "min5": 33.6,
+   "proj_min": 33.2,
+   "opp_factor": 0.997,
+   "b2b": false,
+   "key_out": [
+    "LaMelo Ball"
+   ],
+   "starter_share": 1.0,
+   "matchup": "MIN @ SAC"
+  },
+  {
+   "tier": "valor",
+   "game_id": "401910060",
+   "player_id": "5142620",
+   "player": "Darius Acuff Jr.",
+   "team": "SAC",
+   "team_id": "23",
+   "opp": "MIN",
+   "pos": "G",
+   "stat": "PTS1Q",
+   "stat_name": "Puntos 1er cuarto",
+   "direction": "over",
+   "line": 3,
+   "label": "3+",
+   "avg10": 4.7,
+   "avgS": 4.6,
+   "proj": 4.3,
+   "min10": 36.1,
+   "last10": [
+    5,
+    10,
+    4,
+    0,
+    6,
+    10,
+    4,
+    4,
+    0,
+    4
+   ],
+   "last10_hit": [
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true
+   ],
+   "flags": [
+    "Sin Zach LaVine"
+   ],
+   "h10": 8,
+   "n10": 10,
+   "r10": 0.8,
+   "hS": 13,
+   "nS": 18,
+   "rS": 0.7222,
+   "p_emp": 0.7,
+   "p_model": 0.6451,
+   "prob": 0.6595,
+   "last10_games": [
+    {
+     "date": "06/11",
+     "opp": "SA",
+     "home": 1,
+     "min": 33,
+     "v": 5
+    },
+    {
+     "date": "08/11",
+     "opp": "MIA",
+     "home": 1,
+     "min": 39,
+     "v": 10
+    },
+    {
+     "date": "10/11",
+     "opp": "ORL",
+     "home": 1,
+     "min": 40,
+     "v": 4
+    },
+    {
+     "date": "13/11",
+     "opp": "POR",
+     "home": 1,
+     "min": 35,
+     "v": 0
+    },
+    {
+     "date": "15/11",
+     "opp": "OKC",
+     "home": 1,
+     "min": 33,
+     "v": 6
+    },
+    {
+     "date": "18/11",
+     "opp": "PHX",
+     "home": 1,
+     "min": 35,
+     "v": 10
+    },
+    {
+     "date": "20/11",
+     "opp": "LAL",
+     "home": 0,
+     "min": 36,
+     "v": 4
+    },
+    {
+     "date": "21/11",
+     "opp": "BOS",
+     "home": 1,
+     "min": 40,
+     "v": 4
+    },
+    {
+     "date": "23/11",
+     "opp": "SA",
+     "home": 1,
+     "min": 33,
+     "v": 0
+    },
+    {
+     "date": "25/11",
+     "opp": "GS",
+     "home": 0,
+     "min": 37,
+     "v": 4
+    }
+   ],
+   "avg5": 4.4,
+   "min5": 36.2,
+   "proj_min": 36.2,
+   "opp_factor": 0.971,
+   "b2b": false,
+   "key_out": [
+    "Zach LaVine"
+   ],
+   "starter_share": 1.0,
+   "matchup": "MIN @ SAC"
+  },
+  {
+   "tier": "valor",
+   "game_id": "401910060",
+   "player_id": "3136196",
+   "player": "Trey Lyles",
+   "team": "MIN",
+   "team_id": "16",
+   "opp": "SAC",
+   "pos": "F",
+   "stat": "3PM",
+   "stat_name": "Triples",
+   "direction": "over",
+   "line": 1,
+   "label": "1+",
+   "avg10": 1.2,
+   "avgS": 1.1,
+   "proj": 1.2,
+   "min10": 20.3,
+   "last10": [
+    1,
+    0,
+    0,
+    2,
+    2,
+    2,
+    1,
+    0,
+    3,
+    1
+   ],
+   "last10_hit": [
+    true,
+    false,
+    false,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true
+   ],
+   "flags": [
+    "Sin LaMelo Ball"
+   ],
+   "h10": 7,
+   "n10": 10,
+   "r10": 0.7,
+   "hS": 15,
+   "nS": 20,
+   "rS": 0.75,
+   "p_emp": 0.7126,
+   "p_model": 0.6697,
+   "prob": 0.6851,
+   "last10_games": [
+    {
+     "date": "08/11",
+     "opp": "UTAH",
+     "home": 1,
+     "min": 21,
+     "v": 1
+    },
+    {
+     "date": "12/11",
+     "opp": "DAL",
+     "home": 1,
+     "min": 15,
+     "v": 0
+    },
+    {
+     "date": "14/11",
+     "opp": "CHI",
+     "home": 1,
+     "min": 19,
+     "v": 0
+    },
+    {
+     "date": "16/11",
+     "opp": "POR",
+     "home": 1,
+     "min": 19,
+     "v": 2
+    },
+    {
+     "date": "17/11",
+     "opp": "POR",
+     "home": 1,
+     "min": 31,
+     "v": 2
+    },
+    {
+     "date": "19/11",
+     "opp": "NY",
+     "home": 1,
+     "min": 16,
+     "v": 2
+    },
+    {
+     "date": "21/11",
+     "opp": "MEM",
+     "home": 1,
+     "min": 12,
+     "v": 1
+    },
+    {
+     "date": "23/11",
+     "opp": "BKN",
+     "home": 1,
+     "min": 24,
+     "v": 0
+    },
+    {
+     "date": "25/11",
+     "opp": "OKC",
+     "home": 0,
+     "min": 23,
+     "v": 3
+    },
+    {
+     "date": "27/11",
+     "opp": "MEM",
+     "home": 1,
+     "min": 23,
+     "v": 1
+    }
+   ],
+   "avg5": 1.4,
+   "min5": 19.6,
+   "proj_min": 19.9,
+   "opp_factor": 1.026,
+   "b2b": false,
+   "key_out": [
+    "LaMelo Ball"
+   ],
+   "starter_share": 0.0,
+   "matchup": "MIN @ SAC"
+  },
+  {
+   "tier": "valor",
+   "game_id": "401910060",
+   "player_id": "5142620",
+   "player": "Darius Acuff Jr.",
+   "team": "SAC",
+   "team_id": "23",
+   "opp": "MIN",
+   "pos": "G",
+   "stat": "PTS",
+   "stat_name": "Puntos",
+   "direction": "over",
+   "line": 20,
+   "label": "20+",
+   "avg10": 23.5,
+   "avgS": 24.4,
+   "proj": 23.0,
+   "min10": 36.1,
+   "last10": [
+    22,
+    32,
+    29,
+    17,
+    26,
+    36,
+    18,
+    21,
+    12,
+    22
+   ],
+   "last10_hit": [
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "flags": [
+    "Sin Zach LaVine"
+   ],
+   "h10": 7,
+   "n10": 10,
+   "r10": 0.7,
+   "hS": 13,
+   "nS": 18,
+   "rS": 0.7222,
+   "p_emp": 0.681,
+   "p_model": 0.6289,
+   "prob": 0.6668,
+   "last10_games": [
+    {
+     "date": "06/11",
+     "opp": "SA",
+     "home": 1,
+     "min": 33,
+     "v": 22
+    },
+    {
+     "date": "08/11",
+     "opp": "MIA",
+     "home": 1,
+     "min": 39,
+     "v": 32
+    },
+    {
+     "date": "10/11",
+     "opp": "ORL",
+     "home": 1,
+     "min": 40,
+     "v": 29
+    },
+    {
+     "date": "13/11",
+     "opp": "POR",
+     "home": 1,
+     "min": 35,
+     "v": 17
+    },
+    {
+     "date": "15/11",
+     "opp": "OKC",
+     "home": 1,
+     "min": 33,
+     "v": 26
+    },
+    {
+     "date": "18/11",
+     "opp": "PHX",
+     "home": 1,
+     "min": 35,
+     "v": 36
+    },
+    {
+     "date": "20/11",
+     "opp": "LAL",
+     "home": 0,
+     "min": 36,
+     "v": 18
+    },
+    {
+     "date": "21/11",
+     "opp": "BOS",
+     "home": 1,
+     "min": 40,
+     "v": 21
+    },
+    {
+     "date": "23/11",
+     "opp": "SA",
+     "home": 1,
+     "min": 33,
+     "v": 12
+    },
+    {
+     "date": "25/11",
+     "opp": "GS",
+     "home": 0,
+     "min": 37,
+     "v": 22
+    }
+   ],
+   "avg5": 21.8,
+   "min5": 36.2,
+   "proj_min": 36.2,
+   "opp_factor": 0.97,
+   "b2b": false,
+   "key_out": [
+    "Zach LaVine"
+   ],
+   "starter_share": 1.0,
+   "matchup": "MIN @ SAC"
+  },
+  {
+   "tier": "valor",
+   "game_id": "401910060",
+   "player_id": "3155942",
+   "player": "Domantas Sabonis",
+   "team": "SAC",
+   "team_id": "23",
+   "opp": "MIN",
+   "pos": "F",
+   "stat": "PTS1Q",
+   "stat_name": "Puntos 1er cuarto",
+   "direction": "over",
+   "line": 4,
+   "label": "4+",
+   "avg10": 5.2,
+   "avgS": 5.5,
+   "proj": 5.4,
+   "min10": 31.5,
+   "last10": [
+    2,
+    4,
+    0,
+    8,
+    2,
+    4,
+    8,
+    4,
+    10,
+    10
+   ],
+   "last10_hit": [
+    false,
+    true,
+    false,
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "flags": [
+    "Sin Zach LaVine"
+   ],
+   "h10": 7,
+   "n10": 10,
+   "r10": 0.7,
+   "hS": 12,
+   "nS": 17,
+   "rS": 0.7059,
+   "p_emp": 0.6925,
+   "p_model": 0.6507,
+   "prob": 0.6666,
+   "last10_games": [
+    {
+     "date": "04/11",
+     "opp": "LAL",
+     "home": 1,
+     "min": 35,
+     "v": 2
+    },
+    {
+     "date": "06/11",
+     "opp": "SA",
+     "home": 1,
+     "min": 31,
+     "v": 4
+    },
+    {
+     "date": "10/11",
+     "opp": "ORL",
+     "home": 1,
+     "min": 24,
+     "v": 0
+    },
+    {
+     "date": "13/11",
+     "opp": "POR",
+     "home": 1,
+     "min": 35,
+     "v": 8
+    },
+    {
+     "date": "15/11",
+     "opp": "OKC",
+     "home": 1,
+     "min": 29,
+     "v": 2
+    },
+    {
+     "date": "18/11",
+     "opp": "PHX",
+     "home": 1,
+     "min": 24,
+     "v": 4
+    },
+    {
+     "date": "20/11",
+     "opp": "LAL",
+     "home": 0,
+     "min": 38,
+     "v": 8
+    },
+    {
+     "date": "21/11",
+     "opp": "BOS",
+     "home": 1,
+     "min": 32,
+     "v": 4
+    },
+    {
+     "date": "23/11",
+     "opp": "SA",
+     "home": 1,
+     "min": 30,
+     "v": 10
+    },
+    {
+     "date": "25/11",
+     "opp": "GS",
+     "home": 0,
+     "min": 37,
+     "v": 10
+    }
+   ],
+   "avg5": 7.2,
+   "min5": 32.2,
+   "proj_min": 31.9,
+   "opp_factor": 0.971,
+   "b2b": false,
+   "key_out": [
+    "Zach LaVine"
+   ],
+   "starter_share": 1.0,
+   "matchup": "MIN @ SAC"
+  },
+  {
+   "tier": "valor",
+   "game_id": "401910060",
+   "player_id": "4065732",
+   "player": "De'Andre Hunter",
+   "team": "SAC",
+   "team_id": "23",
+   "opp": "MIN",
+   "pos": "F",
+   "stat": "PTS1Q",
+   "stat_name": "Puntos 1er cuarto",
+   "direction": "over",
+   "line": 3,
+   "label": "3+",
+   "avg10": 4.2,
+   "avgS": 4.0,
+   "proj": 3.9,
+   "min10": 37.1,
+   "last10": [
+    2,
+    8,
+    5,
+    7,
+    0,
+    3,
+    3,
+    7,
+    6,
+    1
+   ],
+   "last10_hit": [
+    false,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    false
+   ],
+   "flags": [
+    "Sin Zach LaVine"
+   ],
+   "h10": 7,
+   "n10": 10,
+   "r10": 0.7,
+   "hS": 11,
+   "nS": 16,
+   "rS": 0.6875,
+   "p_emp": 0.6657,
+   "p_model": 0.6339,
+   "prob": 0.6597,
+   "last10_games": [
+    {
+     "date": "02/11",
+     "opp": "DAL",
+     "home": 0,
+     "min": 36,
+     "v": 2
+    },
+    {
+     "date": "04/11",
+     "opp": "LAL",
+     "home": 1,
+     "min": 38,
+     "v": 8
+    },
+    {
+     "date": "08/11",
+     "opp": "MIA",
+     "home": 1,
+     "min": 31,
+     "v": 5
+    },
+    {
+     "date": "10/11",
+     "opp": "ORL",
+     "home": 1,
+     "min": 34,
+     "v": 7
+    },
+    {
+     "date": "13/11",
+     "opp": "POR",
+     "home": 1,
+     "min": 42,
+     "v": 0
+    },
+    {
+     "date": "18/11",
+     "opp": "PHX",
+     "home": 1,
+     "min": 35,
+     "v": 3
+    },
+    {
+     "date": "20/11",
+     "opp": "LAL",
+     "home": 0,
+     "min": 37,
+     "v": 3
+    },
+    {
+     "date": "21/11",
+     "opp": "BOS",
+     "home": 1,
+     "min": 41,
+     "v": 7
+    },
+    {
+     "date": "23/11",
+     "opp": "SA",
+     "home": 1,
+     "min": 38,
+     "v": 6
+    },
+    {
+     "date": "25/11",
+     "opp": "GS",
+     "home": 0,
+     "min": 39,
+     "v": 1
+    }
+   ],
+   "avg5": 4.0,
+   "min5": 38.0,
+   "proj_min": 37.6,
+   "opp_factor": 0.971,
+   "b2b": false,
+   "key_out": [
+    "Zach LaVine"
+   ],
+   "starter_share": 1.0,
+   "matchup": "MIN @ SAC"
+  },
+  {
+   "tier": "valor",
+   "game_id": "401910060",
+   "player_id": "4065732",
+   "player": "De'Andre Hunter",
+   "team": "SAC",
+   "team_id": "23",
+   "opp": "MIN",
+   "pos": "F",
+   "stat": "PA",
+   "stat_name": "Pts+Ast",
+   "direction": "over",
+   "line": 15,
+   "label": "15+",
+   "avg10": 18.8,
+   "avgS": 17.4,
+   "proj": 18.9,
+   "min10": 37.1,
+   "last10": [
+    8,
+    16,
+    15,
+    17,
+    26,
+    11,
+    32,
+    22,
+    23,
+    18
+   ],
+   "last10_hit": [
+    false,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    true
+   ],
+   "flags": [
+    "Sin Zach LaVine"
+   ],
+   "h10": 8,
+   "n10": 10,
+   "r10": 0.8,
+   "hS": 11,
+   "nS": 16,
+   "rS": 0.6875,
+   "p_emp": 0.7077,
+   "p_model": 0.6678,
+   "prob": 0.6438,
+   "last10_games": [
+    {
+     "date": "02/11",
+     "opp": "DAL",
+     "home": 0,
+     "min": 36,
+     "v": 8
+    },
+    {
+     "date": "04/11",
+     "opp": "LAL",
+     "home": 1,
+     "min": 38,
+     "v": 16
+    },
+    {
+     "date": "08/11",
+     "opp": "MIA",
+     "home": 1,
+     "min": 31,
+     "v": 15
+    },
+    {
+     "date": "10/11",
+     "opp": "ORL",
+     "home": 1,
+     "min": 34,
+     "v": 17
+    },
+    {
+     "date": "13/11",
+     "opp": "POR",
+     "home": 1,
+     "min": 42,
+     "v": 26
+    },
+    {
+     "date": "18/11",
+     "opp": "PHX",
+     "home": 1,
+     "min": 35,
+     "v": 11
+    },
+    {
+     "date": "20/11",
+     "opp": "LAL",
+     "home": 0,
+     "min": 37,
+     "v": 32
+    },
+    {
+     "date": "21/11",
+     "opp": "BOS",
+     "home": 1,
+     "min": 41,
+     "v": 22
+    },
+    {
+     "date": "23/11",
+     "opp": "SA",
+     "home": 1,
+     "min": 38,
+     "v": 23
+    },
+    {
+     "date": "25/11",
+     "opp": "GS",
+     "home": 0,
+     "min": 39,
+     "v": 18
+    }
+   ],
+   "avg5": 21.2,
+   "min5": 38.0,
+   "proj_min": 37.6,
+   "opp_factor": 0.967,
+   "b2b": false,
+   "key_out": [
+    "Zach LaVine"
+   ],
+   "starter_share": 1.0,
+   "matchup": "MIN @ SAC"
+  },
+  {
+   "tier": "valor",
+   "game_id": "401910060",
+   "player_id": "4433247",
+   "player": "Jonathan Kuminga",
+   "team": "MIN",
+   "team_id": "16",
+   "opp": "SAC",
+   "pos": "F",
+   "stat": "PRA",
+   "stat_name": "Pts+Reb+Ast",
+   "direction": "over",
+   "line": 20,
+   "label": "20+",
+   "avg10": 21.4,
+   "avgS": 21.4,
+   "proj": 22.9,
+   "min10": 31.7,
+   "last10": [
+    29,
+    4,
+    27,
+    17,
+    23,
+    29,
+    22,
+    24,
+    13,
+    26
+   ],
+   "last10_hit": [
+    true,
+    false,
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true
+   ],
+   "flags": [
+    "Sin LaMelo Ball"
+   ],
+   "h10": 7,
+   "n10": 10,
+   "r10": 0.7,
+   "hS": 13,
+   "nS": 19,
+   "rS": 0.6842,
+   "p_emp": 0.6754,
+   "p_model": 0.6231,
+   "prob": 0.6366,
+   "last10_games": [
+    {
+     "date": "06/11",
+     "opp": "NO",
+     "home": 0,
+     "min": 34,
+     "v": 29
+    },
+    {
+     "date": "08/11",
+     "opp": "UTAH",
+     "home": 1,
+     "min": 25,
+     "v": 4
+    },
+    {
+     "date": "12/11",
+     "opp": "DAL",
+     "home": 1,
+     "min": 24,
+     "v": 27
+    },
+    {
+     "date": "14/11",
+     "opp": "CHI",
+     "home": 1,
+     "min": 35,
+     "v": 17
+    },
+    {
+     "date": "16/11",
+     "opp": "POR",
+     "home": 1,
+     "min": 29,
+     "v": 23
+    },
+    {
+     "date": "19/11",
+     "opp": "NY",
+     "home": 1,
+     "min": 35,
+     "v": 29
+    },
+    {
+     "date": "21/11",
+     "opp": "MEM",
+     "home": 1,
+     "min": 37,
+     "v": 22
+    },
+    {
+     "date": "23/11",
+     "opp": "BKN",
+     "home": 1,
+     "min": 26,
+     "v": 24
+    },
+    {
+     "date": "25/11",
+     "opp": "OKC",
+     "home": 0,
+     "min": 32,
+     "v": 13
+    },
+    {
+     "date": "27/11",
+     "opp": "MEM",
+     "home": 1,
+     "min": 40,
+     "v": 26
+    }
+   ],
+   "avg5": 22.8,
+   "min5": 34.0,
+   "proj_min": 33.1,
+   "opp_factor": 1.021,
+   "b2b": false,
+   "key_out": [
+    "LaMelo Ball"
+   ],
+   "starter_share": 1.0,
+   "matchup": "MIN @ SAC"
+  },
+  {
+   "tier": "valor",
+   "game_id": "401910060",
+   "player_id": "3136196",
+   "player": "Trey Lyles",
+   "team": "MIN",
+   "team_id": "16",
+   "opp": "SAC",
+   "pos": "F",
+   "stat": "PRA",
+   "stat_name": "Pts+Reb+Ast",
+   "direction": "over",
+   "line": 10,
+   "label": "10+",
+   "avg10": 12.4,
+   "avgS": 11.7,
+   "proj": 12.4,
+   "min10": 20.3,
+   "last10": [
+    17,
+    2,
+    8,
+    13,
+    19,
+    14,
+    7,
+    14,
+    20,
+    10
+   ],
+   "last10_hit": [
+    true,
+    false,
+    false,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true
+   ],
+   "flags": [
+    "Sin LaMelo Ball"
+   ],
+   "h10": 7,
+   "n10": 10,
+   "r10": 0.7,
+   "hS": 13,
+   "nS": 20,
+   "rS": 0.65,
+   "p_emp": 0.6571,
+   "p_model": 0.644,
+   "prob": 0.6483,
+   "last10_games": [
+    {
+     "date": "08/11",
+     "opp": "UTAH",
+     "home": 1,
+     "min": 21,
+     "v": 17
+    },
+    {
+     "date": "12/11",
+     "opp": "DAL",
+     "home": 1,
+     "min": 15,
+     "v": 2
+    },
+    {
+     "date": "14/11",
+     "opp": "CHI",
+     "home": 1,
+     "min": 19,
+     "v": 8
+    },
+    {
+     "date": "16/11",
+     "opp": "POR",
+     "home": 1,
+     "min": 19,
+     "v": 13
+    },
+    {
+     "date": "17/11",
+     "opp": "POR",
+     "home": 1,
+     "min": 31,
+     "v": 19
+    },
+    {
+     "date": "19/11",
+     "opp": "NY",
+     "home": 1,
+     "min": 16,
+     "v": 14
+    },
+    {
+     "date": "21/11",
+     "opp": "MEM",
+     "home": 1,
+     "min": 12,
+     "v": 7
+    },
+    {
+     "date": "23/11",
+     "opp": "BKN",
+     "home": 1,
+     "min": 24,
+     "v": 14
+    },
+    {
+     "date": "25/11",
+     "opp": "OKC",
+     "home": 0,
+     "min": 23,
+     "v": 20
+    },
+    {
+     "date": "27/11",
+     "opp": "MEM",
+     "home": 1,
+     "min": 23,
+     "v": 10
+    }
+   ],
+   "avg5": 13.0,
+   "min5": 19.6,
+   "proj_min": 19.9,
+   "opp_factor": 1.021,
+   "b2b": false,
+   "key_out": [
+    "LaMelo Ball"
+   ],
+   "starter_share": 0.0,
+   "matchup": "MIN @ SAC"
+  },
+  {
+   "tier": "valor",
+   "game_id": "401910060",
+   "player_id": "4397002",
+   "player": "Ayo Dosunmu",
+   "team": "MIN",
+   "team_id": "16",
+   "opp": "SAC",
+   "pos": "G",
+   "stat": "PA",
+   "stat_name": "Pts+Ast",
+   "direction": "over",
+   "line": 20,
+   "label": "20+",
+   "avg10": 22.9,
+   "avgS": 22.2,
+   "proj": 23.9,
+   "min10": 32.7,
+   "last10": [
+    27,
+    19,
+    24,
+    10,
+    35,
+    10,
+    21,
+    28,
+    20,
+    35
+   ],
+   "last10_hit": [
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    true,
+    true,
+    true,
+    true
+   ],
+   "flags": [
+    "Sin LaMelo Ball"
+   ],
+   "h10": 7,
+   "n10": 10,
+   "r10": 0.7,
+   "hS": 13,
+   "nS": 20,
+   "rS": 0.65,
+   "p_emp": 0.6704,
+   "p_model": 0.6533,
+   "prob": 0.6479,
+   "last10_games": [
+    {
+     "date": "08/11",
+     "opp": "UTAH",
+     "home": 1,
+     "min": 30,
+     "v": 27
+    },
+    {
+     "date": "12/11",
+     "opp": "DAL",
+     "home": 1,
+     "min": 27,
+     "v": 19
+    },
+    {
+     "date": "14/11",
+     "opp": "CHI",
+     "home": 1,
+     "min": 33,
+     "v": 24
+    },
+    {
+     "date": "16/11",
+     "opp": "POR",
+     "home": 1,
+     "min": 30,
+     "v": 10
+    },
+    {
+     "date": "17/11",
+     "opp": "POR",
+     "home": 1,
+     "min": 39,
+     "v": 35
+    },
+    {
+     "date": "19/11",
+     "opp": "NY",
+     "home": 1,
+     "min": 32,
+     "v": 10
+    },
+    {
+     "date": "21/11",
+     "opp": "MEM",
+     "home": 1,
+     "min": 34,
+     "v": 21
+    },
+    {
+     "date": "23/11",
+     "opp": "BKN",
+     "home": 1,
+     "min": 30,
+     "v": 28
+    },
+    {
+     "date": "25/11",
+     "opp": "OKC",
+     "home": 0,
+     "min": 35,
+     "v": 20
+    },
+    {
+     "date": "27/11",
+     "opp": "MEM",
+     "home": 1,
+     "min": 37,
+     "v": 35
+    }
+   ],
+   "avg5": 22.8,
+   "min5": 33.6,
+   "proj_min": 33.2,
+   "opp_factor": 1.028,
+   "b2b": false,
+   "key_out": [
+    "LaMelo Ball"
+   ],
+   "starter_share": 1.0,
+   "matchup": "MIN @ SAC"
+  },
+  {
+   "tier": "alto",
+   "game_id": "401910060",
+   "player_id": "4065732",
+   "player": "De'Andre Hunter",
+   "team": "SAC",
+   "team_id": "23",
+   "opp": "MIN",
+   "pos": "F",
+   "stat": "PTS",
+   "stat_name": "Puntos",
+   "direction": "over",
+   "line": 15,
+   "label": "15+",
+   "avg10": 16.0,
+   "avgS": 15.2,
+   "proj": 16.5,
+   "min10": 37.1,
+   "last10": [
+    6,
+    14,
+    14,
+    15,
+    24,
+    7,
+    30,
+    20,
+    15,
+    15
+   ],
+   "last10_hit": [
+    false,
+    false,
+    false,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    true
+   ],
+   "flags": [
+    "Sin Zach LaVine"
+   ],
+   "h10": 6,
+   "n10": 10,
+   "r10": 0.6,
+   "hS": 9,
+   "nS": 16,
+   "rS": 0.5625,
+   "p_emp": 0.6059,
+   "p_model": 0.5329,
+   "prob": 0.5148,
+   "last10_games": [
+    {
+     "date": "02/11",
+     "opp": "DAL",
+     "home": 0,
+     "min": 36,
+     "v": 6
+    },
+    {
+     "date": "04/11",
+     "opp": "LAL",
+     "home": 1,
+     "min": 38,
+     "v": 14
+    },
+    {
+     "date": "08/11",
+     "opp": "MIA",
+     "home": 1,
+     "min": 31,
+     "v": 14
+    },
+    {
+     "date": "10/11",
+     "opp": "ORL",
+     "home": 1,
+     "min": 34,
+     "v": 15
+    },
+    {
+     "date": "13/11",
+     "opp": "POR",
+     "home": 1,
+     "min": 42,
+     "v": 24
+    },
+    {
+     "date": "18/11",
+     "opp": "PHX",
+     "home": 1,
+     "min": 35,
+     "v": 7
+    },
+    {
+     "date": "20/11",
+     "opp": "LAL",
+     "home": 0,
+     "min": 37,
+     "v": 30
+    },
+    {
+     "date": "21/11",
+     "opp": "BOS",
+     "home": 1,
+     "min": 41,
+     "v": 20
+    },
+    {
+     "date": "23/11",
+     "opp": "SA",
+     "home": 1,
+     "min": 38,
+     "v": 15
+    },
+    {
+     "date": "25/11",
+     "opp": "GS",
+     "home": 0,
+     "min": 39,
+     "v": 15
+    }
+   ],
+   "avg5": 17.4,
+   "min5": 38.0,
+   "proj_min": 37.6,
+   "opp_factor": 0.97,
+   "b2b": false,
+   "key_out": [
+    "Zach LaVine"
+   ],
+   "starter_share": 1.0,
+   "matchup": "MIN @ SAC"
+  },
+  {
+   "tier": "alto",
+   "game_id": "401910060",
+   "player_id": "4065732",
+   "player": "De'Andre Hunter",
+   "team": "SAC",
+   "team_id": "23",
+   "opp": "MIN",
+   "pos": "F",
+   "stat": "PTS1Q",
+   "stat_name": "Puntos 1er cuarto",
+   "direction": "over",
+   "line": 4,
+   "label": "4+",
+   "avg10": 4.2,
+   "avgS": 4.0,
+   "proj": 3.9,
+   "min10": 37.1,
+   "last10": [
+    2,
+    8,
+    5,
+    7,
+    0,
+    3,
+    3,
+    7,
+    6,
+    1
+   ],
+   "last10_hit": [
+    false,
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    true,
+    true,
+    false
+   ],
+   "flags": [
+    "Sin Zach LaVine"
+   ],
+   "h10": 5,
+   "n10": 10,
+   "r10": 0.5,
+   "hS": 8,
+   "nS": 16,
+   "rS": 0.5,
+   "p_emp": 0.4934,
+   "p_model": 0.4741,
+   "prob": 0.5255,
+   "last10_games": [
+    {
+     "date": "02/11",
+     "opp": "DAL",
+     "home": 0,
+     "min": 36,
+     "v": 2
+    },
+    {
+     "date": "04/11",
+     "opp": "LAL",
+     "home": 1,
+     "min": 38,
+     "v": 8
+    },
+    {
+     "date": "08/11",
+     "opp": "MIA",
+     "home": 1,
+     "min": 31,
+     "v": 5
+    },
+    {
+     "date": "10/11",
+     "opp": "ORL",
+     "home": 1,
+     "min": 34,
+     "v": 7
+    },
+    {
+     "date": "13/11",
+     "opp": "POR",
+     "home": 1,
+     "min": 42,
+     "v": 0
+    },
+    {
+     "date": "18/11",
+     "opp": "PHX",
+     "home": 1,
+     "min": 35,
+     "v": 3
+    },
+    {
+     "date": "20/11",
+     "opp": "LAL",
+     "home": 0,
+     "min": 37,
+     "v": 3
+    },
+    {
+     "date": "21/11",
+     "opp": "BOS",
+     "home": 1,
+     "min": 41,
+     "v": 7
+    },
+    {
+     "date": "23/11",
+     "opp": "SA",
+     "home": 1,
+     "min": 38,
+     "v": 6
+    },
+    {
+     "date": "25/11",
+     "opp": "GS",
+     "home": 0,
+     "min": 39,
+     "v": 1
+    }
+   ],
+   "avg5": 4.0,
+   "min5": 38.0,
+   "proj_min": 37.6,
+   "opp_factor": 0.971,
+   "b2b": false,
+   "key_out": [
+    "Zach LaVine"
+   ],
+   "starter_share": 1.0,
+   "matchup": "MIN @ SAC"
+  },
+  {
+   "tier": "alto",
+   "game_id": "401910060",
+   "player_id": "3136196",
+   "player": "Trey Lyles",
+   "team": "MIN",
+   "team_id": "16",
+   "opp": "SAC",
+   "pos": "F",
+   "stat": "RA",
+   "stat_name": "Reb+Ast",
+   "direction": "over",
+   "line": 5,
+   "label": "5+",
+   "avg10": 5.7,
+   "avgS": 5.3,
+   "proj": 5.6,
+   "min10": 20.3,
+   "last10": [
+    8,
+    0,
+    3,
+    4,
+    11,
+    6,
+    4,
+    5,
+    11,
+    5
+   ],
+   "last10_hit": [
+    true,
+    false,
+    false,
+    false,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true
+   ],
+   "flags": [
+    "Sin LaMelo Ball"
+   ],
+   "h10": 6,
+   "n10": 10,
+   "r10": 0.6,
+   "hS": 10,
+   "nS": 20,
+   "rS": 0.5,
+   "p_emp": 0.5426,
+   "p_model": 0.5302,
+   "prob": 0.5101,
+   "last10_games": [
+    {
+     "date": "08/11",
+     "opp": "UTAH",
+     "home": 1,
+     "min": 21,
+     "v": 8
+    },
+    {
+     "date": "12/11",
+     "opp": "DAL",
+     "home": 1,
+     "min": 15,
+     "v": 0
+    },
+    {
+     "date": "14/11",
+     "opp": "CHI",
+     "home": 1,
+     "min": 19,
+     "v": 3
+    },
+    {
+     "date": "16/11",
+     "opp": "POR",
+     "home": 1,
+     "min": 19,
+     "v": 4
+    },
+    {
+     "date": "17/11",
+     "opp": "POR",
+     "home": 1,
+     "min": 31,
+     "v": 11
+    },
+    {
+     "date": "19/11",
+     "opp": "NY",
+     "home": 1,
+     "min": 16,
+     "v": 6
+    },
+    {
+     "date": "21/11",
+     "opp": "MEM",
+     "home": 1,
+     "min": 12,
+     "v": 4
+    },
+    {
+     "date": "23/11",
+     "opp": "BKN",
+     "home": 1,
+     "min": 24,
+     "v": 5
+    },
+    {
+     "date": "25/11",
+     "opp": "OKC",
+     "home": 0,
+     "min": 23,
+     "v": 11
+    },
+    {
+     "date": "27/11",
+     "opp": "MEM",
+     "home": 1,
+     "min": 23,
+     "v": 5
+    }
+   ],
+   "avg5": 6.2,
+   "min5": 19.6,
+   "proj_min": 19.9,
+   "opp_factor": 1.005,
+   "b2b": false,
+   "key_out": [
+    "LaMelo Ball"
+   ],
+   "starter_share": 0.0,
+   "matchup": "MIN @ SAC"
+  },
+  {
+   "tier": "alto",
    "game_id": "401910060",
    "player_id": "3032976",
    "player": "Rudy Gobert",
@@ -37532,7 +38112,6 @@
     true
    ],
    "flags": [
-    "Dudoso: Day-To-Day",
     "Sin LaMelo Ball"
    ],
    "h10": 6,
@@ -37806,7 +38385,9 @@
     true,
     true
    ],
-   "flags": [],
+   "flags": [
+    "Sin Zach LaVine"
+   ],
    "h10": 5,
    "n10": 10,
    "r10": 0.5,
@@ -37893,275 +38474,11 @@
    "proj_min": 31.9,
    "opp_factor": 0.967,
    "b2b": false,
-   "key_out": [],
+   "key_out": [
+    "Zach LaVine"
+   ],
    "starter_share": 1.0,
    "matchup": "MIN @ SAC"
-  },
-  {
-   "tier": "alto",
-   "game_id": "401910057",
-   "player_id": "4431767",
-   "player": "Christian Braun",
-   "team": "DEN",
-   "team_id": "7",
-   "opp": "TOR",
-   "pos": "G",
-   "stat": "3PM",
-   "stat_name": "Triples",
-   "direction": "over",
-   "line": 2,
-   "label": "2+",
-   "avg10": 1.7,
-   "avgS": 1.8,
-   "proj": 1.8,
-   "min10": 32.4,
-   "last10": [
-    0,
-    0,
-    2,
-    1,
-    2,
-    1,
-    3,
-    3,
-    3,
-    2
-   ],
-   "last10_hit": [
-    false,
-    false,
-    true,
-    false,
-    true,
-    false,
-    true,
-    true,
-    true,
-    true
-   ],
-   "flags": [],
-   "h10": 6,
-   "n10": 10,
-   "r10": 0.6,
-   "hS": 8,
-   "nS": 17,
-   "rS": 0.4706,
-   "p_emp": 0.5375,
-   "p_model": 0.504,
-   "prob": 0.4563,
-   "last10_games": [
-    {
-     "date": "07/11",
-     "opp": "IND",
-     "home": 0,
-     "min": 29,
-     "v": 0
-    },
-    {
-     "date": "09/11",
-     "opp": "HOU",
-     "home": 0,
-     "min": 32,
-     "v": 0
-    },
-    {
-     "date": "11/11",
-     "opp": "MEM",
-     "home": 0,
-     "min": 37,
-     "v": 2
-    },
-    {
-     "date": "14/11",
-     "opp": "NO",
-     "home": 0,
-     "min": 28,
-     "v": 1
-    },
-    {
-     "date": "16/11",
-     "opp": "PHX",
-     "home": 1,
-     "min": 33,
-     "v": 2
-    },
-    {
-     "date": "18/11",
-     "opp": "BOS",
-     "home": 1,
-     "min": 35,
-     "v": 1
-    },
-    {
-     "date": "20/11",
-     "opp": "HOU",
-     "home": 1,
-     "min": 31,
-     "v": 3
-    },
-    {
-     "date": "22/11",
-     "opp": "CHI",
-     "home": 0,
-     "min": 38,
-     "v": 3
-    },
-    {
-     "date": "24/11",
-     "opp": "DAL",
-     "home": 1,
-     "min": 29,
-     "v": 3
-    },
-    {
-     "date": "27/11",
-     "opp": "UTAH",
-     "home": 0,
-     "min": 32,
-     "v": 2
-    }
-   ],
-   "avg5": 2.4,
-   "min5": 33.0,
-   "proj_min": 32.8,
-   "opp_factor": 0.97,
-   "b2b": false,
-   "key_out": [],
-   "starter_share": 1.0,
-   "matchup": "DEN @ TOR"
-  },
-  {
-   "tier": "alto",
-   "game_id": "401910056",
-   "player_id": "4701230",
-   "player": "Jalen Johnson",
-   "team": "ATL",
-   "team_id": "1",
-   "opp": "NY",
-   "pos": "F",
-   "stat": "PRA",
-   "stat_name": "Pts+Reb+Ast",
-   "direction": "over",
-   "line": 35,
-   "label": "35+",
-   "avg10": 34.2,
-   "avgS": 35.5,
-   "proj": 33.7,
-   "min10": 34.7,
-   "last10": [
-    32,
-    24,
-    43,
-    26,
-    48,
-    30,
-    39,
-    38,
-    23,
-    39
-   ],
-   "last10_hit": [
-    false,
-    false,
-    true,
-    false,
-    true,
-    false,
-    true,
-    true,
-    false,
-    true
-   ],
-   "flags": [],
-   "h10": 5,
-   "n10": 10,
-   "r10": 0.5,
-   "hS": 7,
-   "nS": 15,
-   "rS": 0.4667,
-   "p_emp": 0.4944,
-   "p_model": 0.4132,
-   "prob": 0.4306,
-   "last10_games": [
-    {
-     "date": "29/10",
-     "opp": "CLE",
-     "home": 1,
-     "min": 34,
-     "v": 32
-    },
-    {
-     "date": "31/10",
-     "opp": "NO",
-     "home": 0,
-     "min": 28,
-     "v": 24
-    },
-    {
-     "date": "07/11",
-     "opp": "BKN",
-     "home": 1,
-     "min": 36,
-     "v": 43
-    },
-    {
-     "date": "09/11",
-     "opp": "LAL",
-     "home": 1,
-     "min": 38,
-     "v": 26
-    },
-    {
-     "date": "13/11",
-     "opp": "CHI",
-     "home": 0,
-     "min": 40,
-     "v": 48
-    },
-    {
-     "date": "15/11",
-     "opp": "MIL",
-     "home": 0,
-     "min": 35,
-     "v": 30
-    },
-    {
-     "date": "18/11",
-     "opp": "OKC",
-     "home": 0,
-     "min": 34,
-     "v": 39
-    },
-    {
-     "date": "20/11",
-     "opp": "CHA",
-     "home": 1,
-     "min": 36,
-     "v": 38
-    },
-    {
-     "date": "22/11",
-     "opp": "DET",
-     "home": 1,
-     "min": 30,
-     "v": 23
-    },
-    {
-     "date": "27/11",
-     "opp": "BOS",
-     "home": 0,
-     "min": 36,
-     "v": 39
-    }
-   ],
-   "avg5": 33.8,
-   "min5": 34.2,
-   "proj_min": 34.4,
-   "opp_factor": 0.959,
-   "b2b": false,
-   "key_out": [],
-   "starter_share": 1.0,
-   "matchup": "ATL @ NY"
   },
   {
    "tier": "alto",
@@ -38205,7 +38522,9 @@
     false,
     true
    ],
-   "flags": [],
+   "flags": [
+    "Sin Zach LaVine"
+   ],
    "h10": 5,
    "n10": 10,
    "r10": 0.5,
@@ -38292,7 +38611,9 @@
    "proj_min": 36.1,
    "opp_factor": 0.971,
    "b2b": false,
-   "key_out": [],
+   "key_out": [
+    "Zach LaVine"
+   ],
    "starter_share": 0.8,
    "matchup": "MIN @ SAC"
   },
@@ -38338,7 +38659,9 @@
     true,
     false
    ],
-   "flags": [],
+   "flags": [
+    "Sin Zach LaVine"
+   ],
    "h10": 5,
    "n10": 10,
    "r10": 0.5,
@@ -38425,7 +38748,9 @@
    "proj_min": 36.1,
    "opp_factor": 0.971,
    "b2b": false,
-   "key_out": [],
+   "key_out": [
+    "Zach LaVine"
+   ],
    "starter_share": 0.8,
    "matchup": "MIN @ SAC"
   },
@@ -38471,7 +38796,9 @@
     false,
     false
    ],
-   "flags": [],
+   "flags": [
+    "Sin Zach LaVine"
+   ],
    "h10": 5,
    "n10": 10,
    "r10": 0.5,
@@ -38558,409 +38885,146 @@
    "proj_min": 36.2,
    "opp_factor": 1.009,
    "b2b": false,
-   "key_out": [],
+   "key_out": [
+    "Zach LaVine"
+   ],
    "starter_share": 1.0,
    "matchup": "MIN @ SAC"
   },
   {
    "tier": "alto",
-   "game_id": "401910056",
-   "player_id": "4397020",
-   "player": "Luguentz Dort",
-   "team": "ATL",
-   "team_id": "1",
-   "opp": "NY",
-   "pos": "G",
-   "stat": "3PM",
-   "stat_name": "Triples",
-   "direction": "over",
-   "line": 2,
-   "label": "2+",
-   "avg10": 1.7,
-   "avgS": 1.6,
-   "proj": 1.6,
-   "min10": 25.3,
-   "last10": [
-    2,
-    5,
-    1,
-    1,
-    1,
-    0,
-    3,
-    0,
-    2,
-    2
-   ],
-   "last10_hit": [
-    true,
-    true,
-    false,
-    false,
-    false,
-    false,
-    true,
-    false,
-    true,
-    true
-   ],
-   "flags": [],
-   "h10": 5,
-   "n10": 10,
-   "r10": 0.5,
-   "hS": 8,
-   "nS": 18,
-   "rS": 0.4444,
-   "p_emp": 0.4747,
-   "p_model": 0.4596,
-   "prob": 0.4569,
-   "last10_games": [
-    {
-     "date": "04/11",
-     "opp": "WSH",
-     "home": 0,
-     "min": 31,
-     "v": 2
-    },
-    {
-     "date": "06/11",
-     "opp": "WSH",
-     "home": 1,
-     "min": 32,
-     "v": 5
-    },
-    {
-     "date": "07/11",
-     "opp": "BKN",
-     "home": 1,
-     "min": 20,
-     "v": 1
-    },
-    {
-     "date": "09/11",
-     "opp": "LAL",
-     "home": 1,
-     "min": 18,
-     "v": 1
-    },
-    {
-     "date": "13/11",
-     "opp": "CHI",
-     "home": 0,
-     "min": 20,
-     "v": 1
-    },
-    {
-     "date": "15/11",
-     "opp": "MIL",
-     "home": 0,
-     "min": 18,
-     "v": 0
-    },
-    {
-     "date": "18/11",
-     "opp": "OKC",
-     "home": 0,
-     "min": 31,
-     "v": 3
-    },
-    {
-     "date": "20/11",
-     "opp": "CHA",
-     "home": 1,
-     "min": 23,
-     "v": 0
-    },
-    {
-     "date": "22/11",
-     "opp": "DET",
-     "home": 1,
-     "min": 31,
-     "v": 2
-    },
-    {
-     "date": "27/11",
-     "opp": "BOS",
-     "home": 0,
-     "min": 29,
-     "v": 2
-    }
-   ],
-   "avg5": 1.4,
-   "min5": 26.4,
-   "proj_min": 26.0,
-   "opp_factor": 0.972,
-   "b2b": false,
-   "key_out": [],
-   "starter_share": 0.2,
-   "matchup": "ATL @ NY"
-  },
-  {
-   "tier": "alto",
-   "game_id": "401910056",
-   "player_id": "4869342",
-   "player": "Dyson Daniels",
-   "team": "ATL",
-   "team_id": "1",
-   "opp": "NY",
-   "pos": "G",
-   "stat": "PRA",
-   "stat_name": "Pts+Reb+Ast",
-   "direction": "over",
-   "line": 25,
-   "label": "25+",
-   "avg10": 25.5,
-   "avgS": 22.8,
-   "proj": 23.4,
-   "min10": 34.2,
-   "last10": [
-    32,
-    34,
-    26,
-    24,
-    19,
-    24,
-    24,
-    29,
-    27,
-    16
-   ],
-   "last10_hit": [
-    true,
-    true,
-    true,
-    false,
-    false,
-    false,
-    false,
-    true,
-    true,
-    false
-   ],
-   "flags": [],
-   "h10": 5,
-   "n10": 10,
-   "r10": 0.5,
-   "hS": 8,
-   "nS": 18,
-   "rS": 0.4444,
-   "p_emp": 0.4378,
-   "p_model": 0.389,
-   "prob": 0.4401,
-   "last10_games": [
-    {
-     "date": "04/11",
-     "opp": "WSH",
-     "home": 0,
-     "min": 34,
-     "v": 32
-    },
-    {
-     "date": "06/11",
-     "opp": "WSH",
-     "home": 1,
-     "min": 35,
-     "v": 34
-    },
-    {
-     "date": "07/11",
-     "opp": "BKN",
-     "home": 1,
-     "min": 31,
-     "v": 26
-    },
-    {
-     "date": "09/11",
-     "opp": "LAL",
-     "home": 1,
-     "min": 31,
-     "v": 24
-    },
-    {
-     "date": "13/11",
-     "opp": "CHI",
-     "home": 0,
-     "min": 36,
-     "v": 19
-    },
-    {
-     "date": "15/11",
-     "opp": "MIL",
-     "home": 0,
-     "min": 27,
-     "v": 24
-    },
-    {
-     "date": "18/11",
-     "opp": "OKC",
-     "home": 0,
-     "min": 37,
-     "v": 24
-    },
-    {
-     "date": "20/11",
-     "opp": "CHA",
-     "home": 1,
-     "min": 35,
-     "v": 29
-    },
-    {
-     "date": "22/11",
-     "opp": "DET",
-     "home": 1,
-     "min": 39,
-     "v": 27
-    },
-    {
-     "date": "27/11",
-     "opp": "BOS",
-     "home": 0,
-     "min": 37,
-     "v": 16
-    }
-   ],
-   "avg5": 24.0,
-   "min5": 35.0,
-   "proj_min": 34.7,
-   "opp_factor": 0.959,
-   "b2b": false,
-   "key_out": [],
-   "starter_share": 1.0,
-   "matchup": "ATL @ NY"
-  },
-  {
-   "tier": "alto",
    "game_id": "401910060",
-   "player_id": "3064440",
-   "player": "Zach LaVine",
-   "team": "SAC",
-   "team_id": "23",
-   "opp": "MIN",
-   "pos": "G",
-   "stat": "BLK",
-   "stat_name": "Tapones",
+   "player_id": "4433247",
+   "player": "Jonathan Kuminga",
+   "team": "MIN",
+   "team_id": "16",
+   "opp": "SAC",
+   "pos": "F",
+   "stat": "PTS",
+   "stat_name": "Puntos",
    "direction": "over",
-   "line": 1,
-   "label": "1+",
-   "avg10": 0.6,
-   "avgS": 0.5,
-   "proj": 0.6,
-   "min10": 32.3,
+   "line": 15,
+   "label": "15+",
+   "avg10": 13.9,
+   "avgS": 13.3,
+   "proj": 14.6,
+   "min10": 31.7,
    "last10": [
-    0,
-    2,
-    0,
-    0,
-    0,
-    1,
-    0,
-    1,
-    1,
-    1
+    17,
+    4,
+    14,
+    11,
+    13,
+    23,
+    16,
+    15,
+    7,
+    19
    ],
    "last10_hit": [
-    false,
     true,
     false,
     false,
     false,
-    true,
     false,
     true,
     true,
+    true,
+    false,
     true
    ],
    "flags": [
-    "Dudoso: Day-To-Day",
-    "No jugó el último partido"
+    "Sin LaMelo Ball"
    ],
    "h10": 5,
    "n10": 10,
    "r10": 0.5,
-   "hS": 7,
-   "nS": 16,
-   "rS": 0.4375,
-   "p_emp": 0.489,
-   "p_model": 0.4282,
-   "prob": 0.3809,
+   "hS": 8,
+   "nS": 19,
+   "rS": 0.4211,
+   "p_emp": 0.4777,
+   "p_model": 0.4513,
+   "prob": 0.446,
    "last10_games": [
     {
-     "date": "02/11",
-     "opp": "DAL",
-     "home": 0,
-     "min": 28,
-     "v": 0
-    },
-    {
-     "date": "04/11",
-     "opp": "LAL",
-     "home": 1,
-     "min": 35,
-     "v": 2
-    },
-    {
      "date": "06/11",
-     "opp": "SA",
-     "home": 1,
-     "min": 35,
-     "v": 0
+     "opp": "NO",
+     "home": 0,
+     "min": 34,
+     "v": 17
     },
     {
      "date": "08/11",
-     "opp": "MIA",
+     "opp": "UTAH",
      "home": 1,
      "min": 25,
-     "v": 0
+     "v": 4
     },
     {
-     "date": "10/11",
-     "opp": "ORL",
+     "date": "12/11",
+     "opp": "DAL",
      "home": 1,
-     "min": 33,
-     "v": 0
+     "min": 24,
+     "v": 14
     },
     {
-     "date": "13/11",
+     "date": "14/11",
+     "opp": "CHI",
+     "home": 1,
+     "min": 35,
+     "v": 11
+    },
+    {
+     "date": "16/11",
      "opp": "POR",
      "home": 1,
-     "min": 36,
-     "v": 1
+     "min": 29,
+     "v": 13
     },
     {
-     "date": "18/11",
-     "opp": "PHX",
+     "date": "19/11",
+     "opp": "NY",
      "home": 1,
-     "min": 32,
-     "v": 0
-    },
-    {
-     "date": "20/11",
-     "opp": "LAL",
-     "home": 0,
-     "min": 39,
-     "v": 1
+     "min": 35,
+     "v": 23
     },
     {
      "date": "21/11",
-     "opp": "BOS",
+     "opp": "MEM",
      "home": 1,
-     "min": 30,
-     "v": 1
+     "min": 37,
+     "v": 16
     },
     {
      "date": "23/11",
-     "opp": "SA",
+     "opp": "BKN",
      "home": 1,
-     "min": 30,
-     "v": 1
+     "min": 26,
+     "v": 15
+    },
+    {
+     "date": "25/11",
+     "opp": "OKC",
+     "home": 0,
+     "min": 32,
+     "v": 7
+    },
+    {
+     "date": "27/11",
+     "opp": "MEM",
+     "home": 1,
+     "min": 40,
+     "v": 19
     }
    ],
-   "avg5": 0.8,
-   "min5": 33.4,
-   "proj_min": 33.0,
-   "opp_factor": 1.08,
+   "avg5": 16.0,
+   "min5": 34.0,
+   "proj_min": 33.1,
+   "opp_factor": 1.03,
    "b2b": false,
-   "key_out": [],
+   "key_out": [
+    "LaMelo Ball"
+   ],
    "starter_share": 1.0,
    "matchup": "MIN @ SAC"
   }
@@ -39146,17 +39210,17 @@
    "game_id": "401910060",
    "matchup": "MIN @ SAC",
    "market": "over",
-   "line": 194.5,
-   "label": "Más de 194.5 puntos",
-   "prob": 0.9061
+   "line": 192.5,
+   "label": "Más de 192.5 puntos",
+   "prob": 0.9052
   },
   {
    "game_id": "401910060",
    "matchup": "MIN @ SAC",
    "market": "under",
-   "line": 247.5,
-   "label": "Menos de 247.5 puntos",
-   "prob": 0.9062
+   "line": 245.5,
+   "label": "Menos de 245.5 puntos",
+   "prob": 0.907
   }
  ],
  "combinada": {
@@ -39901,6 +39965,7 @@
   "cuota_justa": 7.270128592833308,
   "cuota_casa": 5.182247908542573,
   "alcanza_objetivo": true,
-  "objetivo": 5.0
+  "objetivo": 5.0,
+  "bloqueada": true
  }
 }
