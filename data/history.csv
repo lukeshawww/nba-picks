@@ -477,3 +477,215 @@ date,game_id,partido,tipo,nivel,mercado,seleccion,prob,resultado,real
 2026-11-29,401910059,LAC @ GS,partido,partido,Total (menos de),Menos de 243.5 puntos,0.9033,1,208
 2026-11-29,401910060,MIN @ SAC,partido,partido,Total (más de),Más de 192.5 puntos,0.9052,1,214
 2026-11-29,401910060,MIN @ SAC,partido,partido,Total (menos de),Menos de 245.5 puntos,0.907,1,214
+2026-11-30,401910061,WSH @ CHA,jugador,seguro,Pts+Ast,AJ Dybantsa 10+ pts+ast,0.97,1,21
+2026-11-30,401910063,OKC @ BKN,jugador,seguro,Pts+Ast,Julius Randle 15+ pts+ast,0.968,1,24
+2026-11-30,401910063,OKC @ BKN,jugador,seguro,Pts+Reb,Julius Randle 15+ pts+reb,0.9674,1,25
+2026-11-30,401910062,DEN @ DET,jugador,seguro,Reb+Ast,Nikola Jokic 10+ reb+ast,0.9653,1,23
+2026-11-30,401910061,WSH @ CHA,jugador,seguro,Pts+Reb+Ast,AJ Dybantsa 15+ pts+reb+ast,0.9647,1,27
+2026-11-30,401910061,WSH @ CHA,jugador,seguro,Pts+Reb,Naz Reid 15+ pts+reb,0.9615,1,26
+2026-11-30,401910062,DEN @ DET,jugador,seguro,Pts+Reb,Paul Reed 10+ pts+reb,0.9607,nula,
+2026-11-30,401910063,OKC @ BKN,jugador,seguro,Pts+Reb+Ast,Julius Randle 20+ pts+reb+ast,0.9604,1,29
+2026-11-30,401910065,BOS @ DAL,jugador,seguro,Pts+Reb+Ast,Cooper Flagg 20+ pts+reb+ast,0.9596,1,29
+2026-11-30,401910067,NO @ SAC,jugador,seguro,Pts+Ast,Zion Williamson 15+ pts+ast,0.9577,1,39
+2026-11-30,401910061,WSH @ CHA,jugador,seguro,Puntos,Naz Reid 10+ puntos,0.9574,1,16
+2026-11-30,401910066,SA @ MIL,jugador,seguro,Pts+Reb+Ast,Stephon Castle 15+ pts+reb+ast,0.9569,1,46
+2026-11-30,401910062,DEN @ DET,jugador,seguro,Pts+Reb,Ausar Thompson 10+ pts+reb,0.9564,1,13
+2026-11-30,401910065,BOS @ DAL,jugador,seguro,Pts+Reb+Ast,Jayson Tatum 25+ pts+reb+ast,0.9564,1,39
+2026-11-30,401910061,WSH @ CHA,jugador,seguro,Pts+Reb,Sion James 5+ pts+reb,0.9564,0,3
+2026-11-30,401910067,NO @ SAC,jugador,seguro,Reb+Ast,Domantas Sabonis 10+ reb+ast,0.9544,0,9
+2026-11-30,401910064,LAL @ HOU,jugador,seguro,Pts+Ast,Kevin Durant 15+ pts+ast,0.9535,1,15
+2026-11-30,401910064,LAL @ HOU,jugador,seguro,Puntos,Luka Doncic 20+ puntos,0.9533,1,26
+2026-11-30,401910067,NO @ SAC,jugador,seguro,Pts+Reb,Darius Acuff Jr. 15+ pts+reb,0.9524,1,34
+2026-11-30,401910061,WSH @ CHA,jugador,seguro,Pts+Reb+Ast,Kyshawn George 15+ pts+reb+ast,0.9509,1,22
+2026-11-30,401910064,LAL @ HOU,jugador,seguro,Pts+Reb,Austin Reaves 15+ pts+reb,0.9507,1,18
+2026-11-30,401910067,NO @ SAC,jugador,seguro,Pts+Reb,Derik Queen 10+ pts+reb,0.9502,1,11
+2026-11-30,401910067,NO @ SAC,jugador,seguro,Pts+Reb+Ast,Zion Williamson 20+ pts+reb+ast,0.9497,1,51
+2026-11-30,401910064,LAL @ HOU,jugador,seguro,Pts+Ast,Austin Reaves 15+ pts+ast,0.9492,1,22
+2026-11-30,401910066,SA @ MIL,jugador,seguro,Pts+Reb+Ast,Devin Vassell 10+ pts+reb+ast,0.9492,1,30
+2026-11-30,401910062,DEN @ DET,jugador,seguro,Pts+Reb,Nikola Jokic 20+ pts+reb,0.9484,1,46
+2026-11-30,401910065,BOS @ DAL,jugador,seguro,Pts+Reb+Ast,Kyrie Irving 15+ pts+reb+ast,0.948,1,21
+2026-11-30,401910064,LAL @ HOU,jugador,seguro,Pts+Ast,Amen Thompson 10+ pts+ast,0.9472,1,24
+2026-11-30,401910065,BOS @ DAL,jugador,seguro,Pts+Ast,Jayson Tatum 20+ pts+ast,0.9471,1,32
+2026-11-30,401910064,LAL @ HOU,jugador,seguro,Pts+Reb+Ast,Walker Kessler 15+ pts+reb+ast,0.9465,1,23
+2026-11-30,401910064,LAL @ HOU,jugador,seguro,Pts+Reb+Ast,Amen Thompson 15+ pts+reb+ast,0.9462,1,30
+2026-11-30,401910064,LAL @ HOU,jugador,seguro,Pts+Reb,Kevin Durant 15+ pts+reb,0.9459,1,19
+2026-11-30,401910067,NO @ SAC,jugador,seguro,Pts+Reb+Ast,Darius Acuff Jr. 20+ pts+reb+ast,0.9455,1,41
+2026-11-30,401910061,WSH @ CHA,jugador,seguro,Pts+Reb,AJ Dybantsa 15+ pts+reb,0.9436,1,23
+2026-11-30,401910064,LAL @ HOU,jugador,seguro,Pts+Ast,Fred VanVleet 10+ pts+ast,0.9435,1,19
+2026-11-30,401910064,LAL @ HOU,jugador,seguro,Pts+Reb,Luka Doncic 25+ pts+reb,0.9432,1,27
+2026-11-30,401910067,NO @ SAC,jugador,seguro,Pts+Reb,Domantas Sabonis 15+ pts+reb,0.9432,0,13
+2026-11-30,401910061,WSH @ CHA,jugador,seguro,Pts+Reb+Ast,Anthony Davis 20+ pts+reb+ast,0.9429,1,37
+2026-11-30,401910064,LAL @ HOU,jugador,seguro,Pts+Reb+Ast,Alperen Sengun 20+ pts+reb+ast,0.9429,1,38
+2026-11-30,401910066,SA @ MIL,jugador,seguro,Pts+Reb+Ast,Kyle Kuzma 10+ pts+reb+ast,0.9427,1,29
+2026-11-30,401910063,OKC @ BKN,jugador,seguro,Pts+Reb,Shai Gilgeous-Alexander 25+ pts+reb,0.9395,1,37
+2026-11-30,401910066,SA @ MIL,jugador,seguro,Pts+Reb+Ast,Ryan Rollins 10+ pts+reb+ast,0.9387,1,36
+2026-11-30,401910065,BOS @ DAL,jugador,seguro,Pts+Reb,Jayson Tatum 20+ pts+reb,0.9383,1,29
+2026-11-30,401910062,DEN @ DET,jugador,seguro,Pts+Reb+Ast,Ausar Thompson 15+ pts+reb+ast,0.9365,1,19
+2026-11-30,401910067,NO @ SAC,jugador,seguro,Rebotes,Domantas Sabonis 7+ rebotes,0.936,1,7
+2026-11-30,401910061,WSH @ CHA,jugador,seguro,Pts+Reb+Ast,Naz Reid 20+ pts+reb+ast,0.9353,1,30
+2026-11-30,401910061,WSH @ CHA,jugador,seguro,Pts+Ast,Anthony Davis 15+ pts+ast,0.9336,1,27
+2026-11-30,401910064,LAL @ HOU,jugador,seguro,Pts+Reb,Walker Kessler 15+ pts+reb,0.9336,1,22
+2026-11-30,401910063,OKC @ BKN,jugador,seguro,Pts+Ast,Shai Gilgeous-Alexander 25+ pts+ast,0.9334,1,37
+2026-11-30,401910065,BOS @ DAL,jugador,seguro,Pts+Reb+Ast,Payton Pritchard 10+ pts+reb+ast,0.9319,1,20
+2026-11-30,401910067,NO @ SAC,jugador,seguro,Pts+Ast,Saddiq Bey 10+ pts+ast,0.9315,1,12
+2026-11-30,401910063,OKC @ BKN,jugador,seguro,Reb+Ast,Shai Gilgeous-Alexander 5+ reb+ast,0.9297,1,12
+2026-11-30,401910062,DEN @ DET,jugador,seguro,Pts+Ast,Nikola Jokic 20+ pts+ast,0.9273,1,33
+2026-11-30,401910061,WSH @ CHA,jugador,seguro,Reb+Ast,Kyshawn George 5+ reb+ast,0.9268,1,9
+2026-11-30,401910061,WSH @ CHA,jugador,seguro,Pts+Reb,Anthony Davis 20+ pts+reb,0.926,1,30
+2026-11-30,401910063,OKC @ BKN,jugador,seguro,Pts+Reb+Ast,Jared McCain 10+ pts+reb+ast,0.9251,1,24
+2026-11-30,401910065,BOS @ DAL,jugador,seguro,Pts+Reb,Neemias Queta 10+ pts+reb,0.9242,1,16
+2026-11-30,401910067,NO @ SAC,jugador,seguro,Pts+Ast,Darius Acuff Jr. 20+ pts+ast,0.924,1,39
+2026-11-30,401910063,OKC @ BKN,jugador,seguro,Puntos,Michael Porter Jr. 10+ puntos,0.9235,1,24
+2026-11-30,401910062,DEN @ DET,jugador,seguro,Pts+Ast,Ausar Thompson 10+ pts+ast,0.9231,1,16
+2026-11-30,401910067,NO @ SAC,jugador,seguro,Puntos,Zion Williamson 15+ puntos,0.9226,1,34
+2026-11-30,401910063,OKC @ BKN,jugador,seguro,Pts+Reb+Ast,Michael Porter Jr. 15+ pts+reb+ast,0.9201,1,37
+2026-11-30,401910067,NO @ SAC,jugador,seguro,Pts+Reb,Saddiq Bey 10+ pts+reb,0.9193,1,15
+2026-11-30,401910066,SA @ MIL,jugador,seguro,Reb+Ast,Ryan Rollins 5+ reb+ast,0.9184,1,15
+2026-11-30,401910062,DEN @ DET,jugador,seguro,Reb+Ast,Daniss Jenkins 5+ reb+ast,0.9133,1,6
+2026-11-30,401910062,DEN @ DET,jugador,seguro,Pts+Reb+Ast,Cameron Johnson 10+ pts+reb+ast,0.9116,1,22
+2026-11-30,401910065,BOS @ DAL,jugador,seguro,Pts+Ast,Sam Hauser 5+ pts+ast,0.9114,1,8
+2026-11-30,401910066,SA @ MIL,jugador,seguro,Pts+Ast,Stephon Castle 15+ pts+ast,0.9051,1,35
+2026-11-30,401910063,OKC @ BKN,jugador,seguro,Pts+Reb,Isaiah Hartenstein 10+ pts+reb,0.904,1,19
+2026-11-30,401910066,SA @ MIL,jugador,seguro,Pts+Reb+Ast,Julian Champagnie 10+ pts+reb+ast,0.9009,1,36
+2026-11-30,401910063,OKC @ BKN,jugador,seguro,Pts+Reb,Jared McCain 10+ pts+reb,0.8996,1,23
+2026-11-30,401910062,DEN @ DET,jugador,seguro,Reb+Ast,Paul Reed 5+ reb+ast,0.8993,nula,
+2026-11-30,401910065,BOS @ DAL,jugador,seguro,Pts+Ast,Cooper Flagg 20+ pts+ast,0.8993,1,22
+2026-11-30,401910065,BOS @ DAL,jugador,seguro,Pts+Ast,Kyrie Irving 15+ pts+ast,0.8992,1,19
+2026-11-30,401910066,SA @ MIL,jugador,seguro,Rebotes,Brayden Burries 3+ rebotes,0.8972,1,5
+2026-11-30,401910063,OKC @ BKN,jugador,seguro,Pts+Reb,Day'Ron Sharpe 10+ pts+reb,0.8929,1,21
+2026-11-30,401910065,BOS @ DAL,jugador,seguro,Pts+Reb+Ast,Naji Marshall 10+ pts+reb+ast,0.8919,1,10
+2026-11-30,401910066,SA @ MIL,jugador,seguro,Puntos,Stephon Castle 10+ puntos,0.8908,1,27
+2026-11-30,401910065,BOS @ DAL,jugador,seguro,Rebotes,Daniel Gafford 3+ rebotes,0.8855,0,1
+2026-11-30,401910066,SA @ MIL,jugador,seguro,Pts+Reb,Kyle Kuzma 10+ pts+reb,0.8853,1,27
+2026-11-30,401910065,BOS @ DAL,jugador,valor,Puntos 1er cuarto,Jayson Tatum 8+ puntos 1er cuarto,0.6935,0,5
+2026-11-30,401910067,NO @ SAC,jugador,valor,Pts+Reb,Zion Williamson 25+ pts+reb,0.6793,1,46
+2026-11-30,401910065,BOS @ DAL,jugador,valor,Puntos 1er cuarto,P.J. Washington 4+ puntos 1er cuarto,0.6669,1,4
+2026-11-30,401910061,WSH @ CHA,jugador,valor,Puntos,AJ Dybantsa 15+ puntos,0.6864,1,17
+2026-11-30,401910065,BOS @ DAL,jugador,valor,Triples,Sam Hauser 2+ triples,0.6776,1,2
+2026-11-30,401910062,DEN @ DET,jugador,valor,Reb+Ast,Kevin Huerter 5+ reb+ast,0.6711,nula,
+2026-11-30,401910062,DEN @ DET,jugador,valor,Reb+Ast,Cameron Johnson 5+ reb+ast,0.6484,0,4
+2026-11-30,401910061,WSH @ CHA,jugador,valor,Pts+Reb+Ast,Coby White 20+ pts+reb+ast,0.6758,1,36
+2026-11-30,401910062,DEN @ DET,jugador,valor,Puntos,Ausar Thompson 10+ puntos,0.676,1,10
+2026-11-30,401910062,DEN @ DET,jugador,valor,Pts+Reb,Nikola Jokic 30+ pts+reb,0.6737,1,46
+2026-11-30,401910064,LAL @ HOU,jugador,valor,Puntos 1er cuarto,Alperen Sengun 4+ puntos 1er cuarto,0.6617,1,5
+2026-11-30,401910066,SA @ MIL,jugador,valor,Puntos 1er cuarto,Julian Champagnie 2+ puntos 1er cuarto,0.6789,1,12
+2026-11-30,401910066,SA @ MIL,jugador,valor,Puntos,Stephon Castle 15+ puntos,0.6764,1,27
+2026-11-30,401910066,SA @ MIL,jugador,valor,Puntos 1er cuarto,Stephon Castle 3+ puntos 1er cuarto,0.6245,1,4
+2026-11-30,401910067,NO @ SAC,jugador,valor,Puntos 1er cuarto,De'Andre Hunter 3+ puntos 1er cuarto,0.6872,0,0
+2026-11-30,401910065,BOS @ DAL,jugador,valor,Pts+Reb,Jayson Tatum 30+ pts+reb,0.6934,0,29
+2026-11-30,401910062,DEN @ DET,jugador,valor,Puntos 1er cuarto,Cameron Johnson 3+ puntos 1er cuarto,0.6925,1,7
+2026-11-30,401910061,WSH @ CHA,jugador,valor,Triples,AJ Dybantsa 1+ triples,0.6867,1,2
+2026-11-30,401910064,LAL @ HOU,jugador,valor,Puntos 1er cuarto,Luka Doncic 12+ puntos 1er cuarto,0.6862,0,6
+2026-11-30,401910066,SA @ MIL,jugador,valor,Puntos 1er cuarto,Devin Vassell 2+ puntos 1er cuarto,0.6703,1,3
+2026-11-30,401910065,BOS @ DAL,jugador,valor,Robos,Kyrie Irving 1+ robos,0.6702,0,0
+2026-11-30,401910067,NO @ SAC,jugador,valor,Pts+Reb,Domantas Sabonis 25+ pts+reb,0.6487,0,13
+2026-11-30,401910067,NO @ SAC,jugador,valor,Pts+Reb,Darius Acuff Jr. 25+ pts+reb,0.6444,1,34
+2026-11-30,401910066,SA @ MIL,jugador,valor,Pts+Reb+Ast,Keldon Johnson 15+ pts+reb+ast,0.6317,1,22
+2026-11-30,401910064,LAL @ HOU,jugador,valor,Robos,Fred VanVleet 1+ robos,0.621,1,1
+2026-11-30,401910064,LAL @ HOU,jugador,valor,Pts+Ast,Tari Eason 10+ pts+ast,0.6199,0,4
+2026-11-30,401910062,DEN @ DET,jugador,valor,Rebotes,Daniss Jenkins 3+ rebotes,0.6912,1,4
+2026-11-30,401910063,OKC @ BKN,jugador,valor,Pts+Ast,Julius Randle 25+ pts+ast,0.6876,0,24
+2026-11-30,401910063,OKC @ BKN,jugador,valor,Puntos 1er cuarto,Shai Gilgeous-Alexander 7+ puntos 1er cuarto,0.686,0,2
+2026-11-30,401910063,OKC @ BKN,jugador,valor,Tapones,Day'Ron Sharpe 1+ tapones,0.6775,1,2
+2026-11-30,401910066,SA @ MIL,jugador,valor,Puntos,Kyle Kuzma 10+ puntos,0.6529,1,18
+2026-11-30,401910062,DEN @ DET,jugador,valor,Robos,Paul Reed 1+ robos,0.6492,nula,
+2026-11-30,401910061,WSH @ CHA,jugador,valor,Pts+Reb,Bilal Coulibaly 10+ pts+reb,0.6455,0,3
+2026-11-30,401910065,BOS @ DAL,jugador,valor,Rebotes,Kyrie Irving 3+ rebotes,0.6863,0,2
+2026-11-30,401910065,BOS @ DAL,jugador,valor,Puntos,Cooper Flagg 20+ puntos,0.6856,0,17
+2026-11-30,401910066,SA @ MIL,jugador,valor,Pts+Reb,Brayden Burries 15+ pts+reb,0.6826,0,12
+2026-11-30,401910066,SA @ MIL,jugador,valor,Tapones,Kel'el Ware 1+ tapones,0.668,1,2
+2026-11-30,401910067,NO @ SAC,jugador,valor,Puntos 1er cuarto,Jeremiah Fears 4+ puntos 1er cuarto,0.6536,1,6
+2026-11-30,401910067,NO @ SAC,jugador,valor,Puntos 1er cuarto,Zion Williamson 4+ puntos 1er cuarto,0.651,1,11
+2026-11-30,401910067,NO @ SAC,jugador,valor,Puntos 1er cuarto,Domantas Sabonis 4+ puntos 1er cuarto,0.6361,0,0
+2026-11-30,401910064,LAL @ HOU,jugador,valor,Pts+Ast,Quentin Grimes 10+ pts+ast,0.6264,1,10
+2026-11-30,401910063,OKC @ BKN,jugador,valor,Puntos 1er cuarto,Michael Porter Jr. 5+ puntos 1er cuarto,0.6208,1,14
+2026-11-30,401910065,BOS @ DAL,jugador,valor,Pts+Reb,Sam Hauser 10+ pts+reb,0.6685,0,9
+2026-11-30,401910061,WSH @ CHA,jugador,valor,Puntos 1er cuarto,Kyshawn George 3+ puntos 1er cuarto,0.6633,0,2
+2026-11-30,401910065,BOS @ DAL,jugador,valor,Puntos,Payton Pritchard 10+ puntos,0.6437,1,17
+2026-11-30,401910064,LAL @ HOU,jugador,valor,Triples,Tari Eason 1+ triples,0.6375,0,0
+2026-11-30,401910063,OKC @ BKN,jugador,valor,Rebotes,Jared McCain 3+ rebotes,0.6239,1,3
+2026-11-30,401910067,NO @ SAC,jugador,alto,Pts+Reb+Ast,Zion Williamson 30+ pts+reb+ast,0.5326,1,51
+2026-11-30,401910065,BOS @ DAL,jugador,alto,Pts+Ast,Cooper Flagg 30+ pts+ast,0.5128,0,22
+2026-11-30,401910066,SA @ MIL,jugador,alto,Pts+Reb+Ast,Nate Ament 10+ pts+reb+ast,0.5324,0,3
+2026-11-30,401910065,BOS @ DAL,jugador,alto,Pts+Reb,Cooper Flagg 30+ pts+reb,0.523,0,24
+2026-11-30,401910061,WSH @ CHA,jugador,alto,Pts+Reb,Anthony Davis 35+ pts+reb,0.5289,0,30
+2026-11-30,401910063,OKC @ BKN,jugador,alto,Triples,Julius Randle 2+ triples,0.5252,1,4
+2026-11-30,401910067,NO @ SAC,jugador,alto,Triples,Darius Acuff Jr. 3+ triples,0.5207,0,2
+2026-11-30,401910067,NO @ SAC,jugador,alto,Pts+Reb+Ast,Darius Acuff Jr. 35+ pts+reb+ast,0.5082,1,41
+2026-11-30,401910062,DEN @ DET,jugador,alto,Rebotes,Paul Reed 7+ rebotes,0.484,nula,
+2026-11-30,401910061,WSH @ CHA,jugador,alto,Robos,Grayson Allen 1+ robos,0.5226,0,0
+2026-11-30,401910066,SA @ MIL,jugador,alto,Puntos 1er cuarto,Julian Champagnie 3+ puntos 1er cuarto,0.5216,1,12
+2026-11-30,401910067,NO @ SAC,jugador,alto,Rebotes,Jeremiah Fears 5+ rebotes,0.5107,0,3
+2026-11-30,401910066,SA @ MIL,jugador,alto,Asistencias,Brayden Burries 3+ asistencias,0.5071,1,3
+2026-11-30,401910061,WSH @ CHA,jugador,alto,Asistencias,Brandon Miller 3+ asistencias,0.5253,1,6
+2026-11-30,401910062,DEN @ DET,jugador,alto,Puntos 1er cuarto,Ausar Thompson 2+ puntos 1er cuarto,0.5251,1,2
+2026-11-30,401910065,BOS @ DAL,jugador,alto,Rebotes,Jayson Tatum 7+ rebotes,0.5222,1,7
+2026-11-30,401910065,BOS @ DAL,jugador,alto,Robos,Jayson Tatum 1+ robos,0.5144,1,3
+2026-11-30,401910067,NO @ SAC,jugador,alto,Puntos,Domantas Sabonis 15+ puntos,0.5044,0,6
+2026-11-30,401910066,SA @ MIL,jugador,alto,Asistencias,Jaime Jaquez Jr. 3+ asistencias,0.523,nula,
+2026-11-30,401910064,LAL @ HOU,jugador,alto,Puntos,Tari Eason 10+ puntos,0.4796,0,2
+2026-11-30,401910066,SA @ MIL,jugador,alto,Robos,Jaime Jaquez Jr. 1+ robos,0.4665,nula,
+2026-11-30,401910063,OKC @ BKN,jugador,alto,Triples,Egor Demin 2+ triples,0.532,0,1
+2026-11-30,401910063,OKC @ BKN,jugador,alto,Puntos,Egor Demin 10+ puntos,0.5248,0,9
+2026-11-30,401910063,OKC @ BKN,jugador,alto,Pts+Reb,Mikel Brown Jr. 15+ pts+reb,0.4725,0,11
+2026-11-30,401910061,WSH @ CHA,jugador,alto,Puntos 1er cuarto,Anthony Davis 7+ puntos 1er cuarto,0.5273,1,8
+2026-11-30,401910067,NO @ SAC,jugador,alto,Puntos,De'Andre Hunter 15+ puntos,0.4831,0,7
+2026-11-30,401910066,SA @ MIL,jugador,alto,Triples,Kyle Kuzma 2+ triples,0.5326,1,2
+2026-11-30,401910065,BOS @ DAL,jugador,alto,Triples,Derrick White 2+ triples,0.4789,1,2
+2026-11-30,401910067,NO @ SAC,jugador,alto,Puntos,Saddiq Bey 15+ puntos,0.5309,0,12
+2026-11-30,401910067,NO @ SAC,jugador,alto,Rebotes,Saddiq Bey 5+ rebotes,0.5066,0,3
+2026-11-30,401910066,SA @ MIL,jugador,alto,Robos,Keldon Johnson 1+ robos,0.5065,0,0
+2026-11-30,401910067,NO @ SAC,jugador,alto,Puntos 1er cuarto,Jeremiah Fears 5+ puntos 1er cuarto,0.4987,1,6
+2026-11-30,401910066,SA @ MIL,jugador,alto,Robos,Kel'el Ware 1+ robos,0.4342,1,2
+2026-11-30,401910064,LAL @ HOU,jugador,alto,Pts+Reb,Luka Doncic 40+ pts+reb,0.5325,0,27
+2026-11-30,401910061,WSH @ CHA,jugador,alto,Robos,Sion James 1+ robos,0.5322,0,0
+2026-11-30,401910067,NO @ SAC,jugador,alto,Rebotes,De'Andre Hunter 5+ rebotes,0.5307,0,1
+2026-11-30,401910064,LAL @ HOU,jugador,alto,Pts+Reb,Tari Eason 15+ pts+reb,0.5264,0,6
+2026-11-30,401910064,LAL @ HOU,jugador,alto,Robos,Luka Doncic 2+ robos,0.5251,0,1
+2026-11-30,401910064,LAL @ HOU,jugador,alto,Tapones,Jabari Smith Jr. 1+ tapones,0.5245,0,0
+2026-11-30,401910063,OKC @ BKN,jugador,alto,Pts+Ast,Micah Peavy 5+ pts+ast,0.5244,0,1
+2026-11-30,401910062,DEN @ DET,jugador,alto,Tapones,Nikola Jokic 1+ tapones,0.5235,0,0
+2026-11-30,401910063,OKC @ BKN,jugador,alto,Robos,Bennett Stirtz 1+ robos,0.5202,1,2
+2026-11-30,401910065,BOS @ DAL,jugador,alto,Pts+Reb+Ast,Payton Pritchard 20+ pts+reb+ast,0.5199,1,20
+2026-11-30,401910066,SA @ MIL,jugador,alto,Pts+Reb,Nate Ament 10+ pts+reb,0.516,0,2
+2026-11-30,401910062,DEN @ DET,jugador,alto,Puntos 1er cuarto,Nikola Jokic 8+ puntos 1er cuarto,0.5146,0,7
+2026-11-30,401910063,OKC @ BKN,jugador,alto,Triples,Micah Peavy 1+ triples,0.5133,0,0
+2026-11-30,401910063,OKC @ BKN,jugador,alto,Triples,Shai Gilgeous-Alexander 3+ triples,0.5133,0,2
+2026-11-30,401910065,BOS @ DAL,jugador,alto,Puntos 1er cuarto,Kyrie Irving 5+ puntos 1er cuarto,0.5108,1,7
+2026-11-30,401910065,BOS @ DAL,jugador,alto,Robos,Daniel Gafford 1+ robos,0.5107,0,0
+2026-11-30,401910064,LAL @ HOU,jugador,alto,Asistencias,Quentin Grimes 3+ asistencias,0.5073,1,4
+2026-11-30,401910064,LAL @ HOU,jugador,alto,Triples,Kevin Durant 2+ triples,0.5044,1,2
+2026-11-30,401910062,DEN @ DET,jugador,alto,Puntos 1er cuarto,John Collins 3+ puntos 1er cuarto,0.5007,1,8
+2026-11-30,401910065,BOS @ DAL,jugador,alto,Pts+Reb+Ast,Walter Clayton Jr. 15+ pts+reb+ast,0.4962,0,8
+2026-11-30,401910064,LAL @ HOU,jugador,alto,Pts+Reb+Ast,Kevin Durant 30+ pts+reb+ast,0.496,0,19
+2026-11-30,401910061,WSH @ CHA,jugador,alto,Puntos 1er cuarto,AJ Dybantsa 4+ puntos 1er cuarto,0.495,1,5
+2026-11-30,401910064,LAL @ HOU,jugador,alto,Pts+Reb+Ast,Matisse Thybulle 10+ pts+reb+ast,0.4935,1,18
+2026-11-30,401910061,WSH @ CHA,jugador,alto,Puntos,Royce O'Neale 5+ puntos,0.4899,nula,
+2026-11-30,401910061,WSH @ CHA,jugador,alto,Pts+Ast,Trae Young 25+ pts+ast,0.4866,1,33
+2026-11-30,401910064,LAL @ HOU,jugador,alto,Rebotes,Quentin Grimes 3+ rebotes,0.4826,0,1
+2026-11-30,401910063,OKC @ BKN,jugador,alto,Puntos 1er cuarto,Ajay Mitchell 4+ puntos 1er cuarto,0.4775,1,5
+2026-11-30,401910065,BOS @ DAL,jugador,alto,Robos,Walter Clayton Jr. 1+ robos,0.4731,1,1
+2026-11-30,401910066,SA @ MIL,jugador,alto,Robos,Devin Vassell 2+ robos,0.4521,1,6
+2026-11-30,401910061,WSH @ CHA,jugador,alto,Pts+Reb+Ast,Royce O'Neale 10+ pts+reb+ast,0.4388,nula,
+2026-11-30,401910063,OKC @ BKN,jugador,alto,Tapones,Alex Caruso 1+ tapones,0.4324,1,1
+2026-11-30,401910062,DEN @ DET,jugador,alto,Reb+Ast,Paul Reed 10+ reb+ast,0.4316,nula,
+2026-11-30,401910061,WSH @ CHA,jugador,alto,Triples,Bilal Coulibaly 1+ triples,0.5279,0,0
+2026-11-30,401910062,DEN @ DET,jugador,alto,Pts+Reb+Ast,John Collins 15+ pts+reb+ast,0.5067,1,38
+2026-11-30,401910062,DEN @ DET,jugador,alto,Tapones,Kevin Huerter 1+ tapones,0.4741,nula,
+2026-11-30,401910062,DEN @ DET,jugador,alto,Pts+Ast,Cameron Johnson 15+ pts+ast,0.5107,1,19
+2026-11-30,401910062,DEN @ DET,jugador,alto,Asistencias,Cameron Johnson 3+ asistencias,0.4092,0,1
+2026-11-30,,5 partidos,combinada,combinada,Combinada,Combinada de 5 (cuota justa 7.05),0.1418,0,4/5
+2026-11-30,401910061,WSH @ CHA,partido,partido,Total (más de),Más de 188.5 puntos,0.9011,1,218
+2026-11-30,401910061,WSH @ CHA,partido,partido,Total (menos de),Menos de 240.5 puntos,0.9026,1,218
+2026-11-30,401910062,DEN @ DET,partido,partido,Total (más de),Más de 193.5 puntos,0.9057,1,211
+2026-11-30,401910062,DEN @ DET,partido,partido,Total (menos de),Menos de 246.5 puntos,0.9064,1,211
+2026-11-30,401910063,OKC @ BKN,partido,partido,Total (más de),Más de 200.5 puntos,0.9016,1,210
+2026-11-30,401910063,OKC @ BKN,partido,partido,Total (menos de),Menos de 252.5 puntos,0.902,1,210
+2026-11-30,401910064,LAL @ HOU,partido,partido,Total (más de),Más de 197.5 puntos,0.902,1,215
+2026-11-30,401910064,LAL @ HOU,partido,partido,Total (menos de),Menos de 249.5 puntos,0.9016,1,215
+2026-11-30,401910065,BOS @ DAL,partido,partido,Total (más de),Más de 190.5 puntos,0.908,1,226
+2026-11-30,401910065,BOS @ DAL,partido,partido,Total (menos de),Menos de 243.5 puntos,0.9041,1,226
+2026-11-30,401910066,SA @ MIL,partido,partido,Total (más de),Más de 201.5 puntos,0.9009,1,257
+2026-11-30,401910066,SA @ MIL,partido,partido,Total (menos de),Menos de 253.5 puntos,0.9028,0,257
+2026-11-30,401910067,NO @ SAC,partido,partido,Total (más de),Más de 204.5 puntos,0.9046,1,218
+2026-11-30,401910067,NO @ SAC,partido,partido,Total (menos de),Menos de 257.5 puntos,0.9075,1,218
