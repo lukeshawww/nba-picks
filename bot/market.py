@@ -22,7 +22,8 @@ TYPES = {
     "3-Point Field Goals Milestones": "3PM", "Steals Milestones": "STL", "Blocks Milestones": "BLK",
     "Points + Assists + Rebounds Milestones": "PRA", "Points + Rebounds Milestones": "PR",
     "Points + Assists Milestones": "PA", "Rebounds + Assists Milestones": "RA",
-    "Points Milestones - 1st Quarter": "PTS1Q",
+    "Points Milestones - 1st Quarter": "PTS1Q", "Assists Milestones - 1st Quarter": "AST1Q",
+    "Rebounds Milestones - 1st Quarter": "REB1Q",
 }
 _AID = re.compile(r"athletes/(\d+)")
 
@@ -69,13 +70,19 @@ def fetch_game(event_id: str) -> dict[tuple[str, str], list[tuple[float, float]]
                 series.append([])  # empieza otra serie
             series[-1].append((line, odd))
         page += 1
+    def clean(sr):  # coherencia: a línea más alta, cuota más alta
+        return [sr[0]] + [b for a, b in zip(sr, sr[1:]) if b[1] >= a[1]]
+
     out = {}
-    for key, series in raw.items():
-        series = [sorted(x) for x in series if x]
-        best = max(series, key=_median_line)
-        # coherencia: a línea más alta, cuota más alta
-        clean = [best[0]] + [b for a, b in zip(best, best[1:]) if b[1] >= a[1]]
-        out[key] = clean
+    for (pid, stat), series in raw.items():
+        series = sorted((sorted(x) for x in series if x), key=_median_line)
+        out[(pid, stat)] = clean(series[-1])  # partido entero: la de valores más altos
+        # DraftKings mete los rebotes del 1er cuarto bajo "Rebounds Milestones": es la serie baja,
+        # con un valor central de ~1/4 del partido (si fuera ~1/2 sería la 1ª parte y no se usa)
+        if stat == "REB" and len(series) > 1 and (pid, "REB1Q") not in raw:
+            low, full = _median_line(series[0]), _median_line(series[-1])
+            if full > 0 and low / full < 0.4:
+                out[(pid, "REB1Q")] = clean(series[0])
     return out
 
 

@@ -6,7 +6,7 @@ Cada día analiza la jornada de la NBA y publica una web con los props de jugado
   - **Bajos (~90%):** cuotas de ~1,05–1,15, ideales para combinar.
   - **Valor (~75%):** pensados para cuotas de **1,35–1,50**.
   - **Altos (~50%):** cuotas de ~1,70–2,50.
-  - Estadísticas: puntos, **puntos en el 1er cuarto** (solo titulares, calculados con la jugada a jugada), rebotes, asistencias, triples, robos, tapones y combinados (P+R+A, P+R, P+A, R+A).
+  - Estadísticas: puntos, **puntos, rebotes y asistencias en el 1er cuarto** (solo titulares, calculados con la jugada a jugada; líneas 3, 5, 7… en puntos y 1, 3, 5… en rebotes y asistencias), rebotes, asistencias, triples, robos, tapones y combinados (P+R+A, P+R, P+A, R+A).
 - **Combinada del día** (apartado propio): para cada selección muestra sus últimos 10 partidos (rival, fecha, minutos) y **por qué se ha elegido**: racha, media frente a la línea, tendencia, minutos, rival, si el partido pinta igualado o es favorito, back-to-back y bajas. Solo con picks de valor, uno por partido (dos en jornadas cortas, de equipos contrarios), hasta superar **cuota 5**. Muestra la cuota mínima total, que es el producto de las cuotas de cada selección.
 - **Web por partidos:** la portada lista los partidos del día; al pulsar uno ves todo lo de ese partido (ganador, totales, bajas, seguros y valor).
 - **Partido:** probabilidad de ganador y líneas alternativas de total de puntos (más de / menos de) al ~90%.
@@ -27,7 +27,11 @@ Cada día analiza la jornada de la NBA y publica una web con los props de jugado
 6. Ve a la pestaña **Actions**, elige *Picks NBA diarios*, pulsa **Run workflow** y espera unos 2 minutos.
 7. Tu web estará en `https://TU_USUARIO.github.io/nba-picks/`. Guárdala en favoritos del móvil.
 
-A partir de ahí se ejecuta sola **cada hora, de 11:17 a 04:17** (hora de Madrid). Cada pasada recoge las lesiones de última hora para los partidos que aún no han empezado. Los picks de los partidos ya empezados no cambian, y la combinada se cierra en cuanto empieza su primer partido.
+A partir de ahí se ejecuta sola **2 veces al día** (hora de Madrid):
+- **20:37 entre semana y 17:37 los sábados y domingos:** publica la jornada y **fija la combinada del día**, con tiempo para apostar antes del primer partido.
+- **00:37:** actualiza cuotas y lesiones de los partidos de madrugada.
+
+Los picks de los partidos ya empezados no cambian, y la combinada no cambia una vez publicada. Las ejecuciones no gastan nada: GitHub Actions es gratis en repositorios públicos y el bot no usa Claude ni ningún servicio de pago.
 
 > Si el repositorio pasa 60 días sin actividad, GitHub pausa las tareas programadas. Como el bot guarda datos cada día, eso no debería pasar.
 

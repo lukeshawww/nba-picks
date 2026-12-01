@@ -24,12 +24,12 @@ from . import calibration, market as market_mod, odds
 
 COMBOS = {"PRA": ["PTS", "REB", "AST"], "PR": ["PTS", "REB"], "PA": ["PTS", "AST"], "RA": ["REB", "AST"]}
 BASE_STATS = ["PTS", "REB", "AST", "STL", "BLK", "3PM"]
-Q1_STATS = ["PTS1Q"]
+Q1_STATS = ["PTS1Q", "REB1Q", "AST1Q"]
 
 NOMBRES = {
     "PTS": "Puntos", "REB": "Rebotes", "AST": "Asistencias", "3PM": "Triples", "STL": "Robos",
     "BLK": "Tapones", "PRA": "Pts+Reb+Ast", "PR": "Pts+Reb", "PA": "Pts+Ast", "RA": "Reb+Ast",
-    "PTS1Q": "Puntos 1er cuarto",
+    "PTS1Q": "Puntos 1er cuarto", "REB1Q": "Rebotes 1er cuarto", "AST1Q": "Asistencias 1er cuarto",
 }
 
 HALF_LIFE = 12  # partidos: a los 12 partidos de antigüedad un partido pesa la mitad

@@ -85,7 +85,7 @@ def explain(p: dict, g: dict, info: dict | None, rc: float = 0.0) -> list[str]:
     r.append(media)
 
     # 3. minutos
-    if p["stat"] == "PTS1Q":
+    if p["stat"].endswith("1Q"):
         r.append(f"Titular en el {_pct(p.get('starter_share', 1))} de sus últimos 10 partidos: juega el 1er cuarto completo o casi.")
     else:
         r.append(f"Minutos: {p['min5']:.0f} de media en los últimos 5; el modelo prevé {p.get('proj_min', p['min10']):.0f} esta noche.")

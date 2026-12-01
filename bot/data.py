@@ -25,7 +25,8 @@ GAME_COLS = ["game_id", "date", "season", "season_type", "home_id", "home", "awa
              "home_pts", "away_pts"]
 PLAYER_COLS = ["game_id", "date", "team_id", "team", "opp_id", "opp", "home", "player_id", "player",
                "pos", "starter", "dnp", "reason", "min", "PTS", "REB", "AST", "STL", "BLK", "3PM",
-               "TOV", "FGA", "FTA", "PTS1Q"]
+               "TOV", "FGA", "FTA", "PTS1Q", "REB1Q", "AST1Q"]
+Q1_COLS = ["PTS1Q", "REB1Q", "AST1Q"]
 
 
 def _num(v, default=0.0):
@@ -35,21 +36,37 @@ def _num(v, default=0.0):
         return default
 
 
-def q1_points(ev: dict) -> dict[str, float] | None:
-    """Puntos de cada jugador en el 1er cuarto, sumando las jugadas de anotación (jugada a jugada).
+def q1_stats(ev: dict) -> dict[str, dict[str, float]] | None:
+    """Puntos, rebotes y asistencias de cada jugador en el 1er cuarto, con la jugada a jugada.
+
+    - Puntos: jugadas de anotación (el primer participante es el anotador).
+    - Asistencias: canastas de 2 o 3 con "assists" (el segundo participante es el asistente).
+    - Rebotes: jugadas "Defensive/Offensive Rebound" con jugador (los de equipo no cuentan).
+    Validado contra el box score: la suma del partido completo coincide jugador a jugador.
     Devuelve None si el partido no tiene jugada a jugada."""
     plays = ev.get("plays") or []
     if not plays:
         return None
-    pts: dict[str, float] = {}
+    out: dict[str, dict[str, float]] = {}
+
+    def add(aid, col, v):
+        out.setdefault(aid, {"PTS1Q": 0.0, "REB1Q": 0.0, "AST1Q": 0.0})[col] += v
+
     for p in plays:
-        if not p.get("scoringPlay") or (p.get("period") or {}).get("number") != 1:
+        if (p.get("period") or {}).get("number") != 1:
             continue
-        parts = p.get("participants") or []
-        if parts and parts[0].get("athlete", {}).get("id"):
-            aid = parts[0]["athlete"]["id"]
-            pts[aid] = pts.get(aid, 0.0) + float(p.get("scoreValue") or 0)
-    return pts
+        parts = [x.get("athlete", {}).get("id") for x in (p.get("participants") or [])]
+        parts = [x for x in parts if x]
+        if not parts:
+            continue
+        if p.get("scoringPlay"):
+            add(parts[0], "PTS1Q", float(p.get("scoreValue") or 0))
+            if p.get("shootingPlay") and p.get("scoreValue") in (2, 3) and len(parts) > 1 \
+                    and "assist" in (p.get("text") or "").lower():
+                add(parts[1], "AST1Q", 1.0)
+        elif "rebound" in ((p.get("type") or {}).get("text") or "").lower():
+            add(parts[0], "REB1Q", 1.0)
+    return out
 
 
 def parse_summary(ev: dict, game_date: str) -> tuple[dict, list[dict]]:
@@ -63,7 +80,7 @@ def parse_summary(ev: dict, game_date: str) -> tuple[dict, list[dict]]:
         "away_id": teams["away"]["team"]["id"], "away": teams["away"]["team"]["abbreviation"],
         "home_pts": _num(teams["home"].get("score")), "away_pts": _num(teams["away"].get("score")),
     }
-    q1 = q1_points(ev)
+    q1 = q1_stats(ev)
     rows = []
     for block in ev.get("boxscore", {}).get("players", []):
         tid = block["team"]["id"]
@@ -91,7 +108,8 @@ def parse_summary(ev: dict, game_date: str) -> tuple[dict, list[dict]]:
                     "AST": _num(vals.get("assists")), "STL": _num(vals.get("steals")),
                     "BLK": _num(vals.get("blocks")), "3PM": _num(tp[0]),
                     "TOV": _num(vals.get("turnovers")), "FGA": _num(fg[-1]), "FTA": _num(ft[-1]),
-                    "PTS1Q": (0.0 if dnp else q1.get(ath["id"], 0.0)) if q1 is not None else None,
+                    **{c: ((0.0 if dnp else q1.get(ath["id"], {}).get(c, 0.0)) if q1 is not None else None)
+                       for c in Q1_COLS},
                 })
     return g, rows
 
@@ -109,20 +127,24 @@ def load() -> tuple[pd.DataFrame, pd.DataFrame]:
 
 
 def backfill_q1(games: pd.DataFrame, players: pd.DataFrame, verbose: bool = True) -> pd.DataFrame:
-    """Añade los puntos del 1er cuarto a partidos descargados antes de existir esa columna."""
-    if "PTS1Q" not in players.columns:
-        players["PTS1Q"] = float("nan")
-    missing = sorted(set(players.loc[players["PTS1Q"].isna() & (players["dnp"] == 0), "game_id"]))
+    """Añade las estadísticas del 1er cuarto a partidos descargados antes de existir esas columnas."""
+    for c in Q1_COLS:
+        if c not in players.columns:
+            players[c] = float("nan")
+    miss = players[Q1_COLS].isna().any(axis=1) & (players["dnp"] == 0)
+    missing = sorted(set(players.loc[miss, "game_id"]))
     if not missing:
         return players
     if verbose:
-        print(f"  Calculando puntos del 1er cuarto de {len(missing)} partidos...")
-    for i, gid in enumerate(missing):
-        q1 = q1_points(espn.summary(gid))
+        print(f"  Calculando estadísticas del 1er cuarto de {len(missing)} partidos...")
+    for gid in missing:
+        q1 = q1_stats(espn.summary(gid))
         if q1 is None:
             continue
         m = players["game_id"] == gid
-        players.loc[m, "PTS1Q"] = [0.0 if d else q1.get(pid, 0.0) for pid, d in zip(players.loc[m, "player_id"], players.loc[m, "dnp"])]
+        for c in Q1_COLS:
+            players.loc[m, c] = [0.0 if d else q1.get(pid, {}).get(c, 0.0)
+                                 for pid, d in zip(players.loc[m, "player_id"], players.loc[m, "dnp"])]
         time.sleep(0.1)
     players.sort_values(["date", "game_id", "team", "player"]).to_csv(PLAYERS_CSV, index=False)
     return players

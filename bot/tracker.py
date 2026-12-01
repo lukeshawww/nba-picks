@@ -36,7 +36,9 @@ def save_picks(day: str, payload: dict, started: set[str]) -> dict:
         ids = {g["game_id"] for g in old.get("games", [])} | {g["game_id"] for g in payload.get("games", [])}
         merged["games"] = [{"game_id": i} for i in sorted(ids)]
         oc = old.get("combinada")
-        if oc and any(l["game_id"] in started for l in oc.get("legs", [])):
+        if oc and oc.get("legs"):
+            # la combinada se fija la primera vez que se publica (es la apuesta del día de la banca y
+            # la que puedes jugar tú); las actualizaciones posteriores ya no la cambian
             merged["combinada"] = {**oc, "bloqueada": True}
 
     def body(d):

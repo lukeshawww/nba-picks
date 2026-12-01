@@ -303,7 +303,7 @@ td.r, th.r { text-align: right }
     <p><b>Valor (cuota 1,35–1,50):</b> se cumplen ~7 de cada 10 veces.</p>
     <p><b>Altos (cuota 1,70–2,50):</b> se cumplen ~la mitad de las veces. Para apuestas sueltas pequeñas, no para combinar.</p>
     <p><b>Puntos 1er cuarto:</b> solo titulares. Se calculan con la jugada a jugada de cada partido de la temporada.</p>
-    <p><b>Combinada del día:</b> los picks de valor más consistentes, de partidos distintos y sin dudosos, hasta superar cuota ≈{{ cfg.combinada.cuota_objetivo | default(5) }} en bet365. Sale ~1 de cada 7 u 8 jornadas, y se cierra en cuanto empieza su primer partido.</p>
+    <p><b>Combinada del día:</b> los picks de valor más consistentes, de partidos distintos y sin dudosos, hasta superar cuota ≈{{ cfg.combinada.cuota_objetivo | default(5) }} en bet365. Sale ~1 de cada 7 u 8 jornadas, y se fija en la primera actualización del día.</p>
     <p><b>Probabilidad:</b> combina el acierto histórico (lo reciente pesa más), el de la temporada y un modelo de ritmo por minuto × minutos previstos × rival, con menos minutos en back-to-back o si se prevé paliza. El peso de cada señal se aprende cada semana de los resultados reales de todas las líneas de la temporada. Un 9/10 de un jugador muy irregular no vale un 90%. Excluye lesionados ("Out") y marca dudosos.</p>
     <p>Análisis estadístico, no garantía. Juega con responsabilidad. +18.</p>
   </section>
@@ -360,7 +360,7 @@ td.r, th.r { text-align: right }
         <input class="bq-in" type="text" inputmode="decimal" placeholder="total" aria-label="Cuota total de la combinada en bet365" id="bq-combo-total" data-key="combo-total" data-p="{{ combo.prob }}"><output></output>
         <span class="muted small" id="combo-product"></span>
       </div>
-      {% if combo.bloqueada %}<span><b>Combinada cerrada:</b> ya ha empezado algún partido, así que no cambia hasta mañana.</span>{% endif %}
+      <span><b>Combinada fija del día:</b> se decide en la primera actualización y ya no cambia, aunque más tarde se actualicen cuotas o lesiones del resto de picks.</span>
       <span>Cuota total = {% for l in combo.legs %}{{ "%.2f" | format(l.odds_book or (l.prob | book | float)) }}{% if not loop.last %} × {% endif %}{% endfor %} = <b>{{ "%.2f" | format(combo.cuota_casa or combo.cuota_justa) }}</b>. Las cuotas se multiplican, igual que las probabilidades. La cuota justa total es {{ "%.2f" | format(combo.cuota_justa) }}: la diferencia es el margen de la casa, que también se multiplica.</span>
       <span><b>Solo tiene valor si bet365 paga {{ "%.2f" | format(combo.cuota_justa) }} o más en total</b> (por ejemplo, con un aumento de cuota). Escribe lo que paga bet365 en cada selección (o el total) y verás si compensa. Si alguna sale por debajo de su cuota justa, cámbiala por otra de valor del mismo partido.</span>
       <span>Con esta probabilidad sale ~1 de cada {{ (1 / combo.prob) | round | int }} jornadas: apuesta siempre la misma cantidad pequeña. Si un jugador no juega, bet365 anula esa selección y la cuota baja.</span>
@@ -419,7 +419,7 @@ td.r, th.r { text-align: right }
   {% if present | length > 1 %}
   <div class="chips" role="group" aria-label="Filtrar por estadística">
     <button class="chip" type="button" aria-pressed="true" data-f="all" id="f-all-{{ g.game_id }}">Todas</button>
-    {% for s in ['PTS','PTS1Q','REB','AST','3PM','STL','BLK','PRA','PR','PA','RA'] if s in present %}<button class="chip" type="button" aria-pressed="false" data-f="{{ s }}" id="f-{{ s }}-{{ g.game_id }}">{{ stat_names[s] }}</button>{% endfor %}
+    {% for s in ['PTS','PTS1Q','REB','REB1Q','AST','AST1Q','3PM','STL','BLK','PRA','PR','PA','RA'] if s in present %}<button class="chip" type="button" aria-pressed="false" data-f="{{ s }}" id="f-{{ s }}-{{ g.game_id }}">{{ stat_names[s] }}</button>{% endfor %}
   </div>
   {% endif %}
   <p class="hint tier-hint" data-tier="seguro">Se han cumplido en 9 o 10 de los últimos 10 partidos. "15+" = 15 o más. Verde en la racha = cumplido.</p>

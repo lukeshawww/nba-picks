@@ -42,7 +42,7 @@ def render(out_dir: Path, day: str, generated: str, slate, game_info, ctx, playe
     by_game: dict[str, dict[str, list]] = {}
     for p in player_picks:
         by_game.setdefault(p["game_id"], {"seguro": [], "valor": [], "alto": []})[p.get("tier", "seguro")].append(p)
-    stats = sorted({p["stat"] for p in player_picks}, key=lambda s: ["PTS", "PTS1Q", "REB", "AST", "3PM", "STL", "BLK", "PRA", "PR", "PA", "RA"].index(s))
+    stats = sorted({p["stat"] for p in player_picks}, key=lambda s: ["PTS", "PTS1Q", "REB", "REB1Q", "AST", "AST1Q", "3PM", "STL", "BLK", "PRA", "PR", "PA", "RA"].index(s))
     names = {p["stat"]: p["stat_name"] for p in player_picks}
 
     body = tpl.render(day=day, generated=generated, slate=slate, gi=game_info, ctx=ctx, by_game=by_game,
