@@ -20,7 +20,7 @@ import math
 import numpy as np
 import pandas as pd
 
-from . import calibration, odds
+from . import calibration, market as market_mod, odds
 
 COMBOS = {"PRA": ["PTS", "REB", "AST"], "PR": ["PTS", "REB"], "PA": ["PTS", "AST"], "RA": ["REB", "AST"]}
 BASE_STATS = ["PTS", "REB", "AST", "STL", "BLK", "3PM"]
@@ -90,7 +90,7 @@ def team_last_games(games: pd.DataFrame) -> dict[str, list[tuple[str, str]]]:
 # ---------- análisis principal ----------
 def analyze(players: pd.DataFrame, games: pd.DataFrame, slate: list[dict], injuries: dict, cfg: dict,
             today: str, played_yesterday: set[str] | None = None,
-            collect: list | None = None) -> tuple[list[dict], dict[str, dict]]:
+            collect: list | None = None, market: dict | None = None) -> tuple[list[dict], dict[str, dict]]:
     """collect: si se pasa una lista, se añaden TODAS las líneas evaluadas (para calibrar)."""
     cal = calibration.load()
     fj, um, lr = cfg["filtros_jugadores"], cfg["umbrales"], cfg["lineas_realistas"]
@@ -277,9 +277,20 @@ def analyze(players: pd.DataFrame, games: pd.DataFrame, slate: list[dict], injur
                         for direction, line, label, r in opts:
                             if direction == "over" and not cal:  # corrección manual solo sin calibración
                                 r = dict(r, prob=r["prob"] - tc.get("ajuste_over", 0.0))
-                            pmin, pmax, ptarget = bands[tier_name]
-                            if not (pmin <= r["prob"] <= pmax):
-                                continue
+                            # cuota de referencia: la real de DraftKings si existe; si no, la estimada
+                            mp = market_mod.price(market, pid, stat, line) if (market and direction == "over") else None
+                            if mp:
+                                book_o = mp[0]
+                                if r["prob"] * book_o - 1 < tc.get("ev_minimo", -1):
+                                    continue  # el mercado lo ve mucho más probable que el modelo: no cuadra
+                                if not (tc["cuota_min"] <= book_o <= tc["cuota_max"]):
+                                    continue
+                                d = abs(book_o - tc["cuota_objetivo"]) / tc["cuota_objetivo"]
+                            else:
+                                pmin, pmax, ptarget = bands[tier_name]
+                                if not (pmin <= r["prob"] <= pmax):
+                                    continue
+                                d = abs(r["prob"] - ptarget) / ptarget
                             if r["r10"] < tc["acierto_minimo_l10"] or r["rS"] < tc["acierto_minimo_temporada"]:
                                 continue
                             # el historial debe contar lo mismo que la probabilidad: un 10/10 con el modelo
@@ -287,7 +298,6 @@ def analyze(players: pd.DataFrame, games: pd.DataFrame, slate: list[dict], injur
                             md = tc.get("max_desacuerdo")
                             if md is not None and (abs(r["rS"] - r["prob"]) > md or abs(r["r10"] - r["prob"]) > md + 0.1):
                                 continue
-                            d = abs(r["prob"] - ptarget)
                             if best is None or d < best[0]:
                                 best = (d, direction, line, label, r)
                         if best:
@@ -299,6 +309,7 @@ def analyze(players: pd.DataFrame, games: pd.DataFrame, slate: list[dict], injur
                                     for d, o, h, m, v in zip(tail["date"], tail["opp"], tail["home"], tail["min"], tail[stat])]
                     for tier, direction, line, label, r in candidates:
                         last10 = s[-10:]
+                        mp = market_mod.price(market, pid, stat, line) if (market and direction == "over") else None
                         picks.append({
                             "tier": tier,
                             "game_id": g["game_id"], "player_id": pid, "player": latest.loc[pid, "player"],
@@ -316,6 +327,9 @@ def analyze(players: pd.DataFrame, games: pd.DataFrame, slate: list[dict], injur
                             "proj_min": round(float(proj_min), 1),
                             "opp_factor": round(float(opp_f.get(opp_id, {}).get(stat, 1.0)), 3),
                             "b2b": bool(b2b), "key_out": list(key_out), "starter_share": round(starter_share, 2),
+                            # cuota real de mercado (DraftKings) o estimada
+                            "odds_mkt": mp[0] if mp else None, "odds_src": mp[1] if mp else None,
+                            "odds_book": round(mp[0] if mp else odds.book(r["prob"], rc), 2),
                         })
         context[g["game_id"]] = gctx
 

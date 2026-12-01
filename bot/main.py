@@ -12,7 +12,7 @@ from datetime import date, datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from . import combo, data, espn, games as games_mod, props, report, tracker
+from . import combo, data, espn, games as games_mod, market, props, report, tracker
 
 ROOT = Path(__file__).resolve().parent.parent
 ET = ZoneInfo("America/New_York")
@@ -86,6 +86,7 @@ def run(day: date | None = None) -> None:
 
     print("2) Corrigiendo picks anteriores...")
     hist = tracker.grade(games, players, today)
+    ledger = tracker.update_banca(players, games, today, cfg)
 
     from . import calibrate, calibration
     cal = calibration.load()
@@ -112,7 +113,10 @@ def run(day: date | None = None) -> None:
         print("4) Analizando props de jugadores...")
         yday = espn.scoreboard((day - timedelta(days=1)).strftime("%Y%m%d"))
         played_yesterday = {c["team"]["id"] for e in yday.get("events", []) for c in e["competitions"][0]["competitors"]}
-        player_picks, ctx = props.analyze(players, games, slate, injuries, cfg, today, played_yesterday)
+        print("   Cuotas reales de DraftKings (vía ESPN)...")
+        mkt = market.fetch(slate)
+        print(f"   {len(mkt)} mercados jugador/estadística con cuota")
+        player_picks, ctx = props.analyze(players, games, slate, injuries, cfg, today, played_yesterday, market=mkt)
         b2b = {tid: v for c in ctx.values() for tid, v in c["b2b"].items()}
         print("5) Analizando ganador y totales...")
         game_info = games_mod.analyze(games, slate, b2b, cfg, today)
@@ -154,6 +158,7 @@ def run(day: date | None = None) -> None:
         out_dir=ROOT / "site", day=today, generated=datetime.now(tz).strftime("%d/%m/%Y %H:%M"),
         slate=slate, game_info=game_info, ctx=ctx, player_picks=player_picks, cfg=cfg,
         record=tracker.summary(hist), next_day=next_day, combinada=combinada,
+        banca=tracker.banca_summary(ledger, cfg, combinada),
     )
     print(f"   {len(player_picks)} picks de jugador, {sum(1 for g in game_picks if g['market']=='ganador')} de ganador")
 

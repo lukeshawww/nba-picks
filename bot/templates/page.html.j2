@@ -163,6 +163,16 @@ header.top .meta { display: grid; gap: 6px }
 .bq output.ok { color: var(--good) } .bq output.no { color: var(--bad) }
 .leg .odds .bq { flex-direction: column; align-items: flex-end; gap: 2px }
 .leg .odds .bq input { width: 64px }
+.src { font-size: .68rem; font-weight: 700; letter-spacing: .04em; padding: 1px 5px; border-radius: 4px }
+.src.dk { background: var(--good-soft); color: var(--good) }
+.src.est { background: var(--line); color: var(--muted) }
+.pcts td.r { font-weight: 600 }
+.pcts td.na { color: var(--muted); font-weight: 400 }
+.pcts .hi { color: var(--good) } .pcts .lo { color: var(--bad) }
+.money { font-family: var(--display); font-weight: 700 }
+.money.pos { color: var(--good) } .money.neg { color: var(--bad) }
+.chart { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px }
+.chart svg { width: 100%; height: auto; display: block }
 .flag { display: inline-block; font-size: .72rem; font-weight: 600; padding: 2px 7px; border-radius: 999px; background: var(--warn-soft); color: var(--warn) }
 .flag.info { background: var(--accent-soft); color: var(--accent) }
 .empty { padding: 16px 18px; color: var(--muted) }
@@ -182,6 +192,7 @@ td.r, th.r { text-align: right }
 .navrow { display: flex; gap: 16px; flex-wrap: wrap; align-items: center }
 
 @media (max-width: 700px) {
+  th, td { padding-left: 8px; padding-right: 8px }
   .cells { grid-template-columns: 1fr }
   .cell { border-right: 0; border-bottom: 1px solid var(--line) }
   .cell:last-child { border-bottom: 0 }
@@ -191,6 +202,8 @@ td.r, th.r { text-align: right }
 }
 @media (prefers-reduced-motion: no-preference) { .chip, .tab, .gcard { transition: background .15s, border-color .15s } }
 </style>
+
+{% macro mkt(p) %}{% if p.odds_mkt %}<span class="src dk" title="Cuota real de DraftKings{{ ' (interpolada entre sus líneas más cercanas)' if p.odds_src == 'interpolada' else '' }}">DK{{ ' ≈' if p.odds_src == 'interpolada' else '' }}</span> <b>{{ "%.2f" | format(p.odds_mkt) }}</b>{% else %}<span class="src est" title="Sin cuota de DraftKings: estimación">≈</span> <b>{{ p.prob | book }}</b>{% endif %}{% endmacro %}
 
 {% macro picklist(list, tier) %}
 <div class="plist" data-tier="{{ tier }}">
@@ -202,7 +215,7 @@ td.r, th.r { text-align: right }
     </div>
     <div class="odds">
       <span class="prob">{{ p.prob | pct }}</span>
-      <span class="q">≈ bet365 <b>{{ p.prob | book }}</b> · justa {{ p.prob | odds }}</span>
+      <span class="q">{{ mkt(p) }} · justa {{ p.prob | odds }}</span>
       <label class="bq"><input class="bq-in" type="text" inputmode="decimal" placeholder="bet365" aria-label="Cuota que paga bet365"
         id="bq-{{ tier }}-{{ p.game_id }}-{{ p.player_id }}-{{ p.stat }}-{{ p.line }}" data-key="{{ p.game_id }}-{{ p.player_id }}-{{ p.stat }}-{{ p.line }}" data-p="{{ p.prob }}"><output></output></label>
     </div>
@@ -222,6 +235,7 @@ td.r, th.r { text-align: right }
 <nav class="topnav" aria-label="Secciones">
   <a href="#inicio" data-nav="inicio">Partidos</a>
   <a href="#combinada" data-nav="combinada">Combinada del día</a>
+  <a href="#banca" data-nav="banca">Banca</a>
   <a href="#historial" data-nav="historial">Historial</a>
 </nav>
 
@@ -245,7 +259,7 @@ td.r, th.r { text-align: right }
   {% if combo %}
   <a class="combo-teaser" href="#combinada">
     <span><span class="eyebrow" style="color: var(--value)">Combinada del día</span><br>{{ combo.legs | length }} selecciones de valor</span>
-    <span><b>{{ "%.2f" | format(combo.cuota_casa or combo.cuota_justa) }}</b> <span class="muted small">≈ cuota bet365</span></span>
+    <span><b>{{ "%.2f" | format(combo.cuota_casa or combo.cuota_justa) }}</b> <span class="muted small">cuota total</span></span>
     <span class="tag val">Ver combinada →</span>
   </a>
   {% endif %}
@@ -285,9 +299,9 @@ td.r, th.r { text-align: right }
     <h3 style="color: var(--ink)">Cómo leerlo</h3>
     <p><b>Líneas:</b> los hitos "X o más" de bet365 (puntos de 5 en 5, rebotes 3-5-7-10-13…, asistencias 3-5-7-10-13, triples, robos y tapones de 1 en 1, combinados de 5 en 5, puntos en el 1er cuarto).</p>
     <p><b>Bajos (~90%):</b> se han cumplido en al menos 9 de los últimos 10 partidos y casi toda la temporada. Cuotas ~1,05–1,15, ideales para combinar.</p>
-    <p><b>Dos cuotas en cada pick:</b> "≈ bet365" es lo que calculo que pagará bet365 (se queda un margen); "justa" es 1 / probabilidad. Solo hay valor si bet365 paga la justa o más: escribe su cuota real en el recuadro y te lo dice.</p>
-    <p><b>Valor (≈ bet365 1,35–1,50):</b> se cumplen ~2 de cada 3 veces.</p>
-    <p><b>Altos (≈ bet365 1,70–2,50):</b> se cumplen ~la mitad de las veces. Para apuestas sueltas pequeñas, no para combinar.</p>
+    <p><b>Cuotas:</b> "DK" es la cuota real de DraftKings para ese mismo hito (gratis vía ESPN; "DK ≈" si se interpola entre dos líneas suyas). Si DraftKings no la ofrece, "≈" es una estimación. "Justa" es 1 / probabilidad: solo hay valor si bet365 paga la justa o más. Escribe su cuota en el recuadro y te lo dice.</p>
+    <p><b>Valor (cuota 1,35–1,50):</b> se cumplen ~7 de cada 10 veces.</p>
+    <p><b>Altos (cuota 1,70–2,50):</b> se cumplen ~la mitad de las veces. Para apuestas sueltas pequeñas, no para combinar.</p>
     <p><b>Puntos 1er cuarto:</b> solo titulares. Se calculan con la jugada a jugada de cada partido de la temporada.</p>
     <p><b>Combinada del día:</b> los picks de valor más consistentes, de partidos distintos y sin dudosos, hasta superar cuota ≈{{ cfg.combinada.cuota_objetivo | default(5) }} en bet365. Sale ~1 de cada 7 u 8 jornadas, y se cierra en cuanto empieza su primer partido.</p>
     <p><b>Probabilidad:</b> combina el acierto histórico (lo reciente pesa más), el de la temporada y un modelo de ritmo por minuto × minutos previstos × rival, con menos minutos en back-to-back o si se prevé paliza. El peso de cada señal se aprende cada semana de los resultados reales de todas las líneas de la temporada. Un 9/10 de un jugador muy irregular no vale un 90%. Excluye lesionados ("Out") y marca dudosos.</p>
@@ -311,7 +325,7 @@ td.r, th.r { text-align: right }
         <h2 id="combo-t">{{ combo.legs | length }} selecciones de {{ ngames }} partidos</h2>
       </div>
       <div class="combo-total">
-        <div><b>{{ "%.2f" | format(combo.cuota_casa or combo.cuota_justa) }}</b><span>≈ Cuota bet365</span></div>
+        <div><b>{{ "%.2f" | format(combo.cuota_casa or combo.cuota_justa) }}</b><span>Cuota (DraftKings)</span></div>
         <div><b>{{ "%.2f" | format(combo.cuota_justa) }}</b><span>Cuota justa</span></div>
         <div><b>{{ combo.prob | pct }}</b><span>Probabilidad</span></div>
       </div>
@@ -324,7 +338,7 @@ td.r, th.r { text-align: right }
         <span class="sel {{ l.direction }}">{{ l.label }} <small>{{ l.stat_name }}</small></span>
         <a href="#p-{{ l.game_id }}">{{ l.matchup }} · L10 {{ l.h10 }}/{{ l.n10 }} · temp. {{ l.hS }}/{{ l.nS }} →</a>
       </div>
-      <div class="odds"><b>{{ l.prob | book }}</b><span class="muted small">≈ bet365 · justa {{ l.prob | odds }} · {{ l.prob | pct }}</span>
+      <div class="odds"><span>{{ mkt(l) }}</span><span class="muted small">justa {{ l.prob | odds }} · {{ l.prob | pct }}</span>
         <label class="bq"><input class="bq-in combo-in" type="text" inputmode="decimal" placeholder="bet365" aria-label="Cuota que paga bet365"
           id="bqc-{{ l.game_id }}-{{ l.player_id }}-{{ l.stat }}-{{ l.line }}" data-key="{{ l.game_id }}-{{ l.player_id }}-{{ l.stat }}-{{ l.line }}" data-p="{{ l.prob }}"><output></output></label>
       </div>
@@ -347,7 +361,7 @@ td.r, th.r { text-align: right }
         <span class="muted small" id="combo-product"></span>
       </div>
       {% if combo.bloqueada %}<span><b>Combinada cerrada:</b> ya ha empezado algún partido, así que no cambia hasta mañana.</span>{% endif %}
-      <span>Cuota estimada en bet365 = {% for l in combo.legs %}{{ l.prob | book }}{% if not loop.last %} × {% endif %}{% endfor %} = <b>{{ "%.2f" | format(combo.cuota_casa or combo.cuota_justa) }}</b>. Las cuotas se multiplican, igual que las probabilidades. La cuota justa total es {{ "%.2f" | format(combo.cuota_justa) }}: la diferencia es el margen de la casa, que también se multiplica.</span>
+      <span>Cuota total = {% for l in combo.legs %}{{ "%.2f" | format(l.odds_book or (l.prob | book | float)) }}{% if not loop.last %} × {% endif %}{% endfor %} = <b>{{ "%.2f" | format(combo.cuota_casa or combo.cuota_justa) }}</b>. Las cuotas se multiplican, igual que las probabilidades. La cuota justa total es {{ "%.2f" | format(combo.cuota_justa) }}: la diferencia es el margen de la casa, que también se multiplica.</span>
       <span><b>Solo tiene valor si bet365 paga {{ "%.2f" | format(combo.cuota_justa) }} o más en total</b> (por ejemplo, con un aumento de cuota). Escribe lo que paga bet365 en cada selección (o el total) y verás si compensa. Si alguna sale por debajo de su cuota justa, cámbiala por otra de valor del mismo partido.</span>
       <span>Con esta probabilidad sale ~1 de cada {{ (1 / combo.prob) | round | int }} jornadas: apuesta siempre la misma cantidad pequeña. Si un jugador no juega, bet365 anula esa selección y la cuota baja.</span>
     </div>
@@ -398,8 +412,8 @@ td.r, th.r { text-align: right }
 
   <div class="tabs" role="tablist">
     <button class="tab t-seg" type="button" role="tab" aria-selected="true" data-tab="seguro" id="tab-s-{{ g.game_id }}">Bajos · ~90% ({{ bg.seguro | length }})<small>cuota ~1,05–1,15</small></button>
-    <button class="tab t-val" type="button" role="tab" aria-selected="false" data-tab="valor" id="tab-v-{{ g.game_id }}">Valor · ~66% ({{ bg.valor | length }})<small>≈ bet365 1,35–1,50</small></button>
-    <button class="tab t-alt" type="button" role="tab" aria-selected="false" data-tab="alto" id="tab-a-{{ g.game_id }}">Altos · ~50% ({{ bg.alto | length }})<small>≈ bet365 1,70–2,50</small></button>
+    <button class="tab t-val" type="button" role="tab" aria-selected="false" data-tab="valor" id="tab-v-{{ g.game_id }}">Valor · ~70% ({{ bg.valor | length }})<small>cuota 1,35–1,50</small></button>
+    <button class="tab t-alt" type="button" role="tab" aria-selected="false" data-tab="alto" id="tab-a-{{ g.game_id }}">Altos · ~55% ({{ bg.alto | length }})<small>cuota 1,70–2,50</small></button>
   </div>
   {% set present = [] %}{% for p in bg.seguro + bg.valor + bg.alto %}{% if p.stat not in present %}{% set _ = present.append(p.stat) %}{% endif %}{% endfor %}
   {% if present | length > 1 %}
@@ -409,7 +423,7 @@ td.r, th.r { text-align: right }
   </div>
   {% endif %}
   <p class="hint tier-hint" data-tier="seguro">Se han cumplido en 9 o 10 de los últimos 10 partidos. "15+" = 15 o más. Verde en la racha = cumplido.</p>
-  <p class="hint tier-hint" data-tier="valor" hidden>Se cumplen ~2 de cada 3 veces. <b>Apuesta solo si bet365 paga la cuota justa o más.</b> Escribe su cuota en el recuadro.</p>
+  <p class="hint tier-hint" data-tier="valor" hidden>Se cumplen ~7 de cada 10 veces. <b>Apuesta solo si bet365 paga la cuota justa o más.</b> Escribe su cuota en el recuadro.</p>
   <p class="hint tier-hint" data-tier="alto" hidden>Se cumplen ~la mitad de las veces. <b>Apuesta solo si bet365 paga la cuota justa o más</b>, y con cantidades pequeñas: rachas de 4 o 5 fallos seguidos son normales.</p>
   <div data-tier-wrap="seguro">{{ picklist(bg.seguro, 'seguro') }}</div>
   <div data-tier-wrap="valor" hidden>{{ picklist(bg.valor, 'valor') }}</div>
@@ -417,35 +431,94 @@ td.r, th.r { text-align: right }
 </section>
 {% endfor %}
 
-<!-- ======================= HISTORIAL ======================= -->
-<section class="view" id="historial" data-view>
-  <h2>Historial de aciertos</h2>
-  {% if rec.global %}
-  <p class="hint">El bot corrige cada día los picks del anterior. Si el acierto real queda por debajo de la probabilidad media, el modelo es optimista y conviene subir los umbrales en <code>config.toml</code>.</p>
-  <div class="tbl-wrap">
-    <table>
-      <thead><tr><th>Tipo</th><th class="r">Picks</th><th class="r">Acierto real</th><th class="r">Prob. media</th></tr></thead>
-      <tbody>
-        <tr><td><b>Todos</b></td><td class="r">{{ rec.global.n }}</td><td class="r"><b>{{ rec.global.pct | pct }}</b></td><td class="r">{{ rec.global.prob_media | pct }}</td></tr>
-        {% for m in rec.por_nivel %}<tr><td>{{ m.nivel }}</td><td class="r">{{ m.n }}</td><td class="r">{{ m.pct | pct }}</td><td class="r">{{ m.prob_media | pct }}</td></tr>{% endfor %}
-        <tr><td>Últimos 7 días</td><td class="r">{{ rec.ult7.n }}</td><td class="r">{{ rec.ult7.pct | pct }}</td><td class="r">{{ rec.ult7.prob_media | pct }}</td></tr>
-        {% for m in rec.por_mercado %}<tr><td class="muted">{{ m.mercado }}</td><td class="r">{{ m.n }}</td><td class="r">{{ m.pct | pct }}</td><td class="r">{{ m.prob_media | pct }}</td></tr>{% endfor %}
-      </tbody>
-    </table>
+<!-- ======================= BANCA ======================= -->
+<section class="view" id="banca" data-view>
+  <header class="top"><div class="meta">
+    <span class="eyebrow">Banca ficticia · {{ "%.0f" | format(banca.apuesta or 10) }} € al día a la combinada</span>
+    <h1>Balance</h1>
+    <span class="muted small">Desde el {{ banca.inicio[8:10] }}/{{ banca.inicio[5:7] }} · se cobra la cuota de DraftKings de cada selección (o la estimada si no la hay) · dinero ficticio</span>
+  </div>
+  <div class="kpis">
+    <div class="kpi"><b class="money {{ 'pos' if (banca.balance or 0) > 0 else ('neg' if (banca.balance or 0) < 0 else '') }}">{{ "%+.2f" | format(banca.balance or 0) }} €</b><span>Balance</span></div>
+    <div class="kpi"><b>{{ "%.0f" | format(banca.apostado or 0) }} €</b><span>Apostado</span></div>
+    <div class="kpi"><b>{{ banca.ganadas or 0 }}/{{ banca.n or 0 }}</b><span>Ganadas</span></div>
+    <div class="kpi"><b>{{ "%+.0f%%" | format(100 * banca.roi) if banca.roi is not none else "—" }}</b><span>Rentabilidad</span></div>
+  </div></header>
+
+  {% if banca.hoy %}
+  <a class="combo-teaser" href="#combinada">
+    <span><span class="eyebrow" style="color: var(--value)">Apuesta de hoy · pendiente</span><br>{{ "%.0f" | format(banca.apuesta) }} € a {{ banca.hoy.legs | length }} selecciones</span>
+    <span><b>{{ "%.2f" | format(banca.hoy.cuota_casa or banca.hoy.cuota_justa) }}</b> <span class="muted small">si sale: +{{ "%.2f" | format(banca.apuesta * ((banca.hoy.cuota_casa or banca.hoy.cuota_justa) - 1)) }} €</span></span>
+    <span class="tag val">Ver combinada →</span>
+  </a>
+  {% endif %}
+
+  {% if banca.n %}
+  {% set sv = banca.serie %}{% set lo = [sv | min, 0] | min %}{% set hi = [sv | max, 0] | max %}{% set rng = (hi - lo) if hi > lo else 1 %}
+  {% set W = 640 %}{% set H = 220 %}{% set P = 54 %}{% set stepx = (W - 2 * P) / ((sv | length - 1) if sv | length > 1 else 1) %}
+  <div class="chart">
+    <span class="lbl">Balance acumulado (€)</span>
+    <svg viewBox="0 0 {{ W }} {{ H }}" role="img" aria-label="Evolución del balance: {{ "%+.2f" | format(banca.balance) }} euros tras {{ banca.n }} días">
+      {% set y0 = P + (hi - 0) / rng * (H - 2 * P) %}
+      <line x1="{{ P }}" x2="{{ W - P }}" y1="{{ y0 }}" y2="{{ y0 }}" stroke="var(--line)" stroke-width="1.5"/>
+      <text x="{{ P - 4 }}" y="{{ y0 + 4 }}" text-anchor="end" font-size="20" fill="var(--muted)">0</text>
+      <text x="{{ P - 4 }}" y="{{ P + 4 }}" text-anchor="end" font-size="20" fill="var(--muted)">{{ "%.0f" | format(hi) }}</text>
+      <text x="{{ P - 4 }}" y="{{ H - P + 4 }}" text-anchor="end" font-size="20" fill="var(--muted)">{{ "%.0f" | format(lo) }}</text>
+      <polyline fill="none" stroke="var(--value)" stroke-width="2.5" stroke-linejoin="round"
+        points="{% for v in sv %}{{ P + loop.index0 * stepx }},{{ P + (hi - v) / rng * (H - 2 * P) }} {% endfor %}"/>
+      {% set lx = P + (sv | length - 1) * stepx %}{% set ly = P + (hi - sv[-1]) / rng * (H - 2 * P) %}
+      <circle cx="{{ lx }}" cy="{{ ly }}" r="4.5" fill="var(--value)"/>
+    </svg>
   </div>
   <div class="tbl-wrap">
     <table>
-      <thead><tr><th>Fecha</th><th>Selección</th><th class="r">Real</th><th class="r">Resultado</th></tr></thead>
+      <thead><tr><th>Fecha</th><th class="r">Cuota</th><th class="r">Aciertos</th><th>Resultado</th><th class="r">Beneficio</th><th class="r">Balance</th></tr></thead>
       <tbody>
-      {% for r in rec.recientes %}
-        <tr><td class="muted">{{ r.date }}</td><td>{{ r.seleccion }} <span class="muted small">{{ r.partido }}</span></td><td class="r">{{ r.real }}</td>
-        <td class="r res-{{ r.resultado }}">{{ {'1': 'Acierto', '0': 'Fallo', 'nula': 'Nula'}[r.resultado | string] }}</td></tr>
+      {% for r in banca.filas %}
+        <tr><td class="muted">{{ r.date[8:10] }}/{{ r.date[5:7] }}</td><td class="r">{{ "%.2f" | format(r.cuota) }}</td><td class="r">{{ r.aciertos }}/{{ r.validas }}</td>
+        <td class="{{ 'res-1' if r.resultado == 'Ganada' else ('res-0' if r.resultado == 'Perdida' else 'res-nula') }}">{{ r.resultado }}</td>
+        <td class="r money {{ 'pos' if r.beneficio > 0 else 'neg' if r.beneficio < 0 else '' }}">{{ "%+.2f" | format(r.beneficio) }} €</td>
+        <td class="r">{{ "%+.2f" | format(r.balance) }} €</td></tr>
       {% endfor %}
       </tbody>
     </table>
   </div>
   {% else %}
-  <p class="muted">Todavía no hay picks corregidos. A partir de mañana verás aquí cuántos se han cumplido de verdad.</p>
+  <p class="muted">La primera apuesta se liquidará cuando terminen los partidos de la primera combinada. Aquí verás el balance día a día.</p>
+  {% endif %}
+  <p class="hint">Una combinada a cuota ~6 sale aproximadamente 1 de cada 7 días: lo normal es encadenar varios días en negativo y recuperar de golpe. Para saber si te puedes fiar hacen falta al menos 2 o 3 meses de resultados, no una semana.</p>
+</section>
+
+<!-- ======================= HISTORIAL ======================= -->
+<section class="view" id="historial" data-view>
+  <h2>Historial de aciertos</h2>
+  {% if rec.ventanas %}
+  {% macro pc(v) %}{% if v is none %}<td class="r na">—</td>{% else %}<td class="r">{{ v | pct }}</td>{% endif %}{% endmacro %}
+  <div class="tbl-wrap">
+    <table class="pcts">
+      <thead><tr><th>Ventana</th><th class="r">Todos</th>{% for k, n in rec.niveles %}<th class="r">{{ n }}</th>{% endfor %}</tr></thead>
+      <tbody>
+      {% for w in rec.ventanas %}
+        <tr><td>{{ w.nombre }} <span class="muted small">{{ w.desde[8:10] }}/{{ w.desde[5:7] }}{% if w.desde != w.hasta %}–{{ w.hasta[8:10] }}/{{ w.hasta[5:7] }}{% endif %}</span></td>
+        {{ pc(w.todos) }}{% for k, n in rec.niveles %}{{ pc(w[k]) }}{% endfor %}</tr>
+      {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  <h3>Día a día</h3>
+  <div class="tbl-wrap">
+    <table class="pcts">
+      <thead><tr><th>Día</th><th class="r">Todos</th>{% for k, n in rec.niveles %}<th class="r">{{ n }}</th>{% endfor %}</tr></thead>
+      <tbody>
+      {% for d in rec.por_dia %}
+        <tr><td>{{ d.date[8:10] }}/{{ d.date[5:7] }}</td>{{ pc(d.todos) }}{% for k, n in rec.niveles %}{{ pc(d[k]) }}{% endfor %}</tr>
+      {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  <p class="hint">Referencia de lo que deberían acertar: bajos ~93%, valor ~70%, altos ~55%, partido ~90%, combinada ~15-25%.</p>
+  {% else %}
+  <p class="muted">Todavía no hay picks corregidos.</p>
   {% endif %}
 </section>
 </div>

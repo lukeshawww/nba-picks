@@ -30,7 +30,7 @@ def _odds(p) -> str:
 
 
 def render(out_dir: Path, day: str, generated: str, slate, game_info, ctx, player_picks, cfg, record, next_day,
-           combinada=None):
+           combinada=None, banca=None):
     env = Environment(loader=FileSystemLoader(TEMPLATES), autoescape=select_autoescape(["html", "j2"]))
     env.filters["pct"] = _pct
     env.filters["odds"] = _odds
@@ -49,7 +49,7 @@ def render(out_dir: Path, day: str, generated: str, slate, game_info, ctx, playe
                       n_seguro=sum(1 for p in player_picks if p.get("tier") == "seguro"),
                       n_valor=sum(1 for p in player_picks if p.get("tier") == "valor"),
                       n_alto=sum(1 for p in player_picks if p.get("tier") == "alto"), stats=stats, stat_names=names,
-                      cfg=cfg, rec=record, next_day=next_day, combo=combinada)
+                      cfg=cfg, rec=record, next_day=next_day, combo=combinada, banca=banca or {})
     out_dir.mkdir(parents=True, exist_ok=True)
     # fragmento (para vista previa) + documento completo (para GitHub Pages)
     (out_dir / "fragment.html").write_text(body, encoding="utf-8")

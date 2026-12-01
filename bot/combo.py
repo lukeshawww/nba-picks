@@ -45,6 +45,8 @@ def _score(p: dict, g: dict, info: dict | None) -> float:
     if p.get("b2b"):
         s -= 0.01
     s -= 0.25 * abs(p["p_emp"] - p["p_model"])  # histórico y modelo deben coincidir
+    if p.get("odds_mkt"):  # valor frente a la cuota real del mercado
+        s += 0.5 * (p["prob"] * p["odds_mkt"] - 1)
     return s
 
 
@@ -126,8 +128,14 @@ def explain(p: dict, g: dict, info: dict | None, rc: float = 0.0) -> list[str]:
     if p.get("key_out"):
         r.append(f"Baja en su equipo de {', '.join(p['key_out'][:2])}: más protagonismo para él.")
 
-    r.append(f"Probabilidad estimada {_pct(p['prob'])}: cuota justa {1 / p['prob']:.2f} "
-             f"(bet365 la pagará sobre {odds.book(p['prob'], rc):.2f}). Tiene valor si bet365 paga la justa o más.")
+    if p.get("odds_mkt"):
+        ev = p["prob"] * p["odds_mkt"] - 1
+        r.append(f"Probabilidad estimada {_pct(p['prob'])}: cuota justa {1 / p['prob']:.2f}. DraftKings la paga a "
+                 f"{p['odds_mkt']:.2f}{' (interpolada)' if p.get('odds_src') == 'interpolada' else ''}: "
+                 + ("tiene valor." if ev >= 0 else f"el mercado la ve algo más difícil ({ev:+.0%})."))
+    else:
+        r.append(f"Probabilidad estimada {_pct(p['prob'])}: cuota justa {1 / p['prob']:.2f} "
+                 f"(sin cuota de DraftKings; estimada en ~{odds.book(p['prob'], rc):.2f}).")
     return r
 
 
@@ -164,7 +172,7 @@ def build(player_picks: list[dict], slate: list[dict], cfg: dict, game_info: dic
             legs.append(p)
             players_used.add(p["player_id"])
             teams_used.setdefault(p["game_id"], set()).add(p["team_id"])
-            cuota *= odds.book(p["prob"], rc)
+            cuota *= p.get("odds_book") or odds.book(p["prob"], rc)
         if done():
             break
 
@@ -178,7 +186,7 @@ def build(player_picks: list[dict], slate: list[dict], cfg: dict, game_info: dic
         tm = _team_margin(p, g, info)
         out_legs.append({**p, "start_local": g.get("start_local", ""), "matchup": g.get("matchup", p.get("matchup", "")),
                          "team_margin": tm, "razones": explain(p, g, info, rc)})
-    cuota_casa = math.prod(odds.book(p["prob"], rc) for p in legs)
+    cuota_casa = math.prod(p.get("odds_book") or odds.book(p["prob"], rc) for p in legs)
     return {
         "legs": out_legs, "prob": prob, "cuota_justa": 1 / prob, "cuota_casa": cuota_casa,
         "alcanza_objetivo": cuota_casa >= objetivo, "objetivo": objetivo,

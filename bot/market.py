@@ -1,0 +1,110 @@
+"""Cuotas reales de props de jugador de DraftKings, gratis a través de la API pública de ESPN.
+
+DraftKings ofrece "hitos" (X o más) igual que bet365: puntos, rebotes, asistencias, triples,
+robos, tapones, combinados y puntos en el 1er cuarto. Los jugadores usan los mismos IDs de ESPN
+que el resto del bot.
+
+No son las cuotas de bet365, pero son cuotas reales de mercado, mucho mejores que una estimación.
+Para una línea que DraftKings no ofrece exacta, se interpola entre sus dos líneas más cercanas.
+"""
+from __future__ import annotations
+
+import math
+import re
+
+from . import espn
+
+CORE = "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/{eid}/competitions/{eid}/odds/{prov}/propBets"
+PROVIDER = 100  # DraftKings
+
+TYPES = {
+    "Points Milestones": "PTS", "Rebounds Milestones": "REB", "Assists Milestones": "AST",
+    "3-Point Field Goals Milestones": "3PM", "Steals Milestones": "STL", "Blocks Milestones": "BLK",
+    "Points + Assists + Rebounds Milestones": "PRA", "Points + Rebounds Milestones": "PR",
+    "Points + Assists Milestones": "PA", "Rebounds + Assists Milestones": "RA",
+    "Points Milestones - 1st Quarter": "PTS1Q",
+}
+_AID = re.compile(r"athletes/(\d+)")
+
+
+def _median_line(series: list[tuple[float, float]]) -> float:
+    """Línea donde la cuota cruza ~2,00 (la "mediana" que ve la casa)."""
+    for (k1, o1), (k2, o2) in zip(series, series[1:]):
+        if o1 <= 2.0 <= o2:
+            return k1 + (k2 - k1) * (2.0 - o1) / max(o2 - o1, 1e-9)
+    return series[-1][0] if series[-1][1] < 2.0 else series[0][0]
+
+
+def fetch_game(event_id: str) -> dict[tuple[str, str], list[tuple[float, float]]]:
+    """{(player_id, stat): [(línea, cuota decimal), ...]} para un partido.
+
+    Ojo: ESPN publica a veces bajo el mismo nombre ("Rebounds Milestones") dos series del mismo
+    jugador: la del partido entero y la de un tramo del partido (p. ej. 2+..7+ frente a 6+..20+).
+    Vienen seguidas y con las líneas en orden creciente, así que se separan en series y se queda
+    la del partido entero, que es la de valores más altos.
+    """
+    raw: dict[tuple[str, str], list[list[tuple[float, float]]]] = {}
+    page, pages = 1, 1
+    while page <= pages:
+        try:
+            d = espn.get_json(CORE.format(eid=event_id, prov=PROVIDER), {"limit": 1000, "page": page}, retries=2)
+        except RuntimeError:
+            break  # sin cuotas para este partido (aún no publicadas o ya empezado)
+        pages = d.get("pageCount", 1)
+        for it in d.get("items", []):
+            stat = TYPES.get((it.get("type") or {}).get("name", ""))
+            ath = (it.get("athlete") or {}).get("$ref", "")
+            m = _AID.search(ath)
+            if not stat or not m:
+                continue
+            try:
+                line = float(it["current"]["target"]["value"])
+                odd = float(it["odds"]["decimal"]["value"])
+            except (KeyError, TypeError, ValueError):
+                continue
+            if odd <= 1.0:
+                continue
+            series = raw.setdefault((m.group(1), stat), [[]])
+            if series[-1] and line <= series[-1][-1][0]:
+                series.append([])  # empieza otra serie
+            series[-1].append((line, odd))
+        page += 1
+    out = {}
+    for key, series in raw.items():
+        series = [sorted(x) for x in series if x]
+        best = max(series, key=_median_line)
+        # coherencia: a línea más alta, cuota más alta
+        clean = [best[0]] + [b for a, b in zip(best, best[1:]) if b[1] >= a[1]]
+        out[key] = clean
+    return out
+
+
+def fetch(slate: list[dict]) -> dict[tuple[str, str], list[tuple[float, float]]]:
+    allm: dict = {}
+    for g in slate:
+        if g.get("status", "STATUS_SCHEDULED") != "STATUS_SCHEDULED":
+            continue
+        allm.update(fetch_game(g["game_id"]))
+    return allm
+
+
+def _logit(p: float) -> float:
+    p = min(max(p, 1e-4), 1 - 1e-4)
+    return math.log(p / (1 - p))
+
+
+def price(mkt: dict, player_id: str, stat: str, line: float) -> tuple[float, str] | None:
+    """Cuota de mercado para "line o más". Devuelve (cuota, "exacta"|"interpolada") o None."""
+    pts = mkt.get((player_id, stat))
+    if not pts:
+        return None
+    for k, o in pts:
+        if abs(k - line) < 1e-9:
+            return o, "exacta"
+    if len(pts) < 2 or line < pts[0][0] or line > pts[-1][0]:
+        return None  # fuera del rango que ofrece DraftKings: no se inventa
+    for (k1, o1), (k2, o2) in zip(pts, pts[1:]):
+        if k1 < line < k2:
+            z = _logit(1 / o1) + (line - k1) / (k2 - k1) * (_logit(1 / o2) - _logit(1 / o1))
+            return round(1 / (1 / (1 + math.exp(-z))), 2), "interpolada"
+    return None

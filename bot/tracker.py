@@ -133,25 +133,122 @@ def grade(games: pd.DataFrame, players: pd.DataFrame, today: str) -> pd.DataFram
     return hist
 
 
+NIVELES = [("seguro", "Bajos"), ("valor", "Valor"), ("alto", "Altos"), ("partido", "Partido"), ("combinada", "Combinada")]
+VENTANAS = [(1, "Último día"), (3, "Últimos 3 días"), (7, "Últimos 7 días"), (14, "Últimos 14 días"),
+            (30, "Últimos 30 días"), (None, "Toda la temporada")]
+
+
+def _pcts(df: pd.DataFrame) -> dict:
+    out = {"todos": float(df["resultado"].mean()) if len(df) else None, "n": int(len(df))}
+    for key, _ in NIVELES:
+        d = df[df["nivel"] == key]
+        out[key] = float(d["resultado"].mean()) if len(d) else None
+    return out
+
+
 def summary(hist: pd.DataFrame) -> dict:
+    """Porcentajes de acierto por nivel, en ventanas de días y día a día."""
     if hist.empty:
         return {"total": 0}
     h = hist[hist["resultado"].astype(str) != "nula"].copy()
-    h["resultado"] = h["resultado"].astype(int)
-    out = {"total": len(h), "nulas": int((hist["resultado"].astype(str) == "nula").sum())}
     if h.empty:
+        return {"total": 0}
+    h["resultado"] = h["resultado"].astype(int)
+    h["nivel"] = h["nivel"].fillna("seguro")
+    days = sorted(h["date"].astype(str).unique())
+    g = _pcts(h)
+    out = {"total": len(h), "global": {"pct": g["todos"], "n": len(h)}, "niveles": NIVELES}
+    out["ventanas"] = []
+    for n, name in VENTANAS:
+        if n is not None and n > len(days):
+            continue
+        sel = days if n is None else days[-n:]
+        out["ventanas"].append({"nombre": name, "desde": sel[0], "hasta": sel[-1],
+                                **_pcts(h[h["date"].astype(str).isin(sel)])})
+    out["por_dia"] = [{"date": d, **_pcts(h[h["date"].astype(str) == d])} for d in reversed(days[-30:])]
+    return out
+
+
+# ---------------------------------------------------------------- banca ficticia
+BANCA = DATA / "banca.csv"
+BANCA_COLS = ["date", "selecciones", "validas", "aciertos", "cuota", "apuesta", "resultado", "retorno", "beneficio"]
+
+
+def update_banca(players: pd.DataFrame, games: pd.DataFrame, today: str, cfg: dict) -> pd.DataFrame:
+    """Apuesta ficticia diaria a la combinada; se liquida cuando terminan sus partidos.
+
+    Cuota cobrada: producto de las cuotas de las selecciones que se jugaron (DraftKings real si la
+    había al cerrar la combinada; si no, la estimada). Una selección cuyo jugador no juega se anula
+    (cuenta como cuota 1), igual que en bet365.
+    """
+    from .odds import book, recorte
+    bc = cfg.get("banca", {})
+    stake = float(bc.get("apuesta_diaria", 10))
+    inicio = bc.get("inicio", "2000-01-01")
+    led = pd.read_csv(BANCA) if BANCA.exists() else pd.DataFrame(columns=BANCA_COLS)
+    done = set(led["date"].astype(str))
+    pl = players.copy()
+    for c, parts in COMBOS.items():
+        pl[c] = pl[parts].sum(axis=1)
+    pidx = pl.set_index(["game_id", "player_id"])
+    finished = set(games["game_id"])
+    rc = recorte(cfg)
+    rows = []
+    for f in sorted(PICKS_DIR.glob("*.json")) if PICKS_DIR.exists() else []:
+        day = f.stem
+        if day < inicio or day >= today or day in done:
+            continue
+        cb = json.loads(f.read_text()).get("combinada")
+        if not cb or not cb.get("legs"):
+            continue
+        legs = cb["legs"]
+        old = (pd.Timestamp(today) - pd.Timestamp(day)).days >= 3
+        if not old and not all(l["game_id"] in finished for l in legs):
+            continue  # faltan resultados
+        cuota, valid, hits = 1.0, 0, 0
+        for l in legs:
+            key = (l["game_id"], l["player_id"])
+            if key not in pidx.index:
+                continue
+            row = pidx.loc[key]
+            if isinstance(row, pd.DataFrame):
+                row = row.iloc[0]
+            if int(row["dnp"]) == 1 or pd.isna(row[l["stat"]]):
+                continue
+            valid += 1
+            hits += int(float(row[l["stat"]]) >= l["line"])
+            cuota *= l.get("odds_book") or book(l["prob"], rc)
+        if valid == 0:
+            res, ret = "Nula", stake
+        elif hits == valid:
+            res, ret = "Ganada", stake * cuota
+        else:
+            res, ret = "Perdida", 0.0
+        rows.append({"date": day, "selecciones": len(legs), "validas": valid, "aciertos": hits,
+                     "cuota": round(cuota, 2), "apuesta": stake, "resultado": res,
+                     "retorno": round(ret, 2), "beneficio": round(ret - stake, 2)})
+    if rows:
+        led = pd.concat([led, pd.DataFrame(rows, columns=BANCA_COLS)], ignore_index=True).sort_values("date")
+        led.to_csv(BANCA, index=False)
+    return led
+
+
+def banca_summary(led: pd.DataFrame, cfg: dict, hoy: dict | None) -> dict:
+    stake = float(cfg.get("banca", {}).get("apuesta_diaria", 10))
+    out = {"apuesta": stake, "inicio": cfg.get("banca", {}).get("inicio"), "hoy": hoy, "filas": []}
+    if led.empty:
+        out.update({"n": 0, "balance": 0.0, "apostado": 0.0, "retorno": 0.0, "roi": None, "ganadas": 0})
         return out
-
-    def block(df):
-        return {"n": len(df), "aciertos": int(df["resultado"].sum()),
-                "pct": float(df["resultado"].mean()), "prob_media": float(df["prob"].mean())}
-
-    out["global"] = block(h)
-    names = {"seguro": "Jugador · bajos (~90%)", "valor": "Jugador · valor (1,35-1,50)", "alto": "Jugador · altos (~50%)", "partido": "Partido", "combinada": "Combinada del día"}
-    out["por_nivel"] = [{"nivel": names.get(n, n), **block(d)} for n, d in h.groupby(h["nivel"].fillna("seguro"))]
-    out["por_mercado"] = sorted(({"mercado": m, **block(d)} for m, d in h.groupby("mercado")), key=lambda x: -x["n"])
-    days = sorted(h["date"].unique())
-    out["ult7"] = block(h[h["date"].isin(days[-7:])])
-    out["por_dia"] = [{"date": d, **block(h[h["date"] == d])} for d in days[-30:]]
-    out["recientes"] = hist.sort_values("date", ascending=False).head(60).to_dict("records")
+    led = led.sort_values("date").copy()
+    led["balance"] = led["beneficio"].cumsum()
+    apostado = float(led["apuesta"].sum())
+    out.update({
+        "n": int(len(led)), "ganadas": int((led["resultado"] == "Ganada").sum()),
+        "apostado": apostado, "retorno": float(led["retorno"].sum()),
+        "balance": float(led["beneficio"].sum()),
+        "roi": float(led["beneficio"].sum() / apostado) if apostado else None,
+        "cuota_media": float(led["cuota"].mean()),
+        "filas": led.to_dict("records")[::-1],
+        "serie": [0.0] + [round(x, 2) for x in led["balance"].tolist()],
+    })
     return out

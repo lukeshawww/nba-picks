@@ -11,7 +11,9 @@ Cada día analiza la jornada de la NBA y publica una web con los props de jugado
 - **Web por partidos:** la portada lista los partidos del día; al pulsar uno ves todo lo de ese partido (ganador, totales, bajas, seguros y valor).
 - **Partido:** probabilidad de ganador y líneas alternativas de total de puntos (más de / menos de) al ~90%.
 - **Contexto:** excluye a los lesionados ("Out"), marca a los dudosos y los back-to-back, avisa de bajas importantes de compañeros y de posibles palizas. Los días sin partidos indica cuándo es la próxima jornada.
-- **Historial:** al día siguiente corrige sus propios picks y muestra el % de acierto real.
+- **Cuotas reales:** las de DraftKings para cada hito de jugador, gratis a través de la API pública de ESPN (mismo formato "X o más" que bet365).
+- **Banca ficticia:** apuesta 10 € ficticios al día a la combinada (cuota ~6), cobrando las cuotas de DraftKings, y muestra el balance acumulado, la rentabilidad y un gráfico.
+- **Historial:** al día siguiente corrige sus propios picks y muestra los % de acierto de cada nivel por ventanas de días (último día, 3, 7, 14, 30 días y temporada) y día a día.
 
 **Coste: 0 €.** Usa las APIs públicas de ESPN (sin clave), GitHub Actions y GitHub Pages (gratis en repositorios públicos).
 
@@ -60,13 +62,17 @@ Validado con jornadas que el ajuste no había visto:
 
 En los niveles valor y altos, el historial tiene que cuadrar con la probabilidad (`max_desacuerdo`). Así no salen líneas tipo 10/10 que la casa paga a ~1,05.
 
-## ¿Tiene valor en bet365?
+## Cuotas
 
-Cada pick muestra dos cuotas:
-- **≈ bet365:** lo que calculo que pagará bet365. La casa se queda parte de la ganancia: `1 + (justa − 1) × (1 − recorte)`, con `recorte = 0.20` en `[casa]` de `config.toml`. Si ves que bet365 paga sistemáticamente más o menos que esta estimación, ajusta ese número.
-- **Justa:** 1 / probabilidad.
+- **DK 1,36:** cuota real de DraftKings para ese mismo hito, sacada de la API pública de ESPN (`bot/market.py`). "DK ≈" significa que DraftKings no ofrece esa línea exacta y se interpola entre sus dos líneas más cercanas.
+- **≈ 1,39:** DraftKings no la ofrece y se estima con un margen de casa (`[casa] recorte`).
+- **Justa:** 1 / probabilidad del modelo. Si la justa es menor que la cuota real, el modelo ve valor.
 
-Los niveles se eligen por la cuota estimada en bet365: valor 1,35–1,50, altos 1,70–2,50 y combinada ≥5 en total. Escribe en el recuadro lo que paga bet365 y la web te dice si tiene valor (por ejemplo, "Valor +6%") o no. En la combinada, si rellenas todas las selecciones, calcula también la cuota total. Lo que escribes se guarda solo en tu navegador.
+DraftKings no es bet365, pero es un mercado real y líquido, y sus cuotas de hitos se parecen a las europeas. Escribe la cuota de bet365 en el recuadro de cada pick y la web te dice si tiene valor.
+
+## Banca ficticia
+
+Cada día se apuestan `apuesta_diaria` (10 €) ficticios a la combinada del día (`cuota_objetivo` 6), desde la fecha `inicio` de `[banca]`. Se cobra el producto de las cuotas de DraftKings de las selecciones (o la estimada si no la hay). Si un jugador no juega, esa selección se anula (cuota 1), como en bet365. El registro se guarda en `data/banca.csv`.
 
 ## Fiabilidad (backtest)
 
