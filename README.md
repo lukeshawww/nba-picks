@@ -27,9 +27,12 @@ Cada día analiza la jornada de la NBA y publica una web con los props de jugado
 6. Ve a la pestaña **Actions**, elige *Picks NBA diarios*, pulsa **Run workflow** y espera unos 2 minutos.
 7. Tu web estará en `https://TU_USUARIO.github.io/nba-picks/`. Guárdala en favoritos del móvil.
 
-A partir de ahí se ejecuta sola **2 veces al día** (hora de Madrid):
-- **20:37 entre semana y 17:37 los sábados y domingos:** publica la jornada y **fija la combinada del día**, con tiempo para apostar antes del primer partido.
+A partir de ahí se ejecuta sola **3 veces al día** (hora de Madrid):
+- **09:37, revisión:** corrige los picks de la noche, liquida la combinada en la banca y actualiza el historial. No fija la combinada del día.
+- **20:37 entre semana y 17:37 sábados y domingos:** publica la jornada y **fija la combinada del día**, con tiempo para apostar antes del primer partido.
 - **00:37:** actualiza cuotas y lesiones de los partidos de madrugada.
+
+Cada una tiene una **ejecución de respaldo** 45–75 minutos después. Si GitHub retrasa o se salta la principal (pasa a veces), el respaldo la hace; si no, termina en segundos sin tocar nada.
 
 Los picks de los partidos ya empezados no cambian, y la combinada no cambia una vez publicada. Las ejecuciones no gastan nada: GitHub Actions es gratis en repositorios públicos y el bot no usa Claude ni ningún servicio de pago.
 

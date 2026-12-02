@@ -2,15 +2,29 @@ name: Picks NBA diarios
 
 on:
   schedule:
-    # 2 ejecuciones al día (horas en UTC; Madrid = UTC+1 en invierno):
-    #  - 1ª, con tiempo para apostar antes del primer partido: 20:37 Madrid entre semana,
-    #    17:37 los sábados y domingos (hay partidos por la tarde). Fija la combinada del día.
-    #  - 2ª, a las 00:37 Madrid: cuotas y lesiones al día para los partidos de madrugada.
-    # GitHub puede retrasar alguna unos minutos; siempre se puede lanzar a mano (Run workflow).
+    # Horas en UTC (Madrid = UTC+1 en invierno). Tres momentos al día, cada uno con un respaldo:
+    # si GitHub retrasa o se salta la principal, el respaldo la hace; si no, el respaldo no hace nada.
+    #
+    #  - Revisión matutina, 09:37 Madrid (respaldo 10:52): corrige los picks de la noche, liquida
+    #    la combinada en la banca y actualiza el historial. No fija la combinada del día.
+    - cron: "37 8 * * *"
+    - cron: "52 9 * * *"
+    #  - Tarde: publica la jornada y FIJA la combinada del día, con tiempo para apostar.
+    #    20:37 Madrid entre semana (respaldo 21:22); 17:37 sábados y domingos (respaldo 18:22).
     - cron: "37 19 * * 1-5"
+    - cron: "22 20 * * 1-5"
     - cron: "37 16 * * 0,6"
+    - cron: "22 17 * * 0,6"
+    #  - Noche, 00:37 Madrid (respaldo 01:22): cuotas y lesiones para los partidos de madrugada.
     - cron: "37 23 * * *"
-  workflow_dispatch: {}     # botón "Run workflow" para lanzarlo a mano
+    - cron: "22 0 * * *"
+  workflow_dispatch:        # botón "Run workflow" para lanzarlo a mano
+    inputs:
+      modo:
+        description: "normal = publica/actualiza la jornada · revision = solo corrige y liquida la banca"
+        type: choice
+        options: [normal, revision]
+        default: normal
 
 permissions:
   contents: write
@@ -25,6 +39,8 @@ jobs:
   picks:
     runs-on: ubuntu-latest
     timeout-minutes: 20
+    outputs:
+      omitido: ${{ steps.analizar.outputs.omitido }}
     steps:
       - uses: actions/checkout@v5
 
@@ -36,9 +52,25 @@ jobs:
       - run: pip install -r requirements.txt
 
       - name: Analizar jornada
-        run: python -m bot.main
+        id: analizar
+        env:
+          PROGRAMA: ${{ github.event.schedule }}
+          MODO_MANUAL: ${{ inputs.modo }}
+        run: |
+          case "$PROGRAMA" in
+            "37 8 * * *")                    ARGS="--modo revision" ;;
+            "52 9 * * *")                    ARGS="--modo revision --respaldo 150" ;;
+            "37 19 * * 1-5"|"37 16 * * 0,6") ARGS="--modo tarde" ;;
+            "22 20 * * 1-5"|"22 17 * * 0,6") ARGS="--modo tarde --respaldo 150" ;;
+            "37 23 * * *")                   ARGS="--modo noche" ;;
+            "22 0 * * *")                    ARGS="--modo noche --respaldo 150" ;;
+            *)                               ARGS="--modo ${MODO_MANUAL:-normal}" ;;
+          esac
+          echo "Argumentos: $ARGS"
+          python -m bot.main $ARGS
 
       - name: Guardar datos e historial en el repositorio
+        if: steps.analizar.outputs.omitido != 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -46,13 +78,16 @@ jobs:
           git diff --cached --quiet || git commit -m "Datos $(date -u +%F_%H%M)"
           git pull --rebase --autostash && git push
 
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - if: steps.analizar.outputs.omitido != 'true'
+        uses: actions/configure-pages@v5
+      - if: steps.analizar.outputs.omitido != 'true'
+        uses: actions/upload-pages-artifact@v3
         with:
           path: site
 
   publicar:
     needs: picks
+    if: needs.picks.outputs.omitido != 'true'
     runs-on: ubuntu-latest
     environment:
       name: github-pages

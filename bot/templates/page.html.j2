@@ -81,6 +81,11 @@ header.top .meta { display: grid; gap: 6px }
 .tag.alt { background: var(--high-soft); color: var(--high) }
 .tab[aria-selected="true"].t-alt { border-color: var(--high); background: var(--high-soft) }
 
+.ayer { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 14px 18px; display: grid; gap: 10px }
+.ayer .row { display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: baseline }
+.ayer .row span { font-size: .9rem; color: var(--muted) }
+.ayer .row b { font-family: var(--display); font-size: 1.25rem; color: var(--ink) }
+
 /* combinada */
 .combo { background: var(--panel); border: 1px solid var(--value); border-radius: 14px; overflow: hidden }
 .combo-head { display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: end; justify-content: space-between; padding: 16px 18px; background: var(--value-soft) }
@@ -256,6 +261,28 @@ td.r, th.r { text-align: right }
     </div>
   </header>
 
+  {% set ayer = rec.por_dia[0] if rec.por_dia else none %}
+  {% set ult = banca.filas[0] if banca.filas else none %}
+  {% if ayer %}
+  <section class="ayer" aria-label="Resultados de la última jornada">
+    <span class="eyebrow">Resultados del {{ ayer.date[8:10] }}/{{ ayer.date[5:7] }}</span>
+    <div class="row">
+      {% for k, n in rec.niveles if ayer[k] is not none and k != 'combinada' %}<span>{{ n }} <b>{{ ayer[k] | pct }}</b></span>{% endfor %}
+    </div>
+    {% if ult and ult.date == ayer.date %}
+    <div class="row">
+      <span>Combinada <b class="{{ 'res-1' if ult.resultado == 'Ganada' else ('res-0' if ult.resultado == 'Perdida' else 'res-nula') }}">{{ ult.resultado }}</b> ({{ ult.aciertos }}/{{ ult.validas }} · cuota {{ "%.2f" | format(ult.cuota) }})</span>
+      <span>Banca <b class="money {{ 'pos' if ult.beneficio > 0 else 'neg' }}">{{ "%+.2f" | format(ult.beneficio) }} €</b> · balance {{ "%+.2f" | format(ult.balance) }} €</span>
+      <a class="back" href="#banca">Ver banca →</a>
+    </div>
+    {% endif %}
+  </section>
+  {% endif %}
+
+  {% if not combo and slate and modo == 'revision' %}
+  <p class="hint"><b>La combinada de hoy se publica por la tarde</b> (20:37 entre semana, 17:37 sábados y domingos), con las lesiones y las cuotas ya al día. Lo que ves ahora es un primer análisis de la jornada.</p>
+  {% endif %}
+
   {% if combo %}
   <a class="combo-teaser" href="#combinada">
     <span><span class="eyebrow" style="color: var(--value)">Combinada del día</span><br>{{ combo.legs | length }} selecciones de valor</span>
@@ -367,7 +394,11 @@ td.r, th.r { text-align: right }
     </div>
   </section>
   {% else %}
+  {% if modo == 'revision' and slate %}
+  <div class="nogames"><h2>Aún no está publicada</h2><p class="muted">La combinada de hoy se publica a las 20:37 (17:37 los sábados y domingos), con las lesiones y las cuotas al día.</p></div>
+  {% else %}
   <div class="nogames"><h2>Hoy no hay combinada</h2><p class="muted">No hay suficientes picks de valor en partidos que aún no han empezado.</p></div>
+  {% endif %}
   {% endif %}
 </section>
 

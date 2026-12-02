@@ -6,6 +6,7 @@ Uso:  python -m bot.main                (jornada de hoy, hora de EE. UU. Este)
 from __future__ import annotations
 
 import argparse
+import os
 import json
 import tomllib
 from datetime import date, datetime, timedelta
@@ -73,13 +74,41 @@ def parse_injuries(raw: dict) -> dict[str, dict]:
     return out
 
 
-def run(day: date | None = None) -> None:
+def _estado() -> dict:
+    return json.loads(data.STATE.read_text()) if data.STATE.exists() else {}
+
+
+def _marcar(modo: str) -> None:
+    st = _estado()
+    st.setdefault("ultima_ejecucion", {})[modo] = datetime.now(ZoneInfo("UTC")).isoformat(timespec="minutes")
+    data.STATE.write_text(json.dumps(st, indent=2))
+
+
+def _salida_github(clave: str, valor: str) -> None:
+    out = os.environ.get("GITHUB_OUTPUT")
+    if out:
+        with open(out, "a") as f:
+            f.write(f"{clave}={valor}\n")
+
+
+def run(day: date | None = None, modo: str = "normal", respaldo: int | None = None) -> None:
+    """modo: "normal" (publica y fija la combinada si aún no lo está), "revision" (mañana: solo corrige
+    picks, liquida la banca y actualiza el historial; no fija la combinada del día) o "tarde"/"noche"
+    (igual que normal, con nombre propio para las ejecuciones de respaldo).
+    respaldo: si la ejecución de este mismo modo ya se hizo hace menos de N minutos, no hace nada
+    (GitHub a veces retrasa o se salta ejecuciones programadas; la de respaldo cubre ese caso)."""
+    if respaldo:
+        hecho = _estado().get("ultima_ejecucion", {}).get(modo)
+        if hecho and datetime.now(ZoneInfo("UTC")) - datetime.fromisoformat(hecho) < timedelta(minutes=respaldo):
+            print(f"Respaldo: la ejecución '{modo}' ya se hizo a las {hecho}. No hace falta repetirla.")
+            _salida_github("omitido", "true")
+            return
     cfg = load_config()
     tz = ZoneInfo(cfg["general"]["zona_horaria"])
     now_et = datetime.now(ET)
     day = day or now_et.date()
     today = day.isoformat()
-    print(f"== Jornada NBA {today} (hora EE. UU. Este) ==")
+    print(f"== Jornada NBA {today} (hora EE. UU. Este) · modo {modo} ==")
 
     print("1) Actualizando box scores...")
     games, players = data.update(date.fromisoformat(cfg["general"]["inicio_temporada"]), day - timedelta(days=1))
@@ -125,7 +154,8 @@ def run(day: date | None = None) -> None:
     for p in player_picks:
         p["matchup"] = by_id[p["game_id"]]["matchup"]
 
-    combinada = combo.build(player_picks, slate, cfg, game_info) if slate else None
+    revision = modo == "revision"
+    combinada = combo.build(player_picks, slate, cfg, game_info) if (slate and not revision) else None
 
     game_picks = []
     pmin = cfg["partidos"]["probabilidad_minima_ganador"]
@@ -145,7 +175,13 @@ def run(day: date | None = None) -> None:
 
     # guardado partido a partido: lo ya empezado no cambia, lo pendiente se actualiza
     started = {g["game_id"] for g in slate if g["status"] != "STATUS_SCHEDULED"}
-    if slate:
+    if slate and revision:
+        # revisión matutina: si ya hay picks guardados de hoy se muestran; si no, nada se fija aún
+        path = tracker.PICKS_DIR / f"{today}.json"
+        if path.exists():
+            saved = json.loads(path.read_text())
+            player_picks, combinada = saved.get("props", player_picks), saved.get("combinada")
+    elif slate:
         saved = tracker.save_picks(today, {"date": today, "generated": now_et.isoformat(), "props": player_picks,
                                            "games": [{"game_id": g["game_id"]} for g in slate],
                                            "game_picks": game_picks, "combinada": combinada}, started)
@@ -158,13 +194,16 @@ def run(day: date | None = None) -> None:
         out_dir=ROOT / "site", day=today, generated=datetime.now(tz).strftime("%d/%m/%Y %H:%M"),
         slate=slate, game_info=game_info, ctx=ctx, player_picks=player_picks, cfg=cfg,
         record=tracker.summary(hist), next_day=next_day, combinada=combinada,
-        banca=tracker.banca_summary(ledger, cfg, combinada),
+        banca=tracker.banca_summary(ledger, cfg, combinada), modo=modo,
     )
+    _marcar(modo)
     print(f"   {len(player_picks)} picks de jugador, {sum(1 for g in game_picks if g['market']=='ganador')} de ganador")
 
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--fecha", help="YYYY-MM-DD (por defecto hoy, hora EE. UU. Este)")
+    ap.add_argument("--modo", default="normal", choices=["normal", "revision", "tarde", "noche"])
+    ap.add_argument("--respaldo", type=int, help="minutos: no hacer nada si este modo ya se ejecutó hace menos")
     a = ap.parse_args()
-    run(date.fromisoformat(a.fecha) if a.fecha else None)
+    run(date.fromisoformat(a.fecha) if a.fecha else None, a.modo, a.respaldo)
