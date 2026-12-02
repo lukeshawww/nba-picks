@@ -235,7 +235,39 @@ def update_banca(players: pd.DataFrame, games: pd.DataFrame, today: str, cfg: di
     return led
 
 
-def banca_summary(led: pd.DataFrame, cfg: dict, hoy: dict | None) -> dict:
+def combo_detalle(day: str, players: pd.DataFrame) -> list[dict]:
+    """Selecciones de la combinada de un día con su resultado real (acierto / fallo / nula)."""
+    f = PICKS_DIR / f"{day}.json"
+    if not f.exists():
+        return []
+    cb = json.loads(f.read_text()).get("combinada") or {}
+    if not cb.get("legs"):
+        return []
+    pl = players.copy()
+    for c, parts in COMBOS.items():
+        pl[c] = pl[parts].sum(axis=1)
+    pidx = pl.set_index(["game_id", "player_id"])
+    out = []
+    for l in cb["legs"]:
+        d = {"player": l["player"], "team": l.get("team", ""), "matchup": l.get("matchup", ""),
+             "label": l["label"], "stat_name": l["stat_name"], "line": l["line"],
+             "cuota": l.get("odds_book") or l.get("odds_mkt"), "estado": "pendiente", "real": None, "min": None}
+        key = (l["game_id"], l["player_id"])
+        if key in pidx.index:
+            row = pidx.loc[key]
+            if isinstance(row, pd.DataFrame):
+                row = row.iloc[0]
+            if int(row["dnp"]) == 1 or pd.isna(row[l["stat"]]):
+                d["estado"] = "nula"
+            else:
+                d["real"] = int(row[l["stat"]])
+                d["min"] = int(round(float(row["min"])))
+                d["estado"] = "acierto" if row[l["stat"]] >= l["line"] else "fallo"
+        out.append(d)
+    return out
+
+
+def banca_summary(led: pd.DataFrame, cfg: dict, hoy: dict | None, players: pd.DataFrame | None = None) -> dict:
     stake = float(cfg.get("banca", {}).get("apuesta_diaria", 10))
     out = {"apuesta": stake, "inicio": cfg.get("banca", {}).get("inicio"), "hoy": hoy, "filas": []}
     if led.empty:
@@ -250,7 +282,8 @@ def banca_summary(led: pd.DataFrame, cfg: dict, hoy: dict | None) -> dict:
         "balance": float(led["beneficio"].sum()),
         "roi": float(led["beneficio"].sum() / apostado) if apostado else None,
         "cuota_media": float(led["cuota"].mean()),
-        "filas": led.to_dict("records")[::-1],
+        "filas": [dict(r, legs=combo_detalle(str(r["date"]), players) if players is not None else [])
+                  for r in led.to_dict("records")[::-1]],
         "serie": [0.0] + [round(x, 2) for x in led["balance"].tolist()],
     })
     return out

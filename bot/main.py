@@ -194,7 +194,7 @@ def run(day: date | None = None, modo: str = "normal", respaldo: int | None = No
         out_dir=ROOT / "site", day=today, generated=datetime.now(tz).strftime("%d/%m/%Y %H:%M"),
         slate=slate, game_info=game_info, ctx=ctx, player_picks=player_picks, cfg=cfg,
         record=tracker.summary(hist), next_day=next_day, combinada=combinada,
-        banca=tracker.banca_summary(ledger, cfg, combinada), modo=modo,
+        banca=tracker.banca_summary(ledger, cfg, combinada, players), modo=modo,
     )
     _marcar(modo)
     print(f"   {len(player_picks)} picks de jugador, {sum(1 for g in game_picks if g['market']=='ganador')} de ganador")

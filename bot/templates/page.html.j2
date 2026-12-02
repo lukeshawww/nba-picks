@@ -86,6 +86,24 @@ header.top .meta { display: grid; gap: 6px }
 .ayer .row span { font-size: .9rem; color: var(--muted) }
 .ayer .row b { font-family: var(--display); font-size: 1.25rem; color: var(--ink) }
 
+.legres { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px }
+.legres li { display: grid; grid-template-columns: 22px minmax(0, 1fr) auto; gap: 8px; align-items: baseline; font-size: .9rem }
+.legres .ico { font-weight: 700; text-align: center; border-radius: 4px }
+.legres .ok .ico { color: var(--good); background: var(--good-soft) }
+.legres .ko .ico { color: var(--bad); background: var(--bad-soft) }
+.legres .nu .ico, .legres .pe .ico { color: var(--muted); background: var(--line) }
+.legres .what b { font-weight: 600 }
+.legres .what span { color: var(--muted); font-size: .82rem }
+.legres .real { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap }
+.legres .ok .real b { color: var(--good) } .legres .ko .real b { color: var(--bad) }
+.bday { background: var(--panel); border: 1px solid var(--line); border-radius: 12px }
+.bday summary { display: grid; grid-template-columns: 52px 1fr auto; gap: 10px; align-items: baseline; padding: 12px 14px; cursor: pointer; list-style: none }
+.bday summary::-webkit-details-marker { display: none }
+.bday summary::after { content: "▾"; grid-column: 3; color: var(--muted); font-size: .8rem; justify-self: end }
+.bday[open] summary::after { content: "▴" }
+.bday .body { padding: 0 14px 14px; display: grid; gap: 8px }
+.bdays { display: grid; gap: 8px }
+
 /* combinada */
 .combo { background: var(--panel); border: 1px solid var(--value); border-radius: 14px; overflow: hidden }
 .combo-head { display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: end; justify-content: space-between; padding: 16px 18px; background: var(--value-soft) }
@@ -210,6 +228,19 @@ td.r, th.r { text-align: right }
 
 {% macro mkt(p) %}{% if p.odds_mkt %}<span class="src dk" title="Cuota real de DraftKings{{ ' (interpolada entre sus líneas más cercanas)' if p.odds_src == 'interpolada' else '' }}">DK{{ ' ≈' if p.odds_src == 'interpolada' else '' }}</span> <b>{{ "%.2f" | format(p.odds_mkt) }}</b>{% else %}<span class="src est" title="Sin cuota de DraftKings: estimación">≈</span> <b>{{ p.prob | book }}</b>{% endif %}{% endmacro %}
 
+{% macro legres(legs) %}
+<ul class="legres">
+  {% for l in legs %}
+  {% set cls = {'acierto': 'ok', 'fallo': 'ko', 'nula': 'nu'}.get(l.estado, 'pe') %}
+  <li class="{{ cls }}">
+    <span class="ico" aria-label="{{ l.estado }}">{{ {'acierto': '✓', 'fallo': '✗', 'nula': '–'}.get(l.estado, '·') }}</span>
+    <span class="what"><b>{{ l.player }}</b> {{ l.label }} {{ l.stat_name | lower }}<br><span>{{ l.matchup }}{% if l.cuota %} · cuota {{ "%.2f" | format(l.cuota) }}{% endif %}</span></span>
+    <span class="real">{% if l.estado == 'nula' %}<span class="muted small">no jugó (nula)</span>{% elif l.real is not none %}hizo <b>{{ l.real }}</b><br><span class="muted small">{{ l.min }} min</span>{% else %}<span class="muted small">pendiente</span>{% endif %}</span>
+  </li>
+  {% endfor %}
+</ul>
+{% endmacro %}
+
 {% macro picklist(list, tier) %}
 <div class="plist" data-tier="{{ tier }}">
   {% for p in list %}
@@ -275,6 +306,7 @@ td.r, th.r { text-align: right }
       <span>Banca <b class="money {{ 'pos' if ult.beneficio > 0 else 'neg' }}">{{ "%+.2f" | format(ult.beneficio) }} €</b> · balance {{ "%+.2f" | format(ult.balance) }} €</span>
       <a class="back" href="#banca">Ver banca →</a>
     </div>
+    {% if ult.legs %}{{ legres(ult.legs) }}{% endif %}
     {% endif %}
   </section>
   {% endif %}
@@ -501,18 +533,19 @@ td.r, th.r { text-align: right }
       <circle cx="{{ lx }}" cy="{{ ly }}" r="4.5" fill="var(--value)"/>
     </svg>
   </div>
-  <div class="tbl-wrap">
-    <table>
-      <thead><tr><th>Fecha</th><th class="r">Cuota</th><th class="r">Aciertos</th><th>Resultado</th><th class="r">Beneficio</th><th class="r">Balance</th></tr></thead>
-      <tbody>
-      {% for r in banca.filas %}
-        <tr><td class="muted">{{ r.date[8:10] }}/{{ r.date[5:7] }}</td><td class="r">{{ "%.2f" | format(r.cuota) }}</td><td class="r">{{ r.aciertos }}/{{ r.validas }}</td>
-        <td class="{{ 'res-1' if r.resultado == 'Ganada' else ('res-0' if r.resultado == 'Perdida' else 'res-nula') }}">{{ r.resultado }}</td>
-        <td class="r money {{ 'pos' if r.beneficio > 0 else 'neg' if r.beneficio < 0 else '' }}">{{ "%+.2f" | format(r.beneficio) }} €</td>
-        <td class="r">{{ "%+.2f" | format(r.balance) }} €</td></tr>
-      {% endfor %}
-      </tbody>
-    </table>
+  <div class="bdays">
+  {% for r in banca.filas %}
+    <details class="bday"{% if loop.first %} open{% endif %}>
+      <summary>
+        <span class="muted">{{ r.date[8:10] }}/{{ r.date[5:7] }}</span>
+        <span><b class="{{ 'res-1' if r.resultado == 'Ganada' else ('res-0' if r.resultado == 'Perdida' else 'res-nula') }}">{{ r.resultado }}</b>
+          <span class="muted small">{{ r.aciertos }}/{{ r.validas }} · cuota {{ "%.2f" | format(r.cuota) }}</span><br>
+          <span class="money {{ 'pos' if r.beneficio > 0 else 'neg' if r.beneficio < 0 else '' }}">{{ "%+.2f" | format(r.beneficio) }} €</span>
+          <span class="muted small">· balance {{ "%+.2f" | format(r.balance) }} €</span></span>
+      </summary>
+      {% if r.legs %}<div class="body">{{ legres(r.legs) }}</div>{% endif %}
+    </details>
+  {% endfor %}
   </div>
   {% else %}
   <p class="muted">La primera apuesta se liquidará cuando terminen los partidos de la primera combinada. Aquí verás el balance día a día.</p>
