@@ -689,3 +689,242 @@ date,game_id,partido,tipo,nivel,mercado,seleccion,prob,resultado,real
 2026-11-30,401910066,SA @ MIL,partido,partido,Total (menos de),Menos de 253.5 puntos,0.9028,0,257
 2026-11-30,401910067,NO @ SAC,partido,partido,Total (más de),Más de 204.5 puntos,0.9046,1,218
 2026-11-30,401910067,NO @ SAC,partido,partido,Total (menos de),Menos de 257.5 puntos,0.9075,1,218
+2026-12-01,401910070,ATL @ MIA,jugador,seguro,Pts+Reb,Davion Mitchell 10+ pts+reb,0.9674,1,18
+2026-12-01,401910070,ATL @ MIA,jugador,seguro,Pts+Reb+Ast,Nickeil Alexander-Walker 15+ pts+reb+ast,0.967,1,22
+2026-12-01,401910069,MEM @ PHI,jugador,seguro,Pts+Reb,VJ Edgecombe 10+ pts+reb,0.9669,1,17
+2026-12-01,401910071,NY @ CHI,jugador,seguro,Pts+Ast,Karl-Anthony Towns 15+ pts+ast,0.9662,1,30
+2026-12-01,401910073,LAC @ PHX,jugador,seguro,Pts+Reb+Ast,Darius Garland 15+ pts+reb+ast,0.9645,1,37
+2026-12-01,401910075,UTAH @ GS,jugador,seguro,Pts+Ast,Brandin Podziemski 10+ pts+ast,0.9635,1,26
+2026-12-01,401910069,MEM @ PHI,jugador,seguro,Pts+Ast,VJ Edgecombe 10+ pts+ast,0.9622,1,17
+2026-12-01,401910070,ATL @ MIA,jugador,seguro,Pts+Reb+Ast,Aaron Wiggins 10+ pts+reb+ast,0.9618,1,15
+2026-12-01,401910070,ATL @ MIA,jugador,seguro,Pts+Reb+Ast,Jalen Johnson 20+ pts+reb+ast,0.9614,1,45
+2026-12-01,401910072,TOR @ HOU,jugador,seguro,Pts+Reb+Ast,Immanuel Quickley 15+ pts+reb+ast,0.9612,1,27
+2026-12-01,401910069,MEM @ PHI,jugador,seguro,Pts+Reb+Ast,Cedric Coward 15+ pts+reb+ast,0.9607,1,31
+2026-12-01,401910071,NY @ CHI,jugador,seguro,Pts+Ast,Jalen Brunson 20+ pts+ast,0.9604,1,33
+2026-12-01,401910074,MIN @ POR,jugador,seguro,Pts+Reb,Jrue Holiday 10+ pts+reb,0.9604,1,13
+2026-12-01,401910070,ATL @ MIA,jugador,seguro,Puntos,Jalen Johnson 10+ puntos,0.9592,1,29
+2026-12-01,401910068,IND @ CLE,jugador,seguro,Pts+Reb+Ast,James Harden 15+ pts+reb+ast,0.9583,nula,
+2026-12-01,401910071,NY @ CHI,jugador,seguro,Pts+Ast,OG Anunoby 10+ pts+ast,0.9581,1,18
+2026-12-01,401910068,IND @ CLE,jugador,seguro,Pts+Reb,Pascal Siakam 15+ pts+reb,0.9571,1,40
+2026-12-01,401910070,ATL @ MIA,jugador,seguro,Asistencias,Dyson Daniels 3+ asistencias,0.9566,1,5
+2026-12-01,401910072,TOR @ HOU,jugador,seguro,Pts+Reb+Ast,Kevin Durant 15+ pts+reb+ast,0.9565,1,38
+2026-12-01,401910071,NY @ CHI,jugador,seguro,Reb+Ast,Karl-Anthony Towns 10+ reb+ast,0.9563,1,20
+2026-12-01,401910073,LAC @ PHX,jugador,seguro,Pts+Ast,Oso Ighodaro 5+ pts+ast,0.9549,1,7
+2026-12-01,401910068,IND @ CLE,jugador,seguro,Pts+Reb+Ast,Andrew Nembhard 15+ pts+reb+ast,0.9538,0,12
+2026-12-01,401910071,NY @ CHI,jugador,seguro,Rebotes,Karl-Anthony Towns 7+ rebotes,0.9532,1,13
+2026-12-01,401910073,LAC @ PHX,jugador,seguro,Pts+Reb,Devin Booker 15+ pts+reb,0.9528,1,15
+2026-12-01,401910073,LAC @ PHX,jugador,seguro,Pts+Ast,Darius Garland 15+ pts+ast,0.9522,1,35
+2026-12-01,401910068,IND @ CLE,jugador,seguro,Pts+Ast,Pascal Siakam 15+ pts+ast,0.9519,1,42
+2026-12-01,401910068,IND @ CLE,jugador,seguro,Reb+Ast,Donovan Mitchell 5+ reb+ast,0.9503,0,4
+2026-12-01,401910069,MEM @ PHI,jugador,seguro,Pts+Reb,LeBron James 15+ pts+reb,0.9501,1,27
+2026-12-01,401910074,MIN @ POR,jugador,seguro,Pts+Reb+Ast,Deni Avdija 20+ pts+reb+ast,0.9499,1,42
+2026-12-01,401910074,MIN @ POR,jugador,seguro,Pts+Ast,Deni Avdija 15+ pts+ast,0.9494,1,27
+2026-12-01,401910072,TOR @ HOU,jugador,seguro,Pts+Ast,Alperen Sengun 15+ pts+ast,0.9492,1,27
+2026-12-01,401910072,TOR @ HOU,jugador,seguro,Puntos,Immanuel Quickley 10+ puntos,0.9489,1,15
+2026-12-01,401910068,IND @ CLE,jugador,seguro,Pts+Reb,Andrew Nembhard 10+ pts+reb,0.9483,0,7
+2026-12-01,401910070,ATL @ MIA,jugador,seguro,Puntos,Davion Mitchell 10+ puntos,0.9479,1,16
+2026-12-01,401910072,TOR @ HOU,jugador,seguro,Pts+Ast,Immanuel Quickley 15+ pts+ast,0.9476,1,24
+2026-12-01,401910071,NY @ CHI,jugador,seguro,Pts+Reb,Jalen Brunson 20+ pts+reb,0.9469,1,31
+2026-12-01,401910073,LAC @ PHX,jugador,seguro,Pts+Reb+Ast,Devin Booker 20+ pts+reb+ast,0.9462,1,21
+2026-12-01,401910072,TOR @ HOU,jugador,seguro,Pts+Reb+Ast,Amen Thompson 15+ pts+reb+ast,0.9458,1,21
+2026-12-01,401910070,ATL @ MIA,jugador,seguro,Pts+Ast,Giannis Antetokounmpo 20+ pts+ast,0.9456,1,32
+2026-12-01,401910069,MEM @ PHI,jugador,seguro,Pts+Ast,Cedric Coward 10+ pts+ast,0.9451,1,28
+2026-12-01,401910070,ATL @ MIA,jugador,seguro,Pts+Ast,Jalen Johnson 15+ pts+ast,0.9441,1,36
+2026-12-01,401910069,MEM @ PHI,jugador,seguro,Pts+Reb,Tyrese Maxey 15+ pts+reb,0.9438,1,31
+2026-12-01,401910074,MIN @ POR,jugador,seguro,Pts+Ast,Jrue Holiday 10+ pts+ast,0.9424,1,18
+2026-12-01,401910074,MIN @ POR,jugador,seguro,Reb+Ast,Jaden McDaniels 5+ reb+ast,0.9423,1,9
+2026-12-01,401910069,MEM @ PHI,jugador,seguro,Pts+Reb+Ast,Tyrese Maxey 20+ pts+reb+ast,0.9421,1,35
+2026-12-01,401910071,NY @ CHI,jugador,seguro,Pts+Reb+Ast,Jalen Brunson 25+ pts+reb+ast,0.942,1,37
+2026-12-01,401910068,IND @ CLE,jugador,seguro,Puntos,Donovan Mitchell 15+ puntos,0.9415,1,27
+2026-12-01,401910075,UTAH @ GS,jugador,seguro,Pts+Reb+Ast,Brandin Podziemski 15+ pts+reb+ast,0.9413,1,29
+2026-12-01,401910070,ATL @ MIA,jugador,seguro,Pts+Reb,Dyson Daniels 10+ pts+reb,0.9407,1,10
+2026-12-01,401910069,MEM @ PHI,jugador,seguro,Puntos,LeBron James 10+ puntos,0.9406,1,20
+2026-12-01,401910069,MEM @ PHI,jugador,seguro,Pts+Reb,Joel Embiid 15+ pts+reb,0.9393,1,25
+2026-12-01,401910069,MEM @ PHI,jugador,seguro,Pts+Reb+Ast,LeBron James 20+ pts+reb+ast,0.9392,1,34
+2026-12-01,401910074,MIN @ POR,jugador,seguro,Pts+Reb,Jonathan Kuminga 10+ pts+reb,0.9385,1,27
+2026-12-01,401910071,NY @ CHI,jugador,seguro,Pts+Reb+Ast,OG Anunoby 15+ pts+reb+ast,0.9376,1,19
+2026-12-01,401910068,IND @ CLE,jugador,seguro,Pts+Reb+Ast,Peyton Watson 10+ pts+reb+ast,0.9374,1,22
+2026-12-01,401910070,ATL @ MIA,jugador,seguro,Pts+Ast,Nickeil Alexander-Walker 15+ pts+ast,0.9354,1,20
+2026-12-01,401910074,MIN @ POR,jugador,seguro,Pts+Reb+Ast,Jaden McDaniels 15+ pts+reb+ast,0.935,1,26
+2026-12-01,401910071,NY @ CHI,jugador,seguro,Pts+Ast,Matas Buzelis 10+ pts+ast,0.9342,1,29
+2026-12-01,401910070,ATL @ MIA,jugador,seguro,Pts+Reb,Aaron Wiggins 10+ pts+reb,0.9341,1,14
+2026-12-01,401910069,MEM @ PHI,jugador,seguro,Pts+Reb+Ast,VJ Edgecombe 15+ pts+reb+ast,0.9338,1,23
+2026-12-01,401910068,IND @ CLE,jugador,seguro,Pts+Ast,Donovan Mitchell 20+ pts+ast,0.9332,1,30
+2026-12-01,401910073,LAC @ PHX,jugador,seguro,Pts+Reb+Ast,Oso Ighodaro 10+ pts+reb+ast,0.9328,1,14
+2026-12-01,401910068,IND @ CLE,jugador,seguro,Pts+Reb+Ast,Meleek Thomas 10+ pts+reb+ast,0.9326,1,17
+2026-12-01,401910068,IND @ CLE,jugador,seguro,Pts+Ast,Andrew Nembhard 15+ pts+ast,0.9325,0,10
+2026-12-01,401910075,UTAH @ GS,jugador,seguro,Pts+Ast,Draymond Green 5+ pts+ast,0.9321,1,8
+2026-12-01,401910072,TOR @ HOU,jugador,seguro,Pts+Reb+Ast,Ja'Kobe Walter 10+ pts+reb+ast,0.9292,1,15
+2026-12-01,401910071,NY @ CHI,jugador,seguro,Puntos,OG Anunoby 10+ puntos,0.9284,1,17
+2026-12-01,401910074,MIN @ POR,jugador,seguro,Pts+Reb+Ast,Ayo Dosunmu 15+ pts+reb+ast,0.9282,0,10
+2026-12-01,401910069,MEM @ PHI,jugador,seguro,Pts+Reb,Cedric Coward 15+ pts+reb,0.9277,1,27
+2026-12-01,401910068,IND @ CLE,jugador,seguro,Pts+Reb+Ast,Pascal Siakam 20+ pts+reb+ast,0.9271,1,44
+2026-12-01,401910073,LAC @ PHX,jugador,seguro,Puntos,Devin Booker 15+ puntos,0.9268,0,13
+2026-12-01,401910072,TOR @ HOU,jugador,seguro,Pts+Reb,Kevin Durant 15+ pts+reb,0.9266,1,29
+2026-12-01,401910075,UTAH @ GS,jugador,seguro,Pts+Reb,Draymond Green 5+ pts+reb,0.9258,1,7
+2026-12-01,401910072,TOR @ HOU,jugador,seguro,Pts+Ast,Kevin Durant 15+ pts+ast,0.9249,1,32
+2026-12-01,401910074,MIN @ POR,jugador,seguro,Pts+Reb+Ast,Terrence Shannon Jr. 10+ pts+reb+ast,0.9243,1,20
+2026-12-01,401910073,LAC @ PHX,jugador,seguro,Pts+Reb,Dillon Brooks 10+ pts+reb,0.9215,1,29
+2026-12-01,401910073,LAC @ PHX,jugador,seguro,Reb+Ast,Darius Garland 5+ reb+ast,0.9214,1,9
+2026-12-01,401910075,UTAH @ GS,jugador,seguro,Pts+Reb,Ace Bailey 10+ pts+reb,0.9178,1,32
+2026-12-01,401910072,TOR @ HOU,jugador,seguro,Pts+Reb,Amen Thompson 15+ pts+reb,0.9176,1,20
+2026-12-01,401910072,TOR @ HOU,jugador,seguro,Reb+Ast,Jakob Poeltl 5+ reb+ast,0.9161,1,10
+2026-12-01,401910075,UTAH @ GS,jugador,seguro,Pts+Reb+Ast,Darryn Peterson 15+ pts+reb+ast,0.9159,1,28
+2026-12-01,401910074,MIN @ POR,jugador,seguro,Rebotes,Donovan Clingan 7+ rebotes,0.9158,1,13
+2026-12-01,401910074,MIN @ POR,jugador,seguro,Puntos,Jaden McDaniels 10+ puntos,0.9126,1,17
+2026-12-01,401910073,LAC @ PHX,jugador,seguro,Reb+Ast,Oso Ighodaro 5+ reb+ast,0.9124,1,8
+2026-12-01,401910073,LAC @ PHX,jugador,seguro,Pts+Ast,Rui Hachimura 10+ pts+ast,0.9118,1,18
+2026-12-01,401910072,TOR @ HOU,jugador,seguro,Puntos,Amen Thompson 10+ puntos,0.9116,1,18
+2026-12-01,401910073,LAC @ PHX,jugador,seguro,Pts+Reb+Ast,Rui Hachimura 15+ pts+reb+ast,0.9058,1,20
+2026-12-01,401910075,UTAH @ GS,jugador,seguro,Pts+Reb,Yaxel Lendeborg 15+ pts+reb,0.9056,1,30
+2026-12-01,401910075,UTAH @ GS,jugador,seguro,Pts+Ast,Keyonte George 15+ pts+ast,0.9043,1,23
+2026-12-01,401910071,NY @ CHI,jugador,seguro,Pts+Reb+Ast,Matas Buzelis 15+ pts+reb+ast,0.9003,1,34
+2026-12-01,401910071,NY @ CHI,jugador,seguro,Pts+Reb+Ast,Jalen Smith 15+ pts+reb+ast,0.9003,1,31
+2026-12-01,401910074,MIN @ POR,jugador,seguro,Pts+Reb,Rudy Gobert 10+ pts+reb,0.8979,1,25
+2026-12-01,401910075,UTAH @ GS,jugador,seguro,Pts+Reb,Keyonte George 15+ pts+reb,0.8926,1,22
+2026-12-01,401910075,UTAH @ GS,jugador,seguro,Rebotes,Ace Bailey 3+ rebotes,0.8903,1,6
+2026-12-01,401910075,UTAH @ GS,jugador,seguro,Puntos,Yaxel Lendeborg 10+ puntos,0.8869,1,22
+2026-12-01,401910075,UTAH @ GS,jugador,seguro,Pts+Reb+Ast,Keyonte George 20+ pts+reb+ast,0.8855,1,27
+2026-12-01,401910070,ATL @ MIA,jugador,valor,Puntos 1er cuarto,Klay Thompson 3+ puntos 1er cuarto,0.848,1,11
+2026-12-01,401910068,IND @ CLE,jugador,valor,Pts+Reb+Ast,Andrew Nembhard 20+ pts+reb+ast,0.8354,0,12
+2026-12-01,401910071,NY @ CHI,jugador,valor,Puntos 1er cuarto,OG Anunoby 3+ puntos 1er cuarto,0.8219,1,6
+2026-12-01,401910073,LAC @ PHX,jugador,valor,Pts+Reb,Derrick Jones Jr. 10+ pts+reb,0.8037,1,14
+2026-12-01,401910074,MIN @ POR,jugador,valor,Robos,Jrue Holiday 1+ robos,0.7887,0,0
+2026-12-01,401910069,MEM @ PHI,jugador,valor,Robos,Cedric Coward 1+ robos,0.7044,0,0
+2026-12-01,401910071,NY @ CHI,jugador,valor,Pts+Reb+Ast,Tre Jones 15+ pts+reb+ast,0.7812,1,26
+2026-12-01,401910070,ATL @ MIA,jugador,valor,Pts+Ast,Nickeil Alexander-Walker 20+ pts+ast,0.7494,1,20
+2026-12-01,401910070,ATL @ MIA,jugador,valor,Robos,Luguentz Dort 1+ robos,0.6993,1,3
+2026-12-01,401910073,LAC @ PHX,jugador,valor,Rebotes,Rui Hachimura 5+ rebotes,0.7648,0,2
+2026-12-01,401910071,NY @ CHI,jugador,valor,Pts+Ast,OG Anunoby 15+ pts+ast,0.7942,1,18
+2026-12-01,401910075,UTAH @ GS,jugador,valor,Asistencias,Keyonte George 5+ asistencias,0.7723,1,5
+2026-12-01,401910069,MEM @ PHI,jugador,valor,Pts+Ast,VJ Edgecombe 15+ pts+ast,0.7358,1,17
+2026-12-01,401910071,NY @ CHI,jugador,valor,Triples,Landry Shamet 2+ triples,0.71,1,2
+2026-12-01,401910071,NY @ CHI,jugador,valor,Pts+Reb+Ast,Karl-Anthony Towns 35+ pts+reb+ast,0.8022,1,43
+2026-12-01,401910070,ATL @ MIA,jugador,valor,Reb+Ast,Davion Mitchell 10+ reb+ast,0.6445,1,11
+2026-12-01,401910073,LAC @ PHX,jugador,valor,Pts+Reb,Jordan Goodwin 10+ pts+reb,0.8209,0,2
+2026-12-01,401910072,TOR @ HOU,jugador,valor,Puntos 1er cuarto,Scottie Barnes 5+ puntos 1er cuarto,0.697,1,9
+2026-12-01,401910072,TOR @ HOU,jugador,valor,Robos,Jakob Poeltl 1+ robos,0.7016,0,0
+2026-12-01,401910073,LAC @ PHX,jugador,valor,Puntos,Darius Garland 15+ puntos,0.8073,1,28
+2026-12-01,401910073,LAC @ PHX,jugador,valor,Pts+Reb+Ast,Brook Lopez 15+ pts+reb+ast,0.7906,0,12
+2026-12-01,401910073,LAC @ PHX,jugador,valor,Robos,Collin Gillespie 1+ robos,0.7669,0,0
+2026-12-01,401910073,LAC @ PHX,jugador,valor,Rebotes,Derrick Jones Jr. 3+ rebotes,0.7657,1,3
+2026-12-01,401910074,MIN @ POR,jugador,valor,Pts+Reb,Ayo Dosunmu 20+ pts+reb,0.7192,0,10
+2026-12-01,401910073,LAC @ PHX,jugador,valor,Pts+Reb+Ast,Miles Bridges 20+ pts+reb+ast,0.7109,1,28
+2026-12-01,401910069,MEM @ PHI,jugador,valor,Rebotes,Cedric Coward 7+ rebotes,0.7091,0,3
+2026-12-01,401910072,TOR @ HOU,jugador,valor,Puntos 1er cuarto,Immanuel Quickley 3+ puntos 1er cuarto,0.7038,0,0
+2026-12-01,401910073,LAC @ PHX,jugador,valor,Pts+Reb,Devin Booker 25+ pts+reb,0.6998,0,15
+2026-12-01,401910072,TOR @ HOU,jugador,valor,Rebotes 1er cuarto,Collin Murray-Boyles 1+ rebotes 1er cuarto,0.6932,0,0
+2026-12-01,401910072,TOR @ HOU,jugador,valor,Rebotes 1er cuarto,Jakob Poeltl 1+ rebotes 1er cuarto,0.6785,1,2
+2026-12-01,401910070,ATL @ MIA,jugador,valor,Tapones,Giannis Antetokounmpo 1+ tapones,0.6746,0,0
+2026-12-01,401910074,MIN @ POR,jugador,valor,Reb+Ast,Deni Avdija 10+ reb+ast,0.666,1,22
+2026-12-01,401910075,UTAH @ GS,jugador,valor,Asistencias 1er cuarto,Yaxel Lendeborg 1+ asistencias 1er cuarto,0.6494,1,1
+2026-12-01,401910074,MIN @ POR,jugador,valor,Reb+Ast,Sidy Cissoko 5+ reb+ast,0.6475,0,4
+2026-12-01,401910068,IND @ CLE,jugador,valor,Pts+Reb,Pascal Siakam 25+ pts+reb,0.6375,1,40
+2026-12-01,401910069,MEM @ PHI,jugador,valor,Puntos,LeBron James 15+ puntos,0.6913,1,20
+2026-12-01,401910068,IND @ CLE,jugador,valor,Pts+Reb+Ast,Peyton Watson 15+ pts+reb+ast,0.6907,1,22
+2026-12-01,401910070,ATL @ MIA,jugador,valor,Rebotes,Onyeka Okongwu 7+ rebotes,0.6467,1,10
+2026-12-01,401910071,NY @ CHI,jugador,valor,Triples,Matas Buzelis 2+ triples,0.6434,1,3
+2026-12-01,401910073,LAC @ PHX,jugador,valor,Pts+Ast,Dillon Brooks 15+ pts+ast,0.6157,1,25
+2026-12-01,401910070,ATL @ MIA,jugador,valor,Puntos,Klay Thompson 10+ puntos,0.7228,1,27
+2026-12-01,401910074,MIN @ POR,jugador,valor,Puntos,Jaden McDaniels 15+ puntos,0.6678,1,17
+2026-12-01,401910074,MIN @ POR,jugador,valor,Pts+Reb+Ast,Trey Lyles 10+ pts+reb+ast,0.6585,1,23
+2026-12-01,401910069,MEM @ PHI,jugador,valor,Puntos,Kentavious Caldwell-Pope 5+ puntos,0.6527,1,8
+2026-12-01,401910074,MIN @ POR,jugador,valor,Pts+Ast,Ayo Dosunmu 20+ pts+ast,0.6445,0,6
+2026-12-01,401910075,UTAH @ GS,jugador,valor,Tapones,Charles Bassey 1+ tapones,0.6353,0,0
+2026-12-01,401910069,MEM @ PHI,jugador,valor,Puntos 1er cuarto,Joel Embiid 5+ puntos 1er cuarto,0.6308,1,9
+2026-12-01,401910074,MIN @ POR,jugador,valor,Pts+Reb+Ast,Jrue Holiday 20+ pts+reb+ast,0.6894,1,21
+2026-12-01,401910075,UTAH @ GS,jugador,valor,Robos,Yaxel Lendeborg 1+ robos,0.6574,1,2
+2026-12-01,401910068,IND @ CLE,jugador,alto,Puntos,Meleek Thomas 10+ puntos,0.7212,1,11
+2026-12-01,401910070,ATL @ MIA,jugador,alto,Puntos,Davion Mitchell 15+ puntos,0.7236,1,16
+2026-12-01,401910070,ATL @ MIA,jugador,alto,Robos,Bam Adebayo 2+ robos,0.6028,0,0
+2026-12-01,401910073,LAC @ PHX,jugador,alto,Pts+Reb+Ast,Jordan Goodwin 15+ pts+reb+ast,0.6611,0,3
+2026-12-01,401910072,TOR @ HOU,jugador,alto,Puntos,Scottie Barnes 25+ puntos,0.5857,1,39
+2026-12-01,401910073,LAC @ PHX,jugador,alto,Pts+Ast,Brook Lopez 15+ pts+ast,0.5389,0,8
+2026-12-01,401910071,NY @ CHI,jugador,alto,Puntos,OG Anunoby 15+ puntos,0.6868,1,17
+2026-12-01,401910069,MEM @ PHI,jugador,alto,Pts+Reb+Ast,Cam Spencer 20+ pts+reb+ast,0.6591,1,28
+2026-12-01,401910070,ATL @ MIA,jugador,alto,Asistencias,Pelle Larsson 3+ asistencias,0.6469,1,3
+2026-12-01,401910073,LAC @ PHX,jugador,alto,Pts+Reb,Darius Garland 20+ pts+reb,0.6441,1,30
+2026-12-01,401910073,LAC @ PHX,jugador,alto,Pts+Ast,Max Strus 10+ pts+ast,0.6045,0,7
+2026-12-01,401910073,LAC @ PHX,jugador,alto,Pts+Ast,Darius Garland 25+ pts+ast,0.5947,1,35
+2026-12-01,401910073,LAC @ PHX,jugador,alto,Asistencias,Miles Bridges 3+ asistencias,0.5884,1,4
+2026-12-01,401910069,MEM @ PHI,jugador,alto,Triples,Jaylen Wells 2+ triples,0.5663,0,1
+2026-12-01,401910069,MEM @ PHI,jugador,alto,Rebotes 1er cuarto,Joel Embiid 3+ rebotes 1er cuarto,0.5603,1,5
+2026-12-01,401910068,IND @ CLE,jugador,alto,Pts+Ast,Pascal Siakam 25+ pts+ast,0.5535,1,42
+2026-12-01,401910071,NY @ CHI,jugador,alto,Asistencias 1er cuarto,Josh Giddey 3+ asistencias 1er cuarto,0.5234,1,5
+2026-12-01,401910073,LAC @ PHX,jugador,alto,Pts+Reb,Rui Hachimura 20+ pts+reb,0.614,0,19
+2026-12-01,401910071,NY @ CHI,jugador,alto,Robos,Patrick Williams 1+ robos,0.4994,0,0
+2026-12-01,401910070,ATL @ MIA,jugador,alto,Asistencias,Nickeil Alexander-Walker 3+ asistencias,0.5764,1,3
+2026-12-01,401910073,LAC @ PHX,jugador,alto,Pts+Reb+Ast,Brook Lopez 20+ pts+reb+ast,0.5207,0,12
+2026-12-01,401910070,ATL @ MIA,jugador,alto,Tapones,Andrew Wiggins 1+ tapones,0.5036,0,0
+2026-12-01,401910069,MEM @ PHI,jugador,alto,Triples,Cam Spencer 2+ triples,0.6019,0,1
+2026-12-01,401910069,MEM @ PHI,jugador,alto,Puntos 1er cuarto,Jaylen Wells 3+ puntos 1er cuarto,0.5356,0,0
+2026-12-01,401910075,UTAH @ GS,jugador,alto,Pts+Ast,Ace Bailey 15+ pts+ast,0.5238,1,26
+2026-12-01,401910068,IND @ CLE,jugador,alto,Asistencias,Andrew Nembhard 7+ asistencias,0.6098,0,5
+2026-12-01,401910070,ATL @ MIA,jugador,alto,Rebotes 1er cuarto,Pelle Larsson 1+ rebotes 1er cuarto,0.5142,1,1
+2026-12-01,401910071,NY @ CHI,jugador,alto,Reb+Ast,Jalen Smith 10+ reb+ast,0.5116,0,5
+2026-12-01,401910075,UTAH @ GS,jugador,alto,Pts+Reb+Ast,Mo Bamba 15+ pts+reb+ast,0.484,nula,
+2026-12-01,401910068,IND @ CLE,jugador,alto,Reb+Ast,Andrew Nembhard 10+ reb+ast,0.4773,0,7
+2026-12-01,401910075,UTAH @ GS,jugador,alto,Reb+Ast,Keyonte George 10+ reb+ast,0.611,0,9
+2026-12-01,401910071,NY @ CHI,jugador,alto,Triples,Jalen Brunson 3+ triples,0.5337,0,1
+2026-12-01,401910075,UTAH @ GS,jugador,alto,Asistencias,Keyonte George 7+ asistencias,0.5225,0,5
+2026-12-01,401910074,MIN @ POR,jugador,alto,Puntos 1er cuarto,Donovan Clingan 3+ puntos 1er cuarto,0.4976,1,7
+2026-12-01,401910073,LAC @ PHX,jugador,alto,Triples,Jordan Goodwin 2+ triples,0.5458,0,0
+2026-12-01,401910072,TOR @ HOU,jugador,alto,Tapones,Jakob Poeltl 1+ tapones,0.5175,1,1
+2026-12-01,401910072,TOR @ HOU,jugador,alto,Tapones,Collin Murray-Boyles 1+ tapones,0.5149,1,1
+2026-12-01,401910072,TOR @ HOU,jugador,alto,Reb+Ast,Jakob Poeltl 10+ reb+ast,0.4852,1,10
+2026-12-01,401910073,LAC @ PHX,jugador,alto,Rebotes,Rui Hachimura 7+ rebotes,0.4705,0,2
+2026-12-01,401910070,ATL @ MIA,jugador,alto,Puntos 1er cuarto,Bam Adebayo 5+ puntos 1er cuarto,0.525,0,2
+2026-12-01,401910071,NY @ CHI,jugador,alto,Tapones,Karl-Anthony Towns 1+ tapones,0.5245,1,1
+2026-12-01,401910068,IND @ CLE,jugador,alto,Puntos,Donovan Mitchell 25+ puntos,0.5234,1,27
+2026-12-01,401910071,NY @ CHI,jugador,alto,Pts+Reb+Ast,Karl-Anthony Towns 40+ pts+reb+ast,0.5183,1,43
+2026-12-01,401910071,NY @ CHI,jugador,alto,Robos,Isaac Okoro 1+ robos,0.4655,1,1
+2026-12-01,401910074,MIN @ POR,jugador,alto,Reb+Ast,Trey Lyles 5+ reb+ast,0.5186,1,12
+2026-12-01,401910075,UTAH @ GS,jugador,alto,Asistencias,Draymond Green 5+ asistencias,0.6245,0,1
+2026-12-01,401910070,ATL @ MIA,jugador,alto,Robos,Dyson Daniels 3+ robos,0.6127,0,2
+2026-12-01,401910072,TOR @ HOU,jugador,alto,Asistencias,Immanuel Quickley 7+ asistencias,0.5709,1,9
+2026-12-01,401910068,IND @ CLE,jugador,alto,Pts+Reb,Sam Merrill 10+ pts+reb,0.5411,1,25
+2026-12-01,401910071,NY @ CHI,jugador,alto,Puntos 1er cuarto,OG Anunoby 5+ puntos 1er cuarto,0.5343,1,6
+2026-12-01,401910071,NY @ CHI,jugador,alto,Triples,Patrick Williams 1+ triples,0.5326,1,2
+2026-12-01,401910069,MEM @ PHI,jugador,alto,Pts+Reb+Ast,Javon Small 15+ pts+reb+ast,0.5316,0,13
+2026-12-01,401910072,TOR @ HOU,jugador,alto,Reb+Ast,Marcus Smart 5+ reb+ast,0.5298,1,6
+2026-12-01,401910072,TOR @ HOU,jugador,alto,Tapones,Jabari Smith Jr. 1+ tapones,0.5287,1,1
+2026-12-01,401910068,IND @ CLE,jugador,alto,Rebotes,Sam Merrill 3+ rebotes,0.5113,1,5
+2026-12-01,401910075,UTAH @ GS,jugador,alto,Tapones,Draymond Green 1+ tapones,0.504,1,1
+2026-12-01,401910072,TOR @ HOU,jugador,alto,Asistencias,Marcus Smart 3+ asistencias,0.501,1,4
+2026-12-01,401910068,IND @ CLE,jugador,alto,Rebotes,Tyrese Proctor 3+ rebotes,0.4893,0,1
+2026-12-01,401910074,MIN @ POR,jugador,alto,Triples,Jaden McDaniels 2+ triples,0.4701,1,3
+2026-12-01,401910072,TOR @ HOU,jugador,alto,Puntos 1er cuarto,Immanuel Quickley 5+ puntos 1er cuarto,0.4658,0,0
+2026-12-01,401910075,UTAH @ GS,jugador,alto,Tapones,Mo Bamba 2+ tapones,0.4603,nula,
+2026-12-01,401910070,ATL @ MIA,jugador,alto,Puntos,Aaron Wiggins 15+ puntos,0.4308,0,11
+2026-12-01,401910070,ATL @ MIA,jugador,alto,Tapones,Jalen Johnson 1+ tapones,0.4037,0,0
+2026-12-01,401910075,UTAH @ GS,jugador,alto,Pts+Reb+Ast,Darryn Peterson 25+ pts+reb+ast,0.5128,1,28
+2026-12-01,401910075,UTAH @ GS,jugador,alto,Asistencias 1er cuarto,Ace Bailey 1+ asistencias 1er cuarto,0.4939,0,0
+2026-12-01,401910069,MEM @ PHI,jugador,alto,Reb+Ast,Kentavious Caldwell-Pope 5+ reb+ast,0.4697,0,4
+2026-12-01,401910074,MIN @ POR,jugador,alto,Reb+Ast,Jaden McDaniels 10+ reb+ast,0.4585,0,9
+2026-12-01,401910075,UTAH @ GS,jugador,alto,Pts+Reb+Ast,Will Richard 10+ pts+reb+ast,0.5102,0,6
+2026-12-01,401910068,IND @ CLE,jugador,alto,Asistencias,Quenton Jackson 3+ asistencias,0.491,0,0
+2026-12-01,401910068,IND @ CLE,jugador,alto,Asistencias 1er cuarto,Pascal Siakam 1+ asistencias 1er cuarto,0.4822,0,0
+2026-12-01,401910072,TOR @ HOU,jugador,alto,Robos,Jamison Battle 1+ robos,0.4173,0,0
+2026-12-01,401910069,MEM @ PHI,jugador,alto,Puntos,Javon Small 10+ puntos,0.3838,0,4
+2026-12-01,401910074,MIN @ POR,jugador,alto,Triples,Sidy Cissoko 2+ triples,0.4643,0,0
+2026-12-01,401910074,MIN @ POR,jugador,alto,Puntos,Ayo Dosunmu 20+ puntos,0.4819,0,6
+2026-12-01,401910074,MIN @ POR,jugador,alto,Pts+Reb,Ayo Dosunmu 25+ pts+reb,0.4459,0,10
+2026-12-01,401910069,MEM @ PHI,jugador,alto,Pts+Reb,Kentavious Caldwell-Pope 10+ pts+reb,0.4458,1,12
+2026-12-01,401910074,MIN @ POR,jugador,alto,Pts+Reb,Scoot Henderson 15+ pts+reb,0.4344,0,14
+2026-12-01,,6 partidos,combinada,combinada,Combinada,Combinada de 6 (cuota justa 3.87),0.2587,0,4/6
+2026-12-01,401910068,IND @ CLE,partido,partido,Total (más de),Más de 210.5 puntos,0.9009,1,231
+2026-12-01,401910068,IND @ CLE,partido,partido,Total (menos de),Menos de 262.5 puntos,0.9031,1,231
+2026-12-01,401910069,MEM @ PHI,partido,partido,Total (más de),Más de 200.5 puntos,0.9035,0,200
+2026-12-01,401910069,MEM @ PHI,partido,partido,Total (menos de),Menos de 252.5 puntos,0.9005,1,200
+2026-12-01,401910070,ATL @ MIA,partido,partido,Total (más de),Más de 209.5 puntos,0.9049,0,205
+2026-12-01,401910070,ATL @ MIA,partido,partido,Total (menos de),Menos de 262.5 puntos,0.9075,1,205
+2026-12-01,401910071,NY @ CHI,partido,partido,Total (más de),Más de 196.5 puntos,0.902,1,240
+2026-12-01,401910071,NY @ CHI,partido,partido,Total (menos de),Menos de 248.5 puntos,0.9019,1,240
+2026-12-01,401910072,TOR @ HOU,partido,partido,Total (más de),Más de 191.5 puntos,0.9014,1,233
+2026-12-01,401910072,TOR @ HOU,partido,partido,Total (menos de),Menos de 243.5 puntos,0.9026,1,233
+2026-12-01,401910073,LAC @ PHX,partido,partido,Total (más de),Más de 197.5 puntos,0.905,1,198
+2026-12-01,401910073,LAC @ PHX,partido,partido,Total (menos de),Menos de 250.5 puntos,0.9074,1,198
+2026-12-01,401910075,UTAH @ GS,partido,partido,Total (más de),Más de 190.5 puntos,0.9059,1,224
+2026-12-01,401910075,UTAH @ GS,partido,partido,Total (menos de),Menos de 243.5 puntos,0.9065,1,224
+2026-12-01,401910074,MIN @ POR,partido,partido,Total (más de),Más de 192.5 puntos,0.9037,1,217
+2026-12-01,401910074,MIN @ POR,partido,partido,Total (menos de),Menos de 244.5 puntos,0.9003,1,217
