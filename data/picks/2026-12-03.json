@@ -1,6 +1,6 @@
 {
  "date": "2026-12-03",
- "generated": "2026-12-03T15:17:57.275942-05:00",
+ "generated": "2026-12-03T17:16:39.102654-05:00",
  "props": [
   {
    "tier": "seguro",
@@ -269,9 +269,9 @@
    "b2b": false,
    "key_out": [],
    "starter_share": 1.0,
-   "odds_mkt": 1.1,
+   "odds_mkt": 1.11,
    "odds_src": "exacta",
-   "odds_book": 1.1,
+   "odds_book": 1.11,
    "matchup": "WSH @ MIA"
   },
   {
@@ -680,9 +680,9 @@
    "b2b": false,
    "key_out": [],
    "starter_share": 0.1,
-   "odds_mkt": 1.05,
+   "odds_mkt": 1.06,
    "odds_src": "exacta",
-   "odds_book": 1.05,
+   "odds_book": 1.06,
    "matchup": "UTAH @ POR"
   },
   {
@@ -1088,9 +1088,9 @@
    "b2b": false,
    "key_out": [],
    "starter_share": 0.1,
-   "odds_mkt": 1.03,
+   "odds_mkt": 1.02,
    "odds_src": "exacta",
-   "odds_book": 1.03,
+   "odds_book": 1.02,
    "matchup": "CLE @ CHI"
   },
   {
@@ -1224,9 +1224,9 @@
    "b2b": false,
    "key_out": [],
    "starter_share": 1.0,
-   "odds_mkt": 1.03,
+   "odds_mkt": 1.04,
    "odds_src": "exacta",
-   "odds_book": 1.03,
+   "odds_book": 1.04,
    "matchup": "CLE @ CHI"
   },
   {
@@ -1360,9 +1360,9 @@
    "b2b": false,
    "key_out": [],
    "starter_share": 1.0,
-   "odds_mkt": 1.08,
-   "odds_src": "exacta",
-   "odds_book": 1.08,
+   "odds_mkt": null,
+   "odds_src": null,
+   "odds_book": 1.04,
    "matchup": "WSH @ MIA"
   },
   {
@@ -1496,9 +1496,9 @@
    "b2b": false,
    "key_out": [],
    "starter_share": 1.0,
-   "odds_mkt": 1.25,
+   "odds_mkt": 1.26,
    "odds_src": "exacta",
-   "odds_book": 1.25,
+   "odds_book": 1.26,
    "matchup": "WSH @ MIA"
   },
   {
@@ -2042,9 +2042,9 @@
    "b2b": false,
    "key_out": [],
    "starter_share": 1.0,
-   "odds_mkt": null,
-   "odds_src": null,
-   "odds_book": 1.04,
+   "odds_mkt": 1.05,
+   "odds_src": "exacta",
+   "odds_book": 1.05,
    "matchup": "WSH @ MIA"
   },
   {
@@ -2314,9 +2314,9 @@
    "b2b": false,
    "key_out": [],
    "starter_share": 1.0,
-   "odds_mkt": null,
-   "odds_src": null,
-   "odds_book": 1.05,
+   "odds_mkt": 1.02,
+   "odds_src": "exacta",
+   "odds_book": 1.02,
    "matchup": "CLE @ CHI"
   },
   {
@@ -2860,9 +2860,9 @@
    "b2b": false,
    "key_out": [],
    "starter_share": 1.0,
-   "odds_mkt": 1.22,
+   "odds_mkt": 1.21,
    "odds_src": "exacta",
-   "odds_book": 1.22,
+   "odds_book": 1.21,
    "matchup": "WSH @ MIA"
   },
   {
@@ -3132,9 +3132,9 @@
    "b2b": false,
    "key_out": [],
    "starter_share": 0.1,
-   "odds_mkt": 1.07,
+   "odds_mkt": 1.06,
    "odds_src": "exacta",
-   "odds_book": 1.07,
+   "odds_book": 1.06,
    "matchup": "CLE @ CHI"
   },
   {
@@ -3408,9 +3408,9 @@
    "b2b": false,
    "key_out": [],
    "starter_share": 1.0,
-   "odds_mkt": 1.05,
+   "odds_mkt": 1.04,
    "odds_src": "exacta",
-   "odds_book": 1.05,
+   "odds_book": 1.04,
    "matchup": "CLE @ CHI"
   },
   {
@@ -3680,9 +3680,9 @@
    "b2b": false,
    "key_out": [],
    "starter_share": 1.0,
-   "odds_mkt": 1.05,
+   "odds_mkt": 1.06,
    "odds_src": "exacta",
-   "odds_book": 1.05,
+   "odds_book": 1.06,
    "matchup": "CLE @ CHI"
   },
   {
@@ -4088,9 +4088,9 @@
    "b2b": false,
    "key_out": [],
    "starter_share": 1.0,
-   "odds_mkt": 1.06,
+   "odds_mkt": 1.04,
    "odds_src": "exacta",
-   "odds_book": 1.06,
+   "odds_book": 1.04,
    "matchup": "UTAH @ POR"
   },
   {
@@ -4228,9 +4228,9 @@
     "Svi Mykhailiuk"
    ],
    "starter_share": 1.0,
-   "odds_mkt": null,
-   "odds_src": null,
-   "odds_book": 1.07,
+   "odds_mkt": 1.03,
+   "odds_src": "exacta",
+   "odds_book": 1.03,
    "matchup": "UTAH @ POR"
   },
   {
@@ -4364,9 +4364,9 @@
    "b2b": false,
    "key_out": [],
    "starter_share": 1.0,
-   "odds_mkt": 1.03,
+   "odds_mkt": 1.02,
    "odds_src": "exacta",
-   "odds_book": 1.03,
+   "odds_book": 1.02,
    "matchup": "UTAH @ POR"
   },
   {
@@ -4500,9 +4500,9 @@
    "b2b": false,
    "key_out": [],
    "starter_share": 1.0,
-   "odds_mkt": 1.07,
+   "odds_mkt": 1.06,
    "odds_src": "exacta",
-   "odds_book": 1.07,
+   "odds_book": 1.06,
    "matchup": "UTAH @ POR"
   },
   {
@@ -4772,8 +4772,8 @@
    "b2b": false,
    "key_out": [],
    "starter_share": 0.1,
-   "odds_mkt": 1.09,
-   "odds_src": "exacta",
+   "odds_mkt": null,
+   "odds_src": null,
    "odds_book": 1.09,
    "matchup": "UTAH @ POR"
   },
@@ -5192,278 +5192,6 @@
   {
    "tier": "valor",
    "game_id": "401910086",
-   "player_id": "4277905",
-   "player": "Trae Young",
-   "team": "WSH",
-   "team_id": "27",
-   "opp": "MIA",
-   "pos": "G",
-   "stat": "AST",
-   "stat_name": "Asistencias",
-   "direction": "over",
-   "line": 7,
-   "label": "7+",
-   "avg10": 8.8,
-   "avgS": 8.8,
-   "proj": 8.6,
-   "min10": 33.0,
-   "last10": [
-    4,
-    14,
-    8,
-    12,
-    8,
-    5,
-    11,
-    12,
-    7,
-    7
-   ],
-   "last10_hit": [
-    false,
-    true,
-    true,
-    true,
-    true,
-    false,
-    true,
-    true,
-    true,
-    true
-   ],
-   "flags": [],
-   "h10": 8,
-   "n10": 10,
-   "r10": 0.8,
-   "hS": 17,
-   "nS": 21,
-   "rS": 0.8095,
-   "p_emp": 0.7665,
-   "p_model": 0.7167,
-   "prob": 0.7405,
-   "last10_games": [
-    {
-     "date": "11/11",
-     "opp": "IND",
-     "home": 0,
-     "min": 34,
-     "v": 4
-    },
-    {
-     "date": "12/11",
-     "opp": "DET",
-     "home": 1,
-     "min": 45,
-     "v": 14
-    },
-    {
-     "date": "15/11",
-     "opp": "HOU",
-     "home": 1,
-     "min": 26,
-     "v": 8
-    },
-    {
-     "date": "16/11",
-     "opp": "MEM",
-     "home": 1,
-     "min": 33,
-     "v": 12
-    },
-    {
-     "date": "18/11",
-     "opp": "TOR",
-     "home": 0,
-     "min": 32,
-     "v": 8
-    },
-    {
-     "date": "20/11",
-     "opp": "CHI",
-     "home": 0,
-     "min": 35,
-     "v": 5
-    },
-    {
-     "date": "22/11",
-     "opp": "ORL",
-     "home": 1,
-     "min": 28,
-     "v": 11
-    },
-    {
-     "date": "24/11",
-     "opp": "BOS",
-     "home": 1,
-     "min": 35,
-     "v": 12
-    },
-    {
-     "date": "28/11",
-     "opp": "ORL",
-     "home": 1,
-     "min": 31,
-     "v": 7
-    },
-    {
-     "date": "30/11",
-     "opp": "CHA",
-     "home": 0,
-     "min": 31,
-     "v": 7
-    }
-   ],
-   "avg5": 8.4,
-   "min5": 32.0,
-   "proj_min": 32.4,
-   "opp_factor": 1.042,
-   "b2b": false,
-   "key_out": [],
-   "starter_share": 1.0,
-   "odds_mkt": 1.35,
-   "odds_src": "exacta",
-   "odds_book": 1.35,
-   "matchup": "WSH @ MIA"
-  },
-  {
-   "tier": "valor",
-   "game_id": "401910089",
-   "player_id": "4683021",
-   "player": "Deni Avdija",
-   "team": "POR",
-   "team_id": "22",
-   "opp": "UTAH",
-   "pos": "F",
-   "stat": "PTS1Q",
-   "stat_name": "Puntos 1er cuarto",
-   "direction": "over",
-   "line": 5,
-   "label": "5+",
-   "avg10": 6.8,
-   "avgS": 6.4,
-   "proj": 6.7,
-   "min10": 32.3,
-   "last10": [
-    3,
-    3,
-    7,
-    7,
-    8,
-    11,
-    9,
-    9,
-    6,
-    5
-   ],
-   "last10_hit": [
-    false,
-    false,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true
-   ],
-   "flags": [],
-   "h10": 8,
-   "n10": 10,
-   "r10": 0.8,
-   "hS": 15,
-   "nS": 19,
-   "rS": 0.7895,
-   "p_emp": 0.784,
-   "p_model": 0.7589,
-   "prob": 0.7451,
-   "last10_games": [
-    {
-     "date": "10/11",
-     "opp": "OKC",
-     "home": 1,
-     "min": 34,
-     "v": 3
-    },
-    {
-     "date": "11/11",
-     "opp": "OKC",
-     "home": 1,
-     "min": 35,
-     "v": 3
-    },
-    {
-     "date": "13/11",
-     "opp": "SAC",
-     "home": 0,
-     "min": 35,
-     "v": 7
-    },
-    {
-     "date": "16/11",
-     "opp": "MIN",
-     "home": 0,
-     "min": 30,
-     "v": 7
-    },
-    {
-     "date": "21/11",
-     "opp": "NY",
-     "home": 0,
-     "min": 36,
-     "v": 8
-    },
-    {
-     "date": "23/11",
-     "opp": "PHI",
-     "home": 0,
-     "min": 30,
-     "v": 11
-    },
-    {
-     "date": "25/11",
-     "opp": "SA",
-     "home": 1,
-     "min": 36,
-     "v": 9
-    },
-    {
-     "date": "27/11",
-     "opp": "GS",
-     "home": 1,
-     "min": 37,
-     "v": 9
-    },
-    {
-     "date": "29/11",
-     "opp": "NO",
-     "home": 1,
-     "min": 15,
-     "v": 6
-    },
-    {
-     "date": "01/12",
-     "opp": "MIN",
-     "home": 1,
-     "min": 35,
-     "v": 5
-    }
-   ],
-   "avg5": 8.0,
-   "min5": 30.6,
-   "proj_min": 31.3,
-   "opp_factor": 1.007,
-   "b2b": false,
-   "key_out": [],
-   "starter_share": 1.0,
-   "odds_mkt": 1.37,
-   "odds_src": "exacta",
-   "odds_book": 1.37,
-   "matchup": "UTAH @ POR"
-  },
-  {
-   "tier": "valor",
-   "game_id": "401910086",
    "player_id": "6583",
    "player": "Anthony Davis",
    "team": "WSH",
@@ -5594,9 +5322,9 @@
    "b2b": false,
    "key_out": [],
    "starter_share": 1.0,
-   "odds_mkt": 1.42,
+   "odds_mkt": 1.44,
    "odds_src": "exacta",
-   "odds_book": 1.42,
+   "odds_book": 1.44,
    "matchup": "WSH @ MIA"
   },
   {
@@ -5866,145 +5594,9 @@
    "b2b": false,
    "key_out": [],
    "starter_share": 1.0,
-   "odds_mkt": 1.37,
+   "odds_mkt": 1.36,
    "odds_src": "exacta",
-   "odds_book": 1.37,
-   "matchup": "CLE @ CHI"
-  },
-  {
-   "tier": "valor",
-   "game_id": "401910087",
-   "player_id": "4395626",
-   "player": "Tre Jones",
-   "team": "CHI",
-   "team_id": "4",
-   "opp": "CLE",
-   "pos": "G",
-   "stat": "PTS",
-   "stat_name": "Puntos",
-   "direction": "over",
-   "line": 10,
-   "label": "10+",
-   "avg10": 12.8,
-   "avgS": 11.7,
-   "proj": 13.4,
-   "min10": 21.8,
-   "last10": [
-    4,
-    16,
-    16,
-    10,
-    12,
-    9,
-    16,
-    10,
-    19,
-    16
-   ],
-   "last10_hit": [
-    false,
-    true,
-    true,
-    true,
-    true,
-    false,
-    true,
-    true,
-    true,
-    true
-   ],
-   "flags": [],
-   "h10": 8,
-   "n10": 10,
-   "r10": 0.8,
-   "hS": 15,
-   "nS": 20,
-   "rS": 0.75,
-   "p_emp": 0.7334,
-   "p_model": 0.7899,
-   "prob": 0.798,
-   "last10_games": [
-    {
-     "date": "13/11",
-     "opp": "ATL",
-     "home": 1,
-     "min": 15,
-     "v": 4
-    },
-    {
-     "date": "14/11",
-     "opp": "MIN",
-     "home": 0,
-     "min": 24,
-     "v": 16
-    },
-    {
-     "date": "16/11",
-     "opp": "CLE",
-     "home": 0,
-     "min": 23,
-     "v": 16
-    },
-    {
-     "date": "18/11",
-     "opp": "BKN",
-     "home": 0,
-     "min": 16,
-     "v": 10
-    },
-    {
-     "date": "20/11",
-     "opp": "WSH",
-     "home": 1,
-     "min": 25,
-     "v": 12
-    },
-    {
-     "date": "22/11",
-     "opp": "DEN",
-     "home": 1,
-     "min": 12,
-     "v": 9
-    },
-    {
-     "date": "23/11",
-     "opp": "CLE",
-     "home": 1,
-     "min": 27,
-     "v": 16
-    },
-    {
-     "date": "25/11",
-     "opp": "CHA",
-     "home": 0,
-     "min": 20,
-     "v": 10
-    },
-    {
-     "date": "28/11",
-     "opp": "IND",
-     "home": 1,
-     "min": 36,
-     "v": 19
-    },
-    {
-     "date": "01/12",
-     "opp": "NY",
-     "home": 1,
-     "min": 20,
-     "v": 16
-    }
-   ],
-   "avg5": 14.0,
-   "min5": 23.0,
-   "proj_min": 22.5,
-   "opp_factor": 1.022,
-   "b2b": false,
-   "key_out": [],
-   "starter_share": 0.1,
-   "odds_mkt": 1.38,
-   "odds_src": "exacta",
-   "odds_book": 1.38,
+   "odds_book": 1.36,
    "matchup": "CLE @ CHI"
   },
   {
@@ -6412,9 +6004,9 @@
    "b2b": false,
    "key_out": [],
    "starter_share": 1.0,
-   "odds_mkt": 1.41,
+   "odds_mkt": 1.4,
    "odds_src": "exacta",
-   "odds_book": 1.41,
+   "odds_book": 1.4,
    "matchup": "WSH @ MIA"
   },
   {
@@ -6548,9 +6140,9 @@
    "b2b": false,
    "key_out": [],
    "starter_share": 1.0,
-   "odds_mkt": 1.38,
+   "odds_mkt": 1.36,
    "odds_src": "exacta",
-   "odds_book": 1.38,
+   "odds_book": 1.36,
    "matchup": "WSH @ MIA"
   },
   {
@@ -6688,9 +6280,9 @@
     "Svi Mykhailiuk"
    ],
    "starter_share": 1.0,
-   "odds_mkt": 1.38,
+   "odds_mkt": 1.4,
    "odds_src": "exacta",
-   "odds_book": 1.38,
+   "odds_book": 1.4,
    "matchup": "UTAH @ POR"
   },
   {
@@ -6824,9 +6416,9 @@
    "b2b": false,
    "key_out": [],
    "starter_share": 1.0,
-   "odds_mkt": 1.41,
+   "odds_mkt": 1.4,
    "odds_src": "exacta",
-   "odds_book": 1.41,
+   "odds_book": 1.4,
    "matchup": "CLE @ CHI"
   },
   {
@@ -6960,9 +6552,9 @@
    "b2b": false,
    "key_out": [],
    "starter_share": 1.0,
-   "odds_mkt": 1.38,
+   "odds_mkt": 1.36,
    "odds_src": "exacta",
-   "odds_book": 1.38,
+   "odds_book": 1.36,
    "matchup": "WSH @ MIA"
   },
   {
@@ -7096,9 +6688,9 @@
    "b2b": false,
    "key_out": [],
    "starter_share": 0.1,
-   "odds_mkt": 1.39,
+   "odds_mkt": 1.45,
    "odds_src": "exacta",
-   "odds_book": 1.39,
+   "odds_book": 1.45,
    "matchup": "UTAH @ POR"
   },
   {
@@ -7368,9 +6960,9 @@
    "b2b": false,
    "key_out": [],
    "starter_share": 0.8,
-   "odds_mkt": 1.48,
+   "odds_mkt": 1.47,
    "odds_src": "exacta",
-   "odds_book": 1.48,
+   "odds_book": 1.47,
    "matchup": "WSH @ MIA"
   },
   {
@@ -7511,142 +7103,6 @@
    "odds_mkt": null,
    "odds_src": null,
    "odds_book": 1.38,
-   "matchup": "UTAH @ POR"
-  },
-  {
-   "tier": "valor",
-   "game_id": "401910089",
-   "player_id": "3995",
-   "player": "Jrue Holiday",
-   "team": "POR",
-   "team_id": "22",
-   "opp": "UTAH",
-   "pos": "G",
-   "stat": "PRA",
-   "stat_name": "Pts+Reb+Ast",
-   "direction": "over",
-   "line": 20,
-   "label": "20+",
-   "avg10": 24.2,
-   "avgS": 22.3,
-   "proj": 24.4,
-   "min10": 30.3,
-   "last10": [
-    16,
-    17,
-    34,
-    31,
-    29,
-    25,
-    24,
-    22,
-    23,
-    21
-   ],
-   "last10_hit": [
-    false,
-    false,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true
-   ],
-   "flags": [],
-   "h10": 8,
-   "n10": 10,
-   "r10": 0.8,
-   "hS": 14,
-   "nS": 21,
-   "rS": 0.6667,
-   "p_emp": 0.6977,
-   "p_model": 0.7362,
-   "prob": 0.7139,
-   "last10_games": [
-    {
-     "date": "13/11",
-     "opp": "SAC",
-     "home": 0,
-     "min": 27,
-     "v": 16
-    },
-    {
-     "date": "16/11",
-     "opp": "MIN",
-     "home": 0,
-     "min": 25,
-     "v": 17
-    },
-    {
-     "date": "17/11",
-     "opp": "MIN",
-     "home": 0,
-     "min": 31,
-     "v": 34
-    },
-    {
-     "date": "19/11",
-     "opp": "MIL",
-     "home": 0,
-     "min": 31,
-     "v": 31
-    },
-    {
-     "date": "21/11",
-     "opp": "NY",
-     "home": 0,
-     "min": 31,
-     "v": 29
-    },
-    {
-     "date": "23/11",
-     "opp": "PHI",
-     "home": 0,
-     "min": 28,
-     "v": 25
-    },
-    {
-     "date": "25/11",
-     "opp": "SA",
-     "home": 1,
-     "min": 32,
-     "v": 24
-    },
-    {
-     "date": "27/11",
-     "opp": "GS",
-     "home": 1,
-     "min": 34,
-     "v": 22
-    },
-    {
-     "date": "29/11",
-     "opp": "NO",
-     "home": 1,
-     "min": 34,
-     "v": 23
-    },
-    {
-     "date": "01/12",
-     "opp": "MIN",
-     "home": 1,
-     "min": 30,
-     "v": 21
-    }
-   ],
-   "avg5": 23.0,
-   "min5": 31.6,
-   "proj_min": 31.1,
-   "opp_factor": 1.0,
-   "b2b": false,
-   "key_out": [],
-   "starter_share": 0.1,
-   "odds_mkt": 1.42,
-   "odds_src": "exacta",
-   "odds_book": 1.42,
    "matchup": "UTAH @ POR"
   },
   {
@@ -7922,6 +7378,142 @@
    "matchup": "CLE @ CHI"
   },
   {
+   "tier": "valor",
+   "game_id": "401910086",
+   "player_id": "4066261",
+   "player": "Bam Adebayo",
+   "team": "MIA",
+   "team_id": "14",
+   "opp": "WSH",
+   "pos": "C",
+   "stat": "PA",
+   "stat_name": "Pts+Ast",
+   "direction": "over",
+   "line": 20,
+   "label": "20+",
+   "avg10": 22.9,
+   "avgS": 22.3,
+   "proj": 24.2,
+   "min10": 34.0,
+   "last10": [
+    15,
+    40,
+    24,
+    6,
+    28,
+    36,
+    20,
+    25,
+    22,
+    13
+   ],
+   "last10_hit": [
+    false,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false
+   ],
+   "flags": [],
+   "h10": 7,
+   "n10": 10,
+   "r10": 0.7,
+   "hS": 13,
+   "nS": 20,
+   "rS": 0.65,
+   "p_emp": 0.654,
+   "p_model": 0.6301,
+   "prob": 0.6405,
+   "last10_games": [
+    {
+     "date": "10/11",
+     "opp": "UTAH",
+     "home": 0,
+     "min": 37,
+     "v": 15
+    },
+    {
+     "date": "13/11",
+     "opp": "CLE",
+     "home": 1,
+     "min": 38,
+     "v": 40
+    },
+    {
+     "date": "14/11",
+     "opp": "DET",
+     "home": 1,
+     "min": 36,
+     "v": 24
+    },
+    {
+     "date": "16/11",
+     "opp": "HOU",
+     "home": 1,
+     "min": 16,
+     "v": 6
+    },
+    {
+     "date": "18/11",
+     "opp": "MIL",
+     "home": 1,
+     "min": 30,
+     "v": 28
+    },
+    {
+     "date": "22/11",
+     "opp": "OKC",
+     "home": 1,
+     "min": 37,
+     "v": 36
+    },
+    {
+     "date": "25/11",
+     "opp": "PHI",
+     "home": 0,
+     "min": 35,
+     "v": 20
+    },
+    {
+     "date": "27/11",
+     "opp": "NY",
+     "home": 0,
+     "min": 37,
+     "v": 25
+    },
+    {
+     "date": "29/11",
+     "opp": "CLE",
+     "home": 0,
+     "min": 38,
+     "v": 22
+    },
+    {
+     "date": "01/12",
+     "opp": "ATL",
+     "home": 1,
+     "min": 36,
+     "v": 13
+    }
+   ],
+   "avg5": 23.2,
+   "min5": 36.6,
+   "proj_min": 35.6,
+   "opp_factor": 1.022,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 1.0,
+   "odds_mkt": null,
+   "odds_src": null,
+   "odds_book": 1.45,
+   "matchup": "WSH @ MIA"
+  },
+  {
    "tier": "alto",
    "game_id": "401910086",
    "player_id": "5160992",
@@ -8052,9 +7644,9 @@
    "b2b": false,
    "key_out": [],
    "starter_share": 1.0,
-   "odds_mkt": 2.05,
+   "odds_mkt": 1.99,
    "odds_src": "exacta",
-   "odds_book": 2.05,
+   "odds_book": 1.99,
    "matchup": "WSH @ MIA"
   },
   {
@@ -8188,9 +7780,9 @@
    "b2b": false,
    "key_out": [],
    "starter_share": 1.0,
-   "odds_mkt": 2.04,
+   "odds_mkt": 2.05,
    "odds_src": "exacta",
-   "odds_book": 2.04,
+   "odds_book": 2.05,
    "matchup": "WSH @ MIA"
   },
   {
@@ -8324,9 +7916,9 @@
    "b2b": false,
    "key_out": [],
    "starter_share": 0.1,
-   "odds_mkt": 1.72,
+   "odds_mkt": 1.71,
    "odds_src": "exacta",
-   "odds_book": 1.72,
+   "odds_book": 1.71,
    "matchup": "WSH @ MIA"
   },
   {
@@ -8462,9 +8054,9 @@
    "b2b": false,
    "key_out": [],
    "starter_share": 1.0,
-   "odds_mkt": 1.71,
+   "odds_mkt": 1.72,
    "odds_src": "exacta",
-   "odds_book": 1.71,
+   "odds_book": 1.72,
    "matchup": "WSH @ MIA"
   },
   {
@@ -8476,26 +8068,26 @@
    "team_id": "27",
    "opp": "MIA",
    "pos": "F",
-   "stat": "PRA",
-   "stat_name": "Pts+Reb+Ast",
+   "stat": "PA",
+   "stat_name": "Pts+Ast",
    "direction": "over",
-   "line": 35,
-   "label": "35+",
-   "avg10": 40.0,
-   "avgS": 37.7,
-   "proj": 39.6,
+   "line": 25,
+   "label": "25+",
+   "avg10": 29.2,
+   "avgS": 27.6,
+   "proj": 29.1,
    "min10": 35.4,
    "last10": [
-    58,
+    45,
+    21,
     34,
-    49,
+    19,
+    23,
     27,
-    27,
-    41,
-    50,
-    30,
-    47,
-    37
+    39,
+    23,
+    34,
+    27
    ],
    "last10_hit": [
     true,
@@ -8519,91 +8111,229 @@
    "nS": 18,
    "rS": 0.6111,
    "p_emp": 0.6104,
-   "p_model": 0.6473,
-   "prob": 0.6716,
+   "p_model": 0.6738,
+   "prob": 0.7026,
    "last10_games": [
     {
      "date": "09/11",
      "opp": "DET",
      "home": 0,
      "min": 34,
-     "v": 58
+     "v": 45
     },
     {
      "date": "11/11",
      "opp": "IND",
      "home": 0,
      "min": 34,
-     "v": 34
+     "v": 21
     },
     {
      "date": "12/11",
      "opp": "DET",
      "home": 1,
      "min": 44,
-     "v": 49
+     "v": 34
     },
     {
      "date": "15/11",
      "opp": "HOU",
      "home": 1,
      "min": 31,
-     "v": 27
+     "v": 19
     },
     {
      "date": "16/11",
      "opp": "MEM",
      "home": 1,
      "min": 35,
-     "v": 27
+     "v": 23
     },
     {
      "date": "18/11",
      "opp": "TOR",
      "home": 0,
      "min": 34,
-     "v": 41
+     "v": 27
     },
     {
      "date": "20/11",
      "opp": "CHI",
      "home": 0,
      "min": 34,
-     "v": 50
+     "v": 39
     },
     {
      "date": "22/11",
      "opp": "ORL",
      "home": 1,
      "min": 33,
-     "v": 30
+     "v": 23
     },
     {
      "date": "24/11",
      "opp": "BOS",
      "home": 1,
      "min": 37,
-     "v": 47
+     "v": 34
     },
     {
      "date": "30/11",
      "opp": "CHA",
      "home": 0,
      "min": 38,
-     "v": 37
+     "v": 27
     }
    ],
-   "avg5": 41.0,
+   "avg5": 30.0,
    "min5": 35.2,
    "proj_min": 35.3,
-   "opp_factor": 1.02,
+   "opp_factor": 1.024,
    "b2b": false,
    "key_out": [],
    "starter_share": 1.0,
-   "odds_mkt": 1.75,
+   "odds_mkt": 1.79,
    "odds_src": "exacta",
-   "odds_book": 1.75,
+   "odds_book": 1.79,
    "matchup": "WSH @ MIA"
+  },
+  {
+   "tier": "alto",
+   "game_id": "401910087",
+   "player_id": "4871145",
+   "player": "Josh Giddey",
+   "team": "CHI",
+   "team_id": "4",
+   "opp": "CLE",
+   "pos": "G",
+   "stat": "AST1Q",
+   "stat_name": "Asistencias 1er cuarto",
+   "direction": "over",
+   "line": 3,
+   "label": "3+",
+   "avg10": 2.8,
+   "avgS": 2.9,
+   "proj": 2.8,
+   "min10": 29.3,
+   "last10": [
+    4,
+    4,
+    3,
+    3,
+    2,
+    2,
+    3,
+    2,
+    0,
+    5
+   ],
+   "last10_hit": [
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    true,
+    false,
+    false,
+    true
+   ],
+   "flags": [
+    "No jugó el último partido"
+   ],
+   "h10": 6,
+   "n10": 10,
+   "r10": 0.6,
+   "hS": 12,
+   "nS": 19,
+   "rS": 0.6316,
+   "p_emp": 0.5819,
+   "p_model": 0.5079,
+   "prob": 0.56,
+   "last10_games": [
+    {
+     "date": "11/11",
+     "opp": "SA",
+     "home": 1,
+     "min": 25,
+     "v": 4
+    },
+    {
+     "date": "13/11",
+     "opp": "ATL",
+     "home": 1,
+     "min": 39,
+     "v": 4
+    },
+    {
+     "date": "14/11",
+     "opp": "MIN",
+     "home": 0,
+     "min": 26,
+     "v": 3
+    },
+    {
+     "date": "16/11",
+     "opp": "CLE",
+     "home": 0,
+     "min": 24,
+     "v": 3
+    },
+    {
+     "date": "18/11",
+     "opp": "BKN",
+     "home": 0,
+     "min": 28,
+     "v": 2
+    },
+    {
+     "date": "20/11",
+     "opp": "WSH",
+     "home": 1,
+     "min": 23,
+     "v": 2
+    },
+    {
+     "date": "22/11",
+     "opp": "DEN",
+     "home": 1,
+     "min": 41,
+     "v": 3
+    },
+    {
+     "date": "23/11",
+     "opp": "CLE",
+     "home": 1,
+     "min": 22,
+     "v": 2
+    },
+    {
+     "date": "25/11",
+     "opp": "CHA",
+     "home": 0,
+     "min": 34,
+     "v": 0
+    },
+    {
+     "date": "01/12",
+     "opp": "NY",
+     "home": 1,
+     "min": 31,
+     "v": 5
+    }
+   ],
+   "avg5": 2.4,
+   "min5": 30.2,
+   "proj_min": 29.8,
+   "opp_factor": 0.976,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 1.0,
+   "odds_mkt": 1.73,
+   "odds_src": "exacta",
+   "odds_book": 1.73,
+   "matchup": "CLE @ CHI"
   },
   {
    "tier": "alto",
@@ -9008,9 +8738,9 @@
    "b2b": false,
    "key_out": [],
    "starter_share": 0.9,
-   "odds_mkt": 1.94,
+   "odds_mkt": 1.95,
    "odds_src": "exacta",
-   "odds_book": 1.94,
+   "odds_book": 1.95,
    "matchup": "WSH @ MIA"
   },
   {
@@ -9144,145 +8874,9 @@
    "b2b": false,
    "key_out": [],
    "starter_share": 1.0,
-   "odds_mkt": 1.86,
+   "odds_mkt": 1.78,
    "odds_src": "exacta",
-   "odds_book": 1.86,
-   "matchup": "UTAH @ POR"
-  },
-  {
-   "tier": "alto",
-   "game_id": "401910089",
-   "player_id": "5105565",
-   "player": "Donovan Clingan",
-   "team": "POR",
-   "team_id": "22",
-   "opp": "UTAH",
-   "pos": "C",
-   "stat": "PTS1Q",
-   "stat_name": "Puntos 1er cuarto",
-   "direction": "over",
-   "line": 3,
-   "label": "3+",
-   "avg10": 4.1,
-   "avgS": 3.0,
-   "proj": 3.4,
-   "min10": 29.0,
-   "last10": [
-    6,
-    6,
-    2,
-    2,
-    3,
-    4,
-    0,
-    6,
-    5,
-    7
-   ],
-   "last10_hit": [
-    true,
-    true,
-    false,
-    false,
-    true,
-    true,
-    false,
-    true,
-    true,
-    true
-   ],
-   "flags": [],
-   "h10": 7,
-   "n10": 10,
-   "r10": 0.7,
-   "hS": 12,
-   "nS": 21,
-   "rS": 0.5714,
-   "p_emp": 0.6018,
-   "p_model": 0.5667,
-   "prob": 0.5524,
-   "last10_games": [
-    {
-     "date": "13/11",
-     "opp": "SAC",
-     "home": 0,
-     "min": 27,
-     "v": 6
-    },
-    {
-     "date": "16/11",
-     "opp": "MIN",
-     "home": 0,
-     "min": 22,
-     "v": 6
-    },
-    {
-     "date": "17/11",
-     "opp": "MIN",
-     "home": 0,
-     "min": 32,
-     "v": 2
-    },
-    {
-     "date": "19/11",
-     "opp": "MIL",
-     "home": 0,
-     "min": 26,
-     "v": 2
-    },
-    {
-     "date": "21/11",
-     "opp": "NY",
-     "home": 0,
-     "min": 31,
-     "v": 3
-    },
-    {
-     "date": "23/11",
-     "opp": "PHI",
-     "home": 0,
-     "min": 29,
-     "v": 4
-    },
-    {
-     "date": "25/11",
-     "opp": "SA",
-     "home": 1,
-     "min": 21,
-     "v": 0
-    },
-    {
-     "date": "27/11",
-     "opp": "GS",
-     "home": 1,
-     "min": 31,
-     "v": 6
-    },
-    {
-     "date": "29/11",
-     "opp": "NO",
-     "home": 1,
-     "min": 36,
-     "v": 5
-    },
-    {
-     "date": "01/12",
-     "opp": "MIN",
-     "home": 1,
-     "min": 35,
-     "v": 7
-    }
-   ],
-   "avg5": 4.4,
-   "min5": 30.4,
-   "proj_min": 29.8,
-   "opp_factor": 1.007,
-   "b2b": false,
-   "key_out": [],
-   "starter_share": 1.0,
-   "odds_mkt": 1.74,
-   "odds_src": "exacta",
-   "odds_book": 1.74,
+   "odds_book": 1.78,
    "matchup": "UTAH @ POR"
   },
   {
@@ -9557,9 +9151,9 @@
    "b2b": false,
    "key_out": [],
    "starter_share": 0.4,
-   "odds_mkt": 1.92,
+   "odds_mkt": 2.11,
    "odds_src": "exacta",
-   "odds_book": 1.92,
+   "odds_book": 2.11,
    "matchup": "CLE @ CHI"
   },
   {
@@ -9693,145 +9287,9 @@
    "b2b": false,
    "key_out": [],
    "starter_share": 1.0,
-   "odds_mkt": 1.91,
+   "odds_mkt": 1.94,
    "odds_src": "exacta",
-   "odds_book": 1.91,
-   "matchup": "WSH @ MIA"
-  },
-  {
-   "tier": "alto",
-   "game_id": "401910086",
-   "player_id": "5174563",
-   "player": "Kyshawn George",
-   "team": "WSH",
-   "team_id": "27",
-   "opp": "MIA",
-   "pos": "F",
-   "stat": "PRA",
-   "stat_name": "Pts+Reb+Ast",
-   "direction": "over",
-   "line": 25,
-   "label": "25+",
-   "avg10": 25.9,
-   "avgS": 26.6,
-   "proj": 27.2,
-   "min10": 34.5,
-   "last10": [
-    37,
-    20,
-    17,
-    25,
-    26,
-    23,
-    31,
-    36,
-    22,
-    22
-   ],
-   "last10_hit": [
-    true,
-    false,
-    false,
-    true,
-    true,
-    false,
-    true,
-    true,
-    false,
-    false
-   ],
-   "flags": [],
-   "h10": 5,
-   "n10": 10,
-   "r10": 0.5,
-   "hS": 12,
-   "nS": 21,
-   "rS": 0.5714,
-   "p_emp": 0.5353,
-   "p_model": 0.5891,
-   "prob": 0.6577,
-   "last10_games": [
-    {
-     "date": "11/11",
-     "opp": "IND",
-     "home": 0,
-     "min": 39,
-     "v": 37
-    },
-    {
-     "date": "12/11",
-     "opp": "DET",
-     "home": 1,
-     "min": 26,
-     "v": 20
-    },
-    {
-     "date": "15/11",
-     "opp": "HOU",
-     "home": 1,
-     "min": 30,
-     "v": 17
-    },
-    {
-     "date": "16/11",
-     "opp": "MEM",
-     "home": 1,
-     "min": 38,
-     "v": 25
-    },
-    {
-     "date": "18/11",
-     "opp": "TOR",
-     "home": 0,
-     "min": 40,
-     "v": 26
-    },
-    {
-     "date": "20/11",
-     "opp": "CHI",
-     "home": 0,
-     "min": 35,
-     "v": 23
-    },
-    {
-     "date": "22/11",
-     "opp": "ORL",
-     "home": 1,
-     "min": 36,
-     "v": 31
-    },
-    {
-     "date": "24/11",
-     "opp": "BOS",
-     "home": 1,
-     "min": 38,
-     "v": 36
-    },
-    {
-     "date": "28/11",
-     "opp": "ORL",
-     "home": 1,
-     "min": 30,
-     "v": 22
-    },
-    {
-     "date": "30/11",
-     "opp": "CHA",
-     "home": 0,
-     "min": 33,
-     "v": 22
-    }
-   ],
-   "avg5": 26.8,
-   "min5": 34.4,
-   "proj_min": 34.4,
-   "opp_factor": 1.02,
-   "b2b": false,
-   "key_out": [],
-   "starter_share": 1.0,
-   "odds_mkt": 1.76,
-   "odds_src": "exacta",
-   "odds_book": 1.76,
+   "odds_book": 1.94,
    "matchup": "WSH @ MIA"
   },
   {
@@ -9969,9 +9427,9 @@
     "Svi Mykhailiuk"
    ],
    "starter_share": 1.0,
-   "odds_mkt": 1.8,
+   "odds_mkt": 1.86,
    "odds_src": "exacta",
-   "odds_book": 1.8,
+   "odds_book": 1.86,
    "matchup": "UTAH @ POR"
   },
   {
@@ -10109,50 +9567,50 @@
     "Svi Mykhailiuk"
    ],
    "starter_share": 1.0,
-   "odds_mkt": 2.2,
+   "odds_mkt": 2.3,
    "odds_src": "exacta",
-   "odds_book": 2.2,
+   "odds_book": 2.3,
    "matchup": "UTAH @ POR"
   },
   {
    "tier": "alto",
-   "game_id": "401910087",
-   "player_id": "3908809",
-   "player": "Donovan Mitchell",
-   "team": "CLE",
-   "team_id": "5",
-   "opp": "CHI",
+   "game_id": "401910086",
+   "player_id": "4601025",
+   "player": "Pelle Larsson",
+   "team": "MIA",
+   "team_id": "14",
+   "opp": "WSH",
    "pos": "G",
-   "stat": "PTS1Q",
-   "stat_name": "Puntos 1er cuarto",
+   "stat": "PA",
+   "stat_name": "Pts+Ast",
    "direction": "over",
-   "line": 7,
-   "label": "7+",
-   "avg10": 6.8,
-   "avgS": 6.7,
-   "proj": 7.1,
-   "min10": 33.4,
+   "line": 15,
+   "label": "15+",
+   "avg10": 14.6,
+   "avgS": 14.8,
+   "proj": 15.5,
+   "min10": 27.9,
    "last10": [
-    3,
-    4,
-    6,
-    5,
-    10,
-    3,
-    7,
+    11,
+    17,
     14,
+    16,
+    6,
+    26,
     9,
-    7
+    14,
+    17,
+    16
    ],
    "last10_hit": [
     false,
-    false,
-    false,
-    false,
     true,
     false,
     true,
+    false,
     true,
+    false,
+    false,
     true,
     true
    ],
@@ -10160,235 +9618,95 @@
    "h10": 5,
    "n10": 10,
    "r10": 0.5,
-   "hS": 10,
-   "nS": 20,
-   "rS": 0.5,
-   "p_emp": 0.5433,
-   "p_model": 0.5103,
-   "prob": 0.5077,
+   "hS": 9,
+   "nS": 17,
+   "rS": 0.5294,
+   "p_emp": 0.5342,
+   "p_model": 0.5073,
+   "prob": 0.5453,
    "last10_games": [
     {
-     "date": "09/11",
-     "opp": "CHA",
+     "date": "04/11",
+     "opp": "LAC",
      "home": 0,
-     "min": 23,
-     "v": 3
+     "min": 35,
+     "v": 11
     },
     {
-     "date": "11/11",
-     "opp": "NY",
+     "date": "05/11",
+     "opp": "GS",
      "home": 0,
-     "min": 36,
-     "v": 4
+     "min": 29,
+     "v": 17
     },
     {
-     "date": "13/11",
-     "opp": "MIA",
+     "date": "08/11",
+     "opp": "SAC",
      "home": 0,
-     "min": 33,
+     "min": 22,
+     "v": 14
+    },
+    {
+     "date": "10/11",
+     "opp": "UTAH",
+     "home": 0,
+     "min": 31,
+     "v": 16
+    },
+    {
+     "date": "18/11",
+     "opp": "MIL",
+     "home": 1,
+     "min": 15,
      "v": 6
     },
     {
-     "date": "16/11",
-     "opp": "CHI",
+     "date": "22/11",
+     "opp": "OKC",
      "home": 1,
-     "min": 36,
-     "v": 5
-    },
-    {
-     "date": "18/11",
-     "opp": "MEM",
-     "home": 1,
-     "min": 35,
-     "v": 10
-    },
-    {
-     "date": "20/11",
-     "opp": "IND",
-     "home": 1,
-     "min": 29,
-     "v": 3
-    },
-    {
-     "date": "23/11",
-     "opp": "CHI",
-     "home": 0,
-     "min": 37,
-     "v": 7
-    },
-    {
-     "date": "25/11",
-     "opp": "NY",
-     "home": 0,
-     "min": 34,
-     "v": 14
-    },
-    {
-     "date": "29/11",
-     "opp": "MIA",
-     "home": 1,
-     "min": 35,
-     "v": 9
-    },
-    {
-     "date": "01/12",
-     "opp": "IND",
-     "home": 1,
-     "min": 36,
-     "v": 7
-    }
-   ],
-   "avg5": 8.0,
-   "min5": 34.2,
-   "proj_min": 33.9,
-   "opp_factor": 1.041,
-   "b2b": false,
-   "key_out": [],
-   "starter_share": 1.0,
-   "odds_mkt": 1.79,
-   "odds_src": "exacta",
-   "odds_book": 1.79,
-   "matchup": "CLE @ CHI"
-  },
-  {
-   "tier": "alto",
-   "game_id": "401910089",
-   "player_id": "5041955",
-   "player": "Darryn Peterson",
-   "team": "UTAH",
-   "team_id": "26",
-   "opp": "POR",
-   "pos": "G",
-   "stat": "PRA",
-   "stat_name": "Pts+Reb+Ast",
-   "direction": "over",
-   "line": 25,
-   "label": "25+",
-   "avg10": 25.4,
-   "avgS": 24.7,
-   "proj": 25.1,
-   "min10": 31.1,
-   "last10": [
-    37,
-    26,
-    20,
-    15,
-    38,
-    14,
-    24,
-    28,
-    24,
-    28
-   ],
-   "last10_hit": [
-    true,
-    true,
-    false,
-    false,
-    true,
-    false,
-    false,
-    true,
-    false,
-    true
-   ],
-   "flags": [
-    "Sin Svi Mykhailiuk"
-   ],
-   "h10": 5,
-   "n10": 10,
-   "r10": 0.5,
-   "hS": 11,
-   "nS": 22,
-   "rS": 0.5,
-   "p_emp": 0.5167,
-   "p_model": 0.4818,
-   "prob": 0.5069,
-   "last10_games": [
-    {
-     "date": "13/11",
-     "opp": "HOU",
-     "home": 0,
-     "min": 34,
-     "v": 37
-    },
-    {
-     "date": "15/11",
-     "opp": "SA",
-     "home": 1,
-     "min": 34,
+     "min": 30,
      "v": 26
     },
     {
-     "date": "17/11",
-     "opp": "LAC",
+     "date": "25/11",
+     "opp": "PHI",
      "home": 0,
-     "min": 31,
-     "v": 20
-    },
-    {
-     "date": "18/11",
-     "opp": "LAL",
-     "home": 0,
-     "min": 19,
-     "v": 15
-    },
-    {
-     "date": "20/11",
-     "opp": "PHX",
-     "home": 1,
-     "min": 32,
-     "v": 38
-    },
-    {
-     "date": "22/11",
-     "opp": "DAL",
-     "home": 1,
-     "min": 25,
-     "v": 14
-    },
-    {
-     "date": "23/11",
-     "opp": "LAL",
-     "home": 0,
-     "min": 29,
-     "v": 24
+     "min": 28,
+     "v": 9
     },
     {
      "date": "27/11",
-     "opp": "DEN",
-     "home": 1,
-     "min": 34,
-     "v": 28
+     "opp": "NY",
+     "home": 0,
+     "min": 30,
+     "v": 14
     },
     {
      "date": "29/11",
-     "opp": "PHX",
-     "home": 1,
-     "min": 33,
-     "v": 24
+     "opp": "CLE",
+     "home": 0,
+     "min": 30,
+     "v": 17
     },
     {
      "date": "01/12",
-     "opp": "GS",
-     "home": 0,
-     "min": 40,
-     "v": 28
+     "opp": "ATL",
+     "home": 1,
+     "min": 29,
+     "v": 16
     }
    ],
-   "avg5": 23.6,
-   "min5": 32.2,
-   "proj_min": 31.8,
-   "opp_factor": 0.98,
+   "avg5": 16.4,
+   "min5": 29.4,
+   "proj_min": 28.8,
+   "opp_factor": 1.022,
    "b2b": false,
-   "key_out": [
-    "Svi Mykhailiuk"
-   ],
-   "starter_share": 1.0,
-   "odds_mkt": null,
-   "odds_src": null,
-   "odds_book": 1.78,
-   "matchup": "UTAH @ POR"
+   "key_out": [],
+   "starter_share": 0.8,
+   "odds_mkt": 1.94,
+   "odds_src": "exacta",
+   "odds_book": 1.94,
+   "matchup": "WSH @ MIA"
   },
   {
    "tier": "alto",
@@ -11478,9 +10796,9 @@
    "b2b": false,
    "key_out": [],
    "starter_share": 1.0,
-   "odds_mkt": 2.09,
+   "odds_mkt": 2.11,
    "odds_src": "exacta",
-   "odds_book": 2.09,
+   "odds_book": 2.11,
    "matchup": "CLE @ CHI"
   },
   {
@@ -11754,9 +11072,9 @@
    "b2b": false,
    "key_out": [],
    "starter_share": 1.0,
-   "odds_mkt": 2.09,
+   "odds_mkt": 2.11,
    "odds_src": "exacta",
-   "odds_book": 2.09,
+   "odds_book": 2.11,
    "matchup": "CLE @ CHI"
   },
   {
@@ -12034,6 +11352,142 @@
    "odds_src": null,
    "odds_book": 1.9,
    "matchup": "UTAH @ POR"
+  },
+  {
+   "tier": "alto",
+   "game_id": "401910089",
+   "player_id": "5081727",
+   "player": "Sidy Cissoko",
+   "team": "POR",
+   "team_id": "22",
+   "opp": "UTAH",
+   "pos": "G",
+   "stat": "PTS1Q",
+   "stat_name": "Puntos 1er cuarto",
+   "direction": "over",
+   "line": 3,
+   "label": "3+",
+   "avg10": 2.6,
+   "avgS": 2.3,
+   "proj": 2.5,
+   "min10": 28.5,
+   "last10": [
+    3,
+    3,
+    0,
+    7,
+    0,
+    2,
+    2,
+    0,
+    5,
+    4
+   ],
+   "last10_hit": [
+    true,
+    true,
+    false,
+    true,
+    false,
+    false,
+    false,
+    false,
+    true,
+    true
+   ],
+   "flags": [],
+   "h10": 5,
+   "n10": 10,
+   "r10": 0.5,
+   "hS": 9,
+   "nS": 21,
+   "rS": 0.4286,
+   "p_emp": 0.4664,
+   "p_model": 0.3984,
+   "prob": 0.4034,
+   "last10_games": [
+    {
+     "date": "13/11",
+     "opp": "SAC",
+     "home": 0,
+     "min": 26,
+     "v": 3
+    },
+    {
+     "date": "16/11",
+     "opp": "MIN",
+     "home": 0,
+     "min": 28,
+     "v": 3
+    },
+    {
+     "date": "17/11",
+     "opp": "MIN",
+     "home": 0,
+     "min": 32,
+     "v": 0
+    },
+    {
+     "date": "19/11",
+     "opp": "MIL",
+     "home": 0,
+     "min": 31,
+     "v": 7
+    },
+    {
+     "date": "21/11",
+     "opp": "NY",
+     "home": 0,
+     "min": 23,
+     "v": 0
+    },
+    {
+     "date": "23/11",
+     "opp": "PHI",
+     "home": 0,
+     "min": 24,
+     "v": 2
+    },
+    {
+     "date": "25/11",
+     "opp": "SA",
+     "home": 1,
+     "min": 30,
+     "v": 2
+    },
+    {
+     "date": "27/11",
+     "opp": "GS",
+     "home": 1,
+     "min": 30,
+     "v": 0
+    },
+    {
+     "date": "29/11",
+     "opp": "NO",
+     "home": 1,
+     "min": 36,
+     "v": 5
+    },
+    {
+     "date": "01/12",
+     "opp": "MIN",
+     "home": 1,
+     "min": 25,
+     "v": 4
+    }
+   ],
+   "avg5": 2.6,
+   "min5": 29.0,
+   "proj_min": 28.8,
+   "opp_factor": 1.007,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 1.0,
+   "odds_mkt": null,
+   "odds_src": null,
+   "odds_book": 2.18,
+   "matchup": "UTAH @ POR"
   }
  ],
  "games": [
@@ -12068,17 +11522,17 @@
    "game_id": "401910087",
    "matchup": "CLE @ CHI",
    "market": "over",
-   "line": 212.5,
-   "label": "Más de 212.5 puntos",
-   "prob": 0.9065
+   "line": 211.5,
+   "label": "Más de 211.5 puntos",
+   "prob": 0.9032
   },
   {
    "game_id": "401910087",
    "matchup": "CLE @ CHI",
    "market": "under",
-   "line": 265.5,
-   "label": "Menos de 265.5 puntos",
-   "prob": 0.9052
+   "line": 263.5,
+   "label": "Menos de 263.5 puntos",
+   "prob": 0.9
   },
   {
    "game_id": "401910089",
@@ -12991,6 +12445,7 @@
   "cuota_justa": 4.857865398438011,
   "cuota_casa": 6.804866829599999,
   "alcanza_objetivo": true,
-  "objetivo": 6.0
+  "objetivo": 6.0,
+  "bloqueada": true
  }
 }
