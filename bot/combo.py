@@ -179,7 +179,19 @@ def build(player_picks: list[dict], slate: list[dict], cfg: dict, game_info: dic
     if len(legs) < min_legs:
         return None
     if cuota < cc.get("cuota_minima", 0):
-        return None  # jornada corta: no se llega a una cuota razonable, ese día no hay combinada
+        # jornada corta: en cada hueco (partido + equipo) se cambia la selección por la mejor pagada
+        # entre las 3 más consistentes de ese equipo, por si así se llega a la cuota mínima
+        def leg_odds(p):
+            return p.get("odds_book") or odds.book(p["prob"], rc)
+        swapped = []
+        for leg in legs:
+            same = [p for p in cands if p["game_id"] == leg["game_id"] and p["team_id"] == leg["team_id"]][:3]
+            swapped.append(max(same, key=leg_odds))
+        if len({p["player_id"] for p in swapped}) == len(swapped):
+            legs = swapped
+            cuota = math.prod(leg_odds(p) for p in legs)
+        if cuota < cc.get("cuota_minima", 0):
+            return None  # ni así se llega a una cuota razonable: ese día no hay combinada
     prob = math.prod(p["prob"] for p in legs)
     out_legs = []
     for p in sorted(legs, key=lambda x: by_id.get(x["game_id"], {}).get("start_utc", "")):
