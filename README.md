@@ -77,6 +77,22 @@ En los niveles valor y altos, el historial tiene que cuadrar con la probabilidad
 
 DraftKings no es bet365, pero es un mercado real y líquido, y sus cuotas de hitos se parecen a las europeas. Escribe la cuota de bet365 en el recuadro de cada pick y la web te dice si tiene valor.
 
+## Modelo + mercado
+
+Con los resultados reales del 1 al 3 de diciembre (381 picks con cuota de DraftKings), la cuota del mercado predijo mejor que el modelo. Cuando el modelo veía un pick mucho más probable que el mercado, acertaba bastante menos de lo que decía. Por eso:
+- **Con cuota de DraftKings,** la probabilidad final es 80% mercado y 20% modelo (escala logit, quitando el margen de la casa; `[mercado_props]`).
+- **En valor y altos se descartan los picks** donde modelo y mercado discrepan más de `max_desacuerdo_mercado`.
+- **La combinada elige** donde modelo y mercado coinciden.
+- **Cada día se guardan todas las cuotas** en `data/odds/`, para reajustar esta mezcla con todas las líneas cuando haya más datos.
+
+## Picks de partido
+
+Cada partido tiene sus propias apuestas, que se corrigen en el historial como "Partido bajos / valor / altos":
+- **Bajos:** totales alternativos al ~90% y ganador si supera el 85%.
+- **Valor y altos:** ganador cuando la cuota de DraftKings cae en el rango del nivel.
+
+Si un día no se llega a cuota 4 con los partidos que hay (`cuota_minima`), no hay combinada y la banca no apuesta.
+
 ## Banca ficticia
 
 Cada día se apuestan `apuesta_diaria` (10 €) ficticios a la combinada del día (`cuota_objetivo` 6), desde la fecha `inicio` de `[banca]`. Se cobra el producto de las cuotas de DraftKings de las selecciones (o la estimada si no la hay). Si un jugador no juega, esa selección se anula (cuota 1), como en bet365. El registro se guarda en `data/banca.csv`.
