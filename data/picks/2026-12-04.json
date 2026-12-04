@@ -1,0 +1,7571 @@
+{
+ "date": "2026-12-04",
+ "generated": "2026-12-04T06:39:25.094202-05:00",
+ "props": [
+  {
+   "tier": "seguro",
+   "game_id": "401909451",
+   "player_id": "4395630",
+   "player": "Devin Vassell",
+   "team": "SA",
+   "team_id": "24",
+   "opp": "DAL",
+   "pos": "G",
+   "stat": "PRA",
+   "stat_name": "Pts+Reb+Ast",
+   "direction": "over",
+   "line": 10,
+   "label": "10+",
+   "avg10": 19.8,
+   "avgS": 18.9,
+   "proj": 20.3,
+   "min10": 32.4,
+   "last10": [
+    13,
+    21,
+    23,
+    16,
+    24,
+    22,
+    13,
+    13,
+    30,
+    23
+   ],
+   "last10_hit": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "flags": [],
+   "h10": 10,
+   "n10": 10,
+   "r10": 1.0,
+   "hS": 21,
+   "nS": 21,
+   "rS": 1.0,
+   "p_emp": 0.9311,
+   "p_model": 0.9479,
+   "prob": 0.9643,
+   "last10_games": [
+    {
+     "date": "15/11",
+     "opp": "UTAH",
+     "home": 0,
+     "min": 32,
+     "v": 13
+    },
+    {
+     "date": "17/11",
+     "opp": "DET",
+     "home": 1,
+     "min": 36,
+     "v": 21
+    },
+    {
+     "date": "19/11",
+     "opp": "LAC",
+     "home": 1,
+     "min": 32,
+     "v": 23
+    },
+    {
+     "date": "21/11",
+     "opp": "NO",
+     "home": 1,
+     "min": 26,
+     "v": 16
+    },
+    {
+     "date": "23/11",
+     "opp": "SAC",
+     "home": 0,
+     "min": 34,
+     "v": 24
+    },
+    {
+     "date": "25/11",
+     "opp": "POR",
+     "home": 0,
+     "min": 38,
+     "v": 22
+    },
+    {
+     "date": "27/11",
+     "opp": "LAL",
+     "home": 1,
+     "min": 35,
+     "v": 13
+    },
+    {
+     "date": "29/11",
+     "opp": "BOS",
+     "home": 1,
+     "min": 23,
+     "v": 13
+    },
+    {
+     "date": "30/11",
+     "opp": "MIL",
+     "home": 0,
+     "min": 36,
+     "v": 30
+    },
+    {
+     "date": "02/12",
+     "opp": "TOR",
+     "home": 1,
+     "min": 32,
+     "v": 23
+    }
+   ],
+   "avg5": 20.2,
+   "min5": 32.8,
+   "proj_min": 32.6,
+   "opp_factor": 1.003,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 1.0,
+   "odds_mkt": 1.04,
+   "odds_src": "exacta",
+   "odds_book": 1.04,
+   "matchup": "SA @ DAL"
+  },
+  {
+   "tier": "seguro",
+   "game_id": "401909451",
+   "player_id": "4845367",
+   "player": "Stephon Castle",
+   "team": "SA",
+   "team_id": "24",
+   "opp": "DAL",
+   "pos": "G",
+   "stat": "PRA",
+   "stat_name": "Pts+Reb+Ast",
+   "direction": "over",
+   "line": 15,
+   "label": "15+",
+   "avg10": 35.9,
+   "avgS": 29.7,
+   "proj": 34.1,
+   "min10": 32.7,
+   "last10": [
+    43,
+    33,
+    19,
+    39,
+    28,
+    47,
+    35,
+    39,
+    30,
+    46
+   ],
+   "last10_hit": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "flags": [
+    "No jugó el último partido"
+   ],
+   "h10": 10,
+   "n10": 10,
+   "r10": 1.0,
+   "hS": 21,
+   "nS": 22,
+   "rS": 0.9545,
+   "p_emp": 0.9057,
+   "p_model": 0.9596,
+   "prob": 0.964,
+   "last10_games": [
+    {
+     "date": "13/11",
+     "opp": "GS",
+     "home": 1,
+     "min": 25,
+     "v": 43
+    },
+    {
+     "date": "15/11",
+     "opp": "UTAH",
+     "home": 0,
+     "min": 35,
+     "v": 33
+    },
+    {
+     "date": "17/11",
+     "opp": "DET",
+     "home": 1,
+     "min": 31,
+     "v": 19
+    },
+    {
+     "date": "19/11",
+     "opp": "LAC",
+     "home": 1,
+     "min": 33,
+     "v": 39
+    },
+    {
+     "date": "21/11",
+     "opp": "NO",
+     "home": 1,
+     "min": 29,
+     "v": 28
+    },
+    {
+     "date": "23/11",
+     "opp": "SAC",
+     "home": 0,
+     "min": 37,
+     "v": 47
+    },
+    {
+     "date": "25/11",
+     "opp": "POR",
+     "home": 0,
+     "min": 34,
+     "v": 35
+    },
+    {
+     "date": "27/11",
+     "opp": "LAL",
+     "home": 1,
+     "min": 36,
+     "v": 39
+    },
+    {
+     "date": "29/11",
+     "opp": "BOS",
+     "home": 1,
+     "min": 31,
+     "v": 30
+    },
+    {
+     "date": "30/11",
+     "opp": "MIL",
+     "home": 0,
+     "min": 36,
+     "v": 46
+    }
+   ],
+   "avg5": 39.4,
+   "min5": 34.8,
+   "proj_min": 34.0,
+   "opp_factor": 1.003,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 1.0,
+   "odds_mkt": null,
+   "odds_src": null,
+   "odds_book": 1.03,
+   "matchup": "SA @ DAL"
+  },
+  {
+   "tier": "seguro",
+   "game_id": "401909450",
+   "player_id": "5124612",
+   "player": "VJ Edgecombe",
+   "team": "PHI",
+   "team_id": "20",
+   "opp": "ATL",
+   "pos": "G",
+   "stat": "PA",
+   "stat_name": "Pts+Ast",
+   "direction": "over",
+   "line": 10,
+   "label": "10+",
+   "avg10": 21.3,
+   "avgS": 18.6,
+   "proj": 19.4,
+   "min10": 34.5,
+   "last10": [
+    17,
+    18,
+    30,
+    22,
+    19,
+    23,
+    16,
+    21,
+    17,
+    30
+   ],
+   "last10_hit": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "flags": [],
+   "h10": 10,
+   "n10": 10,
+   "r10": 1.0,
+   "hS": 22,
+   "nS": 22,
+   "rS": 1.0,
+   "p_emp": 0.9325,
+   "p_model": 0.9448,
+   "prob": 0.9634,
+   "last10_games": [
+    {
+     "date": "15/11",
+     "opp": "IND",
+     "home": 1,
+     "min": 31,
+     "v": 17
+    },
+    {
+     "date": "16/11",
+     "opp": "BKN",
+     "home": 0,
+     "min": 33,
+     "v": 18
+    },
+    {
+     "date": "18/11",
+     "opp": "ORL",
+     "home": 0,
+     "min": 43,
+     "v": 30
+    },
+    {
+     "date": "21/11",
+     "opp": "MIL",
+     "home": 1,
+     "min": 38,
+     "v": 22
+    },
+    {
+     "date": "23/11",
+     "opp": "POR",
+     "home": 1,
+     "min": 35,
+     "v": 19
+    },
+    {
+     "date": "25/11",
+     "opp": "MIA",
+     "home": 1,
+     "min": 36,
+     "v": 23
+    },
+    {
+     "date": "27/11",
+     "opp": "IND",
+     "home": 0,
+     "min": 32,
+     "v": 16
+    },
+    {
+     "date": "28/11",
+     "opp": "HOU",
+     "home": 0,
+     "min": 31,
+     "v": 21
+    },
+    {
+     "date": "01/12",
+     "opp": "MEM",
+     "home": 1,
+     "min": 34,
+     "v": 17
+    },
+    {
+     "date": "02/12",
+     "opp": "DEN",
+     "home": 1,
+     "min": 32,
+     "v": 30
+    }
+   ],
+   "avg5": 21.4,
+   "min5": 33.0,
+   "proj_min": 33.6,
+   "opp_factor": 1.002,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 1.0,
+   "odds_mkt": 1.04,
+   "odds_src": "exacta",
+   "odds_book": 1.04,
+   "matchup": "PHI @ ATL"
+  },
+  {
+   "tier": "seguro",
+   "game_id": "401909451",
+   "player_id": "5041939",
+   "player": "Cooper Flagg",
+   "team": "DAL",
+   "team_id": "6",
+   "opp": "SA",
+   "pos": "F",
+   "stat": "PRA",
+   "stat_name": "Pts+Reb+Ast",
+   "direction": "over",
+   "line": 20,
+   "label": "20+",
+   "avg10": 36.1,
+   "avgS": 37.9,
+   "proj": 37.7,
+   "min10": 33.7,
+   "last10": [
+    22,
+    31,
+    24,
+    47,
+    36,
+    35,
+    42,
+    49,
+    29,
+    46
+   ],
+   "last10_hit": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "flags": [],
+   "h10": 10,
+   "n10": 10,
+   "r10": 1.0,
+   "hS": 20,
+   "nS": 20,
+   "rS": 1.0,
+   "p_emp": 0.9296,
+   "p_model": 0.9475,
+   "prob": 0.9633,
+   "last10_games": [
+    {
+     "date": "12/11",
+     "opp": "MIN",
+     "home": 0,
+     "min": 27,
+     "v": 22
+    },
+    {
+     "date": "14/11",
+     "opp": "CLE",
+     "home": 0,
+     "min": 38,
+     "v": 31
+    },
+    {
+     "date": "15/11",
+     "opp": "BOS",
+     "home": 0,
+     "min": 27,
+     "v": 24
+    },
+    {
+     "date": "18/11",
+     "opp": "GS",
+     "home": 1,
+     "min": 34,
+     "v": 47
+    },
+    {
+     "date": "21/11",
+     "opp": "LAC",
+     "home": 1,
+     "min": 36,
+     "v": 36
+    },
+    {
+     "date": "22/11",
+     "opp": "UTAH",
+     "home": 0,
+     "min": 31,
+     "v": 35
+    },
+    {
+     "date": "24/11",
+     "opp": "DEN",
+     "home": 0,
+     "min": 31,
+     "v": 42
+    },
+    {
+     "date": "27/11",
+     "opp": "PHX",
+     "home": 0,
+     "min": 42,
+     "v": 49
+    },
+    {
+     "date": "30/11",
+     "opp": "BOS",
+     "home": 1,
+     "min": 31,
+     "v": 29
+    },
+    {
+     "date": "02/12",
+     "opp": "ORL",
+     "home": 1,
+     "min": 40,
+     "v": 46
+    }
+   ],
+   "avg5": 40.2,
+   "min5": 35.0,
+   "proj_min": 34.5,
+   "opp_factor": 0.981,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 1.0,
+   "odds_mkt": null,
+   "odds_src": null,
+   "odds_book": 1.03,
+   "matchup": "SA @ DAL"
+  },
+  {
+   "tier": "seguro",
+   "game_id": "401909450",
+   "player_id": "1966",
+   "player": "LeBron James",
+   "team": "PHI",
+   "team_id": "20",
+   "opp": "ATL",
+   "pos": "F",
+   "stat": "PR",
+   "stat_name": "Pts+Reb",
+   "direction": "over",
+   "line": 15,
+   "label": "15+",
+   "avg10": 25.4,
+   "avgS": 24.5,
+   "proj": 25.3,
+   "min10": 32.3,
+   "last10": [
+    15,
+    27,
+    19,
+    22,
+    25,
+    27,
+    29,
+    35,
+    28,
+    27
+   ],
+   "last10_hit": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "flags": [
+    "No jugó el último partido"
+   ],
+   "h10": 10,
+   "n10": 10,
+   "r10": 1.0,
+   "hS": 17,
+   "nS": 17,
+   "rS": 1.0,
+   "p_emp": 0.9239,
+   "p_model": 0.9434,
+   "prob": 0.9575,
+   "last10_games": [
+    {
+     "date": "06/11",
+     "opp": "CLE",
+     "home": 0,
+     "min": 32,
+     "v": 15
+    },
+    {
+     "date": "08/11",
+     "opp": "CHI",
+     "home": 0,
+     "min": 33,
+     "v": 27
+    },
+    {
+     "date": "10/11",
+     "opp": "BOS",
+     "home": 1,
+     "min": 29,
+     "v": 19
+    },
+    {
+     "date": "15/11",
+     "opp": "IND",
+     "home": 1,
+     "min": 33,
+     "v": 22
+    },
+    {
+     "date": "18/11",
+     "opp": "ORL",
+     "home": 0,
+     "min": 31,
+     "v": 25
+    },
+    {
+     "date": "21/11",
+     "opp": "MIL",
+     "home": 1,
+     "min": 35,
+     "v": 27
+    },
+    {
+     "date": "23/11",
+     "opp": "POR",
+     "home": 1,
+     "min": 30,
+     "v": 29
+    },
+    {
+     "date": "25/11",
+     "opp": "MIA",
+     "home": 1,
+     "min": 35,
+     "v": 35
+    },
+    {
+     "date": "27/11",
+     "opp": "IND",
+     "home": 0,
+     "min": 27,
+     "v": 28
+    },
+    {
+     "date": "01/12",
+     "opp": "MEM",
+     "home": 1,
+     "min": 38,
+     "v": 27
+    }
+   ],
+   "avg5": 29.2,
+   "min5": 33.0,
+   "proj_min": 32.7,
+   "opp_factor": 1.003,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 1.0,
+   "odds_mkt": 1.02,
+   "odds_src": "exacta",
+   "odds_book": 1.02,
+   "matchup": "PHI @ ATL"
+  },
+  {
+   "tier": "seguro",
+   "game_id": "401909450",
+   "player_id": "4431678",
+   "player": "Tyrese Maxey",
+   "team": "PHI",
+   "team_id": "20",
+   "opp": "ATL",
+   "pos": "G",
+   "stat": "PR",
+   "stat_name": "Pts+Reb",
+   "direction": "over",
+   "line": 15,
+   "label": "15+",
+   "avg10": 26.6,
+   "avgS": 28.5,
+   "proj": 26.7,
+   "min10": 34.0,
+   "last10": [
+    29,
+    31,
+    25,
+    21,
+    24,
+    34,
+    15,
+    19,
+    31,
+    37
+   ],
+   "last10_hit": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "flags": [],
+   "h10": 10,
+   "n10": 10,
+   "r10": 1.0,
+   "hS": 22,
+   "nS": 22,
+   "rS": 1.0,
+   "p_emp": 0.9325,
+   "p_model": 0.9385,
+   "prob": 0.9575,
+   "last10_games": [
+    {
+     "date": "12/11",
+     "opp": "TOR",
+     "home": 1,
+     "min": 35,
+     "v": 29
+    },
+    {
+     "date": "15/11",
+     "opp": "IND",
+     "home": 1,
+     "min": 36,
+     "v": 31
+    },
+    {
+     "date": "16/11",
+     "opp": "BKN",
+     "home": 0,
+     "min": 35,
+     "v": 25
+    },
+    {
+     "date": "21/11",
+     "opp": "MIL",
+     "home": 1,
+     "min": 36,
+     "v": 21
+    },
+    {
+     "date": "23/11",
+     "opp": "POR",
+     "home": 1,
+     "min": 35,
+     "v": 24
+    },
+    {
+     "date": "25/11",
+     "opp": "MIA",
+     "home": 1,
+     "min": 37,
+     "v": 34
+    },
+    {
+     "date": "27/11",
+     "opp": "IND",
+     "home": 0,
+     "min": 29,
+     "v": 15
+    },
+    {
+     "date": "28/11",
+     "opp": "HOU",
+     "home": 0,
+     "min": 26,
+     "v": 19
+    },
+    {
+     "date": "01/12",
+     "opp": "MEM",
+     "home": 1,
+     "min": 38,
+     "v": 31
+    },
+    {
+     "date": "02/12",
+     "opp": "DEN",
+     "home": 1,
+     "min": 33,
+     "v": 37
+    }
+   ],
+   "avg5": 27.2,
+   "min5": 32.6,
+   "proj_min": 33.2,
+   "opp_factor": 1.003,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 1.0,
+   "odds_mkt": null,
+   "odds_src": null,
+   "odds_book": 1.04,
+   "matchup": "PHI @ ATL"
+  },
+  {
+   "tier": "seguro",
+   "game_id": "401909450",
+   "player_id": "4278039",
+   "player": "Nickeil Alexander-Walker",
+   "team": "ATL",
+   "team_id": "1",
+   "opp": "PHI",
+   "pos": "G",
+   "stat": "PRA",
+   "stat_name": "Pts+Reb+Ast",
+   "direction": "over",
+   "line": 15,
+   "label": "15+",
+   "avg10": 25.2,
+   "avgS": 26.5,
+   "proj": 25.4,
+   "min10": 32.2,
+   "last10": [
+    28,
+    25,
+    29,
+    30,
+    24,
+    30,
+    27,
+    23,
+    22,
+    14
+   ],
+   "last10_hit": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false
+   ],
+   "flags": [],
+   "h10": 9,
+   "n10": 10,
+   "r10": 0.9,
+   "hS": 20,
+   "nS": 21,
+   "rS": 0.9524,
+   "p_emp": 0.8623,
+   "p_model": 0.9284,
+   "prob": 0.9565,
+   "last10_games": [
+    {
+     "date": "09/11",
+     "opp": "LAL",
+     "home": 1,
+     "min": 34,
+     "v": 28
+    },
+    {
+     "date": "13/11",
+     "opp": "CHI",
+     "home": 0,
+     "min": 41,
+     "v": 25
+    },
+    {
+     "date": "15/11",
+     "opp": "MIL",
+     "home": 0,
+     "min": 33,
+     "v": 29
+    },
+    {
+     "date": "18/11",
+     "opp": "OKC",
+     "home": 0,
+     "min": 32,
+     "v": 30
+    },
+    {
+     "date": "20/11",
+     "opp": "CHA",
+     "home": 1,
+     "min": 32,
+     "v": 24
+    },
+    {
+     "date": "22/11",
+     "opp": "DET",
+     "home": 1,
+     "min": 28,
+     "v": 30
+    },
+    {
+     "date": "27/11",
+     "opp": "BOS",
+     "home": 0,
+     "min": 32,
+     "v": 27
+    },
+    {
+     "date": "29/11",
+     "opp": "NY",
+     "home": 0,
+     "min": 27,
+     "v": 23
+    },
+    {
+     "date": "01/12",
+     "opp": "MIA",
+     "home": 0,
+     "min": 31,
+     "v": 22
+    },
+    {
+     "date": "02/12",
+     "opp": "IND",
+     "home": 1,
+     "min": 32,
+     "v": 14
+    }
+   ],
+   "avg5": 23.2,
+   "min5": 30.0,
+   "proj_min": 30.9,
+   "opp_factor": 1.0,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 1.0,
+   "odds_mkt": null,
+   "odds_src": null,
+   "odds_book": 1.04,
+   "matchup": "PHI @ ATL"
+  },
+  {
+   "tier": "seguro",
+   "game_id": "401909450",
+   "player_id": "4431678",
+   "player": "Tyrese Maxey",
+   "team": "PHI",
+   "team_id": "20",
+   "opp": "ATL",
+   "pos": "G",
+   "stat": "PRA",
+   "stat_name": "Pts+Reb+Ast",
+   "direction": "over",
+   "line": 20,
+   "label": "20+",
+   "avg10": 32.8,
+   "avgS": 34.3,
+   "proj": 32.4,
+   "min10": 34.0,
+   "last10": [
+    37,
+    37,
+    34,
+    25,
+    29,
+    40,
+    21,
+    26,
+    35,
+    44
+   ],
+   "last10_hit": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "flags": [],
+   "h10": 10,
+   "n10": 10,
+   "r10": 1.0,
+   "hS": 22,
+   "nS": 22,
+   "rS": 1.0,
+   "p_emp": 0.9325,
+   "p_model": 0.9344,
+   "prob": 0.955,
+   "last10_games": [
+    {
+     "date": "12/11",
+     "opp": "TOR",
+     "home": 1,
+     "min": 35,
+     "v": 37
+    },
+    {
+     "date": "15/11",
+     "opp": "IND",
+     "home": 1,
+     "min": 36,
+     "v": 37
+    },
+    {
+     "date": "16/11",
+     "opp": "BKN",
+     "home": 0,
+     "min": 35,
+     "v": 34
+    },
+    {
+     "date": "21/11",
+     "opp": "MIL",
+     "home": 1,
+     "min": 36,
+     "v": 25
+    },
+    {
+     "date": "23/11",
+     "opp": "POR",
+     "home": 1,
+     "min": 35,
+     "v": 29
+    },
+    {
+     "date": "25/11",
+     "opp": "MIA",
+     "home": 1,
+     "min": 37,
+     "v": 40
+    },
+    {
+     "date": "27/11",
+     "opp": "IND",
+     "home": 0,
+     "min": 29,
+     "v": 21
+    },
+    {
+     "date": "28/11",
+     "opp": "HOU",
+     "home": 0,
+     "min": 26,
+     "v": 26
+    },
+    {
+     "date": "01/12",
+     "opp": "MEM",
+     "home": 1,
+     "min": 38,
+     "v": 35
+    },
+    {
+     "date": "02/12",
+     "opp": "DEN",
+     "home": 1,
+     "min": 33,
+     "v": 44
+    }
+   ],
+   "avg5": 33.2,
+   "min5": 32.6,
+   "proj_min": 33.2,
+   "opp_factor": 1.006,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 1.0,
+   "odds_mkt": null,
+   "odds_src": null,
+   "odds_book": 1.04,
+   "matchup": "PHI @ ATL"
+  },
+  {
+   "tier": "seguro",
+   "game_id": "401909450",
+   "player_id": "1966",
+   "player": "LeBron James",
+   "team": "PHI",
+   "team_id": "20",
+   "opp": "ATL",
+   "pos": "F",
+   "stat": "PTS",
+   "stat_name": "Puntos",
+   "direction": "over",
+   "line": 10,
+   "label": "10+",
+   "avg10": 18.8,
+   "avgS": 17.5,
+   "proj": 18.3,
+   "min10": 32.3,
+   "last10": [
+    8,
+    22,
+    11,
+    15,
+    22,
+    21,
+    23,
+    25,
+    21,
+    20
+   ],
+   "last10_hit": [
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "flags": [
+    "No jugó el último partido"
+   ],
+   "h10": 9,
+   "n10": 10,
+   "r10": 0.9,
+   "hS": 16,
+   "nS": 17,
+   "rS": 0.9412,
+   "p_emp": 0.8787,
+   "p_model": 0.9416,
+   "prob": 0.9519,
+   "last10_games": [
+    {
+     "date": "06/11",
+     "opp": "CLE",
+     "home": 0,
+     "min": 32,
+     "v": 8
+    },
+    {
+     "date": "08/11",
+     "opp": "CHI",
+     "home": 0,
+     "min": 33,
+     "v": 22
+    },
+    {
+     "date": "10/11",
+     "opp": "BOS",
+     "home": 1,
+     "min": 29,
+     "v": 11
+    },
+    {
+     "date": "15/11",
+     "opp": "IND",
+     "home": 1,
+     "min": 33,
+     "v": 15
+    },
+    {
+     "date": "18/11",
+     "opp": "ORL",
+     "home": 0,
+     "min": 31,
+     "v": 22
+    },
+    {
+     "date": "21/11",
+     "opp": "MIL",
+     "home": 1,
+     "min": 35,
+     "v": 21
+    },
+    {
+     "date": "23/11",
+     "opp": "POR",
+     "home": 1,
+     "min": 30,
+     "v": 23
+    },
+    {
+     "date": "25/11",
+     "opp": "MIA",
+     "home": 1,
+     "min": 35,
+     "v": 25
+    },
+    {
+     "date": "27/11",
+     "opp": "IND",
+     "home": 0,
+     "min": 27,
+     "v": 21
+    },
+    {
+     "date": "01/12",
+     "opp": "MEM",
+     "home": 1,
+     "min": 38,
+     "v": 20
+    }
+   ],
+   "avg5": 22.0,
+   "min5": 33.0,
+   "proj_min": 32.7,
+   "opp_factor": 0.998,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 1.0,
+   "odds_mkt": null,
+   "odds_src": null,
+   "odds_book": 1.04,
+   "matchup": "PHI @ ATL"
+  },
+  {
+   "tier": "seguro",
+   "game_id": "401909450",
+   "player_id": "1966",
+   "player": "LeBron James",
+   "team": "PHI",
+   "team_id": "20",
+   "opp": "ATL",
+   "pos": "F",
+   "stat": "PRA",
+   "stat_name": "Pts+Reb+Ast",
+   "direction": "over",
+   "line": 20,
+   "label": "20+",
+   "avg10": 31.8,
+   "avgS": 31.3,
+   "proj": 32.3,
+   "min10": 32.3,
+   "last10": [
+    18,
+    32,
+    24,
+    33,
+    31,
+    33,
+    32,
+    47,
+    34,
+    34
+   ],
+   "last10_hit": [
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "flags": [
+    "No jugó el último partido"
+   ],
+   "h10": 9,
+   "n10": 10,
+   "r10": 0.9,
+   "hS": 16,
+   "nS": 17,
+   "rS": 0.9412,
+   "p_emp": 0.8787,
+   "p_model": 0.9409,
+   "prob": 0.9515,
+   "last10_games": [
+    {
+     "date": "06/11",
+     "opp": "CLE",
+     "home": 0,
+     "min": 32,
+     "v": 18
+    },
+    {
+     "date": "08/11",
+     "opp": "CHI",
+     "home": 0,
+     "min": 33,
+     "v": 32
+    },
+    {
+     "date": "10/11",
+     "opp": "BOS",
+     "home": 1,
+     "min": 29,
+     "v": 24
+    },
+    {
+     "date": "15/11",
+     "opp": "IND",
+     "home": 1,
+     "min": 33,
+     "v": 33
+    },
+    {
+     "date": "18/11",
+     "opp": "ORL",
+     "home": 0,
+     "min": 31,
+     "v": 31
+    },
+    {
+     "date": "21/11",
+     "opp": "MIL",
+     "home": 1,
+     "min": 35,
+     "v": 33
+    },
+    {
+     "date": "23/11",
+     "opp": "POR",
+     "home": 1,
+     "min": 30,
+     "v": 32
+    },
+    {
+     "date": "25/11",
+     "opp": "MIA",
+     "home": 1,
+     "min": 35,
+     "v": 47
+    },
+    {
+     "date": "27/11",
+     "opp": "IND",
+     "home": 0,
+     "min": 27,
+     "v": 34
+    },
+    {
+     "date": "01/12",
+     "opp": "MEM",
+     "home": 1,
+     "min": 38,
+     "v": 34
+    }
+   ],
+   "avg5": 36.0,
+   "min5": 33.0,
+   "proj_min": 32.7,
+   "opp_factor": 1.006,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 1.0,
+   "odds_mkt": null,
+   "odds_src": null,
+   "odds_book": 1.04,
+   "matchup": "PHI @ ATL"
+  },
+  {
+   "tier": "seguro",
+   "game_id": "401909450",
+   "player_id": "4701230",
+   "player": "Jalen Johnson",
+   "team": "ATL",
+   "team_id": "1",
+   "opp": "PHI",
+   "pos": "F",
+   "stat": "PA",
+   "stat_name": "Pts+Ast",
+   "direction": "over",
+   "line": 15,
+   "label": "15+",
+   "avg10": 27.2,
+   "avgS": 27.3,
+   "proj": 27.1,
+   "min10": 34.9,
+   "last10": [
+    19,
+    37,
+    19,
+    27,
+    32,
+    12,
+    27,
+    33,
+    36,
+    30
+   ],
+   "last10_hit": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    true
+   ],
+   "flags": [],
+   "h10": 9,
+   "n10": 10,
+   "r10": 0.9,
+   "hS": 17,
+   "nS": 18,
+   "rS": 0.9444,
+   "p_emp": 0.8673,
+   "p_model": 0.9299,
+   "prob": 0.9504,
+   "last10_games": [
+    {
+     "date": "09/11",
+     "opp": "LAL",
+     "home": 1,
+     "min": 38,
+     "v": 19
+    },
+    {
+     "date": "13/11",
+     "opp": "CHI",
+     "home": 0,
+     "min": 40,
+     "v": 37
+    },
+    {
+     "date": "15/11",
+     "opp": "MIL",
+     "home": 0,
+     "min": 35,
+     "v": 19
+    },
+    {
+     "date": "18/11",
+     "opp": "OKC",
+     "home": 0,
+     "min": 34,
+     "v": 27
+    },
+    {
+     "date": "20/11",
+     "opp": "CHA",
+     "home": 1,
+     "min": 36,
+     "v": 32
+    },
+    {
+     "date": "22/11",
+     "opp": "DET",
+     "home": 1,
+     "min": 30,
+     "v": 12
+    },
+    {
+     "date": "27/11",
+     "opp": "BOS",
+     "home": 0,
+     "min": 36,
+     "v": 27
+    },
+    {
+     "date": "29/11",
+     "opp": "NY",
+     "home": 0,
+     "min": 29,
+     "v": 33
+    },
+    {
+     "date": "01/12",
+     "opp": "MIA",
+     "home": 0,
+     "min": 37,
+     "v": 36
+    },
+    {
+     "date": "02/12",
+     "opp": "IND",
+     "home": 1,
+     "min": 34,
+     "v": 30
+    }
+   ],
+   "avg5": 27.6,
+   "min5": 33.2,
+   "proj_min": 33.9,
+   "opp_factor": 0.995,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 1.0,
+   "odds_mkt": null,
+   "odds_src": null,
+   "odds_book": 1.04,
+   "matchup": "PHI @ ATL"
+  },
+  {
+   "tier": "seguro",
+   "game_id": "401909450",
+   "player_id": "3059318",
+   "player": "Joel Embiid",
+   "team": "PHI",
+   "team_id": "20",
+   "opp": "ATL",
+   "pos": "C",
+   "stat": "PR",
+   "stat_name": "Pts+Reb",
+   "direction": "over",
+   "line": 15,
+   "label": "15+",
+   "avg10": 29.5,
+   "avgS": 28.8,
+   "proj": 29.5,
+   "min10": 31.1,
+   "last10": [
+    41,
+    13,
+    28,
+    22,
+    24,
+    42,
+    32,
+    43,
+    25,
+    25
+   ],
+   "last10_hit": [
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "flags": [
+    "No jugó el último partido"
+   ],
+   "h10": 9,
+   "n10": 10,
+   "r10": 0.9,
+   "hS": 15,
+   "nS": 16,
+   "rS": 0.9375,
+   "p_emp": 0.8721,
+   "p_model": 0.9398,
+   "prob": 0.9501,
+   "last10_games": [
+    {
+     "date": "04/11",
+     "opp": "DET",
+     "home": 0,
+     "min": 33,
+     "v": 41
+    },
+    {
+     "date": "06/11",
+     "opp": "CLE",
+     "home": 0,
+     "min": 25,
+     "v": 13
+    },
+    {
+     "date": "08/11",
+     "opp": "CHI",
+     "home": 0,
+     "min": 29,
+     "v": 28
+    },
+    {
+     "date": "10/11",
+     "opp": "BOS",
+     "home": 1,
+     "min": 31,
+     "v": 22
+    },
+    {
+     "date": "12/11",
+     "opp": "TOR",
+     "home": 1,
+     "min": 28,
+     "v": 24
+    },
+    {
+     "date": "16/11",
+     "opp": "BKN",
+     "home": 0,
+     "min": 32,
+     "v": 42
+    },
+    {
+     "date": "18/11",
+     "opp": "ORL",
+     "home": 0,
+     "min": 36,
+     "v": 32
+    },
+    {
+     "date": "21/11",
+     "opp": "MIL",
+     "home": 1,
+     "min": 34,
+     "v": 43
+    },
+    {
+     "date": "27/11",
+     "opp": "IND",
+     "home": 0,
+     "min": 28,
+     "v": 25
+    },
+    {
+     "date": "01/12",
+     "opp": "MEM",
+     "home": 1,
+     "min": 35,
+     "v": 25
+    }
+   ],
+   "avg5": 33.4,
+   "min5": 33.0,
+   "proj_min": 32.2,
+   "opp_factor": 1.003,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 1.0,
+   "odds_mkt": null,
+   "odds_src": null,
+   "odds_book": 1.04,
+   "matchup": "PHI @ ATL"
+  },
+  {
+   "tier": "seguro",
+   "game_id": "401909451",
+   "player_id": "5104157",
+   "player": "Victor Wembanyama",
+   "team": "SA",
+   "team_id": "24",
+   "opp": "DAL",
+   "pos": "F",
+   "stat": "REB",
+   "stat_name": "Rebotes",
+   "direction": "over",
+   "line": 7,
+   "label": "7+",
+   "avg10": 13.1,
+   "avgS": 12.5,
+   "proj": 13.5,
+   "min10": 32.3,
+   "last10": [
+    9,
+    12,
+    10,
+    18,
+    11,
+    18,
+    16,
+    16,
+    10,
+    11
+   ],
+   "last10_hit": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "flags": [
+    "No jugó el último partido"
+   ],
+   "h10": 10,
+   "n10": 10,
+   "r10": 1.0,
+   "hS": 21,
+   "nS": 21,
+   "rS": 1.0,
+   "p_emp": 0.9311,
+   "p_model": 0.9371,
+   "prob": 0.9494,
+   "last10_games": [
+    {
+     "date": "11/11",
+     "opp": "CHI",
+     "home": 0,
+     "min": 32,
+     "v": 9
+    },
+    {
+     "date": "13/11",
+     "opp": "GS",
+     "home": 1,
+     "min": 21,
+     "v": 12
+    },
+    {
+     "date": "15/11",
+     "opp": "UTAH",
+     "home": 0,
+     "min": 35,
+     "v": 10
+    },
+    {
+     "date": "17/11",
+     "opp": "DET",
+     "home": 1,
+     "min": 34,
+     "v": 18
+    },
+    {
+     "date": "19/11",
+     "opp": "LAC",
+     "home": 1,
+     "min": 33,
+     "v": 11
+    },
+    {
+     "date": "21/11",
+     "opp": "NO",
+     "home": 1,
+     "min": 32,
+     "v": 18
+    },
+    {
+     "date": "25/11",
+     "opp": "POR",
+     "home": 0,
+     "min": 35,
+     "v": 16
+    },
+    {
+     "date": "27/11",
+     "opp": "LAL",
+     "home": 1,
+     "min": 35,
+     "v": 16
+    },
+    {
+     "date": "29/11",
+     "opp": "BOS",
+     "home": 1,
+     "min": 31,
+     "v": 10
+    },
+    {
+     "date": "02/12",
+     "opp": "TOR",
+     "home": 1,
+     "min": 35,
+     "v": 11
+    }
+   ],
+   "avg5": 14.2,
+   "min5": 33.6,
+   "proj_min": 33.1,
+   "opp_factor": 1.007,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 1.0,
+   "odds_mkt": 1.03,
+   "odds_src": "exacta",
+   "odds_book": 1.03,
+   "matchup": "SA @ DAL"
+  },
+  {
+   "tier": "seguro",
+   "game_id": "401909450",
+   "player_id": "4397183",
+   "player": "Aaron Wiggins",
+   "team": "ATL",
+   "team_id": "1",
+   "opp": "PHI",
+   "pos": "G",
+   "stat": "PRA",
+   "stat_name": "Pts+Reb+Ast",
+   "direction": "over",
+   "line": 10,
+   "label": "10+",
+   "avg10": 17.7,
+   "avgS": 19.4,
+   "proj": 17.4,
+   "min10": 24.2,
+   "last10": [
+    21,
+    16,
+    13,
+    18,
+    24,
+    16,
+    13,
+    20,
+    15,
+    21
+   ],
+   "last10_hit": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "flags": [],
+   "h10": 10,
+   "n10": 10,
+   "r10": 1.0,
+   "hS": 21,
+   "nS": 21,
+   "rS": 1.0,
+   "p_emp": 0.9311,
+   "p_model": 0.927,
+   "prob": 0.9485,
+   "last10_games": [
+    {
+     "date": "09/11",
+     "opp": "LAL",
+     "home": 1,
+     "min": 23,
+     "v": 21
+    },
+    {
+     "date": "13/11",
+     "opp": "CHI",
+     "home": 0,
+     "min": 26,
+     "v": 16
+    },
+    {
+     "date": "15/11",
+     "opp": "MIL",
+     "home": 0,
+     "min": 24,
+     "v": 13
+    },
+    {
+     "date": "18/11",
+     "opp": "OKC",
+     "home": 0,
+     "min": 26,
+     "v": 18
+    },
+    {
+     "date": "20/11",
+     "opp": "CHA",
+     "home": 1,
+     "min": 34,
+     "v": 24
+    },
+    {
+     "date": "22/11",
+     "opp": "DET",
+     "home": 1,
+     "min": 19,
+     "v": 16
+    },
+    {
+     "date": "27/11",
+     "opp": "BOS",
+     "home": 0,
+     "min": 21,
+     "v": 13
+    },
+    {
+     "date": "29/11",
+     "opp": "NY",
+     "home": 0,
+     "min": 22,
+     "v": 20
+    },
+    {
+     "date": "01/12",
+     "opp": "MIA",
+     "home": 0,
+     "min": 21,
+     "v": 15
+    },
+    {
+     "date": "02/12",
+     "opp": "IND",
+     "home": 1,
+     "min": 26,
+     "v": 21
+    }
+   ],
+   "avg5": 17.0,
+   "min5": 21.8,
+   "proj_min": 22.8,
+   "opp_factor": 1.0,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 0.2,
+   "odds_mkt": null,
+   "odds_src": null,
+   "odds_book": 1.04,
+   "matchup": "PHI @ ATL"
+  },
+  {
+   "tier": "seguro",
+   "game_id": "401909451",
+   "player_id": "6442",
+   "player": "Kyrie Irving",
+   "team": "DAL",
+   "team_id": "6",
+   "opp": "SA",
+   "pos": "G",
+   "stat": "PRA",
+   "stat_name": "Pts+Reb+Ast",
+   "direction": "over",
+   "line": 15,
+   "label": "15+",
+   "avg10": 28.6,
+   "avgS": 29.0,
+   "proj": 28.7,
+   "min10": 32.2,
+   "last10": [
+    28,
+    39,
+    17,
+    45,
+    28,
+    35,
+    25,
+    22,
+    21,
+    26
+   ],
+   "last10_hit": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "flags": [],
+   "h10": 10,
+   "n10": 10,
+   "r10": 1.0,
+   "hS": 17,
+   "nS": 17,
+   "rS": 1.0,
+   "p_emp": 0.9239,
+   "p_model": 0.9291,
+   "prob": 0.9463,
+   "last10_games": [
+    {
+     "date": "08/11",
+     "opp": "BKN",
+     "home": 1,
+     "min": 29,
+     "v": 28
+    },
+    {
+     "date": "09/11",
+     "opp": "IND",
+     "home": 1,
+     "min": 38,
+     "v": 39
+    },
+    {
+     "date": "12/11",
+     "opp": "MIN",
+     "home": 0,
+     "min": 27,
+     "v": 17
+    },
+    {
+     "date": "14/11",
+     "opp": "CLE",
+     "home": 0,
+     "min": 37,
+     "v": 45
+    },
+    {
+     "date": "18/11",
+     "opp": "GS",
+     "home": 1,
+     "min": 29,
+     "v": 28
+    },
+    {
+     "date": "21/11",
+     "opp": "LAC",
+     "home": 1,
+     "min": 35,
+     "v": 35
+    },
+    {
+     "date": "22/11",
+     "opp": "UTAH",
+     "home": 0,
+     "min": 27,
+     "v": 25
+    },
+    {
+     "date": "24/11",
+     "opp": "DEN",
+     "home": 0,
+     "min": 34,
+     "v": 22
+    },
+    {
+     "date": "30/11",
+     "opp": "BOS",
+     "home": 1,
+     "min": 29,
+     "v": 21
+    },
+    {
+     "date": "02/12",
+     "opp": "ORL",
+     "home": 1,
+     "min": 37,
+     "v": 26
+    }
+   ],
+   "avg5": 25.8,
+   "min5": 32.4,
+   "proj_min": 32.3,
+   "opp_factor": 0.981,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 1.0,
+   "odds_mkt": null,
+   "odds_src": null,
+   "odds_book": 1.05,
+   "matchup": "SA @ DAL"
+  },
+  {
+   "tier": "seguro",
+   "game_id": "401909450",
+   "player_id": "4869342",
+   "player": "Dyson Daniels",
+   "team": "ATL",
+   "team_id": "1",
+   "opp": "PHI",
+   "pos": "G",
+   "stat": "AST",
+   "stat_name": "Asistencias",
+   "direction": "over",
+   "line": 3,
+   "label": "3+",
+   "avg10": 6.1,
+   "avgS": 5.8,
+   "proj": 6.3,
+   "min10": 34.2,
+   "last10": [
+    8,
+    4,
+    5,
+    4,
+    10,
+    8,
+    5,
+    6,
+    5,
+    6
+   ],
+   "last10_hit": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "flags": [],
+   "h10": 10,
+   "n10": 10,
+   "r10": 1.0,
+   "hS": 21,
+   "nS": 21,
+   "rS": 1.0,
+   "p_emp": 0.9311,
+   "p_model": 0.9225,
+   "prob": 0.9446,
+   "last10_games": [
+    {
+     "date": "09/11",
+     "opp": "LAL",
+     "home": 1,
+     "min": 31,
+     "v": 8
+    },
+    {
+     "date": "13/11",
+     "opp": "CHI",
+     "home": 0,
+     "min": 36,
+     "v": 4
+    },
+    {
+     "date": "15/11",
+     "opp": "MIL",
+     "home": 0,
+     "min": 27,
+     "v": 5
+    },
+    {
+     "date": "18/11",
+     "opp": "OKC",
+     "home": 0,
+     "min": 37,
+     "v": 4
+    },
+    {
+     "date": "20/11",
+     "opp": "CHA",
+     "home": 1,
+     "min": 35,
+     "v": 10
+    },
+    {
+     "date": "22/11",
+     "opp": "DET",
+     "home": 1,
+     "min": 39,
+     "v": 8
+    },
+    {
+     "date": "27/11",
+     "opp": "BOS",
+     "home": 0,
+     "min": 37,
+     "v": 5
+    },
+    {
+     "date": "29/11",
+     "opp": "NY",
+     "home": 0,
+     "min": 29,
+     "v": 6
+    },
+    {
+     "date": "01/12",
+     "opp": "MIA",
+     "home": 0,
+     "min": 35,
+     "v": 5
+    },
+    {
+     "date": "02/12",
+     "opp": "IND",
+     "home": 1,
+     "min": 36,
+     "v": 6
+    }
+   ],
+   "avg5": 6.0,
+   "min5": 35.2,
+   "proj_min": 34.8,
+   "opp_factor": 0.996,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 1.0,
+   "odds_mkt": null,
+   "odds_src": null,
+   "odds_book": 1.05,
+   "matchup": "PHI @ ATL"
+  },
+  {
+   "tier": "seguro",
+   "game_id": "401909450",
+   "player_id": "4701230",
+   "player": "Jalen Johnson",
+   "team": "ATL",
+   "team_id": "1",
+   "opp": "PHI",
+   "pos": "F",
+   "stat": "PR",
+   "stat_name": "Pts+Reb",
+   "direction": "over",
+   "line": 20,
+   "label": "20+",
+   "avg10": 31.4,
+   "avgS": 30.1,
+   "proj": 30.5,
+   "min10": 34.9,
+   "last10": [
+    22,
+    38,
+    25,
+    28,
+    32,
+    23,
+    36,
+    38,
+    38,
+    34
+   ],
+   "last10_hit": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "flags": [],
+   "h10": 10,
+   "n10": 10,
+   "r10": 1.0,
+   "hS": 18,
+   "nS": 18,
+   "rS": 1.0,
+   "p_emp": 0.926,
+   "p_model": 0.9233,
+   "prob": 0.9419,
+   "last10_games": [
+    {
+     "date": "09/11",
+     "opp": "LAL",
+     "home": 1,
+     "min": 38,
+     "v": 22
+    },
+    {
+     "date": "13/11",
+     "opp": "CHI",
+     "home": 0,
+     "min": 40,
+     "v": 38
+    },
+    {
+     "date": "15/11",
+     "opp": "MIL",
+     "home": 0,
+     "min": 35,
+     "v": 25
+    },
+    {
+     "date": "18/11",
+     "opp": "OKC",
+     "home": 0,
+     "min": 34,
+     "v": 28
+    },
+    {
+     "date": "20/11",
+     "opp": "CHA",
+     "home": 1,
+     "min": 36,
+     "v": 32
+    },
+    {
+     "date": "22/11",
+     "opp": "DET",
+     "home": 1,
+     "min": 30,
+     "v": 23
+    },
+    {
+     "date": "27/11",
+     "opp": "BOS",
+     "home": 0,
+     "min": 36,
+     "v": 36
+    },
+    {
+     "date": "29/11",
+     "opp": "NY",
+     "home": 0,
+     "min": 29,
+     "v": 38
+    },
+    {
+     "date": "01/12",
+     "opp": "MIA",
+     "home": 0,
+     "min": 37,
+     "v": 38
+    },
+    {
+     "date": "02/12",
+     "opp": "IND",
+     "home": 1,
+     "min": 34,
+     "v": 34
+    }
+   ],
+   "avg5": 33.8,
+   "min5": 33.2,
+   "proj_min": 33.9,
+   "opp_factor": 1.0,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 1.0,
+   "odds_mkt": 1.03,
+   "odds_src": "exacta",
+   "odds_book": 1.03,
+   "matchup": "PHI @ ATL"
+  },
+  {
+   "tier": "seguro",
+   "game_id": "401909451",
+   "player_id": "5037871",
+   "player": "Dylan Harper",
+   "team": "SA",
+   "team_id": "24",
+   "opp": "DAL",
+   "pos": "G",
+   "stat": "PTS",
+   "stat_name": "Puntos",
+   "direction": "over",
+   "line": 10,
+   "label": "10+",
+   "avg10": 19.3,
+   "avgS": 19.0,
+   "proj": 18.9,
+   "min10": 29.3,
+   "last10": [
+    19,
+    13,
+    17,
+    18,
+    9,
+    31,
+    20,
+    14,
+    21,
+    31
+   ],
+   "last10_hit": [
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "flags": [
+    "No jugó el último partido"
+   ],
+   "h10": 9,
+   "n10": 10,
+   "r10": 0.9,
+   "hS": 17,
+   "nS": 18,
+   "rS": 0.9444,
+   "p_emp": 0.8706,
+   "p_model": 0.9218,
+   "prob": 0.9413,
+   "last10_games": [
+    {
+     "date": "06/11",
+     "opp": "SAC",
+     "home": 0,
+     "min": 28,
+     "v": 19
+    },
+    {
+     "date": "07/11",
+     "opp": "POR",
+     "home": 0,
+     "min": 28,
+     "v": 13
+    },
+    {
+     "date": "09/11",
+     "opp": "PHX",
+     "home": 0,
+     "min": 26,
+     "v": 17
+    },
+    {
+     "date": "11/11",
+     "opp": "CHI",
+     "home": 0,
+     "min": 36,
+     "v": 18
+    },
+    {
+     "date": "13/11",
+     "opp": "GS",
+     "home": 1,
+     "min": 25,
+     "v": 9
+    },
+    {
+     "date": "15/11",
+     "opp": "UTAH",
+     "home": 0,
+     "min": 34,
+     "v": 31
+    },
+    {
+     "date": "17/11",
+     "opp": "DET",
+     "home": 1,
+     "min": 35,
+     "v": 20
+    },
+    {
+     "date": "27/11",
+     "opp": "LAL",
+     "home": 1,
+     "min": 24,
+     "v": 14
+    },
+    {
+     "date": "29/11",
+     "opp": "BOS",
+     "home": 1,
+     "min": 27,
+     "v": 21
+    },
+    {
+     "date": "02/12",
+     "opp": "TOR",
+     "home": 1,
+     "min": 30,
+     "v": 31
+    }
+   ],
+   "avg5": 23.4,
+   "min5": 30.0,
+   "proj_min": 29.7,
+   "opp_factor": 0.997,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 0.8,
+   "odds_mkt": 1.08,
+   "odds_src": "exacta",
+   "odds_book": 1.08,
+   "matchup": "SA @ DAL"
+  },
+  {
+   "tier": "seguro",
+   "game_id": "401909451",
+   "player_id": "5104157",
+   "player": "Victor Wembanyama",
+   "team": "SA",
+   "team_id": "24",
+   "opp": "DAL",
+   "pos": "F",
+   "stat": "PA",
+   "stat_name": "Pts+Ast",
+   "direction": "over",
+   "line": 20,
+   "label": "20+",
+   "avg10": 35.4,
+   "avgS": 34.2,
+   "proj": 37.4,
+   "min10": 32.3,
+   "last10": [
+    33,
+    18,
+    32,
+    29,
+    35,
+    51,
+    47,
+    27,
+    43,
+    39
+   ],
+   "last10_hit": [
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "flags": [
+    "No jugó el último partido"
+   ],
+   "h10": 9,
+   "n10": 10,
+   "r10": 0.9,
+   "hS": 18,
+   "nS": 21,
+   "rS": 0.8571,
+   "p_emp": 0.8354,
+   "p_model": 0.9359,
+   "prob": 0.9383,
+   "last10_games": [
+    {
+     "date": "11/11",
+     "opp": "CHI",
+     "home": 0,
+     "min": 32,
+     "v": 33
+    },
+    {
+     "date": "13/11",
+     "opp": "GS",
+     "home": 1,
+     "min": 21,
+     "v": 18
+    },
+    {
+     "date": "15/11",
+     "opp": "UTAH",
+     "home": 0,
+     "min": 35,
+     "v": 32
+    },
+    {
+     "date": "17/11",
+     "opp": "DET",
+     "home": 1,
+     "min": 34,
+     "v": 29
+    },
+    {
+     "date": "19/11",
+     "opp": "LAC",
+     "home": 1,
+     "min": 33,
+     "v": 35
+    },
+    {
+     "date": "21/11",
+     "opp": "NO",
+     "home": 1,
+     "min": 32,
+     "v": 51
+    },
+    {
+     "date": "25/11",
+     "opp": "POR",
+     "home": 0,
+     "min": 35,
+     "v": 47
+    },
+    {
+     "date": "27/11",
+     "opp": "LAL",
+     "home": 1,
+     "min": 35,
+     "v": 27
+    },
+    {
+     "date": "29/11",
+     "opp": "BOS",
+     "home": 1,
+     "min": 31,
+     "v": 43
+    },
+    {
+     "date": "02/12",
+     "opp": "TOR",
+     "home": 1,
+     "min": 35,
+     "v": 39
+    }
+   ],
+   "avg5": 41.4,
+   "min5": 33.6,
+   "proj_min": 33.1,
+   "opp_factor": 1.002,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 1.0,
+   "odds_mkt": 1.02,
+   "odds_src": "exacta",
+   "odds_book": 1.02,
+   "matchup": "SA @ DAL"
+  },
+  {
+   "tier": "seguro",
+   "game_id": "401909451",
+   "player_id": "5037871",
+   "player": "Dylan Harper",
+   "team": "SA",
+   "team_id": "24",
+   "opp": "DAL",
+   "pos": "G",
+   "stat": "RA",
+   "stat_name": "Reb+Ast",
+   "direction": "over",
+   "line": 5,
+   "label": "5+",
+   "avg10": 9.3,
+   "avgS": 9.7,
+   "proj": 9.5,
+   "min10": 29.3,
+   "last10": [
+    5,
+    11,
+    9,
+    16,
+    7,
+    13,
+    6,
+    7,
+    11,
+    8
+   ],
+   "last10_hit": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "flags": [
+    "No jugó el último partido"
+   ],
+   "h10": 10,
+   "n10": 10,
+   "r10": 1.0,
+   "hS": 18,
+   "nS": 18,
+   "rS": 1.0,
+   "p_emp": 0.926,
+   "p_model": 0.9141,
+   "prob": 0.9306,
+   "last10_games": [
+    {
+     "date": "06/11",
+     "opp": "SAC",
+     "home": 0,
+     "min": 28,
+     "v": 5
+    },
+    {
+     "date": "07/11",
+     "opp": "POR",
+     "home": 0,
+     "min": 28,
+     "v": 11
+    },
+    {
+     "date": "09/11",
+     "opp": "PHX",
+     "home": 0,
+     "min": 26,
+     "v": 9
+    },
+    {
+     "date": "11/11",
+     "opp": "CHI",
+     "home": 0,
+     "min": 36,
+     "v": 16
+    },
+    {
+     "date": "13/11",
+     "opp": "GS",
+     "home": 1,
+     "min": 25,
+     "v": 7
+    },
+    {
+     "date": "15/11",
+     "opp": "UTAH",
+     "home": 0,
+     "min": 34,
+     "v": 13
+    },
+    {
+     "date": "17/11",
+     "opp": "DET",
+     "home": 1,
+     "min": 35,
+     "v": 6
+    },
+    {
+     "date": "27/11",
+     "opp": "LAL",
+     "home": 1,
+     "min": 24,
+     "v": 7
+    },
+    {
+     "date": "29/11",
+     "opp": "BOS",
+     "home": 1,
+     "min": 27,
+     "v": 11
+    },
+    {
+     "date": "02/12",
+     "opp": "TOR",
+     "home": 1,
+     "min": 30,
+     "v": 8
+    }
+   ],
+   "avg5": 9.0,
+   "min5": 30.0,
+   "proj_min": 29.7,
+   "opp_factor": 1.013,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 0.8,
+   "odds_mkt": 1.02,
+   "odds_src": "exacta",
+   "odds_book": 1.02,
+   "matchup": "SA @ DAL"
+  },
+  {
+   "tier": "seguro",
+   "game_id": "401909451",
+   "player_id": "5104157",
+   "player": "Victor Wembanyama",
+   "team": "SA",
+   "team_id": "24",
+   "opp": "DAL",
+   "pos": "F",
+   "stat": "RA",
+   "stat_name": "Reb+Ast",
+   "direction": "over",
+   "line": 10,
+   "label": "10+",
+   "avg10": 16.5,
+   "avgS": 15.7,
+   "proj": 17.0,
+   "min10": 32.3,
+   "last10": [
+    10,
+    18,
+    16,
+    22,
+    14,
+    19,
+    19,
+    18,
+    13,
+    16
+   ],
+   "last10_hit": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "flags": [
+    "No jugó el último partido"
+   ],
+   "h10": 10,
+   "n10": 10,
+   "r10": 1.0,
+   "hS": 20,
+   "nS": 21,
+   "rS": 0.9524,
+   "p_emp": 0.9068,
+   "p_model": 0.9311,
+   "prob": 0.9281,
+   "last10_games": [
+    {
+     "date": "11/11",
+     "opp": "CHI",
+     "home": 0,
+     "min": 32,
+     "v": 10
+    },
+    {
+     "date": "13/11",
+     "opp": "GS",
+     "home": 1,
+     "min": 21,
+     "v": 18
+    },
+    {
+     "date": "15/11",
+     "opp": "UTAH",
+     "home": 0,
+     "min": 35,
+     "v": 16
+    },
+    {
+     "date": "17/11",
+     "opp": "DET",
+     "home": 1,
+     "min": 34,
+     "v": 22
+    },
+    {
+     "date": "19/11",
+     "opp": "LAC",
+     "home": 1,
+     "min": 33,
+     "v": 14
+    },
+    {
+     "date": "21/11",
+     "opp": "NO",
+     "home": 1,
+     "min": 32,
+     "v": 19
+    },
+    {
+     "date": "25/11",
+     "opp": "POR",
+     "home": 0,
+     "min": 35,
+     "v": 19
+    },
+    {
+     "date": "27/11",
+     "opp": "LAL",
+     "home": 1,
+     "min": 35,
+     "v": 18
+    },
+    {
+     "date": "29/11",
+     "opp": "BOS",
+     "home": 1,
+     "min": 31,
+     "v": 13
+    },
+    {
+     "date": "02/12",
+     "opp": "TOR",
+     "home": 1,
+     "min": 35,
+     "v": 16
+    }
+   ],
+   "avg5": 17.0,
+   "min5": 33.6,
+   "proj_min": 33.1,
+   "opp_factor": 1.013,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 1.0,
+   "odds_mkt": 1.06,
+   "odds_src": "exacta",
+   "odds_book": 1.06,
+   "matchup": "SA @ DAL"
+  },
+  {
+   "tier": "seguro",
+   "game_id": "401909451",
+   "player_id": "4845367",
+   "player": "Stephon Castle",
+   "team": "SA",
+   "team_id": "24",
+   "opp": "DAL",
+   "pos": "G",
+   "stat": "PA",
+   "stat_name": "Pts+Ast",
+   "direction": "over",
+   "line": 15,
+   "label": "15+",
+   "avg10": 30.6,
+   "avgS": 24.3,
+   "proj": 28.1,
+   "min10": 32.7,
+   "last10": [
+    38,
+    29,
+    17,
+    33,
+    25,
+    39,
+    29,
+    35,
+    26,
+    35
+   ],
+   "last10_hit": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "flags": [
+    "No jugó el último partido"
+   ],
+   "h10": 10,
+   "n10": 10,
+   "r10": 1.0,
+   "hS": 19,
+   "nS": 22,
+   "rS": 0.8636,
+   "p_emp": 0.8321,
+   "p_model": 0.9199,
+   "prob": 0.9212,
+   "last10_games": [
+    {
+     "date": "13/11",
+     "opp": "GS",
+     "home": 1,
+     "min": 25,
+     "v": 38
+    },
+    {
+     "date": "15/11",
+     "opp": "UTAH",
+     "home": 0,
+     "min": 35,
+     "v": 29
+    },
+    {
+     "date": "17/11",
+     "opp": "DET",
+     "home": 1,
+     "min": 31,
+     "v": 17
+    },
+    {
+     "date": "19/11",
+     "opp": "LAC",
+     "home": 1,
+     "min": 33,
+     "v": 33
+    },
+    {
+     "date": "21/11",
+     "opp": "NO",
+     "home": 1,
+     "min": 29,
+     "v": 25
+    },
+    {
+     "date": "23/11",
+     "opp": "SAC",
+     "home": 0,
+     "min": 37,
+     "v": 39
+    },
+    {
+     "date": "25/11",
+     "opp": "POR",
+     "home": 0,
+     "min": 34,
+     "v": 29
+    },
+    {
+     "date": "27/11",
+     "opp": "LAL",
+     "home": 1,
+     "min": 36,
+     "v": 35
+    },
+    {
+     "date": "29/11",
+     "opp": "BOS",
+     "home": 1,
+     "min": 31,
+     "v": 26
+    },
+    {
+     "date": "30/11",
+     "opp": "MIL",
+     "home": 0,
+     "min": 36,
+     "v": 35
+    }
+   ],
+   "avg5": 32.8,
+   "min5": 34.8,
+   "proj_min": 34.0,
+   "opp_factor": 1.002,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 1.0,
+   "odds_mkt": 1.08,
+   "odds_src": "exacta",
+   "odds_book": 1.08,
+   "matchup": "SA @ DAL"
+  },
+  {
+   "tier": "seguro",
+   "game_id": "401909451",
+   "player_id": "5037871",
+   "player": "Dylan Harper",
+   "team": "SA",
+   "team_id": "24",
+   "opp": "DAL",
+   "pos": "G",
+   "stat": "PA",
+   "stat_name": "Pts+Ast",
+   "direction": "over",
+   "line": 15,
+   "label": "15+",
+   "avg10": 23.7,
+   "avgS": 23.5,
+   "proj": 23.4,
+   "min10": 29.3,
+   "last10": [
+    22,
+    17,
+    21,
+    28,
+    13,
+    35,
+    22,
+    17,
+    27,
+    35
+   ],
+   "last10_hit": [
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "flags": [
+    "No jugó el último partido"
+   ],
+   "h10": 9,
+   "n10": 10,
+   "r10": 0.9,
+   "hS": 17,
+   "nS": 18,
+   "rS": 0.9444,
+   "p_emp": 0.8706,
+   "p_model": 0.8922,
+   "prob": 0.9185,
+   "last10_games": [
+    {
+     "date": "06/11",
+     "opp": "SAC",
+     "home": 0,
+     "min": 28,
+     "v": 22
+    },
+    {
+     "date": "07/11",
+     "opp": "POR",
+     "home": 0,
+     "min": 28,
+     "v": 17
+    },
+    {
+     "date": "09/11",
+     "opp": "PHX",
+     "home": 0,
+     "min": 26,
+     "v": 21
+    },
+    {
+     "date": "11/11",
+     "opp": "CHI",
+     "home": 0,
+     "min": 36,
+     "v": 28
+    },
+    {
+     "date": "13/11",
+     "opp": "GS",
+     "home": 1,
+     "min": 25,
+     "v": 13
+    },
+    {
+     "date": "15/11",
+     "opp": "UTAH",
+     "home": 0,
+     "min": 34,
+     "v": 35
+    },
+    {
+     "date": "17/11",
+     "opp": "DET",
+     "home": 1,
+     "min": 35,
+     "v": 22
+    },
+    {
+     "date": "27/11",
+     "opp": "LAL",
+     "home": 1,
+     "min": 24,
+     "v": 17
+    },
+    {
+     "date": "29/11",
+     "opp": "BOS",
+     "home": 1,
+     "min": 27,
+     "v": 27
+    },
+    {
+     "date": "02/12",
+     "opp": "TOR",
+     "home": 1,
+     "min": 30,
+     "v": 35
+    }
+   ],
+   "avg5": 27.2,
+   "min5": 30.0,
+   "proj_min": 29.7,
+   "opp_factor": 1.002,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 0.8,
+   "odds_mkt": null,
+   "odds_src": null,
+   "odds_book": 1.07,
+   "matchup": "SA @ DAL"
+  },
+  {
+   "tier": "seguro",
+   "game_id": "401909451",
+   "player_id": "4845367",
+   "player": "Stephon Castle",
+   "team": "SA",
+   "team_id": "24",
+   "opp": "DAL",
+   "pos": "G",
+   "stat": "PTS",
+   "stat_name": "Puntos",
+   "direction": "over",
+   "line": 10,
+   "label": "10+",
+   "avg10": 22.0,
+   "avgS": 17.6,
+   "proj": 20.2,
+   "min10": 32.7,
+   "last10": [
+    32,
+    20,
+    10,
+    21,
+    19,
+    28,
+    20,
+    26,
+    17,
+    27
+   ],
+   "last10_hit": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "flags": [
+    "No jugó el último partido"
+   ],
+   "h10": 10,
+   "n10": 10,
+   "r10": 1.0,
+   "hS": 20,
+   "nS": 22,
+   "rS": 0.9091,
+   "p_emp": 0.87,
+   "p_model": 0.9134,
+   "prob": 0.9135,
+   "last10_games": [
+    {
+     "date": "13/11",
+     "opp": "GS",
+     "home": 1,
+     "min": 25,
+     "v": 32
+    },
+    {
+     "date": "15/11",
+     "opp": "UTAH",
+     "home": 0,
+     "min": 35,
+     "v": 20
+    },
+    {
+     "date": "17/11",
+     "opp": "DET",
+     "home": 1,
+     "min": 31,
+     "v": 10
+    },
+    {
+     "date": "19/11",
+     "opp": "LAC",
+     "home": 1,
+     "min": 33,
+     "v": 21
+    },
+    {
+     "date": "21/11",
+     "opp": "NO",
+     "home": 1,
+     "min": 29,
+     "v": 19
+    },
+    {
+     "date": "23/11",
+     "opp": "SAC",
+     "home": 0,
+     "min": 37,
+     "v": 28
+    },
+    {
+     "date": "25/11",
+     "opp": "POR",
+     "home": 0,
+     "min": 34,
+     "v": 20
+    },
+    {
+     "date": "27/11",
+     "opp": "LAL",
+     "home": 1,
+     "min": 36,
+     "v": 26
+    },
+    {
+     "date": "29/11",
+     "opp": "BOS",
+     "home": 1,
+     "min": 31,
+     "v": 17
+    },
+    {
+     "date": "30/11",
+     "opp": "MIL",
+     "home": 0,
+     "min": 36,
+     "v": 27
+    }
+   ],
+   "avg5": 23.6,
+   "min5": 34.8,
+   "proj_min": 34.0,
+   "opp_factor": 0.997,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 1.0,
+   "odds_mkt": 1.09,
+   "odds_src": "exacta",
+   "odds_book": 1.09,
+   "matchup": "SA @ DAL"
+  },
+  {
+   "tier": "valor",
+   "game_id": "401909451",
+   "player_id": "4845367",
+   "player": "Stephon Castle",
+   "team": "SA",
+   "team_id": "24",
+   "opp": "DAL",
+   "pos": "G",
+   "stat": "PR",
+   "stat_name": "Pts+Reb",
+   "direction": "over",
+   "line": 20,
+   "label": "20+",
+   "avg10": 27.3,
+   "avgS": 23.1,
+   "proj": 26.2,
+   "min10": 32.7,
+   "last10": [
+    37,
+    24,
+    12,
+    27,
+    22,
+    36,
+    26,
+    30,
+    21,
+    38
+   ],
+   "last10_hit": [
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "flags": [
+    "No jugó el último partido"
+   ],
+   "h10": 9,
+   "n10": 10,
+   "r10": 0.9,
+   "hS": 18,
+   "nS": 22,
+   "rS": 0.8182,
+   "p_emp": 0.7871,
+   "p_model": 0.7314,
+   "prob": 0.7326,
+   "last10_games": [
+    {
+     "date": "13/11",
+     "opp": "GS",
+     "home": 1,
+     "min": 25,
+     "v": 37
+    },
+    {
+     "date": "15/11",
+     "opp": "UTAH",
+     "home": 0,
+     "min": 35,
+     "v": 24
+    },
+    {
+     "date": "17/11",
+     "opp": "DET",
+     "home": 1,
+     "min": 31,
+     "v": 12
+    },
+    {
+     "date": "19/11",
+     "opp": "LAC",
+     "home": 1,
+     "min": 33,
+     "v": 27
+    },
+    {
+     "date": "21/11",
+     "opp": "NO",
+     "home": 1,
+     "min": 29,
+     "v": 22
+    },
+    {
+     "date": "23/11",
+     "opp": "SAC",
+     "home": 0,
+     "min": 37,
+     "v": 36
+    },
+    {
+     "date": "25/11",
+     "opp": "POR",
+     "home": 0,
+     "min": 34,
+     "v": 26
+    },
+    {
+     "date": "27/11",
+     "opp": "LAL",
+     "home": 1,
+     "min": 36,
+     "v": 30
+    },
+    {
+     "date": "29/11",
+     "opp": "BOS",
+     "home": 1,
+     "min": 31,
+     "v": 21
+    },
+    {
+     "date": "30/11",
+     "opp": "MIL",
+     "home": 0,
+     "min": 36,
+     "v": 38
+    }
+   ],
+   "avg5": 30.2,
+   "min5": 34.8,
+   "proj_min": 34.0,
+   "opp_factor": 1.0,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 1.0,
+   "odds_mkt": 1.42,
+   "odds_src": "exacta",
+   "odds_book": 1.42,
+   "matchup": "SA @ DAL"
+  },
+  {
+   "tier": "valor",
+   "game_id": "401909450",
+   "player_id": "2581018",
+   "player": "Kentavious Caldwell-Pope",
+   "team": "PHI",
+   "team_id": "20",
+   "opp": "ATL",
+   "pos": "G",
+   "stat": "3PM",
+   "stat_name": "Triples",
+   "direction": "over",
+   "line": 1,
+   "label": "1+",
+   "avg10": 1.5,
+   "avgS": 1.4,
+   "proj": 1.5,
+   "min10": 26.6,
+   "last10": [
+    2,
+    0,
+    2,
+    3,
+    0,
+    1,
+    2,
+    2,
+    1,
+    2
+   ],
+   "last10_hit": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "flags": [],
+   "h10": 8,
+   "n10": 10,
+   "r10": 0.8,
+   "hS": 19,
+   "nS": 23,
+   "rS": 0.8261,
+   "p_emp": 0.7839,
+   "p_model": 0.7507,
+   "prob": 0.7625,
+   "last10_games": [
+    {
+     "date": "15/11",
+     "opp": "IND",
+     "home": 1,
+     "min": 22,
+     "v": 2
+    },
+    {
+     "date": "16/11",
+     "opp": "BKN",
+     "home": 0,
+     "min": 31,
+     "v": 0
+    },
+    {
+     "date": "18/11",
+     "opp": "ORL",
+     "home": 0,
+     "min": 32,
+     "v": 2
+    },
+    {
+     "date": "21/11",
+     "opp": "MIL",
+     "home": 1,
+     "min": 35,
+     "v": 3
+    },
+    {
+     "date": "23/11",
+     "opp": "POR",
+     "home": 1,
+     "min": 17,
+     "v": 0
+    },
+    {
+     "date": "25/11",
+     "opp": "MIA",
+     "home": 1,
+     "min": 28,
+     "v": 1
+    },
+    {
+     "date": "27/11",
+     "opp": "IND",
+     "home": 0,
+     "min": 21,
+     "v": 2
+    },
+    {
+     "date": "28/11",
+     "opp": "HOU",
+     "home": 0,
+     "min": 25,
+     "v": 2
+    },
+    {
+     "date": "01/12",
+     "opp": "MEM",
+     "home": 1,
+     "min": 21,
+     "v": 1
+    },
+    {
+     "date": "02/12",
+     "opp": "DEN",
+     "home": 1,
+     "min": 34,
+     "v": 2
+    }
+   ],
+   "avg5": 1.6,
+   "min5": 25.8,
+   "proj_min": 26.1,
+   "opp_factor": 0.96,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 0.4,
+   "odds_mkt": 1.43,
+   "odds_src": "exacta",
+   "odds_book": 1.43,
+   "matchup": "PHI @ ATL"
+  },
+  {
+   "tier": "valor",
+   "game_id": "401909451",
+   "player_id": "5037871",
+   "player": "Dylan Harper",
+   "team": "SA",
+   "team_id": "24",
+   "opp": "DAL",
+   "pos": "G",
+   "stat": "PR",
+   "stat_name": "Pts+Reb",
+   "direction": "over",
+   "line": 20,
+   "label": "20+",
+   "avg10": 24.2,
+   "avgS": 24.2,
+   "proj": 24.0,
+   "min10": 29.3,
+   "last10": [
+    21,
+    20,
+    22,
+    24,
+    12,
+    40,
+    24,
+    18,
+    26,
+    35
+   ],
+   "last10_hit": [
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    true
+   ],
+   "flags": [
+    "No jugó el último partido"
+   ],
+   "h10": 8,
+   "n10": 10,
+   "r10": 0.8,
+   "hS": 14,
+   "nS": 18,
+   "rS": 0.7778,
+   "p_emp": 0.7368,
+   "p_model": 0.6961,
+   "prob": 0.7167,
+   "last10_games": [
+    {
+     "date": "06/11",
+     "opp": "SAC",
+     "home": 0,
+     "min": 28,
+     "v": 21
+    },
+    {
+     "date": "07/11",
+     "opp": "POR",
+     "home": 0,
+     "min": 28,
+     "v": 20
+    },
+    {
+     "date": "09/11",
+     "opp": "PHX",
+     "home": 0,
+     "min": 26,
+     "v": 22
+    },
+    {
+     "date": "11/11",
+     "opp": "CHI",
+     "home": 0,
+     "min": 36,
+     "v": 24
+    },
+    {
+     "date": "13/11",
+     "opp": "GS",
+     "home": 1,
+     "min": 25,
+     "v": 12
+    },
+    {
+     "date": "15/11",
+     "opp": "UTAH",
+     "home": 0,
+     "min": 34,
+     "v": 40
+    },
+    {
+     "date": "17/11",
+     "opp": "DET",
+     "home": 1,
+     "min": 35,
+     "v": 24
+    },
+    {
+     "date": "27/11",
+     "opp": "LAL",
+     "home": 1,
+     "min": 24,
+     "v": 18
+    },
+    {
+     "date": "29/11",
+     "opp": "BOS",
+     "home": 1,
+     "min": 27,
+     "v": 26
+    },
+    {
+     "date": "02/12",
+     "opp": "TOR",
+     "home": 1,
+     "min": 30,
+     "v": 35
+    }
+   ],
+   "avg5": 28.6,
+   "min5": 30.0,
+   "proj_min": 29.7,
+   "opp_factor": 1.0,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 0.8,
+   "odds_mkt": 1.42,
+   "odds_src": "exacta",
+   "odds_book": 1.42,
+   "matchup": "SA @ DAL"
+  },
+  {
+   "tier": "valor",
+   "game_id": "401909451",
+   "player_id": "4845367",
+   "player": "Stephon Castle",
+   "team": "SA",
+   "team_id": "24",
+   "opp": "DAL",
+   "pos": "G",
+   "stat": "PA",
+   "stat_name": "Pts+Ast",
+   "direction": "over",
+   "line": 20,
+   "label": "20+",
+   "avg10": 30.6,
+   "avgS": 24.3,
+   "proj": 28.1,
+   "min10": 32.7,
+   "last10": [
+    38,
+    29,
+    17,
+    33,
+    25,
+    39,
+    29,
+    35,
+    26,
+    35
+   ],
+   "last10_hit": [
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "flags": [
+    "No jugó el último partido"
+   ],
+   "h10": 9,
+   "n10": 10,
+   "r10": 0.9,
+   "hS": 17,
+   "nS": 22,
+   "rS": 0.7727,
+   "p_emp": 0.7533,
+   "p_model": 0.7956,
+   "prob": 0.8007,
+   "last10_games": [
+    {
+     "date": "13/11",
+     "opp": "GS",
+     "home": 1,
+     "min": 25,
+     "v": 38
+    },
+    {
+     "date": "15/11",
+     "opp": "UTAH",
+     "home": 0,
+     "min": 35,
+     "v": 29
+    },
+    {
+     "date": "17/11",
+     "opp": "DET",
+     "home": 1,
+     "min": 31,
+     "v": 17
+    },
+    {
+     "date": "19/11",
+     "opp": "LAC",
+     "home": 1,
+     "min": 33,
+     "v": 33
+    },
+    {
+     "date": "21/11",
+     "opp": "NO",
+     "home": 1,
+     "min": 29,
+     "v": 25
+    },
+    {
+     "date": "23/11",
+     "opp": "SAC",
+     "home": 0,
+     "min": 37,
+     "v": 39
+    },
+    {
+     "date": "25/11",
+     "opp": "POR",
+     "home": 0,
+     "min": 34,
+     "v": 29
+    },
+    {
+     "date": "27/11",
+     "opp": "LAL",
+     "home": 1,
+     "min": 36,
+     "v": 35
+    },
+    {
+     "date": "29/11",
+     "opp": "BOS",
+     "home": 1,
+     "min": 31,
+     "v": 26
+    },
+    {
+     "date": "30/11",
+     "opp": "MIL",
+     "home": 0,
+     "min": 36,
+     "v": 35
+    }
+   ],
+   "avg5": 32.8,
+   "min5": 34.8,
+   "proj_min": 34.0,
+   "opp_factor": 1.002,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 1.0,
+   "odds_mkt": 1.35,
+   "odds_src": "exacta",
+   "odds_book": 1.35,
+   "matchup": "SA @ DAL"
+  },
+  {
+   "tier": "valor",
+   "game_id": "401909451",
+   "player_id": "5037871",
+   "player": "Dylan Harper",
+   "team": "SA",
+   "team_id": "24",
+   "opp": "DAL",
+   "pos": "G",
+   "stat": "PTS",
+   "stat_name": "Puntos",
+   "direction": "over",
+   "line": 15,
+   "label": "15+",
+   "avg10": 19.3,
+   "avgS": 19.0,
+   "proj": 18.9,
+   "min10": 29.3,
+   "last10": [
+    19,
+    13,
+    17,
+    18,
+    9,
+    31,
+    20,
+    14,
+    21,
+    31
+   ],
+   "last10_hit": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    true
+   ],
+   "flags": [
+    "No jugó el último partido"
+   ],
+   "h10": 7,
+   "n10": 10,
+   "r10": 0.7,
+   "hS": 13,
+   "nS": 18,
+   "rS": 0.7222,
+   "p_emp": 0.6902,
+   "p_model": 0.7183,
+   "prob": 0.7471,
+   "last10_games": [
+    {
+     "date": "06/11",
+     "opp": "SAC",
+     "home": 0,
+     "min": 28,
+     "v": 19
+    },
+    {
+     "date": "07/11",
+     "opp": "POR",
+     "home": 0,
+     "min": 28,
+     "v": 13
+    },
+    {
+     "date": "09/11",
+     "opp": "PHX",
+     "home": 0,
+     "min": 26,
+     "v": 17
+    },
+    {
+     "date": "11/11",
+     "opp": "CHI",
+     "home": 0,
+     "min": 36,
+     "v": 18
+    },
+    {
+     "date": "13/11",
+     "opp": "GS",
+     "home": 1,
+     "min": 25,
+     "v": 9
+    },
+    {
+     "date": "15/11",
+     "opp": "UTAH",
+     "home": 0,
+     "min": 34,
+     "v": 31
+    },
+    {
+     "date": "17/11",
+     "opp": "DET",
+     "home": 1,
+     "min": 35,
+     "v": 20
+    },
+    {
+     "date": "27/11",
+     "opp": "LAL",
+     "home": 1,
+     "min": 24,
+     "v": 14
+    },
+    {
+     "date": "29/11",
+     "opp": "BOS",
+     "home": 1,
+     "min": 27,
+     "v": 21
+    },
+    {
+     "date": "02/12",
+     "opp": "TOR",
+     "home": 1,
+     "min": 30,
+     "v": 31
+    }
+   ],
+   "avg5": 23.4,
+   "min5": 30.0,
+   "proj_min": 29.7,
+   "opp_factor": 0.997,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 0.8,
+   "odds_mkt": 1.42,
+   "odds_src": "exacta",
+   "odds_book": 1.42,
+   "matchup": "SA @ DAL"
+  },
+  {
+   "tier": "valor",
+   "game_id": "401909450",
+   "player_id": "2581018",
+   "player": "Kentavious Caldwell-Pope",
+   "team": "PHI",
+   "team_id": "20",
+   "opp": "ATL",
+   "pos": "G",
+   "stat": "PTS",
+   "stat_name": "Puntos",
+   "direction": "over",
+   "line": 5,
+   "label": "5+",
+   "avg10": 7.1,
+   "avgS": 6.3,
+   "proj": 7.0,
+   "min10": 26.6,
+   "last10": [
+    9,
+    0,
+    8,
+    11,
+    2,
+    5,
+    8,
+    14,
+    8,
+    6
+   ],
+   "last10_hit": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "flags": [],
+   "h10": 8,
+   "n10": 10,
+   "r10": 0.8,
+   "hS": 16,
+   "nS": 23,
+   "rS": 0.6957,
+   "p_emp": 0.7101,
+   "p_model": 0.6895,
+   "prob": 0.6728,
+   "last10_games": [
+    {
+     "date": "15/11",
+     "opp": "IND",
+     "home": 1,
+     "min": 22,
+     "v": 9
+    },
+    {
+     "date": "16/11",
+     "opp": "BKN",
+     "home": 0,
+     "min": 31,
+     "v": 0
+    },
+    {
+     "date": "18/11",
+     "opp": "ORL",
+     "home": 0,
+     "min": 32,
+     "v": 8
+    },
+    {
+     "date": "21/11",
+     "opp": "MIL",
+     "home": 1,
+     "min": 35,
+     "v": 11
+    },
+    {
+     "date": "23/11",
+     "opp": "POR",
+     "home": 1,
+     "min": 17,
+     "v": 2
+    },
+    {
+     "date": "25/11",
+     "opp": "MIA",
+     "home": 1,
+     "min": 28,
+     "v": 5
+    },
+    {
+     "date": "27/11",
+     "opp": "IND",
+     "home": 0,
+     "min": 21,
+     "v": 8
+    },
+    {
+     "date": "28/11",
+     "opp": "HOU",
+     "home": 0,
+     "min": 25,
+     "v": 14
+    },
+    {
+     "date": "01/12",
+     "opp": "MEM",
+     "home": 1,
+     "min": 21,
+     "v": 8
+    },
+    {
+     "date": "02/12",
+     "opp": "DEN",
+     "home": 1,
+     "min": 34,
+     "v": 6
+    }
+   ],
+   "avg5": 8.2,
+   "min5": 25.8,
+   "proj_min": 26.1,
+   "opp_factor": 0.998,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 0.4,
+   "odds_mkt": null,
+   "odds_src": null,
+   "odds_book": 1.39,
+   "matchup": "PHI @ ATL"
+  },
+  {
+   "tier": "valor",
+   "game_id": "401909450",
+   "player_id": "4431678",
+   "player": "Tyrese Maxey",
+   "team": "PHI",
+   "team_id": "20",
+   "opp": "ATL",
+   "pos": "G",
+   "stat": "REB1Q",
+   "stat_name": "Rebotes 1er cuarto",
+   "direction": "over",
+   "line": 1,
+   "label": "1+",
+   "avg10": 1.3,
+   "avgS": 1.2,
+   "proj": 1.3,
+   "min10": 34.0,
+   "last10": [
+    1,
+    0,
+    1,
+    1,
+    1,
+    3,
+    0,
+    1,
+    1,
+    4
+   ],
+   "last10_hit": [
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true
+   ],
+   "flags": [],
+   "h10": 8,
+   "n10": 10,
+   "r10": 0.8,
+   "hS": 15,
+   "nS": 22,
+   "rS": 0.6818,
+   "p_emp": 0.7062,
+   "p_model": 0.7016,
+   "prob": 0.6595,
+   "last10_games": [
+    {
+     "date": "12/11",
+     "opp": "TOR",
+     "home": 1,
+     "min": 35,
+     "v": 1
+    },
+    {
+     "date": "15/11",
+     "opp": "IND",
+     "home": 1,
+     "min": 36,
+     "v": 0
+    },
+    {
+     "date": "16/11",
+     "opp": "BKN",
+     "home": 0,
+     "min": 35,
+     "v": 1
+    },
+    {
+     "date": "21/11",
+     "opp": "MIL",
+     "home": 1,
+     "min": 36,
+     "v": 1
+    },
+    {
+     "date": "23/11",
+     "opp": "POR",
+     "home": 1,
+     "min": 35,
+     "v": 1
+    },
+    {
+     "date": "25/11",
+     "opp": "MIA",
+     "home": 1,
+     "min": 37,
+     "v": 3
+    },
+    {
+     "date": "27/11",
+     "opp": "IND",
+     "home": 0,
+     "min": 29,
+     "v": 0
+    },
+    {
+     "date": "28/11",
+     "opp": "HOU",
+     "home": 0,
+     "min": 26,
+     "v": 1
+    },
+    {
+     "date": "01/12",
+     "opp": "MEM",
+     "home": 1,
+     "min": 38,
+     "v": 1
+    },
+    {
+     "date": "02/12",
+     "opp": "DEN",
+     "home": 1,
+     "min": 33,
+     "v": 4
+    }
+   ],
+   "avg5": 1.8,
+   "min5": 32.6,
+   "proj_min": 33.2,
+   "opp_factor": 1.018,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 1.0,
+   "odds_mkt": null,
+   "odds_src": null,
+   "odds_book": 1.41,
+   "matchup": "PHI @ ATL"
+  },
+  {
+   "tier": "valor",
+   "game_id": "401909451",
+   "player_id": "5104157",
+   "player": "Victor Wembanyama",
+   "team": "SA",
+   "team_id": "24",
+   "opp": "DAL",
+   "pos": "F",
+   "stat": "PA",
+   "stat_name": "Pts+Ast",
+   "direction": "over",
+   "line": 30,
+   "label": "30+",
+   "avg10": 35.4,
+   "avgS": 34.2,
+   "proj": 37.4,
+   "min10": 32.3,
+   "last10": [
+    33,
+    18,
+    32,
+    29,
+    35,
+    51,
+    47,
+    27,
+    43,
+    39
+   ],
+   "last10_hit": [
+    true,
+    false,
+    true,
+    false,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true
+   ],
+   "flags": [
+    "No jugó el último partido"
+   ],
+   "h10": 7,
+   "n10": 10,
+   "r10": 0.7,
+   "hS": 14,
+   "nS": 21,
+   "rS": 0.6667,
+   "p_emp": 0.678,
+   "p_model": 0.7288,
+   "prob": 0.7351,
+   "last10_games": [
+    {
+     "date": "11/11",
+     "opp": "CHI",
+     "home": 0,
+     "min": 32,
+     "v": 33
+    },
+    {
+     "date": "13/11",
+     "opp": "GS",
+     "home": 1,
+     "min": 21,
+     "v": 18
+    },
+    {
+     "date": "15/11",
+     "opp": "UTAH",
+     "home": 0,
+     "min": 35,
+     "v": 32
+    },
+    {
+     "date": "17/11",
+     "opp": "DET",
+     "home": 1,
+     "min": 34,
+     "v": 29
+    },
+    {
+     "date": "19/11",
+     "opp": "LAC",
+     "home": 1,
+     "min": 33,
+     "v": 35
+    },
+    {
+     "date": "21/11",
+     "opp": "NO",
+     "home": 1,
+     "min": 32,
+     "v": 51
+    },
+    {
+     "date": "25/11",
+     "opp": "POR",
+     "home": 0,
+     "min": 35,
+     "v": 47
+    },
+    {
+     "date": "27/11",
+     "opp": "LAL",
+     "home": 1,
+     "min": 35,
+     "v": 27
+    },
+    {
+     "date": "29/11",
+     "opp": "BOS",
+     "home": 1,
+     "min": 31,
+     "v": 43
+    },
+    {
+     "date": "02/12",
+     "opp": "TOR",
+     "home": 1,
+     "min": 35,
+     "v": 39
+    }
+   ],
+   "avg5": 41.4,
+   "min5": 33.6,
+   "proj_min": 33.1,
+   "opp_factor": 1.002,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 1.0,
+   "odds_mkt": 1.36,
+   "odds_src": "exacta",
+   "odds_book": 1.36,
+   "matchup": "SA @ DAL"
+  },
+  {
+   "tier": "valor",
+   "game_id": "401909450",
+   "player_id": "4431680",
+   "player": "Onyeka Okongwu",
+   "team": "ATL",
+   "team_id": "1",
+   "opp": "PHI",
+   "pos": "F",
+   "stat": "PTS1Q",
+   "stat_name": "Puntos 1er cuarto",
+   "direction": "over",
+   "line": 3,
+   "label": "3+",
+   "avg10": 4.8,
+   "avgS": 3.9,
+   "proj": 4.3,
+   "min10": 32.5,
+   "last10": [
+    9,
+    3,
+    5,
+    8,
+    2,
+    2,
+    0,
+    10,
+    4,
+    5
+   ],
+   "last10_hit": [
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    true,
+    true,
+    true
+   ],
+   "flags": [],
+   "h10": 7,
+   "n10": 10,
+   "r10": 0.7,
+   "hS": 14,
+   "nS": 21,
+   "rS": 0.6667,
+   "p_emp": 0.6629,
+   "p_model": 0.6611,
+   "prob": 0.6709,
+   "last10_games": [
+    {
+     "date": "09/11",
+     "opp": "LAL",
+     "home": 1,
+     "min": 30,
+     "v": 9
+    },
+    {
+     "date": "13/11",
+     "opp": "CHI",
+     "home": 0,
+     "min": 35,
+     "v": 3
+    },
+    {
+     "date": "15/11",
+     "opp": "MIL",
+     "home": 0,
+     "min": 36,
+     "v": 5
+    },
+    {
+     "date": "18/11",
+     "opp": "OKC",
+     "home": 0,
+     "min": 36,
+     "v": 8
+    },
+    {
+     "date": "20/11",
+     "opp": "CHA",
+     "home": 1,
+     "min": 34,
+     "v": 2
+    },
+    {
+     "date": "22/11",
+     "opp": "DET",
+     "home": 1,
+     "min": 29,
+     "v": 2
+    },
+    {
+     "date": "27/11",
+     "opp": "BOS",
+     "home": 0,
+     "min": 33,
+     "v": 0
+    },
+    {
+     "date": "29/11",
+     "opp": "NY",
+     "home": 0,
+     "min": 27,
+     "v": 10
+    },
+    {
+     "date": "01/12",
+     "opp": "MIA",
+     "home": 0,
+     "min": 34,
+     "v": 4
+    },
+    {
+     "date": "02/12",
+     "opp": "IND",
+     "home": 1,
+     "min": 31,
+     "v": 5
+    }
+   ],
+   "avg5": 4.2,
+   "min5": 30.8,
+   "proj_min": 31.5,
+   "opp_factor": 1.026,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 1.0,
+   "odds_mkt": 1.43,
+   "odds_src": "exacta",
+   "odds_book": 1.43,
+   "matchup": "PHI @ ATL"
+  },
+  {
+   "tier": "valor",
+   "game_id": "401909451",
+   "player_id": "3138160",
+   "player": "Caleb Martin",
+   "team": "DAL",
+   "team_id": "6",
+   "opp": "SA",
+   "pos": "F",
+   "stat": "REB",
+   "stat_name": "Rebotes",
+   "direction": "over",
+   "line": 3,
+   "label": "3+",
+   "avg10": 4.2,
+   "avgS": 3.5,
+   "proj": 3.8,
+   "min10": 23.9,
+   "last10": [
+    2,
+    3,
+    2,
+    8,
+    5,
+    5,
+    4,
+    6,
+    4,
+    3
+   ],
+   "last10_hit": [
+    false,
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "flags": [
+    "Dudoso: Day-To-Day",
+    "No jugó el último partido"
+   ],
+   "h10": 8,
+   "n10": 10,
+   "r10": 0.8,
+   "hS": 10,
+   "nS": 15,
+   "rS": 0.6667,
+   "p_emp": 0.6965,
+   "p_model": 0.6957,
+   "prob": 0.6305,
+   "last10_games": [
+    {
+     "date": "08/11",
+     "opp": "BKN",
+     "home": 1,
+     "min": 19,
+     "v": 2
+    },
+    {
+     "date": "09/11",
+     "opp": "IND",
+     "home": 1,
+     "min": 19,
+     "v": 3
+    },
+    {
+     "date": "12/11",
+     "opp": "MIN",
+     "home": 0,
+     "min": 21,
+     "v": 2
+    },
+    {
+     "date": "14/11",
+     "opp": "CLE",
+     "home": 0,
+     "min": 33,
+     "v": 8
+    },
+    {
+     "date": "15/11",
+     "opp": "BOS",
+     "home": 0,
+     "min": 34,
+     "v": 5
+    },
+    {
+     "date": "18/11",
+     "opp": "GS",
+     "home": 1,
+     "min": 20,
+     "v": 5
+    },
+    {
+     "date": "21/11",
+     "opp": "LAC",
+     "home": 1,
+     "min": 20,
+     "v": 4
+    },
+    {
+     "date": "22/11",
+     "opp": "UTAH",
+     "home": 0,
+     "min": 29,
+     "v": 6
+    },
+    {
+     "date": "24/11",
+     "opp": "DEN",
+     "home": 0,
+     "min": 30,
+     "v": 4
+    },
+    {
+     "date": "27/11",
+     "opp": "PHX",
+     "home": 0,
+     "min": 14,
+     "v": 3
+    }
+   ],
+   "avg5": 4.4,
+   "min5": 22.6,
+   "proj_min": 23.1,
+   "opp_factor": 0.996,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 1.0,
+   "odds_mkt": null,
+   "odds_src": null,
+   "odds_book": 1.47,
+   "matchup": "SA @ DAL"
+  },
+  {
+   "tier": "valor",
+   "game_id": "401909451",
+   "player_id": "3138160",
+   "player": "Caleb Martin",
+   "team": "DAL",
+   "team_id": "6",
+   "opp": "SA",
+   "pos": "F",
+   "stat": "STL",
+   "stat_name": "Robos",
+   "direction": "over",
+   "line": 1,
+   "label": "1+",
+   "avg10": 1.8,
+   "avgS": 1.3,
+   "proj": 1.5,
+   "min10": 23.9,
+   "last10": [
+    0,
+    1,
+    2,
+    1,
+    2,
+    2,
+    0,
+    4,
+    5,
+    1
+   ],
+   "last10_hit": [
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true
+   ],
+   "flags": [
+    "Dudoso: Day-To-Day",
+    "No jugó el último partido"
+   ],
+   "h10": 8,
+   "n10": 10,
+   "r10": 0.8,
+   "hS": 10,
+   "nS": 15,
+   "rS": 0.6667,
+   "p_emp": 0.678,
+   "p_model": 0.6756,
+   "prob": 0.6296,
+   "last10_games": [
+    {
+     "date": "08/11",
+     "opp": "BKN",
+     "home": 1,
+     "min": 19,
+     "v": 0
+    },
+    {
+     "date": "09/11",
+     "opp": "IND",
+     "home": 1,
+     "min": 19,
+     "v": 1
+    },
+    {
+     "date": "12/11",
+     "opp": "MIN",
+     "home": 0,
+     "min": 21,
+     "v": 2
+    },
+    {
+     "date": "14/11",
+     "opp": "CLE",
+     "home": 0,
+     "min": 33,
+     "v": 1
+    },
+    {
+     "date": "15/11",
+     "opp": "BOS",
+     "home": 0,
+     "min": 34,
+     "v": 2
+    },
+    {
+     "date": "18/11",
+     "opp": "GS",
+     "home": 1,
+     "min": 20,
+     "v": 2
+    },
+    {
+     "date": "21/11",
+     "opp": "LAC",
+     "home": 1,
+     "min": 20,
+     "v": 0
+    },
+    {
+     "date": "22/11",
+     "opp": "UTAH",
+     "home": 0,
+     "min": 29,
+     "v": 4
+    },
+    {
+     "date": "24/11",
+     "opp": "DEN",
+     "home": 0,
+     "min": 30,
+     "v": 5
+    },
+    {
+     "date": "27/11",
+     "opp": "PHX",
+     "home": 0,
+     "min": 14,
+     "v": 1
+    }
+   ],
+   "avg5": 2.4,
+   "min5": 22.6,
+   "proj_min": 23.1,
+   "opp_factor": 0.932,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 1.0,
+   "odds_mkt": null,
+   "odds_src": null,
+   "odds_book": 1.47,
+   "matchup": "SA @ DAL"
+  },
+  {
+   "tier": "valor",
+   "game_id": "401909450",
+   "player_id": "4351851",
+   "player": "Anfernee Simons",
+   "team": "PHI",
+   "team_id": "20",
+   "opp": "ATL",
+   "pos": "G",
+   "stat": "PRA",
+   "stat_name": "Pts+Reb+Ast",
+   "direction": "over",
+   "line": 10,
+   "label": "10+",
+   "avg10": 12.6,
+   "avgS": 13.2,
+   "proj": 12.6,
+   "min10": 22.4,
+   "last10": [
+    12,
+    12,
+    22,
+    19,
+    3,
+    8,
+    24,
+    10,
+    2,
+    14
+   ],
+   "last10_hit": [
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    true,
+    true,
+    false,
+    true
+   ],
+   "flags": [],
+   "h10": 7,
+   "n10": 10,
+   "r10": 0.7,
+   "hS": 15,
+   "nS": 23,
+   "rS": 0.6522,
+   "p_emp": 0.638,
+   "p_model": 0.5931,
+   "prob": 0.6165,
+   "last10_games": [
+    {
+     "date": "15/11",
+     "opp": "IND",
+     "home": 1,
+     "min": 15,
+     "v": 12
+    },
+    {
+     "date": "16/11",
+     "opp": "BKN",
+     "home": 0,
+     "min": 26,
+     "v": 12
+    },
+    {
+     "date": "18/11",
+     "opp": "ORL",
+     "home": 0,
+     "min": 38,
+     "v": 22
+    },
+    {
+     "date": "21/11",
+     "opp": "MIL",
+     "home": 1,
+     "min": 26,
+     "v": 19
+    },
+    {
+     "date": "23/11",
+     "opp": "POR",
+     "home": 1,
+     "min": 18,
+     "v": 3
+    },
+    {
+     "date": "25/11",
+     "opp": "MIA",
+     "home": 1,
+     "min": 15,
+     "v": 8
+    },
+    {
+     "date": "27/11",
+     "opp": "IND",
+     "home": 0,
+     "min": 25,
+     "v": 24
+    },
+    {
+     "date": "28/11",
+     "opp": "HOU",
+     "home": 0,
+     "min": 18,
+     "v": 10
+    },
+    {
+     "date": "01/12",
+     "opp": "MEM",
+     "home": 1,
+     "min": 20,
+     "v": 2
+    },
+    {
+     "date": "02/12",
+     "opp": "DEN",
+     "home": 1,
+     "min": 23,
+     "v": 14
+    }
+   ],
+   "avg5": 11.6,
+   "min5": 20.2,
+   "proj_min": 21.1,
+   "opp_factor": 1.006,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 0.1,
+   "odds_mkt": null,
+   "odds_src": null,
+   "odds_book": 1.5,
+   "matchup": "PHI @ ATL"
+  },
+  {
+   "tier": "alto",
+   "game_id": "401909450",
+   "player_id": "4397183",
+   "player": "Aaron Wiggins",
+   "team": "ATL",
+   "team_id": "1",
+   "opp": "PHI",
+   "pos": "G",
+   "stat": "PR",
+   "stat_name": "Pts+Reb",
+   "direction": "over",
+   "line": 15,
+   "label": "15+",
+   "avg10": 15.5,
+   "avgS": 17.1,
+   "proj": 15.4,
+   "min10": 24.2,
+   "last10": [
+    18,
+    13,
+    10,
+    17,
+    21,
+    15,
+    11,
+    16,
+    14,
+    20
+   ],
+   "last10_hit": [
+    true,
+    false,
+    false,
+    true,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "flags": [],
+   "h10": 6,
+   "n10": 10,
+   "r10": 0.6,
+   "hS": 14,
+   "nS": 21,
+   "rS": 0.6667,
+   "p_emp": 0.6284,
+   "p_model": 0.5322,
+   "prob": 0.5796,
+   "last10_games": [
+    {
+     "date": "09/11",
+     "opp": "LAL",
+     "home": 1,
+     "min": 23,
+     "v": 18
+    },
+    {
+     "date": "13/11",
+     "opp": "CHI",
+     "home": 0,
+     "min": 26,
+     "v": 13
+    },
+    {
+     "date": "15/11",
+     "opp": "MIL",
+     "home": 0,
+     "min": 24,
+     "v": 10
+    },
+    {
+     "date": "18/11",
+     "opp": "OKC",
+     "home": 0,
+     "min": 26,
+     "v": 17
+    },
+    {
+     "date": "20/11",
+     "opp": "CHA",
+     "home": 1,
+     "min": 34,
+     "v": 21
+    },
+    {
+     "date": "22/11",
+     "opp": "DET",
+     "home": 1,
+     "min": 19,
+     "v": 15
+    },
+    {
+     "date": "27/11",
+     "opp": "BOS",
+     "home": 0,
+     "min": 21,
+     "v": 11
+    },
+    {
+     "date": "29/11",
+     "opp": "NY",
+     "home": 0,
+     "min": 22,
+     "v": 16
+    },
+    {
+     "date": "01/12",
+     "opp": "MIA",
+     "home": 0,
+     "min": 21,
+     "v": 14
+    },
+    {
+     "date": "02/12",
+     "opp": "IND",
+     "home": 1,
+     "min": 26,
+     "v": 20
+    }
+   ],
+   "avg5": 15.2,
+   "min5": 21.8,
+   "proj_min": 22.8,
+   "opp_factor": 1.0,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 0.2,
+   "odds_mkt": 1.93,
+   "odds_src": "exacta",
+   "odds_book": 1.93,
+   "matchup": "PHI @ ATL"
+  },
+  {
+   "tier": "alto",
+   "game_id": "401909451",
+   "player_id": "4395723",
+   "player": "Keldon Johnson",
+   "team": "SA",
+   "team_id": "24",
+   "opp": "DAL",
+   "pos": "F",
+   "stat": "PA",
+   "stat_name": "Pts+Ast",
+   "direction": "over",
+   "line": 10,
+   "label": "10+",
+   "avg10": 10.2,
+   "avgS": 10.7,
+   "proj": 10.3,
+   "min10": 23.2,
+   "last10": [
+    13,
+    5,
+    13,
+    14,
+    17,
+    5,
+    3,
+    10,
+    18,
+    4
+   ],
+   "last10_hit": [
+    true,
+    false,
+    true,
+    true,
+    true,
+    false,
+    false,
+    true,
+    true,
+    false
+   ],
+   "flags": [],
+   "h10": 6,
+   "n10": 10,
+   "r10": 0.6,
+   "hS": 14,
+   "nS": 23,
+   "rS": 0.6087,
+   "p_emp": 0.5826,
+   "p_model": 0.4832,
+   "prob": 0.5317,
+   "last10_games": [
+    {
+     "date": "15/11",
+     "opp": "UTAH",
+     "home": 0,
+     "min": 29,
+     "v": 13
+    },
+    {
+     "date": "17/11",
+     "opp": "DET",
+     "home": 1,
+     "min": 15,
+     "v": 5
+    },
+    {
+     "date": "19/11",
+     "opp": "LAC",
+     "home": 1,
+     "min": 27,
+     "v": 13
+    },
+    {
+     "date": "21/11",
+     "opp": "NO",
+     "home": 1,
+     "min": 23,
+     "v": 14
+    },
+    {
+     "date": "23/11",
+     "opp": "SAC",
+     "home": 0,
+     "min": 26,
+     "v": 17
+    },
+    {
+     "date": "25/11",
+     "opp": "POR",
+     "home": 0,
+     "min": 33,
+     "v": 5
+    },
+    {
+     "date": "27/11",
+     "opp": "LAL",
+     "home": 1,
+     "min": 19,
+     "v": 3
+    },
+    {
+     "date": "29/11",
+     "opp": "BOS",
+     "home": 1,
+     "min": 21,
+     "v": 10
+    },
+    {
+     "date": "30/11",
+     "opp": "MIL",
+     "home": 0,
+     "min": 21,
+     "v": 18
+    },
+    {
+     "date": "02/12",
+     "opp": "TOR",
+     "home": 1,
+     "min": 18,
+     "v": 4
+    }
+   ],
+   "avg5": 8.0,
+   "min5": 22.4,
+   "proj_min": 22.7,
+   "opp_factor": 1.002,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 0.0,
+   "odds_mkt": null,
+   "odds_src": null,
+   "odds_book": 1.7,
+   "matchup": "SA @ DAL"
+  },
+  {
+   "tier": "alto",
+   "game_id": "401909451",
+   "player_id": "5211175",
+   "player": "Zaccharie Risacher",
+   "team": "DAL",
+   "team_id": "6",
+   "opp": "SA",
+   "pos": "F",
+   "stat": "REB",
+   "stat_name": "Rebotes",
+   "direction": "over",
+   "line": 5,
+   "label": "5+",
+   "avg10": 4.7,
+   "avgS": 4.8,
+   "proj": 4.8,
+   "min10": 24.0,
+   "last10": [
+    6,
+    2,
+    5,
+    3,
+    7,
+    8,
+    6,
+    6,
+    2,
+    2
+   ],
+   "last10_hit": [
+    true,
+    false,
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   "flags": [],
+   "h10": 6,
+   "n10": 10,
+   "r10": 0.6,
+   "hS": 13,
+   "nS": 21,
+   "rS": 0.619,
+   "p_emp": 0.5752,
+   "p_model": 0.5026,
+   "prob": 0.5251,
+   "last10_games": [
+    {
+     "date": "12/11",
+     "opp": "MIN",
+     "home": 0,
+     "min": 25,
+     "v": 6
+    },
+    {
+     "date": "14/11",
+     "opp": "CLE",
+     "home": 0,
+     "min": 14,
+     "v": 2
+    },
+    {
+     "date": "15/11",
+     "opp": "BOS",
+     "home": 0,
+     "min": 27,
+     "v": 5
+    },
+    {
+     "date": "18/11",
+     "opp": "GS",
+     "home": 1,
+     "min": 18,
+     "v": 3
+    },
+    {
+     "date": "21/11",
+     "opp": "LAC",
+     "home": 1,
+     "min": 29,
+     "v": 7
+    },
+    {
+     "date": "22/11",
+     "opp": "UTAH",
+     "home": 0,
+     "min": 28,
+     "v": 8
+    },
+    {
+     "date": "24/11",
+     "opp": "DEN",
+     "home": 0,
+     "min": 21,
+     "v": 6
+    },
+    {
+     "date": "27/11",
+     "opp": "PHX",
+     "home": 0,
+     "min": 31,
+     "v": 6
+    },
+    {
+     "date": "30/11",
+     "opp": "BOS",
+     "home": 1,
+     "min": 25,
+     "v": 2
+    },
+    {
+     "date": "02/12",
+     "opp": "ORL",
+     "home": 1,
+     "min": 22,
+     "v": 2
+    }
+   ],
+   "avg5": 4.8,
+   "min5": 25.4,
+   "proj_min": 24.8,
+   "opp_factor": 0.996,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 0.6,
+   "odds_mkt": 1.76,
+   "odds_src": "exacta",
+   "odds_book": 1.76,
+   "matchup": "SA @ DAL"
+  },
+  {
+   "tier": "alto",
+   "game_id": "401909451",
+   "player_id": "5211175",
+   "player": "Zaccharie Risacher",
+   "team": "DAL",
+   "team_id": "6",
+   "opp": "SA",
+   "pos": "F",
+   "stat": "PRA",
+   "stat_name": "Pts+Reb+Ast",
+   "direction": "over",
+   "line": 15,
+   "label": "15+",
+   "avg10": 16.1,
+   "avgS": 14.7,
+   "proj": 14.8,
+   "min10": 24.0,
+   "last10": [
+    31,
+    7,
+    23,
+    6,
+    19,
+    25,
+    19,
+    17,
+    6,
+    8
+   ],
+   "last10_hit": [
+    true,
+    false,
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   "flags": [],
+   "h10": 6,
+   "n10": 10,
+   "r10": 0.6,
+   "hS": 12,
+   "nS": 21,
+   "rS": 0.5714,
+   "p_emp": 0.5472,
+   "p_model": 0.4382,
+   "prob": 0.4814,
+   "last10_games": [
+    {
+     "date": "12/11",
+     "opp": "MIN",
+     "home": 0,
+     "min": 25,
+     "v": 31
+    },
+    {
+     "date": "14/11",
+     "opp": "CLE",
+     "home": 0,
+     "min": 14,
+     "v": 7
+    },
+    {
+     "date": "15/11",
+     "opp": "BOS",
+     "home": 0,
+     "min": 27,
+     "v": 23
+    },
+    {
+     "date": "18/11",
+     "opp": "GS",
+     "home": 1,
+     "min": 18,
+     "v": 6
+    },
+    {
+     "date": "21/11",
+     "opp": "LAC",
+     "home": 1,
+     "min": 29,
+     "v": 19
+    },
+    {
+     "date": "22/11",
+     "opp": "UTAH",
+     "home": 0,
+     "min": 28,
+     "v": 25
+    },
+    {
+     "date": "24/11",
+     "opp": "DEN",
+     "home": 0,
+     "min": 21,
+     "v": 19
+    },
+    {
+     "date": "27/11",
+     "opp": "PHX",
+     "home": 0,
+     "min": 31,
+     "v": 17
+    },
+    {
+     "date": "30/11",
+     "opp": "BOS",
+     "home": 1,
+     "min": 25,
+     "v": 6
+    },
+    {
+     "date": "02/12",
+     "opp": "ORL",
+     "home": 1,
+     "min": 22,
+     "v": 8
+    }
+   ],
+   "avg5": 15.0,
+   "min5": 25.4,
+   "proj_min": 24.8,
+   "opp_factor": 0.981,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 0.6,
+   "odds_mkt": null,
+   "odds_src": null,
+   "odds_book": 1.86,
+   "matchup": "SA @ DAL"
+  },
+  {
+   "tier": "alto",
+   "game_id": "401909450",
+   "player_id": "5149077",
+   "player": "Kingston Flemings",
+   "team": "ATL",
+   "team_id": "1",
+   "opp": "PHI",
+   "pos": "G",
+   "stat": "PR",
+   "stat_name": "Pts+Reb",
+   "direction": "over",
+   "line": 10,
+   "label": "10+",
+   "avg10": 10.1,
+   "avgS": 10.1,
+   "proj": 10.8,
+   "min10": 24.4,
+   "last10": [
+    17,
+    12,
+    12,
+    11,
+    1,
+    15,
+    5,
+    6,
+    6,
+    16
+   ],
+   "last10_hit": [
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    false,
+    false,
+    false,
+    true
+   ],
+   "flags": [],
+   "h10": 6,
+   "n10": 10,
+   "r10": 0.6,
+   "hS": 9,
+   "nS": 17,
+   "rS": 0.5294,
+   "p_emp": 0.523,
+   "p_model": 0.4919,
+   "prob": 0.5237,
+   "last10_games": [
+    {
+     "date": "04/11",
+     "opp": "WSH",
+     "home": 0,
+     "min": 23,
+     "v": 17
+    },
+    {
+     "date": "06/11",
+     "opp": "WSH",
+     "home": 1,
+     "min": 25,
+     "v": 12
+    },
+    {
+     "date": "07/11",
+     "opp": "BKN",
+     "home": 1,
+     "min": 27,
+     "v": 12
+    },
+    {
+     "date": "09/11",
+     "opp": "LAL",
+     "home": 1,
+     "min": 24,
+     "v": 11
+    },
+    {
+     "date": "13/11",
+     "opp": "CHI",
+     "home": 0,
+     "min": 17,
+     "v": 1
+    },
+    {
+     "date": "22/11",
+     "opp": "DET",
+     "home": 1,
+     "min": 27,
+     "v": 15
+    },
+    {
+     "date": "27/11",
+     "opp": "BOS",
+     "home": 0,
+     "min": 25,
+     "v": 5
+    },
+    {
+     "date": "29/11",
+     "opp": "NY",
+     "home": 0,
+     "min": 30,
+     "v": 6
+    },
+    {
+     "date": "01/12",
+     "opp": "MIA",
+     "home": 0,
+     "min": 21,
+     "v": 6
+    },
+    {
+     "date": "02/12",
+     "opp": "IND",
+     "home": 1,
+     "min": 25,
+     "v": 16
+    }
+   ],
+   "avg5": 9.6,
+   "min5": 25.6,
+   "proj_min": 25.1,
+   "opp_factor": 1.0,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 1.0,
+   "odds_mkt": null,
+   "odds_src": null,
+   "odds_book": 1.73,
+   "matchup": "PHI @ ATL"
+  },
+  {
+   "tier": "alto",
+   "game_id": "401909451",
+   "player_id": "4395630",
+   "player": "Devin Vassell",
+   "team": "SA",
+   "team_id": "24",
+   "opp": "DAL",
+   "pos": "G",
+   "stat": "PA",
+   "stat_name": "Pts+Ast",
+   "direction": "over",
+   "line": 15,
+   "label": "15+",
+   "avg10": 15.6,
+   "avgS": 15.0,
+   "proj": 16.2,
+   "min10": 32.4,
+   "last10": [
+    7,
+    16,
+    19,
+    12,
+    18,
+    19,
+    8,
+    11,
+    26,
+    20
+   ],
+   "last10_hit": [
+    false,
+    true,
+    true,
+    false,
+    true,
+    true,
+    false,
+    false,
+    true,
+    true
+   ],
+   "flags": [],
+   "h10": 6,
+   "n10": 10,
+   "r10": 0.6,
+   "hS": 11,
+   "nS": 21,
+   "rS": 0.5238,
+   "p_emp": 0.5467,
+   "p_model": 0.5501,
+   "prob": 0.5663,
+   "last10_games": [
+    {
+     "date": "15/11",
+     "opp": "UTAH",
+     "home": 0,
+     "min": 32,
+     "v": 7
+    },
+    {
+     "date": "17/11",
+     "opp": "DET",
+     "home": 1,
+     "min": 36,
+     "v": 16
+    },
+    {
+     "date": "19/11",
+     "opp": "LAC",
+     "home": 1,
+     "min": 32,
+     "v": 19
+    },
+    {
+     "date": "21/11",
+     "opp": "NO",
+     "home": 1,
+     "min": 26,
+     "v": 12
+    },
+    {
+     "date": "23/11",
+     "opp": "SAC",
+     "home": 0,
+     "min": 34,
+     "v": 18
+    },
+    {
+     "date": "25/11",
+     "opp": "POR",
+     "home": 0,
+     "min": 38,
+     "v": 19
+    },
+    {
+     "date": "27/11",
+     "opp": "LAL",
+     "home": 1,
+     "min": 35,
+     "v": 8
+    },
+    {
+     "date": "29/11",
+     "opp": "BOS",
+     "home": 1,
+     "min": 23,
+     "v": 11
+    },
+    {
+     "date": "30/11",
+     "opp": "MIL",
+     "home": 0,
+     "min": 36,
+     "v": 26
+    },
+    {
+     "date": "02/12",
+     "opp": "TOR",
+     "home": 1,
+     "min": 32,
+     "v": 20
+    }
+   ],
+   "avg5": 16.8,
+   "min5": 32.8,
+   "proj_min": 32.6,
+   "opp_factor": 1.002,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 1.0,
+   "odds_mkt": 2.05,
+   "odds_src": "exacta",
+   "odds_book": 2.05,
+   "matchup": "SA @ DAL"
+  },
+  {
+   "tier": "alto",
+   "game_id": "401909451",
+   "player_id": "4395630",
+   "player": "Devin Vassell",
+   "team": "SA",
+   "team_id": "24",
+   "opp": "DAL",
+   "pos": "G",
+   "stat": "PRA",
+   "stat_name": "Pts+Reb+Ast",
+   "direction": "over",
+   "line": 20,
+   "label": "20+",
+   "avg10": 19.8,
+   "avgS": 18.9,
+   "proj": 20.3,
+   "min10": 32.4,
+   "last10": [
+    13,
+    21,
+    23,
+    16,
+    24,
+    22,
+    13,
+    13,
+    30,
+    23
+   ],
+   "last10_hit": [
+    false,
+    true,
+    true,
+    false,
+    true,
+    true,
+    false,
+    false,
+    true,
+    true
+   ],
+   "flags": [],
+   "h10": 6,
+   "n10": 10,
+   "r10": 0.6,
+   "hS": 11,
+   "nS": 21,
+   "rS": 0.5238,
+   "p_emp": 0.5467,
+   "p_model": 0.5006,
+   "prob": 0.5091,
+   "last10_games": [
+    {
+     "date": "15/11",
+     "opp": "UTAH",
+     "home": 0,
+     "min": 32,
+     "v": 13
+    },
+    {
+     "date": "17/11",
+     "opp": "DET",
+     "home": 1,
+     "min": 36,
+     "v": 21
+    },
+    {
+     "date": "19/11",
+     "opp": "LAC",
+     "home": 1,
+     "min": 32,
+     "v": 23
+    },
+    {
+     "date": "21/11",
+     "opp": "NO",
+     "home": 1,
+     "min": 26,
+     "v": 16
+    },
+    {
+     "date": "23/11",
+     "opp": "SAC",
+     "home": 0,
+     "min": 34,
+     "v": 24
+    },
+    {
+     "date": "25/11",
+     "opp": "POR",
+     "home": 0,
+     "min": 38,
+     "v": 22
+    },
+    {
+     "date": "27/11",
+     "opp": "LAL",
+     "home": 1,
+     "min": 35,
+     "v": 13
+    },
+    {
+     "date": "29/11",
+     "opp": "BOS",
+     "home": 1,
+     "min": 23,
+     "v": 13
+    },
+    {
+     "date": "30/11",
+     "opp": "MIL",
+     "home": 0,
+     "min": 36,
+     "v": 30
+    },
+    {
+     "date": "02/12",
+     "opp": "TOR",
+     "home": 1,
+     "min": 32,
+     "v": 23
+    }
+   ],
+   "avg5": 20.2,
+   "min5": 32.8,
+   "proj_min": 32.6,
+   "opp_factor": 1.003,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 1.0,
+   "odds_mkt": 2.3,
+   "odds_src": "exacta",
+   "odds_book": 2.3,
+   "matchup": "SA @ DAL"
+  },
+  {
+   "tier": "alto",
+   "game_id": "401909451",
+   "player_id": "4592479",
+   "player": "Julian Champagnie",
+   "team": "SA",
+   "team_id": "24",
+   "opp": "DAL",
+   "pos": "F",
+   "stat": "PR",
+   "stat_name": "Pts+Reb",
+   "direction": "over",
+   "line": 15,
+   "label": "15+",
+   "avg10": 18.1,
+   "avgS": 15.8,
+   "proj": 18.1,
+   "min10": 29.9,
+   "last10": [
+    9,
+    20,
+    24,
+    12,
+    29,
+    15,
+    11,
+    24,
+    32,
+    5
+   ],
+   "last10_hit": [
+    false,
+    true,
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "flags": [],
+   "h10": 6,
+   "n10": 10,
+   "r10": 0.6,
+   "hS": 12,
+   "nS": 23,
+   "rS": 0.5217,
+   "p_emp": 0.5416,
+   "p_model": 0.5993,
+   "prob": 0.6138,
+   "last10_games": [
+    {
+     "date": "15/11",
+     "opp": "UTAH",
+     "home": 0,
+     "min": 24,
+     "v": 9
+    },
+    {
+     "date": "17/11",
+     "opp": "DET",
+     "home": 1,
+     "min": 30,
+     "v": 20
+    },
+    {
+     "date": "19/11",
+     "opp": "LAC",
+     "home": 1,
+     "min": 29,
+     "v": 24
+    },
+    {
+     "date": "21/11",
+     "opp": "NO",
+     "home": 1,
+     "min": 25,
+     "v": 12
+    },
+    {
+     "date": "23/11",
+     "opp": "SAC",
+     "home": 0,
+     "min": 30,
+     "v": 29
+    },
+    {
+     "date": "25/11",
+     "opp": "POR",
+     "home": 0,
+     "min": 37,
+     "v": 15
+    },
+    {
+     "date": "27/11",
+     "opp": "LAL",
+     "home": 1,
+     "min": 31,
+     "v": 11
+    },
+    {
+     "date": "29/11",
+     "opp": "BOS",
+     "home": 1,
+     "min": 30,
+     "v": 24
+    },
+    {
+     "date": "30/11",
+     "opp": "MIL",
+     "home": 0,
+     "min": 35,
+     "v": 32
+    },
+    {
+     "date": "02/12",
+     "opp": "TOR",
+     "home": 1,
+     "min": 28,
+     "v": 5
+    }
+   ],
+   "avg5": 17.4,
+   "min5": 32.2,
+   "proj_min": 31.3,
+   "opp_factor": 1.0,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 0.9,
+   "odds_mkt": 2.01,
+   "odds_src": "exacta",
+   "odds_book": 2.01,
+   "matchup": "SA @ DAL"
+  },
+  {
+   "tier": "alto",
+   "game_id": "401909451",
+   "player_id": "4592479",
+   "player": "Julian Champagnie",
+   "team": "SA",
+   "team_id": "24",
+   "opp": "DAL",
+   "pos": "F",
+   "stat": "PTS",
+   "stat_name": "Puntos",
+   "direction": "over",
+   "line": 10,
+   "label": "10+",
+   "avg10": 12.8,
+   "avgS": 11.2,
+   "proj": 12.7,
+   "min10": 29.9,
+   "last10": [
+    4,
+    14,
+    20,
+    9,
+    22,
+    11,
+    7,
+    14,
+    27,
+    0
+   ],
+   "last10_hit": [
+    false,
+    true,
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "flags": [],
+   "h10": 6,
+   "n10": 10,
+   "r10": 0.6,
+   "hS": 12,
+   "nS": 23,
+   "rS": 0.5217,
+   "p_emp": 0.5431,
+   "p_model": 0.5804,
+   "prob": 0.5942,
+   "last10_games": [
+    {
+     "date": "15/11",
+     "opp": "UTAH",
+     "home": 0,
+     "min": 24,
+     "v": 4
+    },
+    {
+     "date": "17/11",
+     "opp": "DET",
+     "home": 1,
+     "min": 30,
+     "v": 14
+    },
+    {
+     "date": "19/11",
+     "opp": "LAC",
+     "home": 1,
+     "min": 29,
+     "v": 20
+    },
+    {
+     "date": "21/11",
+     "opp": "NO",
+     "home": 1,
+     "min": 25,
+     "v": 9
+    },
+    {
+     "date": "23/11",
+     "opp": "SAC",
+     "home": 0,
+     "min": 30,
+     "v": 22
+    },
+    {
+     "date": "25/11",
+     "opp": "POR",
+     "home": 0,
+     "min": 37,
+     "v": 11
+    },
+    {
+     "date": "27/11",
+     "opp": "LAL",
+     "home": 1,
+     "min": 31,
+     "v": 7
+    },
+    {
+     "date": "29/11",
+     "opp": "BOS",
+     "home": 1,
+     "min": 30,
+     "v": 14
+    },
+    {
+     "date": "30/11",
+     "opp": "MIL",
+     "home": 0,
+     "min": 35,
+     "v": 27
+    },
+    {
+     "date": "02/12",
+     "opp": "TOR",
+     "home": 1,
+     "min": 28,
+     "v": 0
+    }
+   ],
+   "avg5": 11.8,
+   "min5": 32.2,
+   "proj_min": 31.3,
+   "opp_factor": 0.997,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 0.9,
+   "odds_mkt": 2.01,
+   "odds_src": "exacta",
+   "odds_book": 2.01,
+   "matchup": "SA @ DAL"
+  },
+  {
+   "tier": "alto",
+   "game_id": "401909451",
+   "player_id": "4066259",
+   "player": "De'Aaron Fox",
+   "team": "SA",
+   "team_id": "24",
+   "opp": "DAL",
+   "pos": "G",
+   "stat": "PTS1Q",
+   "stat_name": "Puntos 1er cuarto",
+   "direction": "over",
+   "line": 3,
+   "label": "3+",
+   "avg10": 3.8,
+   "avgS": 4.0,
+   "proj": 3.7,
+   "min10": 29.2,
+   "last10": [
+    10,
+    11,
+    4,
+    2,
+    2,
+    0,
+    0,
+    0,
+    4,
+    5
+   ],
+   "last10_hit": [
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    true,
+    true
+   ],
+   "flags": [],
+   "h10": 5,
+   "n10": 10,
+   "r10": 0.5,
+   "hS": 13,
+   "nS": 20,
+   "rS": 0.65,
+   "p_emp": 0.5725,
+   "p_model": 0.552,
+   "prob": 0.6456,
+   "last10_games": [
+    {
+     "date": "09/11",
+     "opp": "PHX",
+     "home": 0,
+     "min": 29,
+     "v": 10
+    },
+    {
+     "date": "11/11",
+     "opp": "CHI",
+     "home": 0,
+     "min": 31,
+     "v": 11
+    },
+    {
+     "date": "13/11",
+     "opp": "GS",
+     "home": 1,
+     "min": 17,
+     "v": 4
+    },
+    {
+     "date": "17/11",
+     "opp": "DET",
+     "home": 1,
+     "min": 34,
+     "v": 2
+    },
+    {
+     "date": "19/11",
+     "opp": "LAC",
+     "home": 1,
+     "min": 32,
+     "v": 2
+    },
+    {
+     "date": "21/11",
+     "opp": "NO",
+     "home": 1,
+     "min": 26,
+     "v": 0
+    },
+    {
+     "date": "27/11",
+     "opp": "LAL",
+     "home": 1,
+     "min": 30,
+     "v": 0
+    },
+    {
+     "date": "29/11",
+     "opp": "BOS",
+     "home": 1,
+     "min": 26,
+     "v": 0
+    },
+    {
+     "date": "30/11",
+     "opp": "MIL",
+     "home": 0,
+     "min": 34,
+     "v": 4
+    },
+    {
+     "date": "02/12",
+     "opp": "TOR",
+     "home": 1,
+     "min": 33,
+     "v": 5
+    }
+   ],
+   "avg5": 1.8,
+   "min5": 29.8,
+   "proj_min": 29.6,
+   "opp_factor": 1.005,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 1.0,
+   "odds_mkt": 1.75,
+   "odds_src": "exacta",
+   "odds_book": 1.75,
+   "matchup": "SA @ DAL"
+  },
+  {
+   "tier": "alto",
+   "game_id": "401909451",
+   "player_id": "5041939",
+   "player": "Cooper Flagg",
+   "team": "DAL",
+   "team_id": "6",
+   "opp": "SA",
+   "pos": "F",
+   "stat": "STL",
+   "stat_name": "Robos",
+   "direction": "over",
+   "line": 2,
+   "label": "2+",
+   "avg10": 2.2,
+   "avgS": 2.2,
+   "proj": 2.2,
+   "min10": 33.7,
+   "last10": [
+    2,
+    0,
+    1,
+    4,
+    0,
+    1,
+    0,
+    5,
+    4,
+    5
+   ],
+   "last10_hit": [
+    true,
+    false,
+    false,
+    true,
+    false,
+    false,
+    false,
+    true,
+    true,
+    true
+   ],
+   "flags": [],
+   "h10": 5,
+   "n10": 10,
+   "r10": 0.5,
+   "hS": 12,
+   "nS": 20,
+   "rS": 0.6,
+   "p_emp": 0.572,
+   "p_model": 0.5594,
+   "prob": 0.5831,
+   "last10_games": [
+    {
+     "date": "12/11",
+     "opp": "MIN",
+     "home": 0,
+     "min": 27,
+     "v": 2
+    },
+    {
+     "date": "14/11",
+     "opp": "CLE",
+     "home": 0,
+     "min": 38,
+     "v": 0
+    },
+    {
+     "date": "15/11",
+     "opp": "BOS",
+     "home": 0,
+     "min": 27,
+     "v": 1
+    },
+    {
+     "date": "18/11",
+     "opp": "GS",
+     "home": 1,
+     "min": 34,
+     "v": 4
+    },
+    {
+     "date": "21/11",
+     "opp": "LAC",
+     "home": 1,
+     "min": 36,
+     "v": 0
+    },
+    {
+     "date": "22/11",
+     "opp": "UTAH",
+     "home": 0,
+     "min": 31,
+     "v": 1
+    },
+    {
+     "date": "24/11",
+     "opp": "DEN",
+     "home": 0,
+     "min": 31,
+     "v": 0
+    },
+    {
+     "date": "27/11",
+     "opp": "PHX",
+     "home": 0,
+     "min": 42,
+     "v": 5
+    },
+    {
+     "date": "30/11",
+     "opp": "BOS",
+     "home": 1,
+     "min": 31,
+     "v": 4
+    },
+    {
+     "date": "02/12",
+     "opp": "ORL",
+     "home": 1,
+     "min": 40,
+     "v": 5
+    }
+   ],
+   "avg5": 3.0,
+   "min5": 35.0,
+   "proj_min": 34.5,
+   "opp_factor": 0.932,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 1.0,
+   "odds_mkt": 2.2,
+   "odds_src": "exacta",
+   "odds_book": 2.2,
+   "matchup": "SA @ DAL"
+  },
+  {
+   "tier": "alto",
+   "game_id": "401909450",
+   "player_id": "4869342",
+   "player": "Dyson Daniels",
+   "team": "ATL",
+   "team_id": "1",
+   "opp": "PHI",
+   "pos": "G",
+   "stat": "STL",
+   "stat_name": "Robos",
+   "direction": "over",
+   "line": 3,
+   "label": "3+",
+   "avg10": 3.0,
+   "avgS": 3.0,
+   "proj": 2.9,
+   "min10": 34.2,
+   "last10": [
+    4,
+    2,
+    2,
+    2,
+    4,
+    5,
+    4,
+    2,
+    2,
+    3
+   ],
+   "last10_hit": [
+    true,
+    false,
+    false,
+    false,
+    true,
+    true,
+    true,
+    false,
+    false,
+    true
+   ],
+   "flags": [],
+   "h10": 5,
+   "n10": 10,
+   "r10": 0.5,
+   "hS": 11,
+   "nS": 21,
+   "rS": 0.5238,
+   "p_emp": 0.5167,
+   "p_model": 0.5186,
+   "prob": 0.5306,
+   "last10_games": [
+    {
+     "date": "09/11",
+     "opp": "LAL",
+     "home": 1,
+     "min": 31,
+     "v": 4
+    },
+    {
+     "date": "13/11",
+     "opp": "CHI",
+     "home": 0,
+     "min": 36,
+     "v": 2
+    },
+    {
+     "date": "15/11",
+     "opp": "MIL",
+     "home": 0,
+     "min": 27,
+     "v": 2
+    },
+    {
+     "date": "18/11",
+     "opp": "OKC",
+     "home": 0,
+     "min": 37,
+     "v": 2
+    },
+    {
+     "date": "20/11",
+     "opp": "CHA",
+     "home": 1,
+     "min": 35,
+     "v": 4
+    },
+    {
+     "date": "22/11",
+     "opp": "DET",
+     "home": 1,
+     "min": 39,
+     "v": 5
+    },
+    {
+     "date": "27/11",
+     "opp": "BOS",
+     "home": 0,
+     "min": 37,
+     "v": 4
+    },
+    {
+     "date": "29/11",
+     "opp": "NY",
+     "home": 0,
+     "min": 29,
+     "v": 2
+    },
+    {
+     "date": "01/12",
+     "opp": "MIA",
+     "home": 0,
+     "min": 35,
+     "v": 2
+    },
+    {
+     "date": "02/12",
+     "opp": "IND",
+     "home": 1,
+     "min": 36,
+     "v": 3
+    }
+   ],
+   "avg5": 3.2,
+   "min5": 35.2,
+   "proj_min": 34.8,
+   "opp_factor": 0.92,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 1.0,
+   "odds_mkt": 2.17,
+   "odds_src": "exacta",
+   "odds_book": 2.17,
+   "matchup": "PHI @ ATL"
+  },
+  {
+   "tier": "alto",
+   "game_id": "401909451",
+   "player_id": "4278049",
+   "player": "Daniel Gafford",
+   "team": "DAL",
+   "team_id": "6",
+   "opp": "SA",
+   "pos": "F",
+   "stat": "STL",
+   "stat_name": "Robos",
+   "direction": "over",
+   "line": 1,
+   "label": "1+",
+   "avg10": 0.8,
+   "avgS": 0.8,
+   "proj": 0.8,
+   "min10": 23.4,
+   "last10": [
+    0,
+    0,
+    0,
+    0,
+    2,
+    2,
+    1,
+    1,
+    0,
+    2
+   ],
+   "last10_hit": [
+    false,
+    false,
+    false,
+    false,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true
+   ],
+   "flags": [],
+   "h10": 5,
+   "n10": 10,
+   "r10": 0.5,
+   "hS": 11,
+   "nS": 21,
+   "rS": 0.5238,
+   "p_emp": 0.5369,
+   "p_model": 0.526,
+   "prob": 0.519,
+   "last10_games": [
+    {
+     "date": "12/11",
+     "opp": "MIN",
+     "home": 0,
+     "min": 16,
+     "v": 0
+    },
+    {
+     "date": "14/11",
+     "opp": "CLE",
+     "home": 0,
+     "min": 17,
+     "v": 0
+    },
+    {
+     "date": "15/11",
+     "opp": "BOS",
+     "home": 0,
+     "min": 19,
+     "v": 0
+    },
+    {
+     "date": "18/11",
+     "opp": "GS",
+     "home": 1,
+     "min": 24,
+     "v": 0
+    },
+    {
+     "date": "21/11",
+     "opp": "LAC",
+     "home": 1,
+     "min": 31,
+     "v": 2
+    },
+    {
+     "date": "22/11",
+     "opp": "UTAH",
+     "home": 0,
+     "min": 28,
+     "v": 2
+    },
+    {
+     "date": "24/11",
+     "opp": "DEN",
+     "home": 0,
+     "min": 27,
+     "v": 1
+    },
+    {
+     "date": "27/11",
+     "opp": "PHX",
+     "home": 0,
+     "min": 21,
+     "v": 1
+    },
+    {
+     "date": "30/11",
+     "opp": "BOS",
+     "home": 1,
+     "min": 18,
+     "v": 0
+    },
+    {
+     "date": "02/12",
+     "opp": "ORL",
+     "home": 1,
+     "min": 33,
+     "v": 2
+    }
+   ],
+   "avg5": 1.2,
+   "min5": 25.4,
+   "proj_min": 24.6,
+   "opp_factor": 0.932,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 1.0,
+   "odds_mkt": null,
+   "odds_src": null,
+   "odds_book": 1.74,
+   "matchup": "SA @ DAL"
+  },
+  {
+   "tier": "alto",
+   "game_id": "401909450",
+   "player_id": "2581018",
+   "player": "Kentavious Caldwell-Pope",
+   "team": "PHI",
+   "team_id": "20",
+   "opp": "ATL",
+   "pos": "G",
+   "stat": "REB",
+   "stat_name": "Rebotes",
+   "direction": "over",
+   "line": 3,
+   "label": "3+",
+   "avg10": 3.0,
+   "avgS": 2.7,
+   "proj": 3.0,
+   "min10": 26.6,
+   "last10": [
+    5,
+    2,
+    8,
+    1,
+    3,
+    1,
+    0,
+    2,
+    4,
+    4
+   ],
+   "last10_hit": [
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false,
+    false,
+    true,
+    true
+   ],
+   "flags": [],
+   "h10": 5,
+   "n10": 10,
+   "r10": 0.5,
+   "hS": 11,
+   "nS": 23,
+   "rS": 0.4783,
+   "p_emp": 0.4837,
+   "p_model": 0.5197,
+   "prob": 0.5228,
+   "last10_games": [
+    {
+     "date": "15/11",
+     "opp": "IND",
+     "home": 1,
+     "min": 22,
+     "v": 5
+    },
+    {
+     "date": "16/11",
+     "opp": "BKN",
+     "home": 0,
+     "min": 31,
+     "v": 2
+    },
+    {
+     "date": "18/11",
+     "opp": "ORL",
+     "home": 0,
+     "min": 32,
+     "v": 8
+    },
+    {
+     "date": "21/11",
+     "opp": "MIL",
+     "home": 1,
+     "min": 35,
+     "v": 1
+    },
+    {
+     "date": "23/11",
+     "opp": "POR",
+     "home": 1,
+     "min": 17,
+     "v": 3
+    },
+    {
+     "date": "25/11",
+     "opp": "MIA",
+     "home": 1,
+     "min": 28,
+     "v": 1
+    },
+    {
+     "date": "27/11",
+     "opp": "IND",
+     "home": 0,
+     "min": 21,
+     "v": 0
+    },
+    {
+     "date": "28/11",
+     "opp": "HOU",
+     "home": 0,
+     "min": 25,
+     "v": 2
+    },
+    {
+     "date": "01/12",
+     "opp": "MEM",
+     "home": 1,
+     "min": 21,
+     "v": 4
+    },
+    {
+     "date": "02/12",
+     "opp": "DEN",
+     "home": 1,
+     "min": 34,
+     "v": 4
+    }
+   ],
+   "avg5": 2.2,
+   "min5": 25.8,
+   "proj_min": 26.1,
+   "opp_factor": 1.017,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 0.4,
+   "odds_mkt": 2.01,
+   "odds_src": "exacta",
+   "odds_book": 2.01,
+   "matchup": "PHI @ ATL"
+  },
+  {
+   "tier": "alto",
+   "game_id": "401909450",
+   "player_id": "4351851",
+   "player": "Anfernee Simons",
+   "team": "PHI",
+   "team_id": "20",
+   "opp": "ATL",
+   "pos": "G",
+   "stat": "PTS",
+   "stat_name": "Puntos",
+   "direction": "over",
+   "line": 10,
+   "label": "10+",
+   "avg10": 10.7,
+   "avgS": 10.4,
+   "proj": 10.1,
+   "min10": 22.4,
+   "last10": [
+    12,
+    9,
+    18,
+    18,
+    3,
+    6,
+    19,
+    9,
+    0,
+    13
+   ],
+   "last10_hit": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    false,
+    true,
+    false,
+    false,
+    true
+   ],
+   "flags": [],
+   "h10": 5,
+   "n10": 10,
+   "r10": 0.5,
+   "hS": 11,
+   "nS": 23,
+   "rS": 0.4783,
+   "p_emp": 0.4839,
+   "p_model": 0.4373,
+   "prob": 0.4713,
+   "last10_games": [
+    {
+     "date": "15/11",
+     "opp": "IND",
+     "home": 1,
+     "min": 15,
+     "v": 12
+    },
+    {
+     "date": "16/11",
+     "opp": "BKN",
+     "home": 0,
+     "min": 26,
+     "v": 9
+    },
+    {
+     "date": "18/11",
+     "opp": "ORL",
+     "home": 0,
+     "min": 38,
+     "v": 18
+    },
+    {
+     "date": "21/11",
+     "opp": "MIL",
+     "home": 1,
+     "min": 26,
+     "v": 18
+    },
+    {
+     "date": "23/11",
+     "opp": "POR",
+     "home": 1,
+     "min": 18,
+     "v": 3
+    },
+    {
+     "date": "25/11",
+     "opp": "MIA",
+     "home": 1,
+     "min": 15,
+     "v": 6
+    },
+    {
+     "date": "27/11",
+     "opp": "IND",
+     "home": 0,
+     "min": 25,
+     "v": 19
+    },
+    {
+     "date": "28/11",
+     "opp": "HOU",
+     "home": 0,
+     "min": 18,
+     "v": 9
+    },
+    {
+     "date": "01/12",
+     "opp": "MEM",
+     "home": 1,
+     "min": 20,
+     "v": 0
+    },
+    {
+     "date": "02/12",
+     "opp": "DEN",
+     "home": 1,
+     "min": 23,
+     "v": 13
+    }
+   ],
+   "avg5": 9.4,
+   "min5": 20.2,
+   "proj_min": 21.1,
+   "opp_factor": 0.998,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 0.1,
+   "odds_mkt": 2.13,
+   "odds_src": "exacta",
+   "odds_book": 2.13,
+   "matchup": "PHI @ ATL"
+  },
+  {
+   "tier": "alto",
+   "game_id": "401909450",
+   "player_id": "4397020",
+   "player": "Luguentz Dort",
+   "team": "ATL",
+   "team_id": "1",
+   "opp": "PHI",
+   "pos": "G",
+   "stat": "PTS",
+   "stat_name": "Puntos",
+   "direction": "over",
+   "line": 10,
+   "label": "10+",
+   "avg10": 10.5,
+   "avgS": 10.1,
+   "proj": 11.2,
+   "min10": 25.4,
+   "last10": [
+    4,
+    10,
+    3,
+    16,
+    2,
+    16,
+    14,
+    16,
+    17,
+    7
+   ],
+   "last10_hit": [
+    false,
+    true,
+    false,
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    false
+   ],
+   "flags": [],
+   "h10": 6,
+   "n10": 10,
+   "r10": 0.6,
+   "hS": 10,
+   "nS": 21,
+   "rS": 0.4762,
+   "p_emp": 0.5254,
+   "p_model": 0.5314,
+   "prob": 0.5221,
+   "last10_games": [
+    {
+     "date": "09/11",
+     "opp": "LAL",
+     "home": 1,
+     "min": 18,
+     "v": 4
+    },
+    {
+     "date": "13/11",
+     "opp": "CHI",
+     "home": 0,
+     "min": 20,
+     "v": 10
+    },
+    {
+     "date": "15/11",
+     "opp": "MIL",
+     "home": 0,
+     "min": 18,
+     "v": 3
+    },
+    {
+     "date": "18/11",
+     "opp": "OKC",
+     "home": 0,
+     "min": 31,
+     "v": 16
+    },
+    {
+     "date": "20/11",
+     "opp": "CHA",
+     "home": 1,
+     "min": 23,
+     "v": 2
+    },
+    {
+     "date": "22/11",
+     "opp": "DET",
+     "home": 1,
+     "min": 31,
+     "v": 16
+    },
+    {
+     "date": "27/11",
+     "opp": "BOS",
+     "home": 0,
+     "min": 29,
+     "v": 14
+    },
+    {
+     "date": "29/11",
+     "opp": "NY",
+     "home": 0,
+     "min": 28,
+     "v": 16
+    },
+    {
+     "date": "01/12",
+     "opp": "MIA",
+     "home": 0,
+     "min": 32,
+     "v": 17
+    },
+    {
+     "date": "02/12",
+     "opp": "IND",
+     "home": 1,
+     "min": 24,
+     "v": 7
+    }
+   ],
+   "avg5": 14.0,
+   "min5": 28.8,
+   "proj_min": 27.4,
+   "opp_factor": 0.995,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 0.0,
+   "odds_mkt": 1.88,
+   "odds_src": "exacta",
+   "odds_book": 1.88,
+   "matchup": "PHI @ ATL"
+  },
+  {
+   "tier": "alto",
+   "game_id": "401909450",
+   "player_id": "4397020",
+   "player": "Luguentz Dort",
+   "team": "ATL",
+   "team_id": "1",
+   "opp": "PHI",
+   "pos": "G",
+   "stat": "3PM",
+   "stat_name": "Triples",
+   "direction": "over",
+   "line": 2,
+   "label": "2+",
+   "avg10": 1.5,
+   "avgS": 1.7,
+   "proj": 1.7,
+   "min10": 25.4,
+   "last10": [
+    1,
+    1,
+    0,
+    3,
+    0,
+    2,
+    2,
+    3,
+    2,
+    1
+   ],
+   "last10_hit": [
+    false,
+    false,
+    false,
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    false
+   ],
+   "flags": [],
+   "h10": 5,
+   "n10": 10,
+   "r10": 0.5,
+   "hS": 10,
+   "nS": 21,
+   "rS": 0.4762,
+   "p_emp": 0.5089,
+   "p_model": 0.4983,
+   "prob": 0.4934,
+   "last10_games": [
+    {
+     "date": "09/11",
+     "opp": "LAL",
+     "home": 1,
+     "min": 18,
+     "v": 1
+    },
+    {
+     "date": "13/11",
+     "opp": "CHI",
+     "home": 0,
+     "min": 20,
+     "v": 1
+    },
+    {
+     "date": "15/11",
+     "opp": "MIL",
+     "home": 0,
+     "min": 18,
+     "v": 0
+    },
+    {
+     "date": "18/11",
+     "opp": "OKC",
+     "home": 0,
+     "min": 31,
+     "v": 3
+    },
+    {
+     "date": "20/11",
+     "opp": "CHA",
+     "home": 1,
+     "min": 23,
+     "v": 0
+    },
+    {
+     "date": "22/11",
+     "opp": "DET",
+     "home": 1,
+     "min": 31,
+     "v": 2
+    },
+    {
+     "date": "27/11",
+     "opp": "BOS",
+     "home": 0,
+     "min": 29,
+     "v": 2
+    },
+    {
+     "date": "29/11",
+     "opp": "NY",
+     "home": 0,
+     "min": 28,
+     "v": 3
+    },
+    {
+     "date": "01/12",
+     "opp": "MIA",
+     "home": 0,
+     "min": 32,
+     "v": 2
+    },
+    {
+     "date": "02/12",
+     "opp": "IND",
+     "home": 1,
+     "min": 24,
+     "v": 1
+    }
+   ],
+   "avg5": 2.0,
+   "min5": 28.8,
+   "proj_min": 27.4,
+   "opp_factor": 0.971,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 0.0,
+   "odds_mkt": 1.91,
+   "odds_src": "exacta",
+   "odds_book": 1.91,
+   "matchup": "PHI @ ATL"
+  },
+  {
+   "tier": "alto",
+   "game_id": "401909450",
+   "player_id": "4869342",
+   "player": "Dyson Daniels",
+   "team": "ATL",
+   "team_id": "1",
+   "opp": "PHI",
+   "pos": "G",
+   "stat": "PTS1Q",
+   "stat_name": "Puntos 1er cuarto",
+   "direction": "over",
+   "line": 3,
+   "label": "3+",
+   "avg10": 3.1,
+   "avgS": 2.5,
+   "proj": 2.8,
+   "min10": 34.2,
+   "last10": [
+    2,
+    4,
+    0,
+    4,
+    3,
+    0,
+    3,
+    7,
+    0,
+    8
+   ],
+   "last10_hit": [
+    false,
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    true,
+    false,
+    true
+   ],
+   "flags": [],
+   "h10": 6,
+   "n10": 10,
+   "r10": 0.6,
+   "hS": 10,
+   "nS": 21,
+   "rS": 0.4762,
+   "p_emp": 0.5066,
+   "p_model": 0.4282,
+   "prob": 0.428,
+   "last10_games": [
+    {
+     "date": "09/11",
+     "opp": "LAL",
+     "home": 1,
+     "min": 31,
+     "v": 2
+    },
+    {
+     "date": "13/11",
+     "opp": "CHI",
+     "home": 0,
+     "min": 36,
+     "v": 4
+    },
+    {
+     "date": "15/11",
+     "opp": "MIL",
+     "home": 0,
+     "min": 27,
+     "v": 0
+    },
+    {
+     "date": "18/11",
+     "opp": "OKC",
+     "home": 0,
+     "min": 37,
+     "v": 4
+    },
+    {
+     "date": "20/11",
+     "opp": "CHA",
+     "home": 1,
+     "min": 35,
+     "v": 3
+    },
+    {
+     "date": "22/11",
+     "opp": "DET",
+     "home": 1,
+     "min": 39,
+     "v": 0
+    },
+    {
+     "date": "27/11",
+     "opp": "BOS",
+     "home": 0,
+     "min": 37,
+     "v": 3
+    },
+    {
+     "date": "29/11",
+     "opp": "NY",
+     "home": 0,
+     "min": 29,
+     "v": 7
+    },
+    {
+     "date": "01/12",
+     "opp": "MIA",
+     "home": 0,
+     "min": 35,
+     "v": 0
+    },
+    {
+     "date": "02/12",
+     "opp": "IND",
+     "home": 1,
+     "min": 36,
+     "v": 8
+    }
+   ],
+   "avg5": 3.6,
+   "min5": 35.2,
+   "proj_min": 34.8,
+   "opp_factor": 1.026,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 1.0,
+   "odds_mkt": 2.13,
+   "odds_src": "exacta",
+   "odds_book": 2.13,
+   "matchup": "PHI @ ATL"
+  },
+  {
+   "tier": "alto",
+   "game_id": "401909450",
+   "player_id": "5149077",
+   "player": "Kingston Flemings",
+   "team": "ATL",
+   "team_id": "1",
+   "opp": "PHI",
+   "pos": "G",
+   "stat": "PRA",
+   "stat_name": "Pts+Reb+Ast",
+   "direction": "over",
+   "line": 15,
+   "label": "15+",
+   "avg10": 13.9,
+   "avgS": 14.2,
+   "proj": 15.2,
+   "min10": 24.4,
+   "last10": [
+    21,
+    18,
+    13,
+    15,
+    2,
+    21,
+    7,
+    13,
+    9,
+    20
+   ],
+   "last10_hit": [
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false,
+    false,
+    true
+   ],
+   "flags": [],
+   "h10": 5,
+   "n10": 10,
+   "r10": 0.5,
+   "hS": 8,
+   "nS": 17,
+   "rS": 0.4706,
+   "p_emp": 0.4723,
+   "p_model": 0.4618,
+   "prob": 0.5047,
+   "last10_games": [
+    {
+     "date": "04/11",
+     "opp": "WSH",
+     "home": 0,
+     "min": 23,
+     "v": 21
+    },
+    {
+     "date": "06/11",
+     "opp": "WSH",
+     "home": 1,
+     "min": 25,
+     "v": 18
+    },
+    {
+     "date": "07/11",
+     "opp": "BKN",
+     "home": 1,
+     "min": 27,
+     "v": 13
+    },
+    {
+     "date": "09/11",
+     "opp": "LAL",
+     "home": 1,
+     "min": 24,
+     "v": 15
+    },
+    {
+     "date": "13/11",
+     "opp": "CHI",
+     "home": 0,
+     "min": 17,
+     "v": 2
+    },
+    {
+     "date": "22/11",
+     "opp": "DET",
+     "home": 1,
+     "min": 27,
+     "v": 21
+    },
+    {
+     "date": "27/11",
+     "opp": "BOS",
+     "home": 0,
+     "min": 25,
+     "v": 7
+    },
+    {
+     "date": "29/11",
+     "opp": "NY",
+     "home": 0,
+     "min": 30,
+     "v": 13
+    },
+    {
+     "date": "01/12",
+     "opp": "MIA",
+     "home": 0,
+     "min": 21,
+     "v": 9
+    },
+    {
+     "date": "02/12",
+     "opp": "IND",
+     "home": 1,
+     "min": 25,
+     "v": 20
+    }
+   ],
+   "avg5": 14.0,
+   "min5": 25.6,
+   "proj_min": 25.1,
+   "opp_factor": 1.0,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 1.0,
+   "odds_mkt": null,
+   "odds_src": null,
+   "odds_book": 1.79,
+   "matchup": "PHI @ ATL"
+  }
+ ],
+ "games": [
+  {
+   "game_id": "401909450"
+  },
+  {
+   "game_id": "401909451"
+  }
+ ],
+ "game_picks": [
+  {
+   "game_id": "401909450",
+   "matchup": "PHI @ ATL",
+   "market": "over",
+   "line": 200.5,
+   "label": "Más de 200.5 puntos",
+   "prob": 0.9001
+  },
+  {
+   "game_id": "401909450",
+   "matchup": "PHI @ ATL",
+   "market": "under",
+   "line": 252.5,
+   "label": "Menos de 252.5 puntos",
+   "prob": 0.9034
+  },
+  {
+   "game_id": "401909451",
+   "matchup": "SA @ DAL",
+   "market": "over",
+   "line": 197.5,
+   "label": "Más de 197.5 puntos",
+   "prob": 0.9078
+  },
+  {
+   "game_id": "401909451",
+   "matchup": "SA @ DAL",
+   "market": "under",
+   "line": 250.5,
+   "label": "Menos de 250.5 puntos",
+   "prob": 0.9042
+  }
+ ],
+ "combinada": null
+}
