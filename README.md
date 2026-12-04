@@ -93,6 +93,13 @@ Cada partido tiene sus propias apuestas, que se corrigen en el historial como "P
 
 Si un día no se llega a cuota 4 con los partidos que hay (`cuota_minima`), no hay combinada y la banca no apuesta.
 
+## Reto de 5 € a 1.000 €
+
+Un pick al día de cuota ~1,5 (entre 1,40 y 1,60, solo con cuota real de DraftKings), reinvirtiendo lo ganado. Se elige el más fiable de ese rango: modelo y mercado de acuerdo y sin avisos de lesión. Se fija con la combinada, en la publicación de la tarde.
+- **Hasta 100 €** se apuesta todo el saldo; después, el 50% (`[reto]` en `config.toml`).
+- **Si se pierde,** empieza otro intento con 5 €. La web lleva el número de intento, la racha y lo puesto en total.
+- **Las cuentas:** cada pick sale ~2 de cada 3 veces, así que llegar a 100 € (9 aciertos seguidos) pasa ~1 de cada 40 intentos.
+
 ## Banca ficticia
 
 Cada día se apuestan `apuesta_diaria` (10 €) ficticios a la combinada del día (`cuota_objetivo` 6), desde la fecha `inicio` de `[banca]`. Se cobra el producto de las cuotas de DraftKings de las selecciones (o la estimada si no la hay). Si un jugador no juega, esa selección se anula (cuota 1), como en bet365. El registro se guarda en `data/banca.csv`.

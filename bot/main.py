@@ -13,7 +13,7 @@ from datetime import date, datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from . import combo, data, espn, games as games_mod, market, props, report, tracker
+from . import combo, data, espn, games as games_mod, market, props, report, reto, tracker
 from . import odds as odds_mod
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -206,6 +206,8 @@ def run(day: date | None = None, modo: str = "normal", respaldo: int | None = No
                 game_picks.append({**base, "tier": tname, "market": "ganador", "team_id": g[f"{side}_id"],
                                    "label": f"Gana {g[side]}", "prob": round(ps, 4), "odds": o})
 
+    reto_pick = reto.pick(player_picks, game_picks, slate, cfg) if (slate and not revision) else None
+
     # guardado partido a partido: lo ya empezado no cambia, lo pendiente se actualiza
     started = {g["game_id"] for g in slate if g["status"] != "STATUS_SCHEDULED"}
     if slate and revision:
@@ -217,7 +219,8 @@ def run(day: date | None = None, modo: str = "normal", respaldo: int | None = No
     elif slate:
         saved = tracker.save_picks(today, {"date": today, "generated": now_et.isoformat(), "props": player_picks,
                                            "games": [{"game_id": g["game_id"]} for g in slate],
-                                           "game_picks": game_picks, "combinada": combinada}, started)
+                                           "game_picks": game_picks, "combinada": combinada,
+                                           "reto": reto_pick}, started)
         player_picks, combinada = saved["props"], saved.get("combinada")
         game_picks = saved.get("game_picks", game_picks)
         if started:
@@ -229,6 +232,7 @@ def run(day: date | None = None, modo: str = "normal", respaldo: int | None = No
         slate=slate, game_info=game_info, ctx=ctx, player_picks=player_picks, cfg=cfg,
         record=tracker.summary(hist), next_day=next_day, combinada=combinada,
         banca=tracker.banca_summary(ledger, cfg, combinada, players), modo=modo, game_picks=game_picks,
+        reto=reto.ledger(players, games, today, cfg),
     )
     _marcar(modo)
     print(f"   {len(player_picks)} picks de jugador, {sum(1 for g in game_picks if g['market']=='ganador')} de ganador")

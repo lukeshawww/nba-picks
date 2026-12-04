@@ -35,6 +35,8 @@ def save_picks(day: str, payload: dict, started: set[str]) -> dict:
         merged["game_picks"] = mix("game_picks")
         ids = {g["game_id"] for g in old.get("games", [])} | {g["game_id"] for g in payload.get("games", [])}
         merged["games"] = [{"game_id": i} for i in sorted(ids)]
+        if old.get("reto"):
+            merged["reto"] = old["reto"]  # el pick del reto, como la combinada, no cambia una vez publicado
         oc = old.get("combinada")
         if oc and oc.get("legs"):
             # la combinada se fija la primera vez que se publica (es la apuesta del día de la banca y

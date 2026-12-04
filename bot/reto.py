@@ -1,0 +1,146 @@
+"""Reto de 5 € a 1.000 €: un solo pick al día de cuota ~1,5, reinvirtiendo lo ganado.
+
+- Cada día se elige UN pick con cuota entre cuota_min y cuota_max (~1,5): el más fiable de ese
+  rango (cuota real de DraftKings, modelo y mercado de acuerdo, sin avisos de lesión).
+- Se apuesta todo el saldo hasta llegar a `apostar_todo_hasta`; a partir de ahí solo un
+  `porcentaje_despues` del saldo y el resto se aparta (asegurado).
+- Si se pierde, el intento termina y al día siguiente empieza otro con el capital inicial.
+- Si el jugador no juega (apuesta nula), se devuelve lo apostado.
+
+El registro se recalcula entero cada vez desde los picks guardados (data/picks/*.json), así que
+no puede descuadrarse.
+"""
+from __future__ import annotations
+
+import json
+import math
+
+import pandas as pd
+
+from .props import COMBOS
+from .tracker import PICKS_DIR
+
+AVISOS_GRAVES = ("Dudoso", "No jugó")
+
+
+def pick(player_picks: list[dict], game_picks: list[dict], slate: list[dict], cfg: dict) -> dict | None:
+    rc = cfg.get("reto", {})
+    if not rc.get("activo", True):
+        return None
+    lo, hi, target = rc.get("cuota_min", 1.40), rc.get("cuota_max", 1.60), rc.get("cuota_objetivo", 1.50)
+    abiertos = {g["game_id"] for g in slate if g.get("status", "STATUS_SCHEDULED") == "STATUS_SCHEDULED"}
+    by_id = {g["game_id"]: g for g in slate}
+    cands = []
+    for p in player_picks:
+        o = p.get("odds_mkt")  # solo cuotas reales: el reto se juega con dinero de verdad
+        if not o or not (lo <= o <= hi) or p["game_id"] not in abiertos:
+            continue
+        if any(f.startswith(AVISOS_GRAVES) for f in p.get("flags", [])):
+            continue
+        dis = abs(p.get("prob_model", p["prob"]) - (p.get("prob_mkt") or p["prob"]))
+        score = p["prob"] - 0.5 * dis - 0.3 * abs(o - target) + 0.02 * min(p["r10"], p["rS"])
+        cands.append((score, {"tipo": "jugador", "game_id": p["game_id"], "player_id": p["player_id"],
+                              "player": p["player"], "team": p["team"], "stat": p["stat"], "line": p["line"],
+                              "label": f"{p['player']} {p['label']} {p['stat_name'].lower()}",
+                              "cuota": o, "prob": p["prob"], "matchup": p.get("matchup", ""),
+                              "h10": p["h10"], "n10": p["n10"], "hS": p["hS"], "nS": p["nS"],
+                              "prob_model": p.get("prob_model"), "prob_mkt": p.get("prob_mkt")}))
+    for gp in game_picks:
+        o = gp.get("odds")
+        if gp.get("market") != "ganador" or not o or not (lo <= o <= hi) or gp["game_id"] not in abiertos:
+            continue
+        score = gp["prob"] - 0.3 * abs(o - target)
+        cands.append((score, {"tipo": "partido", "game_id": gp["game_id"], "team_id": gp["team_id"],
+                              "label": f"{gp['label']} ({gp['matchup']})", "cuota": o, "prob": gp["prob"],
+                              "matchup": gp["matchup"]}))
+    if not cands:
+        return None
+    best = max(cands, key=lambda x: x[0])[1]
+    best["start_local"] = by_id.get(best["game_id"], {}).get("start_local", "")
+    return best
+
+
+def _resultado(rp: dict, pidx: pd.DataFrame, gidx: pd.DataFrame) -> str | None:
+    """'gana' | 'pierde' | 'nula' | None (aún sin resultado)."""
+    if rp["tipo"] == "jugador":
+        key = (rp["game_id"], rp["player_id"])
+        if rp["game_id"] not in gidx.index:
+            return None
+        if key not in pidx.index:
+            return "nula"
+        row = pidx.loc[key]
+        if isinstance(row, pd.DataFrame):
+            row = row.iloc[0]
+        if int(row["dnp"]) == 1 or pd.isna(row[rp["stat"]]):
+            return "nula"
+        return "gana" if float(row[rp["stat"]]) >= rp["line"] else "pierde"
+    if rp["game_id"] not in gidx.index:
+        return None
+    r = gidx.loc[rp["game_id"]]
+    winner = r["home_id"] if r["home_pts"] > r["away_pts"] else r["away_id"]
+    return "gana" if winner == rp["team_id"] else "pierde"
+
+
+def ledger(players: pd.DataFrame, games: pd.DataFrame, today: str, cfg: dict) -> dict:
+    rc = cfg.get("reto", {})
+    cap0 = float(rc.get("capital_inicial", 5))
+    goal = float(rc.get("objetivo", 1000))
+    todo_hasta = float(rc.get("apostar_todo_hasta", 100))
+    pct = float(rc.get("porcentaje_despues", 0.5))
+    inicio = rc.get("inicio", "2000-01-01")
+
+    pl = players.copy()
+    for c, parts in COMBOS.items():
+        pl[c] = pl[parts].sum(axis=1)
+    pidx = pl.set_index(["game_id", "player_id"])
+    gidx = games.set_index("game_id")
+
+    saldo, aportado, intento, racha = cap0, cap0, 1, 0
+    filas, mejor_racha, max_saldo = [], 0, cap0
+    pendiente = None
+    for f in sorted(PICKS_DIR.glob("*.json")) if PICKS_DIR.exists() else []:
+        day = f.stem
+        if day < inicio:
+            continue
+        rp = json.loads(f.read_text()).get("reto")
+        if not rp:
+            continue
+        stake = saldo if saldo < todo_hasta else round(saldo * pct, 2)
+        res = _resultado(rp, pidx, gidx) if day < today else None
+        if res is None:
+            pendiente = {**rp, "date": day, "apuesta": round(stake, 2), "saldo": round(saldo, 2),
+                         "si_gana": round(saldo - stake + stake * rp["cuota"], 2), "intento": intento}
+            break
+        antes = saldo
+        if res == "gana":
+            saldo = saldo - stake + stake * rp["cuota"]
+            racha += 1
+        elif res == "pierde":
+            saldo -= stake
+            racha = 0
+        filas.append({"date": day, "intento": intento, "pick": rp["label"], "cuota": rp["cuota"],
+                      "saldo_antes": round(antes, 2), "apuesta": round(stake, 2), "resultado": res,
+                      "saldo": round(saldo, 2)})
+        mejor_racha = max(mejor_racha, racha)
+        max_saldo = max(max_saldo, saldo)
+        if saldo >= goal:
+            filas[-1]["resultado"] = "gana · ¡objetivo!"
+        if saldo < 1.0:  # reto perdido: se empieza otro intento con el capital inicial
+            intento += 1
+            saldo = cap0
+            aportado += cap0
+            racha = 0
+    # pasos que faltan hasta el objetivo a la cuota objetivo
+    q = float(rc.get("cuota_objetivo", 1.5))
+    pasos, s, plan = 0, saldo, []
+    while s < goal and pasos < 60:
+        st = s if s < todo_hasta else s * pct
+        s = s - st + st * q
+        pasos += 1
+        plan.append({"paso": pasos, "apuesta": round(st, 2), "saldo": round(s, 2)})
+    return {"capital_inicial": cap0, "objetivo": goal, "saldo": round(saldo, 2), "intento": intento,
+            "racha": racha, "mejor_racha": mejor_racha, "aportado": round(aportado, 2),
+            "max_saldo": round(max_saldo, 2), "filas": filas[::-1], "pendiente": pendiente,
+            "pasos_restantes": pasos, "plan": plan, "todo_hasta": todo_hasta, "pct": pct, "cuota_objetivo": q,
+            # progreso en escala logarítmica: cada acierto a 1,5 avanza lo mismo
+            "progreso": min(1.0, max(0.0, math.log(max(saldo, 0.01) / cap0) / math.log(goal / cap0)))}

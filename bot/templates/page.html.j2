@@ -110,6 +110,13 @@ header.top .meta { display: grid; gap: 6px }
 .gp .row .odds { text-align: right; display: grid }
 .gp .row .odds b { font-family: var(--display); font-size: 1.15rem }
 
+.prog { height: 14px; border-radius: 7px; background: var(--line); overflow: hidden }
+.prog i { display: block; height: 100%; background: var(--accent) }
+.reto-hoy { background: var(--accent-soft); border: 1px solid var(--accent); border-radius: 14px; padding: 16px 18px; display: grid; gap: 8px }
+.reto-hoy .big { font-family: var(--display); font-weight: 700; font-size: 1.5rem; line-height: 1.15 }
+.steps { display: flex; flex-wrap: wrap; gap: 6px }
+.steps span { font-size: .78rem; padding: 3px 8px; border-radius: 6px; background: var(--panel); border: 1px solid var(--line); font-variant-numeric: tabular-nums }
+
 /* combinada */
 .combo { background: var(--panel); border: 1px solid var(--value); border-radius: 14px; overflow: hidden }
 .combo-head { display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: end; justify-content: space-between; padding: 16px 18px; background: var(--value-soft) }
@@ -277,6 +284,7 @@ td.r, th.r { text-align: right }
 <nav class="topnav" aria-label="Secciones">
   <a href="#inicio" data-nav="inicio">Partidos</a>
   <a href="#combinada" data-nav="combinada">Combinada del día</a>
+  <a href="#reto" data-nav="reto">Reto</a>
   <a href="#banca" data-nav="banca">Banca</a>
   <a href="#historial" data-nav="historial">Historial</a>
 </nav>
@@ -516,6 +524,65 @@ td.r, th.r { text-align: right }
   <div data-tier-wrap="alto" hidden>{{ picklist(bg.alto, 'alto') }}</div>
 </section>
 {% endfor %}
+
+<!-- ======================= RETO ======================= -->
+<section class="view" id="reto" data-view>
+  {% if reto %}
+  <header class="top"><div class="meta">
+    <span class="eyebrow">Reto · un pick al día a cuota ~{{ "%.2f" | format(reto.cuota_objetivo) }}</span>
+    <h1>De {{ "%.0f" | format(reto.capital_inicial) }} € a {{ "%.0f" | format(reto.objetivo) }} €</h1>
+    <span class="muted small">Intento nº {{ reto.intento }} · se mete todo hasta {{ "%.0f" | format(reto.todo_hasta) }} €; después, el {{ "%.0f" | format(100 * reto.pct) }}% del saldo</span>
+  </div>
+  <div class="kpis">
+    <div class="kpi"><b>{{ "%.2f" | format(reto.saldo) }} €</b><span>Saldo</span></div>
+    <div class="kpi"><b>{{ reto.racha }}</b><span>Racha</span></div>
+    <div class="kpi"><b>{{ reto.pasos_restantes }}</b><span>Aciertos que faltan</span></div>
+    <div class="kpi"><b>{{ "%.0f" | format(reto.aportado) }} €</b><span>Puesto en total</span></div>
+  </div></header>
+
+  <div style="display:grid; gap:6px">
+    <div class="prog" role="img" aria-label="Progreso del reto: {{ (100 * reto.progreso) | round | int }}%"><i style="width: {{ (100 * reto.progreso) | round(1) }}%"></i></div>
+    <span class="muted small">{{ "%.0f" | format(reto.capital_inicial) }} € → {{ "%.0f" | format(reto.objetivo) }} € · mejor racha: {{ reto.mejor_racha }} · saldo máximo: {{ "%.2f" | format(reto.max_saldo) }} €</span>
+  </div>
+
+  {% set rp = reto.pendiente %}
+  {% if rp %}
+  <section class="reto-hoy">
+    <span class="eyebrow">Pick del reto · {{ rp.start_local }}</span>
+    <span class="big">Mete {{ "%.2f" | format(rp.apuesta) }} € a {{ rp.label }}</span>
+    <span>Cuota <b>{{ "%.2f" | format(rp.cuota) }}</b> (DraftKings) · probabilidad {{ rp.prob | pct }}{% if rp.prob_model %} (modelo {{ rp.prob_model | pct }} · mercado {{ rp.prob_mkt | pct }}){% endif %}{% if rp.h10 is defined %} · últimos 10: {{ rp.h10 }}/{{ rp.n10 }} · temporada {{ rp.hS }}/{{ rp.nS }}{% endif %}</span>
+    <span>Si sale: <b>{{ "%.2f" | format(rp.si_gana) }} €</b>{% if rp.apuesta < rp.saldo %} (apartas {{ "%.2f" | format(rp.saldo - rp.apuesta) }} € que no se arriesgan){% endif %}</span>
+    <span class="muted small">Busca en bet365 la misma línea: si paga menos de {{ "%.2f" | format(rp.cuota - 0.05) }}, mejor no entrar hoy y esperar al pick de mañana.</span>
+  </section>
+  {% else %}
+  <p class="hint">El pick del reto se publica por la tarde junto a la combinada (20:37 entre semana, 17:37 sábados y domingos). Si ningún pick de cuota ~1,5 es fiable, ese día no se apuesta.</p>
+  {% endif %}
+
+  <div style="display:grid; gap:8px">
+    <span class="lbl">Camino hasta {{ "%.0f" | format(reto.objetivo) }} € a cuota {{ "%.2f" | format(reto.cuota_objetivo) }} (saldo tras cada acierto)</span>
+    <div class="steps">{% for st in reto.plan %}<span>{{ st.paso }}: {{ "%.0f" | format(st.saldo) }} €</span>{% endfor %}</div>
+  </div>
+
+  {% if reto.filas %}
+  <div class="tbl-wrap">
+    <table>
+      <thead><tr><th>Día</th><th>Pick</th><th class="r">Cuota</th><th class="r">Apuesta</th><th>Resultado</th><th class="r">Saldo</th></tr></thead>
+      <tbody>
+      {% for r in reto.filas %}
+        <tr><td class="muted">{{ r.date[8:10] }}/{{ r.date[5:7] }}<br><span class="small">int. {{ r.intento }}</span></td>
+        <td style="white-space: normal; min-width: 160px">{{ r.pick }}</td><td class="r">{{ "%.2f" | format(r.cuota) }}</td>
+        <td class="r">{{ "%.2f" | format(r.apuesta) }} €</td>
+        <td class="{{ 'res-1' if r.resultado.startswith('gana') else ('res-0' if r.resultado == 'pierde' else 'res-nula') }}">{{ {'gana': 'Ganada', 'pierde': 'Perdida', 'nula': 'Nula'}.get(r.resultado, r.resultado) }}</td>
+        <td class="r">{{ "%.2f" | format(r.saldo) }} €</td></tr>
+      {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  {% endif %}
+
+  <p class="hint">Las cuentas claras: a cuota 1,5, metiéndolo todo siempre harían falta 14 aciertos seguidos; con la regla de apartar a partir de {{ "%.0f" | format(reto.todo_hasta) }} € son {{ reto.pasos_restantes }}, pero ya no se pierde todo de un golpe. Cada pick sale ~2 de cada 3 veces, así que llegar a 100 € (9 aciertos seguidos) pasa ~1 de cada 40 intentos. Lo normal es perder el reto varias veces y empezar de nuevo; por eso la web lleva lo puesto en total.</p>
+  {% endif %}
+</section>
 
 <!-- ======================= BANCA ======================= -->
 <section class="view" id="banca" data-view>

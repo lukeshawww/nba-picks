@@ -136,6 +136,20 @@ cuota_minima = 4.0
 min_selecciones = 3
 max_selecciones = 8
 
+[reto]
+# Reto de 5 € a 1.000 €: un pick al día de cuota ~1,5 reinvirtiendo lo ganado.
+activo = true
+inicio = "2026-12-04"
+capital_inicial = 5
+objetivo = 1000
+cuota_objetivo = 1.50
+cuota_min = 1.40
+cuota_max = 1.60
+# Se apuesta todo el saldo hasta llegar a esta cantidad; a partir de ahí solo este porcentaje
+# (el resto queda apartado y, aunque se pierda una apuesta, ya no se vuelve a empezar de cero)
+apostar_todo_hasta = 100
+porcentaje_despues = 0.5
+
 [banca]
 # Banca ficticia: se apuestan estos euros cada día a la combinada, a la cuota real de DraftKings
 # de cada selección (o la estimada si DraftKings no la ofrece). Las ganancias se acumulan.
