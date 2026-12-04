@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "generated": "2026-12-04T16:39:09.788884-05:00",
+ "generated": "2026-12-04T16:40:30.704137-05:00",
  "props": [
   {
    "tier": "seguro",
@@ -8137,5 +8137,612 @@
    "odds_est": 1.08
   }
  ],
- "combinada": null
+ "combinada": {
+  "legs": [
+   {
+    "tier": "valor",
+    "game_id": "401909450",
+    "player_id": "4431680",
+    "player": "Onyeka Okongwu",
+    "team": "ATL",
+    "team_id": "1",
+    "opp": "PHI",
+    "pos": "F",
+    "stat": "PTS1Q",
+    "stat_name": "Puntos 1er cuarto",
+    "direction": "over",
+    "line": 3,
+    "label": "3+",
+    "avg10": 4.8,
+    "avgS": 3.9,
+    "proj": 4.3,
+    "min10": 32.5,
+    "last10": [
+     9,
+     3,
+     5,
+     8,
+     2,
+     2,
+     0,
+     10,
+     4,
+     5
+    ],
+    "last10_hit": [
+     true,
+     true,
+     true,
+     true,
+     false,
+     false,
+     false,
+     true,
+     true,
+     true
+    ],
+    "flags": [],
+    "h10": 7,
+    "n10": 10,
+    "r10": 0.7,
+    "hS": 14,
+    "nS": 21,
+    "rS": 0.6667,
+    "p_emp": 0.6629,
+    "p_model": 0.6611,
+    "prob": 0.6652,
+    "prob_model": 0.6709,
+    "prob_mkt": 0.6721,
+    "desacuerdo": -0.0012,
+    "last10_games": [
+     {
+      "date": "09/11",
+      "opp": "LAL",
+      "home": 1,
+      "min": 30,
+      "v": 9
+     },
+     {
+      "date": "13/11",
+      "opp": "CHI",
+      "home": 0,
+      "min": 35,
+      "v": 3
+     },
+     {
+      "date": "15/11",
+      "opp": "MIL",
+      "home": 0,
+      "min": 36,
+      "v": 5
+     },
+     {
+      "date": "18/11",
+      "opp": "OKC",
+      "home": 0,
+      "min": 36,
+      "v": 8
+     },
+     {
+      "date": "20/11",
+      "opp": "CHA",
+      "home": 1,
+      "min": 34,
+      "v": 2
+     },
+     {
+      "date": "22/11",
+      "opp": "DET",
+      "home": 1,
+      "min": 29,
+      "v": 2
+     },
+     {
+      "date": "27/11",
+      "opp": "BOS",
+      "home": 0,
+      "min": 33,
+      "v": 0
+     },
+     {
+      "date": "29/11",
+      "opp": "NY",
+      "home": 0,
+      "min": 27,
+      "v": 10
+     },
+     {
+      "date": "01/12",
+      "opp": "MIA",
+      "home": 0,
+      "min": 34,
+      "v": 4
+     },
+     {
+      "date": "02/12",
+      "opp": "IND",
+      "home": 1,
+      "min": 31,
+      "v": 5
+     }
+    ],
+    "avg5": 4.2,
+    "min5": 30.8,
+    "proj_min": 31.5,
+    "opp_factor": 1.026,
+    "b2b": false,
+    "key_out": [],
+    "starter_share": 1.0,
+    "odds_mkt": 1.42,
+    "odds_src": "exacta",
+    "odds_book": 1.42,
+    "matchup": "PHI @ ATL",
+    "start_local": "05/12 01:00",
+    "team_margin": -0.49136286917578764,
+    "razones": [
+     "Ha llegado a 3 o más en 7 de sus últimos 10 partidos y en 14 de 21 esta temporada.",
+     "Fallos recientes: 2 en casa ante DET (22/11, 29 min), 0 en BOS (27/11, 33 min).",
+     "Media en puntos 1er cuarto: 4.2 en los últimos 5, 4.8 en los últimos 10 y 3.9 en la temporada. La línea (3+) queda 1.8 por debajo de su media reciente.",
+     "Titular en el 100% de sus últimos 10 partidos: juega el 1er cuarto completo o casi.",
+     "PHI concede un 5% más de puntos 1er cuarto que la media de la liga: rival favorable.",
+     "Partido previsto igualado (ATL -0.5): no se espera que los titulares descansen al final.",
+     "Probabilidad estimada 67%: cuota justa 1.50. DraftKings la paga a 1.42: el mercado la ve algo más difícil (-6%)."
+    ]
+   },
+   {
+    "tier": "valor",
+    "game_id": "401909450",
+    "player_id": "4351851",
+    "player": "Anfernee Simons",
+    "team": "PHI",
+    "team_id": "20",
+    "opp": "ATL",
+    "pos": "G",
+    "stat": "PRA",
+    "stat_name": "Pts+Reb+Ast",
+    "direction": "over",
+    "line": 10,
+    "label": "10+",
+    "avg10": 12.6,
+    "avgS": 13.2,
+    "proj": 12.6,
+    "min10": 22.4,
+    "last10": [
+     12,
+     12,
+     22,
+     19,
+     3,
+     8,
+     24,
+     10,
+     2,
+     14
+    ],
+    "last10_hit": [
+     true,
+     true,
+     true,
+     true,
+     false,
+     false,
+     true,
+     true,
+     false,
+     true
+    ],
+    "flags": [],
+    "h10": 7,
+    "n10": 10,
+    "r10": 0.7,
+    "hS": 15,
+    "nS": 23,
+    "rS": 0.6522,
+    "p_emp": 0.638,
+    "p_model": 0.5931,
+    "prob": 0.6339,
+    "prob_model": 0.6165,
+    "prob_mkt": 0.6468,
+    "desacuerdo": -0.0303,
+    "last10_games": [
+     {
+      "date": "15/11",
+      "opp": "IND",
+      "home": 1,
+      "min": 15,
+      "v": 12
+     },
+     {
+      "date": "16/11",
+      "opp": "BKN",
+      "home": 0,
+      "min": 26,
+      "v": 12
+     },
+     {
+      "date": "18/11",
+      "opp": "ORL",
+      "home": 0,
+      "min": 38,
+      "v": 22
+     },
+     {
+      "date": "21/11",
+      "opp": "MIL",
+      "home": 1,
+      "min": 26,
+      "v": 19
+     },
+     {
+      "date": "23/11",
+      "opp": "POR",
+      "home": 1,
+      "min": 18,
+      "v": 3
+     },
+     {
+      "date": "25/11",
+      "opp": "MIA",
+      "home": 1,
+      "min": 15,
+      "v": 8
+     },
+     {
+      "date": "27/11",
+      "opp": "IND",
+      "home": 0,
+      "min": 25,
+      "v": 24
+     },
+     {
+      "date": "28/11",
+      "opp": "HOU",
+      "home": 0,
+      "min": 18,
+      "v": 10
+     },
+     {
+      "date": "01/12",
+      "opp": "MEM",
+      "home": 1,
+      "min": 20,
+      "v": 2
+     },
+     {
+      "date": "02/12",
+      "opp": "DEN",
+      "home": 1,
+      "min": 23,
+      "v": 14
+     }
+    ],
+    "avg5": 11.6,
+    "min5": 20.2,
+    "proj_min": 21.1,
+    "opp_factor": 1.006,
+    "b2b": false,
+    "key_out": [],
+    "starter_share": 0.1,
+    "odds_mkt": 1.47,
+    "odds_src": "exacta",
+    "odds_book": 1.47,
+    "matchup": "PHI @ ATL",
+    "start_local": "05/12 01:00",
+    "team_margin": 0.49136286917578764,
+    "razones": [
+     "Ha llegado a 10 o más en 7 de sus últimos 10 partidos y en 15 de 23 esta temporada.",
+     "Fallos recientes: 8 en casa ante MIA (25/11, 15 min), 2 en casa ante MEM (01/12, 20 min).",
+     "Media en pts+reb+ast: 11.6 en los últimos 5, 12.6 en los últimos 10 y 13.2 en la temporada. La línea (10+) queda 2.6 por debajo de su media reciente.",
+     "Minutos: 20 de media en los últimos 5; el modelo prevé 21 esta noche.",
+     "ATL concede pts+reb+ast en la media de la liga: rival neutro.",
+     "Partido previsto igualado (PHI +0.5): no se espera que los titulares descansen al final.",
+     "Probabilidad estimada 63%: cuota justa 1.58. DraftKings la paga a 1.47: el mercado la ve algo más difícil (-7%)."
+    ]
+   },
+   {
+    "tier": "valor",
+    "game_id": "401909451",
+    "player_id": "5037871",
+    "player": "Dylan Harper",
+    "team": "SA",
+    "team_id": "24",
+    "opp": "DAL",
+    "pos": "G",
+    "stat": "REB1Q",
+    "stat_name": "Rebotes 1er cuarto",
+    "direction": "over",
+    "line": 1,
+    "label": "1+",
+    "avg10": 0.8,
+    "avgS": 1.2,
+    "proj": 1.1,
+    "min10": 29.3,
+    "last10": [
+     1,
+     2,
+     1,
+     1,
+     0,
+     1,
+     1,
+     0,
+     0,
+     1
+    ],
+    "last10_hit": [
+     true,
+     true,
+     true,
+     true,
+     false,
+     true,
+     true,
+     false,
+     false,
+     true
+    ],
+    "flags": [],
+    "h10": 7,
+    "n10": 10,
+    "r10": 0.7,
+    "hS": 13,
+    "nS": 18,
+    "rS": 0.7222,
+    "p_emp": 0.6685,
+    "p_model": 0.6294,
+    "prob": 0.6598,
+    "last10_games": [
+     {
+      "date": "06/11",
+      "opp": "SAC",
+      "home": 0,
+      "min": 28,
+      "v": 1
+     },
+     {
+      "date": "07/11",
+      "opp": "POR",
+      "home": 0,
+      "min": 28,
+      "v": 2
+     },
+     {
+      "date": "09/11",
+      "opp": "PHX",
+      "home": 0,
+      "min": 26,
+      "v": 1
+     },
+     {
+      "date": "11/11",
+      "opp": "CHI",
+      "home": 0,
+      "min": 36,
+      "v": 1
+     },
+     {
+      "date": "13/11",
+      "opp": "GS",
+      "home": 1,
+      "min": 25,
+      "v": 0
+     },
+     {
+      "date": "15/11",
+      "opp": "UTAH",
+      "home": 0,
+      "min": 34,
+      "v": 1
+     },
+     {
+      "date": "17/11",
+      "opp": "DET",
+      "home": 1,
+      "min": 35,
+      "v": 1
+     },
+     {
+      "date": "27/11",
+      "opp": "LAL",
+      "home": 1,
+      "min": 24,
+      "v": 0
+     },
+     {
+      "date": "29/11",
+      "opp": "BOS",
+      "home": 1,
+      "min": 27,
+      "v": 0
+     },
+     {
+      "date": "02/12",
+      "opp": "TOR",
+      "home": 1,
+      "min": 30,
+      "v": 1
+     }
+    ],
+    "avg5": 0.6,
+    "min5": 30.0,
+    "proj_min": 29.7,
+    "opp_factor": 1.014,
+    "b2b": false,
+    "key_out": [],
+    "starter_share": 0.8,
+    "odds_mkt": null,
+    "odds_src": null,
+    "prob_model": 0.6598,
+    "prob_mkt": null,
+    "odds_book": 1.41,
+    "matchup": "SA @ DAL",
+    "start_local": "05/12 03:30",
+    "team_margin": 7.955933114264227,
+    "razones": [
+     "Ha llegado a 1 o más en 7 de sus últimos 10 partidos y en 13 de 18 esta temporada.",
+     "Fallos recientes: 0 en casa ante LAL (27/11, 24 min), 0 en casa ante BOS (29/11, 27 min).",
+     "Media en rebotes 1er cuarto: 0.6 en los últimos 5, 0.8 en los últimos 10 y 1.2 en la temporada. Ojo: en los últimos 5 está por debajo de la línea; tendencia a la baja.",
+     "Titular en el 80% de sus últimos 10 partidos: juega el 1er cuarto completo o casi.",
+     "DAL concede rebotes 1er cuarto en la media de la liga: rival neutro.",
+     "SA es favorito por ~8 puntos.",
+     "Probabilidad estimada 66%: cuota justa 1.52 (sin cuota de DraftKings; estimada en ~1.41)."
+    ]
+   },
+   {
+    "tier": "valor",
+    "game_id": "401909451",
+    "player_id": "5211175",
+    "player": "Zaccharie Risacher",
+    "team": "DAL",
+    "team_id": "6",
+    "opp": "SA",
+    "pos": "F",
+    "stat": "3PM",
+    "stat_name": "Triples",
+    "direction": "over",
+    "line": 1,
+    "label": "1+",
+    "avg10": 1.1,
+    "avgS": 1.0,
+    "proj": 0.9,
+    "min10": 24.0,
+    "last10": [
+     4,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     0
+    ],
+    "last10_hit": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     false,
+     true,
+     true,
+     true,
+     false
+    ],
+    "flags": [],
+    "h10": 8,
+    "n10": 10,
+    "r10": 0.8,
+    "hS": 14,
+    "nS": 21,
+    "rS": 0.6667,
+    "p_emp": 0.6496,
+    "p_model": 0.5831,
+    "prob": 0.6264,
+    "prob_model": 0.5778,
+    "prob_mkt": 0.6468,
+    "desacuerdo": -0.069,
+    "last10_games": [
+     {
+      "date": "12/11",
+      "opp": "MIN",
+      "home": 0,
+      "min": 25,
+      "v": 4
+     },
+     {
+      "date": "14/11",
+      "opp": "CLE",
+      "home": 0,
+      "min": 14,
+      "v": 1
+     },
+     {
+      "date": "15/11",
+      "opp": "BOS",
+      "home": 0,
+      "min": 27,
+      "v": 1
+     },
+     {
+      "date": "18/11",
+      "opp": "GS",
+      "home": 1,
+      "min": 18,
+      "v": 1
+     },
+     {
+      "date": "21/11",
+      "opp": "LAC",
+      "home": 1,
+      "min": 29,
+      "v": 1
+     },
+     {
+      "date": "22/11",
+      "opp": "UTAH",
+      "home": 0,
+      "min": 28,
+      "v": 0
+     },
+     {
+      "date": "24/11",
+      "opp": "DEN",
+      "home": 0,
+      "min": 21,
+      "v": 1
+     },
+     {
+      "date": "27/11",
+      "opp": "PHX",
+      "home": 0,
+      "min": 31,
+      "v": 1
+     },
+     {
+      "date": "30/11",
+      "opp": "BOS",
+      "home": 1,
+      "min": 25,
+      "v": 1
+     },
+     {
+      "date": "02/12",
+      "opp": "ORL",
+      "home": 1,
+      "min": 22,
+      "v": 0
+     }
+    ],
+    "avg5": 0.6,
+    "min5": 25.4,
+    "proj_min": 24.8,
+    "opp_factor": 0.979,
+    "b2b": false,
+    "key_out": [],
+    "starter_share": 0.6,
+    "odds_mkt": 1.47,
+    "odds_src": "exacta",
+    "odds_book": 1.47,
+    "matchup": "SA @ DAL",
+    "start_local": "05/12 03:30",
+    "team_margin": -7.955933114264227,
+    "razones": [
+     "Ha llegado a 1 o más en 8 de sus últimos 10 partidos y en 14 de 21 esta temporada.",
+     "Fallos recientes: 0 en UTAH (22/11, 28 min), 0 en casa ante ORL (02/12, 22 min).",
+     "Media en triples: 0.6 en los últimos 5, 1.1 en los últimos 10 y 1.0 en la temporada. La línea (1+) queda 0.1 por debajo de su media reciente. Ojo: en los últimos 5 está por debajo de la línea; tendencia a la baja.",
+     "Minutos: 25 de media en los últimos 5; el modelo prevé 25 esta noche.",
+     "SA concede un 4% menos de triples que la media: rival exigente, ya descontado en la probabilidad.",
+     "DAL parte como no favorito por ~8 puntos.",
+     "Probabilidad estimada 63%: cuota justa 1.60. DraftKings la paga a 1.47: el mercado la ve algo más difícil (-8%)."
+    ]
+   }
+  ],
+  "prob": 0.1742757869860416,
+  "cuota_justa": 5.738031755840493,
+  "cuota_casa": 4.326553979999999,
+  "alcanza_objetivo": false,
+  "objetivo": 6.0
+ }
 }
