@@ -45,8 +45,8 @@ def _score(p: dict, g: dict, info: dict | None) -> float:
     if p.get("b2b"):
         s -= 0.01
     s -= 0.25 * abs(p["p_emp"] - p["p_model"])  # histórico y modelo deben coincidir
-    if p.get("odds_mkt"):  # valor frente a la cuota real del mercado
-        s += 0.5 * (p["prob"] * p["odds_mkt"] - 1)
+    if p.get("prob_mkt") is not None:  # mejor donde modelo y mercado coinciden
+        s -= 0.5 * abs(p.get("prob_model", p["prob"]) - p["prob_mkt"])
     return s
 
 
@@ -178,6 +178,8 @@ def build(player_picks: list[dict], slate: list[dict], cfg: dict, game_info: dic
 
     if len(legs) < min_legs:
         return None
+    if cuota < cc.get("cuota_minima", 0):
+        return None  # jornada corta: no se llega a una cuota razonable, ese día no hay combinada
     prob = math.prod(p["prob"] for p in legs)
     out_legs = []
     for p in sorted(legs, key=lambda x: by_id.get(x["game_id"], {}).get("start_utc", "")):

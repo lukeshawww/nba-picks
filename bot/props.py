@@ -94,6 +94,7 @@ def analyze(players: pd.DataFrame, games: pd.DataFrame, slate: list[dict], injur
     """collect: si se pasa una lista, se añaden TODAS las líneas evaluadas (para calibrar)."""
     cal = calibration.load()
     fj, um, lr = cfg["filtros_jugadores"], cfg["umbrales"], cfg["lineas_realistas"]
+    use_mkt = cfg.get("mercado_props", {}).get("usar", True)
     band_tiers = [("valor", cfg.get("valor", {"activo": False})), ("alto", cfg.get("altos", {"activo": False}))]
     min_starter_1q = cfg["mercados"].get("titular_minimo_1q", 0.7)
     rc = odds.recorte(cfg)
@@ -233,7 +234,15 @@ def analyze(players: pd.DataFrame, games: pd.DataFrame, slate: list[dict], injur
                         return r
 
                     def ev_over(k):
-                        return evaluate(s >= k, 1 - cdf(k - 1))
+                        r = evaluate(s >= k, 1 - cdf(k - 1))
+                        # con cuota de DraftKings, la probabilidad final mezcla modelo y mercado
+                        mp = market_mod.price(market, pid, stat, k) if market else None
+                        if mp and use_mkt:
+                            pm = r["prob"]
+                            r = dict(r, prob_model=pm, prob=market_mod.blend(pm, 1 / mp[0], cfg),
+                                     prob_mkt=market_mod.fair(1 / mp[0], cfg),
+                                     desacuerdo=pm - market_mod.fair(1 / mp[0], cfg))
+                        return r
 
                     def ev_under(x):
                         return evaluate(s < x, cdf(math.floor(x)), lr.get("penalizacion_unders", 0.0))
@@ -281,8 +290,10 @@ def analyze(players: pd.DataFrame, games: pd.DataFrame, slate: list[dict], injur
                             mp = market_mod.price(market, pid, stat, line) if (market and direction == "over") else None
                             if mp:
                                 book_o = mp[0]
-                                if r["prob"] * book_o - 1 < tc.get("ev_minimo", -1):
-                                    continue  # el mercado lo ve mucho más probable que el modelo: no cuadra
+                                # si modelo y mercado discrepan mucho (en cualquier sentido), el pick es poco
+                                # fiable: en los resultados reales esos casos fallaban bastante más
+                                if abs(r.get("desacuerdo", 0.0)) > tc.get("max_desacuerdo_mercado", 1.0):
+                                    continue
                                 if not (tc["cuota_min"] <= book_o <= tc["cuota_max"]):
                                     continue
                                 d = abs(book_o - tc["cuota_objetivo"]) / tc["cuota_objetivo"]
@@ -329,6 +340,8 @@ def analyze(players: pd.DataFrame, games: pd.DataFrame, slate: list[dict], injur
                             "b2b": bool(b2b), "key_out": list(key_out), "starter_share": round(starter_share, 2),
                             # cuota real de mercado (DraftKings) o estimada
                             "odds_mkt": mp[0] if mp else None, "odds_src": mp[1] if mp else None,
+                            "prob_model": round(r.get("prob_model", r["prob"]), 4),
+                            "prob_mkt": round(r["prob_mkt"], 4) if "prob_mkt" in r else None,
                             "odds_book": round(mp[0] if mp else odds.book(r["prob"], rc), 2),
                         })
         context[g["game_id"]] = gctx

@@ -86,6 +86,16 @@ def fetch_game(event_id: str) -> dict[tuple[str, str], list[tuple[float, float]]
     return out
 
 
+def save_snapshot(day: str, mkt: dict) -> None:
+    """Guarda todas las cuotas del día (data/odds/AAAA-MM-DD.json) para recalibrar más adelante
+    la mezcla modelo/mercado con todas las líneas, no solo con los picks elegidos."""
+    import json
+    from pathlib import Path
+    d = Path(__file__).resolve().parent.parent / "data" / "odds"
+    d.mkdir(parents=True, exist_ok=True)
+    (d / f"{day}.json").write_text(json.dumps({f"{p}|{s}": v for (p, s), v in mkt.items()}, separators=(",", ":")))
+
+
 def fetch(slate: list[dict]) -> dict[tuple[str, str], list[tuple[float, float]]]:
     allm: dict = {}
     for g in slate:
@@ -98,6 +108,30 @@ def fetch(slate: list[dict]) -> dict[tuple[str, str], list[tuple[float, float]]]
 def _logit(p: float) -> float:
     p = min(max(p, 1e-4), 1 - 1e-4)
     return math.log(p / (1 - p))
+
+
+def _sig(z: float) -> float:
+    return 1 / (1 + math.exp(-z))
+
+
+def fair(implied: float, cfg: dict) -> float:
+    """Probabilidad real que implica la cuota de DraftKings, quitando su margen."""
+    mc = cfg.get("mercado_props", {})
+    return _sig(mc.get("constante", -0.15) + _logit(implied))
+
+
+def blend(p_model: float, implied: float, cfg: dict) -> float:
+    """Probabilidad final cuando hay cuota de mercado.
+
+    Con los picks reales del 1 al 3 de diciembre (381 con cuota de DraftKings), la cuota predijo
+    mejor que el modelo (log-loss 0,483 frente a 0,494) y, combinadas, el mercado pesó ~90%.
+    Se usa 80% mercado / 20% modelo (en escala logit), quitando el margen de la casa. Cuando haya
+    más días guardados en data/odds/ se podrá reajustar con todas las líneas, no solo las elegidas.
+    """
+    mc = cfg.get("mercado_props", {})
+    z = (mc.get("constante", -0.15) + mc.get("peso_modelo", 0.2) * _logit(p_model)
+         + mc.get("peso_mercado", 0.8) * _logit(implied))
+    return _sig(z)
 
 
 def price(mkt: dict, player_id: str, stat: str, line: float) -> tuple[float, str] | None:

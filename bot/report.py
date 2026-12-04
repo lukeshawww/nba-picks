@@ -29,8 +29,15 @@ def _odds(p) -> str:
     return "—" if not p else f"{1 / p:.2f}"
 
 
+def _group_game_picks(gp: list[dict]) -> dict:
+    out: dict[str, dict[str, list]] = {}
+    for p in gp:
+        out.setdefault(p["game_id"], {"seguro": [], "valor": [], "alto": []}).setdefault(p.get("tier", "seguro"), []).append(p)
+    return out
+
+
 def render(out_dir: Path, day: str, generated: str, slate, game_info, ctx, player_picks, cfg, record, next_day,
-           combinada=None, banca=None, modo="normal"):
+           combinada=None, banca=None, modo="normal", game_picks=None):
     env = Environment(loader=FileSystemLoader(TEMPLATES), autoescape=select_autoescape(["html", "j2"]))
     env.filters["pct"] = _pct
     env.filters["odds"] = _odds
@@ -49,7 +56,8 @@ def render(out_dir: Path, day: str, generated: str, slate, game_info, ctx, playe
                       n_seguro=sum(1 for p in player_picks if p.get("tier") == "seguro"),
                       n_valor=sum(1 for p in player_picks if p.get("tier") == "valor"),
                       n_alto=sum(1 for p in player_picks if p.get("tier") == "alto"), stats=stats, stat_names=names,
-                      cfg=cfg, rec=record, next_day=next_day, combo=combinada, banca=banca or {}, modo=modo)
+                      cfg=cfg, rec=record, next_day=next_day, combo=combinada, banca=banca or {}, modo=modo,
+                      gpicks=_group_game_picks(game_picks or []))
     out_dir.mkdir(parents=True, exist_ok=True)
     # fragmento (para vista previa) + documento completo (para GitHub Pages)
     (out_dir / "fragment.html").write_text(body, encoding="utf-8")

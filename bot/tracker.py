@@ -125,7 +125,7 @@ def grade(games: pd.DataFrame, players: pd.DataFrame, today: str) -> pd.DataFram
                 elif gp["market"] == "under":
                     res, real = int(total < gp["line"]), int(total)
             new.append({"date": day, "game_id": gp["game_id"], "partido": gp.get("matchup", ""), "tipo": "partido",
-                        "nivel": "partido",
+                        "nivel": "partido" if gp.get("tier", "seguro") == "seguro" else f"partido_{gp['tier']}",
                         "mercado": {"ganador": "Ganador", "over": "Total (más de)", "under": "Total (menos de)"}[gp["market"]],
                         "seleccion": gp["label"], "prob": gp["prob"], "resultado": res, "real": real})
 
@@ -135,7 +135,8 @@ def grade(games: pd.DataFrame, players: pd.DataFrame, today: str) -> pd.DataFram
     return hist
 
 
-NIVELES = [("seguro", "Bajos"), ("valor", "Valor"), ("alto", "Altos"), ("partido", "Partido"), ("combinada", "Combinada")]
+NIVELES = [("seguro", "Bajos"), ("valor", "Valor"), ("alto", "Altos"), ("partido", "Partido bajos"),
+           ("partido_valor", "Partido valor"), ("partido_alto", "Partido altos"), ("combinada", "Combinada")]
 VENTANAS = [(1, "Último día"), (3, "Últimos 3 días"), (7, "Últimos 7 días"), (14, "Últimos 14 días"),
             (30, "Últimos 30 días"), (None, "Toda la temporada")]
 

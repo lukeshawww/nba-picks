@@ -18,6 +18,15 @@ recalibrar_cada_dias = 7
 # que la estimación de la web, ajusta este número.
 recorte = 0.20
 
+[mercado_props]
+# Con cuota real de DraftKings, la probabilidad final es una mezcla de modelo y mercado (escala logit).
+# Con los resultados reales del 1 al 3/12, el mercado predijo mejor que el modelo.
+usar = true
+peso_modelo = 0.2
+peso_mercado = 0.8
+# quita el margen de la casa a la cuota (probabilidad implícita algo inflada)
+constante = -0.15
+
 [filtros_jugadores]
 # Partidos mínimos jugados esta temporada para analizar a un jugador
 partidos_minimos = 8
@@ -95,9 +104,9 @@ max_por_jugador = 2
 # Máxima diferencia entre el % histórico (temporada) y la probabilidad. Evita líneas tipo 10/10
 # con el modelo en contra, que la casa paga a ~1,05 aunque su probabilidad real sea ~75%.
 max_desacuerdo = 0.10
-# Con cuota real de DraftKings: descartar si mi probabilidad x cuota - 1 es peor que esto
-# (el mercado lo ve bastante más difícil que el modelo)
-ev_minimo = -0.10
+# Con cuota real de DraftKings: descartar si modelo y mercado discrepan más de esto
+# (en los resultados reales, esos picks fallaban bastante más)
+max_desacuerdo_mercado = 0.08
 # Corrección manual (solo se usa si no existe data/calibration.json)
 ajuste_over = 0.03
 
@@ -112,7 +121,7 @@ acierto_minimo_temporada = 0.4
 max_por_partido = 10
 max_por_jugador = 2
 max_desacuerdo = 0.10
-ev_minimo = -0.12
+max_desacuerdo_mercado = 0.10
 ajuste_over = 0.0
 
 [combinada]
@@ -121,6 +130,9 @@ ajuste_over = 0.0
 # Las cuotas se multiplican: 1,35 x 1,35 = 1,82. Para cuota 5 suelen hacer falta 5-6 selecciones.
 activa = true
 cuota_objetivo = 6.0
+# Si con los partidos del día no se llega a esta cuota (jornadas de 2-3 partidos), no hay combinada
+# ese día y la banca no apuesta.
+cuota_minima = 4.0
 min_selecciones = 3
 max_selecciones = 8
 

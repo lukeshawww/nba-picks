@@ -14,9 +14,20 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 from . import combo, data, espn, games as games_mod, market, props, report, tracker
+from . import odds as odds_mod
 
 ROOT = Path(__file__).resolve().parent.parent
 ET = ZoneInfo("America/New_York")
+
+
+def _american_to_dec(a) -> float | None:
+    try:
+        a = float(str(a).replace("+", ""))
+    except (TypeError, ValueError):
+        return None
+    if a == 0:
+        return None
+    return round(1 + (a / 100 if a > 0 else 100 / -a), 2)
 
 
 def load_config() -> dict:
@@ -145,6 +156,8 @@ def run(day: date | None = None, modo: str = "normal", respaldo: int | None = No
         print("   Cuotas reales de DraftKings (vía ESPN)...")
         mkt = market.fetch(slate)
         print(f"   {len(mkt)} mercados jugador/estadística con cuota")
+        if mkt and modo != "revision":
+            market.save_snapshot(today, mkt)
         player_picks, ctx = props.analyze(players, games, slate, injuries, cfg, today, played_yesterday, market=mkt)
         b2b = {tid: v for c in ctx.values() for tid, v in c["b2b"].items()}
         print("5) Analizando ganador y totales...")
@@ -159,19 +172,39 @@ def run(day: date | None = None, modo: str = "normal", respaldo: int | None = No
 
     game_picks = []
     pmin = cfg["partidos"]["probabilidad_minima_ganador"]
+    rc = odds_mod.recorte(cfg)
     for g in slate:
         gi = game_info[g["game_id"]]
         fav_home = gi["p_home"] >= gi["p_away"]
         p = max(gi["p_home"], gi["p_away"])
         team, tid = (g["home"], g["home_id"]) if fav_home else (g["away"], g["away_id"])
         gi["fav"], gi["fav_p"], gi["is_pick"] = team, p, p >= pmin
+        base = {"game_id": g["game_id"], "matchup": g["matchup"], "start_local": g.get("start_local", "")}
+        # bajos: totales alternativos al ~90% y ganador muy claro
         if p >= pmin:
-            game_picks.append({"game_id": g["game_id"], "matchup": g["matchup"], "market": "ganador",
-                               "team_id": tid, "label": f"Gana {team}", "prob": round(p, 4)})
-        game_picks.append({"game_id": g["game_id"], "matchup": g["matchup"], "market": "over", "line": gi["over_line"],
-                           "label": f"Más de {gi['over_line']} puntos", "prob": round(gi["p_over"], 4)})
-        game_picks.append({"game_id": g["game_id"], "matchup": g["matchup"], "market": "under", "line": gi["under_line"],
-                           "label": f"Menos de {gi['under_line']} puntos", "prob": round(gi["p_under"], 4)})
+            game_picks.append({**base, "tier": "seguro", "market": "ganador", "team_id": tid, "label": f"Gana {team}",
+                               "prob": round(p, 4), "odds": _american_to_dec(g["ml_home" if fav_home else "ml_away"])})
+        for mk, line, pp in (("over", gi["over_line"], gi["p_over"]), ("under", gi["under_line"], gi["p_under"])):
+            game_picks.append({**base, "tier": "seguro", "market": mk, "line": line, "prob": round(pp, 4),
+                               "label": f"{'Más' if mk == 'over' else 'Menos'} de {line} puntos",
+                               "odds": None, "odds_est": round(odds_mod.book(pp, rc), 2)})
+        # valor y altos: ganador cuando la cuota real (DraftKings) cae en el rango del nivel.
+        # Como mucho un equipo por partido y nivel: el que mejor paga para su probabilidad.
+        for tname, sect in (("valor", "valor"), ("alto", "altos")):
+            tc = cfg.get(sect, {})
+            best = None
+            for side in ("home", "away"):
+                o = _american_to_dec(g.get(f"ml_{side}"))
+                ps = gi["p_home"] if side == "home" else gi["p_away"]
+                if not o or not (tc.get("cuota_min", 9) <= o <= tc.get("cuota_max", 0)):
+                    continue
+                ev = ps * o - 1
+                if ev >= -0.05 and (best is None or ev > best[0]):
+                    best = (ev, side, o, ps)
+            if best:
+                _, side, o, ps = best
+                game_picks.append({**base, "tier": tname, "market": "ganador", "team_id": g[f"{side}_id"],
+                                   "label": f"Gana {g[side]}", "prob": round(ps, 4), "odds": o})
 
     # guardado partido a partido: lo ya empezado no cambia, lo pendiente se actualiza
     started = {g["game_id"] for g in slate if g["status"] != "STATUS_SCHEDULED"}
@@ -186,6 +219,7 @@ def run(day: date | None = None, modo: str = "normal", respaldo: int | None = No
                                            "games": [{"game_id": g["game_id"]} for g in slate],
                                            "game_picks": game_picks, "combinada": combinada}, started)
         player_picks, combinada = saved["props"], saved.get("combinada")
+        game_picks = saved.get("game_picks", game_picks)
         if started:
             print(f"   {len(started)} partidos ya empezados: se mantienen sus picks guardados")
 
@@ -194,7 +228,7 @@ def run(day: date | None = None, modo: str = "normal", respaldo: int | None = No
         out_dir=ROOT / "site", day=today, generated=datetime.now(tz).strftime("%d/%m/%Y %H:%M"),
         slate=slate, game_info=game_info, ctx=ctx, player_picks=player_picks, cfg=cfg,
         record=tracker.summary(hist), next_day=next_day, combinada=combinada,
-        banca=tracker.banca_summary(ledger, cfg, combinada, players), modo=modo,
+        banca=tracker.banca_summary(ledger, cfg, combinada, players), modo=modo, game_picks=game_picks,
     )
     _marcar(modo)
     print(f"   {len(player_picks)} picks de jugador, {sum(1 for g in game_picks if g['market']=='ganador')} de ganador")
