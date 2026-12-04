@@ -170,7 +170,7 @@ def analyze(players: pd.DataFrame, games: pd.DataFrame, slate: list[dict], injur
                 flags = []
                 if inj:
                     flags.append(f"Dudoso: {inj['status']}")
-                if missed:
+                if last2_ids and last2_ids[-1] not in pgames:  # solo si faltó al ÚLTIMO (no al penúltimo)
                     flags.append("No jugó el último partido")
                 if b2b:
                     flags.append("2º partido seguido (back-to-back)")
