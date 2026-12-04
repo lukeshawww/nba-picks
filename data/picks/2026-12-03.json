@@ -1,6 +1,6 @@
 {
  "date": "2026-12-03",
- "generated": "2026-12-03T17:16:39.102654-05:00",
+ "generated": "2026-12-03T20:15:14.844835-05:00",
  "props": [
   {
    "tier": "seguro",
@@ -548,278 +548,6 @@
    "odds_src": null,
    "odds_book": 1.03,
    "matchup": "CLE @ CHI"
-  },
-  {
-   "tier": "seguro",
-   "game_id": "401910089",
-   "player_id": "3995",
-   "player": "Jrue Holiday",
-   "team": "POR",
-   "team_id": "22",
-   "opp": "UTAH",
-   "pos": "G",
-   "stat": "PR",
-   "stat_name": "Pts+Reb",
-   "direction": "over",
-   "line": 10,
-   "label": "10+",
-   "avg10": 18.8,
-   "avgS": 17.7,
-   "proj": 19.4,
-   "min10": 30.3,
-   "last10": [
-    11,
-    14,
-    28,
-    24,
-    22,
-    20,
-    17,
-    16,
-    23,
-    13
-   ],
-   "last10_hit": [
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true
-   ],
-   "flags": [],
-   "h10": 10,
-   "n10": 10,
-   "r10": 1.0,
-   "hS": 21,
-   "nS": 21,
-   "rS": 1.0,
-   "p_emp": 0.9311,
-   "p_model": 0.9441,
-   "prob": 0.961,
-   "last10_games": [
-    {
-     "date": "13/11",
-     "opp": "SAC",
-     "home": 0,
-     "min": 27,
-     "v": 11
-    },
-    {
-     "date": "16/11",
-     "opp": "MIN",
-     "home": 0,
-     "min": 25,
-     "v": 14
-    },
-    {
-     "date": "17/11",
-     "opp": "MIN",
-     "home": 0,
-     "min": 31,
-     "v": 28
-    },
-    {
-     "date": "19/11",
-     "opp": "MIL",
-     "home": 0,
-     "min": 31,
-     "v": 24
-    },
-    {
-     "date": "21/11",
-     "opp": "NY",
-     "home": 0,
-     "min": 31,
-     "v": 22
-    },
-    {
-     "date": "23/11",
-     "opp": "PHI",
-     "home": 0,
-     "min": 28,
-     "v": 20
-    },
-    {
-     "date": "25/11",
-     "opp": "SA",
-     "home": 1,
-     "min": 32,
-     "v": 17
-    },
-    {
-     "date": "27/11",
-     "opp": "GS",
-     "home": 1,
-     "min": 34,
-     "v": 16
-    },
-    {
-     "date": "29/11",
-     "opp": "NO",
-     "home": 1,
-     "min": 34,
-     "v": 23
-    },
-    {
-     "date": "01/12",
-     "opp": "MIN",
-     "home": 1,
-     "min": 30,
-     "v": 13
-    }
-   ],
-   "avg5": 17.8,
-   "min5": 31.6,
-   "proj_min": 31.1,
-   "opp_factor": 1.008,
-   "b2b": false,
-   "key_out": [],
-   "starter_share": 0.1,
-   "odds_mkt": 1.06,
-   "odds_src": "exacta",
-   "odds_book": 1.06,
-   "matchup": "UTAH @ POR"
-  },
-  {
-   "tier": "seguro",
-   "game_id": "401910089",
-   "player_id": "4683021",
-   "player": "Deni Avdija",
-   "team": "POR",
-   "team_id": "22",
-   "opp": "UTAH",
-   "pos": "F",
-   "stat": "PA",
-   "stat_name": "Pts+Ast",
-   "direction": "over",
-   "line": 15,
-   "label": "15+",
-   "avg10": 30.5,
-   "avgS": 29.6,
-   "proj": 28.7,
-   "min10": 32.3,
-   "last10": [
-    32,
-    34,
-    38,
-    31,
-    25,
-    38,
-    40,
-    33,
-    7,
-    27
-   ],
-   "last10_hit": [
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    false,
-    true
-   ],
-   "flags": [],
-   "h10": 9,
-   "n10": 10,
-   "r10": 0.9,
-   "hS": 18,
-   "nS": 19,
-   "rS": 0.9474,
-   "p_emp": 0.8599,
-   "p_model": 0.9343,
-   "prob": 0.9583,
-   "last10_games": [
-    {
-     "date": "10/11",
-     "opp": "OKC",
-     "home": 1,
-     "min": 34,
-     "v": 32
-    },
-    {
-     "date": "11/11",
-     "opp": "OKC",
-     "home": 1,
-     "min": 35,
-     "v": 34
-    },
-    {
-     "date": "13/11",
-     "opp": "SAC",
-     "home": 0,
-     "min": 35,
-     "v": 38
-    },
-    {
-     "date": "16/11",
-     "opp": "MIN",
-     "home": 0,
-     "min": 30,
-     "v": 31
-    },
-    {
-     "date": "21/11",
-     "opp": "NY",
-     "home": 0,
-     "min": 36,
-     "v": 25
-    },
-    {
-     "date": "23/11",
-     "opp": "PHI",
-     "home": 0,
-     "min": 30,
-     "v": 38
-    },
-    {
-     "date": "25/11",
-     "opp": "SA",
-     "home": 1,
-     "min": 36,
-     "v": 40
-    },
-    {
-     "date": "27/11",
-     "opp": "GS",
-     "home": 1,
-     "min": 37,
-     "v": 33
-    },
-    {
-     "date": "29/11",
-     "opp": "NO",
-     "home": 1,
-     "min": 15,
-     "v": 7
-    },
-    {
-     "date": "01/12",
-     "opp": "MIN",
-     "home": 1,
-     "min": 35,
-     "v": 27
-    }
-   ],
-   "avg5": 29.0,
-   "min5": 30.6,
-   "proj_min": 31.3,
-   "opp_factor": 0.999,
-   "b2b": false,
-   "key_out": [],
-   "starter_share": 1.0,
-   "odds_mkt": null,
-   "odds_src": null,
-   "odds_book": 1.03,
-   "matchup": "UTAH @ POR"
   },
   {
    "tier": "seguro",
@@ -1636,142 +1364,6 @@
    "odds_src": null,
    "odds_book": 1.04,
    "matchup": "CLE @ CHI"
-  },
-  {
-   "tier": "seguro",
-   "game_id": "401910089",
-   "player_id": "3995",
-   "player": "Jrue Holiday",
-   "team": "POR",
-   "team_id": "22",
-   "opp": "UTAH",
-   "pos": "G",
-   "stat": "PA",
-   "stat_name": "Pts+Ast",
-   "direction": "over",
-   "line": 10,
-   "label": "10+",
-   "avg10": 19.9,
-   "avgS": 18.5,
-   "proj": 20.3,
-   "min10": 30.3,
-   "last10": [
-    11,
-    13,
-    29,
-    29,
-    20,
-    23,
-    18,
-    18,
-    20,
-    18
-   ],
-   "last10_hit": [
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true
-   ],
-   "flags": [],
-   "h10": 10,
-   "n10": 10,
-   "r10": 1.0,
-   "hS": 20,
-   "nS": 21,
-   "rS": 0.9524,
-   "p_emp": 0.9094,
-   "p_model": 0.9496,
-   "prob": 0.9514,
-   "last10_games": [
-    {
-     "date": "13/11",
-     "opp": "SAC",
-     "home": 0,
-     "min": 27,
-     "v": 11
-    },
-    {
-     "date": "16/11",
-     "opp": "MIN",
-     "home": 0,
-     "min": 25,
-     "v": 13
-    },
-    {
-     "date": "17/11",
-     "opp": "MIN",
-     "home": 0,
-     "min": 31,
-     "v": 29
-    },
-    {
-     "date": "19/11",
-     "opp": "MIL",
-     "home": 0,
-     "min": 31,
-     "v": 29
-    },
-    {
-     "date": "21/11",
-     "opp": "NY",
-     "home": 0,
-     "min": 31,
-     "v": 20
-    },
-    {
-     "date": "23/11",
-     "opp": "PHI",
-     "home": 0,
-     "min": 28,
-     "v": 23
-    },
-    {
-     "date": "25/11",
-     "opp": "SA",
-     "home": 1,
-     "min": 32,
-     "v": 18
-    },
-    {
-     "date": "27/11",
-     "opp": "GS",
-     "home": 1,
-     "min": 34,
-     "v": 18
-    },
-    {
-     "date": "29/11",
-     "opp": "NO",
-     "home": 1,
-     "min": 34,
-     "v": 20
-    },
-    {
-     "date": "01/12",
-     "opp": "MIN",
-     "home": 1,
-     "min": 30,
-     "v": 18
-    }
-   ],
-   "avg5": 19.4,
-   "min5": 31.6,
-   "proj_min": 31.1,
-   "opp_factor": 0.999,
-   "b2b": false,
-   "key_out": [],
-   "starter_share": 0.1,
-   "odds_mkt": 1.04,
-   "odds_src": "exacta",
-   "odds_book": 1.04,
-   "matchup": "UTAH @ POR"
   },
   {
    "tier": "seguro",
@@ -3139,146 +2731,6 @@
   },
   {
    "tier": "seguro",
-   "game_id": "401910089",
-   "player_id": "4873138",
-   "player": "Ace Bailey",
-   "team": "UTAH",
-   "team_id": "26",
-   "opp": "POR",
-   "pos": "G",
-   "stat": "PR",
-   "stat_name": "Pts+Reb",
-   "direction": "over",
-   "line": 10,
-   "label": "10+",
-   "avg10": 19.7,
-   "avgS": 19.9,
-   "proj": 20.2,
-   "min10": 29.7,
-   "last10": [
-    24,
-    15,
-    6,
-    27,
-    14,
-    21,
-    23,
-    11,
-    24,
-    32
-   ],
-   "last10_hit": [
-    true,
-    true,
-    false,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true
-   ],
-   "flags": [
-    "Sin Svi Mykhailiuk"
-   ],
-   "h10": 9,
-   "n10": 10,
-   "r10": 0.9,
-   "hS": 20,
-   "nS": 22,
-   "rS": 0.9091,
-   "p_emp": 0.8537,
-   "p_model": 0.9169,
-   "prob": 0.9314,
-   "last10_games": [
-    {
-     "date": "13/11",
-     "opp": "HOU",
-     "home": 0,
-     "min": 35,
-     "v": 24
-    },
-    {
-     "date": "15/11",
-     "opp": "SA",
-     "home": 1,
-     "min": 30,
-     "v": 15
-    },
-    {
-     "date": "17/11",
-     "opp": "LAC",
-     "home": 0,
-     "min": 23,
-     "v": 6
-    },
-    {
-     "date": "18/11",
-     "opp": "LAL",
-     "home": 0,
-     "min": 27,
-     "v": 27
-    },
-    {
-     "date": "20/11",
-     "opp": "PHX",
-     "home": 1,
-     "min": 24,
-     "v": 14
-    },
-    {
-     "date": "22/11",
-     "opp": "DAL",
-     "home": 1,
-     "min": 33,
-     "v": 21
-    },
-    {
-     "date": "23/11",
-     "opp": "LAL",
-     "home": 0,
-     "min": 33,
-     "v": 23
-    },
-    {
-     "date": "27/11",
-     "opp": "DEN",
-     "home": 1,
-     "min": 24,
-     "v": 11
-    },
-    {
-     "date": "29/11",
-     "opp": "PHX",
-     "home": 1,
-     "min": 34,
-     "v": 24
-    },
-    {
-     "date": "01/12",
-     "opp": "GS",
-     "home": 0,
-     "min": 34,
-     "v": 32
-    }
-   ],
-   "avg5": 22.2,
-   "min5": 31.6,
-   "proj_min": 30.8,
-   "opp_factor": 0.988,
-   "b2b": false,
-   "key_out": [
-    "Svi Mykhailiuk"
-   ],
-   "starter_share": 1.0,
-   "odds_mkt": 1.03,
-   "odds_src": "exacta",
-   "odds_book": 1.03,
-   "matchup": "UTAH @ POR"
-  },
-  {
-   "tier": "seguro",
    "game_id": "401910087",
    "player_id": "4397189",
    "player": "Jalen Smith",
@@ -3820,1102 +3272,6 @@
    "odds_src": "exacta",
    "odds_book": 1.1,
    "matchup": "WSH @ MIA"
-  },
-  {
-   "tier": "seguro",
-   "game_id": "401910089",
-   "player_id": "4683021",
-   "player": "Deni Avdija",
-   "team": "POR",
-   "team_id": "22",
-   "opp": "UTAH",
-   "pos": "F",
-   "stat": "PR",
-   "stat_name": "Pts+Reb",
-   "direction": "over",
-   "line": 20,
-   "label": "20+",
-   "avg10": 32.6,
-   "avgS": 30.8,
-   "proj": 30.5,
-   "min10": 32.3,
-   "last10": [
-    30,
-    31,
-    40,
-    35,
-    29,
-    34,
-    45,
-    33,
-    14,
-    35
-   ],
-   "last10_hit": [
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    false,
-    true
-   ],
-   "flags": [],
-   "h10": 9,
-   "n10": 10,
-   "r10": 0.9,
-   "hS": 17,
-   "nS": 19,
-   "rS": 0.8947,
-   "p_emp": 0.8194,
-   "p_model": 0.9036,
-   "prob": 0.9267,
-   "last10_games": [
-    {
-     "date": "10/11",
-     "opp": "OKC",
-     "home": 1,
-     "min": 34,
-     "v": 30
-    },
-    {
-     "date": "11/11",
-     "opp": "OKC",
-     "home": 1,
-     "min": 35,
-     "v": 31
-    },
-    {
-     "date": "13/11",
-     "opp": "SAC",
-     "home": 0,
-     "min": 35,
-     "v": 40
-    },
-    {
-     "date": "16/11",
-     "opp": "MIN",
-     "home": 0,
-     "min": 30,
-     "v": 35
-    },
-    {
-     "date": "21/11",
-     "opp": "NY",
-     "home": 0,
-     "min": 36,
-     "v": 29
-    },
-    {
-     "date": "23/11",
-     "opp": "PHI",
-     "home": 0,
-     "min": 30,
-     "v": 34
-    },
-    {
-     "date": "25/11",
-     "opp": "SA",
-     "home": 1,
-     "min": 36,
-     "v": 45
-    },
-    {
-     "date": "27/11",
-     "opp": "GS",
-     "home": 1,
-     "min": 37,
-     "v": 33
-    },
-    {
-     "date": "29/11",
-     "opp": "NO",
-     "home": 1,
-     "min": 15,
-     "v": 14
-    },
-    {
-     "date": "01/12",
-     "opp": "MIN",
-     "home": 1,
-     "min": 35,
-     "v": 35
-    }
-   ],
-   "avg5": 32.2,
-   "min5": 30.6,
-   "proj_min": 31.3,
-   "opp_factor": 1.008,
-   "b2b": false,
-   "key_out": [],
-   "starter_share": 1.0,
-   "odds_mkt": null,
-   "odds_src": null,
-   "odds_book": 1.06,
-   "matchup": "UTAH @ POR"
-  },
-  {
-   "tier": "seguro",
-   "game_id": "401910089",
-   "player_id": "5105565",
-   "player": "Donovan Clingan",
-   "team": "POR",
-   "team_id": "22",
-   "opp": "UTAH",
-   "pos": "C",
-   "stat": "REB",
-   "stat_name": "Rebotes",
-   "direction": "over",
-   "line": 7,
-   "label": "7+",
-   "avg10": 12.3,
-   "avgS": 11.3,
-   "proj": 12.5,
-   "min10": 29.0,
-   "last10": [
-    11,
-    10,
-    12,
-    13,
-    13,
-    18,
-    8,
-    12,
-    13,
-    13
-   ],
-   "last10_hit": [
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true
-   ],
-   "flags": [],
-   "h10": 10,
-   "n10": 10,
-   "r10": 1.0,
-   "hS": 20,
-   "nS": 21,
-   "rS": 0.9524,
-   "p_emp": 0.8967,
-   "p_model": 0.9262,
-   "prob": 0.9248,
-   "last10_games": [
-    {
-     "date": "13/11",
-     "opp": "SAC",
-     "home": 0,
-     "min": 27,
-     "v": 11
-    },
-    {
-     "date": "16/11",
-     "opp": "MIN",
-     "home": 0,
-     "min": 22,
-     "v": 10
-    },
-    {
-     "date": "17/11",
-     "opp": "MIN",
-     "home": 0,
-     "min": 32,
-     "v": 12
-    },
-    {
-     "date": "19/11",
-     "opp": "MIL",
-     "home": 0,
-     "min": 26,
-     "v": 13
-    },
-    {
-     "date": "21/11",
-     "opp": "NY",
-     "home": 0,
-     "min": 31,
-     "v": 13
-    },
-    {
-     "date": "23/11",
-     "opp": "PHI",
-     "home": 0,
-     "min": 29,
-     "v": 18
-    },
-    {
-     "date": "25/11",
-     "opp": "SA",
-     "home": 1,
-     "min": 21,
-     "v": 8
-    },
-    {
-     "date": "27/11",
-     "opp": "GS",
-     "home": 1,
-     "min": 31,
-     "v": 12
-    },
-    {
-     "date": "29/11",
-     "opp": "NO",
-     "home": 1,
-     "min": 36,
-     "v": 13
-    },
-    {
-     "date": "01/12",
-     "opp": "MIN",
-     "home": 1,
-     "min": 35,
-     "v": 13
-    }
-   ],
-   "avg5": 12.8,
-   "min5": 30.4,
-   "proj_min": 29.8,
-   "opp_factor": 1.004,
-   "b2b": false,
-   "key_out": [],
-   "starter_share": 1.0,
-   "odds_mkt": 1.04,
-   "odds_src": "exacta",
-   "odds_book": 1.04,
-   "matchup": "UTAH @ POR"
-  },
-  {
-   "tier": "seguro",
-   "game_id": "401910089",
-   "player_id": "5041955",
-   "player": "Darryn Peterson",
-   "team": "UTAH",
-   "team_id": "26",
-   "opp": "POR",
-   "pos": "G",
-   "stat": "PRA",
-   "stat_name": "Pts+Reb+Ast",
-   "direction": "over",
-   "line": 15,
-   "label": "15+",
-   "avg10": 25.4,
-   "avgS": 24.7,
-   "proj": 25.1,
-   "min10": 31.1,
-   "last10": [
-    37,
-    26,
-    20,
-    15,
-    38,
-    14,
-    24,
-    28,
-    24,
-    28
-   ],
-   "last10_hit": [
-    true,
-    true,
-    true,
-    true,
-    true,
-    false,
-    true,
-    true,
-    true,
-    true
-   ],
-   "flags": [
-    "Sin Svi Mykhailiuk"
-   ],
-   "h10": 9,
-   "n10": 10,
-   "r10": 0.9,
-   "hS": 20,
-   "nS": 22,
-   "rS": 0.9091,
-   "p_emp": 0.8564,
-   "p_model": 0.9074,
-   "prob": 0.9222,
-   "last10_games": [
-    {
-     "date": "13/11",
-     "opp": "HOU",
-     "home": 0,
-     "min": 34,
-     "v": 37
-    },
-    {
-     "date": "15/11",
-     "opp": "SA",
-     "home": 1,
-     "min": 34,
-     "v": 26
-    },
-    {
-     "date": "17/11",
-     "opp": "LAC",
-     "home": 0,
-     "min": 31,
-     "v": 20
-    },
-    {
-     "date": "18/11",
-     "opp": "LAL",
-     "home": 0,
-     "min": 19,
-     "v": 15
-    },
-    {
-     "date": "20/11",
-     "opp": "PHX",
-     "home": 1,
-     "min": 32,
-     "v": 38
-    },
-    {
-     "date": "22/11",
-     "opp": "DAL",
-     "home": 1,
-     "min": 25,
-     "v": 14
-    },
-    {
-     "date": "23/11",
-     "opp": "LAL",
-     "home": 0,
-     "min": 29,
-     "v": 24
-    },
-    {
-     "date": "27/11",
-     "opp": "DEN",
-     "home": 1,
-     "min": 34,
-     "v": 28
-    },
-    {
-     "date": "29/11",
-     "opp": "PHX",
-     "home": 1,
-     "min": 33,
-     "v": 24
-    },
-    {
-     "date": "01/12",
-     "opp": "GS",
-     "home": 0,
-     "min": 40,
-     "v": 28
-    }
-   ],
-   "avg5": 23.6,
-   "min5": 32.2,
-   "proj_min": 31.8,
-   "opp_factor": 0.98,
-   "b2b": false,
-   "key_out": [
-    "Svi Mykhailiuk"
-   ],
-   "starter_share": 1.0,
-   "odds_mkt": 1.03,
-   "odds_src": "exacta",
-   "odds_book": 1.03,
-   "matchup": "UTAH @ POR"
-  },
-  {
-   "tier": "seguro",
-   "game_id": "401910089",
-   "player_id": "5105565",
-   "player": "Donovan Clingan",
-   "team": "POR",
-   "team_id": "22",
-   "opp": "UTAH",
-   "pos": "C",
-   "stat": "PRA",
-   "stat_name": "Pts+Reb+Ast",
-   "direction": "over",
-   "line": 15,
-   "label": "15+",
-   "avg10": 27.3,
-   "avgS": 25.0,
-   "proj": 27.4,
-   "min10": 29.0,
-   "last10": [
-    26,
-    21,
-    29,
-    22,
-    39,
-    38,
-    15,
-    24,
-    26,
-    33
-   ],
-   "last10_hit": [
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true
-   ],
-   "flags": [],
-   "h10": 10,
-   "n10": 10,
-   "r10": 1.0,
-   "hS": 19,
-   "nS": 21,
-   "rS": 0.9048,
-   "p_emp": 0.8694,
-   "p_model": 0.9227,
-   "prob": 0.921,
-   "last10_games": [
-    {
-     "date": "13/11",
-     "opp": "SAC",
-     "home": 0,
-     "min": 27,
-     "v": 26
-    },
-    {
-     "date": "16/11",
-     "opp": "MIN",
-     "home": 0,
-     "min": 22,
-     "v": 21
-    },
-    {
-     "date": "17/11",
-     "opp": "MIN",
-     "home": 0,
-     "min": 32,
-     "v": 29
-    },
-    {
-     "date": "19/11",
-     "opp": "MIL",
-     "home": 0,
-     "min": 26,
-     "v": 22
-    },
-    {
-     "date": "21/11",
-     "opp": "NY",
-     "home": 0,
-     "min": 31,
-     "v": 39
-    },
-    {
-     "date": "23/11",
-     "opp": "PHI",
-     "home": 0,
-     "min": 29,
-     "v": 38
-    },
-    {
-     "date": "25/11",
-     "opp": "SA",
-     "home": 1,
-     "min": 21,
-     "v": 15
-    },
-    {
-     "date": "27/11",
-     "opp": "GS",
-     "home": 1,
-     "min": 31,
-     "v": 24
-    },
-    {
-     "date": "29/11",
-     "opp": "NO",
-     "home": 1,
-     "min": 36,
-     "v": 26
-    },
-    {
-     "date": "01/12",
-     "opp": "MIN",
-     "home": 1,
-     "min": 35,
-     "v": 33
-    }
-   ],
-   "avg5": 27.2,
-   "min5": 30.4,
-   "proj_min": 29.8,
-   "opp_factor": 1.0,
-   "b2b": false,
-   "key_out": [],
-   "starter_share": 1.0,
-   "odds_mkt": 1.02,
-   "odds_src": "exacta",
-   "odds_book": 1.02,
-   "matchup": "UTAH @ POR"
-  },
-  {
-   "tier": "seguro",
-   "game_id": "401910089",
-   "player_id": "5105565",
-   "player": "Donovan Clingan",
-   "team": "POR",
-   "team_id": "22",
-   "opp": "UTAH",
-   "pos": "C",
-   "stat": "PR",
-   "stat_name": "Pts+Reb",
-   "direction": "over",
-   "line": 15,
-   "label": "15+",
-   "avg10": 24.5,
-   "avgS": 22.8,
-   "proj": 25.1,
-   "min10": 29.0,
-   "last10": [
-    24,
-    20,
-    24,
-    20,
-    35,
-    33,
-    13,
-    22,
-    24,
-    30
-   ],
-   "last10_hit": [
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    false,
-    true,
-    true,
-    true
-   ],
-   "flags": [],
-   "h10": 9,
-   "n10": 10,
-   "r10": 0.9,
-   "hS": 18,
-   "nS": 21,
-   "rS": 0.8571,
-   "p_emp": 0.8115,
-   "p_model": 0.9015,
-   "prob": 0.9131,
-   "last10_games": [
-    {
-     "date": "13/11",
-     "opp": "SAC",
-     "home": 0,
-     "min": 27,
-     "v": 24
-    },
-    {
-     "date": "16/11",
-     "opp": "MIN",
-     "home": 0,
-     "min": 22,
-     "v": 20
-    },
-    {
-     "date": "17/11",
-     "opp": "MIN",
-     "home": 0,
-     "min": 32,
-     "v": 24
-    },
-    {
-     "date": "19/11",
-     "opp": "MIL",
-     "home": 0,
-     "min": 26,
-     "v": 20
-    },
-    {
-     "date": "21/11",
-     "opp": "NY",
-     "home": 0,
-     "min": 31,
-     "v": 35
-    },
-    {
-     "date": "23/11",
-     "opp": "PHI",
-     "home": 0,
-     "min": 29,
-     "v": 33
-    },
-    {
-     "date": "25/11",
-     "opp": "SA",
-     "home": 1,
-     "min": 21,
-     "v": 13
-    },
-    {
-     "date": "27/11",
-     "opp": "GS",
-     "home": 1,
-     "min": 31,
-     "v": 22
-    },
-    {
-     "date": "29/11",
-     "opp": "NO",
-     "home": 1,
-     "min": 36,
-     "v": 24
-    },
-    {
-     "date": "01/12",
-     "opp": "MIN",
-     "home": 1,
-     "min": 35,
-     "v": 30
-    }
-   ],
-   "avg5": 24.4,
-   "min5": 30.4,
-   "proj_min": 29.8,
-   "opp_factor": 1.008,
-   "b2b": false,
-   "key_out": [],
-   "starter_share": 1.0,
-   "odds_mkt": 1.06,
-   "odds_src": "exacta",
-   "odds_book": 1.06,
-   "matchup": "UTAH @ POR"
-  },
-  {
-   "tier": "seguro",
-   "game_id": "401910089",
-   "player_id": "4683021",
-   "player": "Deni Avdija",
-   "team": "POR",
-   "team_id": "22",
-   "opp": "UTAH",
-   "pos": "F",
-   "stat": "PTS",
-   "stat_name": "Puntos",
-   "direction": "over",
-   "line": 15,
-   "label": "15+",
-   "avg10": 25.0,
-   "avgS": 23.7,
-   "proj": 23.3,
-   "min10": 32.3,
-   "last10": [
-    24,
-    28,
-    34,
-    27,
-    20,
-    31,
-    33,
-    26,
-    7,
-    20
-   ],
-   "last10_hit": [
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    false,
-    true
-   ],
-   "flags": [],
-   "h10": 9,
-   "n10": 10,
-   "r10": 0.9,
-   "hS": 18,
-   "nS": 19,
-   "rS": 0.9474,
-   "p_emp": 0.8599,
-   "p_model": 0.8724,
-   "prob": 0.9115,
-   "last10_games": [
-    {
-     "date": "10/11",
-     "opp": "OKC",
-     "home": 1,
-     "min": 34,
-     "v": 24
-    },
-    {
-     "date": "11/11",
-     "opp": "OKC",
-     "home": 1,
-     "min": 35,
-     "v": 28
-    },
-    {
-     "date": "13/11",
-     "opp": "SAC",
-     "home": 0,
-     "min": 35,
-     "v": 34
-    },
-    {
-     "date": "16/11",
-     "opp": "MIN",
-     "home": 0,
-     "min": 30,
-     "v": 27
-    },
-    {
-     "date": "21/11",
-     "opp": "NY",
-     "home": 0,
-     "min": 36,
-     "v": 20
-    },
-    {
-     "date": "23/11",
-     "opp": "PHI",
-     "home": 0,
-     "min": 30,
-     "v": 31
-    },
-    {
-     "date": "25/11",
-     "opp": "SA",
-     "home": 1,
-     "min": 36,
-     "v": 33
-    },
-    {
-     "date": "27/11",
-     "opp": "GS",
-     "home": 1,
-     "min": 37,
-     "v": 26
-    },
-    {
-     "date": "29/11",
-     "opp": "NO",
-     "home": 1,
-     "min": 15,
-     "v": 7
-    },
-    {
-     "date": "01/12",
-     "opp": "MIN",
-     "home": 1,
-     "min": 35,
-     "v": 20
-    }
-   ],
-   "avg5": 23.4,
-   "min5": 30.6,
-   "proj_min": 31.3,
-   "opp_factor": 1.01,
-   "b2b": false,
-   "key_out": [],
-   "starter_share": 1.0,
-   "odds_mkt": 1.08,
-   "odds_src": "exacta",
-   "odds_book": 1.08,
-   "matchup": "UTAH @ POR"
-  },
-  {
-   "tier": "seguro",
-   "game_id": "401910089",
-   "player_id": "3995",
-   "player": "Jrue Holiday",
-   "team": "POR",
-   "team_id": "22",
-   "opp": "UTAH",
-   "pos": "G",
-   "stat": "PRA",
-   "stat_name": "Pts+Reb+Ast",
-   "direction": "over",
-   "line": 15,
-   "label": "15+",
-   "avg10": 24.2,
-   "avgS": 22.3,
-   "proj": 24.4,
-   "min10": 30.3,
-   "last10": [
-    16,
-    17,
-    34,
-    31,
-    29,
-    25,
-    24,
-    22,
-    23,
-    21
-   ],
-   "last10_hit": [
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true
-   ],
-   "flags": [],
-   "h10": 10,
-   "n10": 10,
-   "r10": 1.0,
-   "hS": 18,
-   "nS": 21,
-   "rS": 0.8571,
-   "p_emp": 0.8385,
-   "p_model": 0.9118,
-   "prob": 0.9035,
-   "last10_games": [
-    {
-     "date": "13/11",
-     "opp": "SAC",
-     "home": 0,
-     "min": 27,
-     "v": 16
-    },
-    {
-     "date": "16/11",
-     "opp": "MIN",
-     "home": 0,
-     "min": 25,
-     "v": 17
-    },
-    {
-     "date": "17/11",
-     "opp": "MIN",
-     "home": 0,
-     "min": 31,
-     "v": 34
-    },
-    {
-     "date": "19/11",
-     "opp": "MIL",
-     "home": 0,
-     "min": 31,
-     "v": 31
-    },
-    {
-     "date": "21/11",
-     "opp": "NY",
-     "home": 0,
-     "min": 31,
-     "v": 29
-    },
-    {
-     "date": "23/11",
-     "opp": "PHI",
-     "home": 0,
-     "min": 28,
-     "v": 25
-    },
-    {
-     "date": "25/11",
-     "opp": "SA",
-     "home": 1,
-     "min": 32,
-     "v": 24
-    },
-    {
-     "date": "27/11",
-     "opp": "GS",
-     "home": 1,
-     "min": 34,
-     "v": 22
-    },
-    {
-     "date": "29/11",
-     "opp": "NO",
-     "home": 1,
-     "min": 34,
-     "v": 23
-    },
-    {
-     "date": "01/12",
-     "opp": "MIN",
-     "home": 1,
-     "min": 30,
-     "v": 21
-    }
-   ],
-   "avg5": 23.0,
-   "min5": 31.6,
-   "proj_min": 31.1,
-   "opp_factor": 1.0,
-   "b2b": false,
-   "key_out": [],
-   "starter_share": 0.1,
-   "odds_mkt": null,
-   "odds_src": null,
-   "odds_book": 1.09,
-   "matchup": "UTAH @ POR"
-  },
-  {
-   "tier": "seguro",
-   "game_id": "401910089",
-   "player_id": "4873138",
-   "player": "Ace Bailey",
-   "team": "UTAH",
-   "team_id": "26",
-   "opp": "POR",
-   "pos": "G",
-   "stat": "REB",
-   "stat_name": "Rebotes",
-   "direction": "over",
-   "line": 3,
-   "label": "3+",
-   "avg10": 5.2,
-   "avgS": 6.0,
-   "proj": 5.7,
-   "min10": 29.7,
-   "last10": [
-    3,
-    8,
-    1,
-    8,
-    7,
-    5,
-    5,
-    3,
-    6,
-    6
-   ],
-   "last10_hit": [
-    true,
-    true,
-    false,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true
-   ],
-   "flags": [
-    "Sin Svi Mykhailiuk"
-   ],
-   "h10": 9,
-   "n10": 10,
-   "r10": 0.9,
-   "hS": 20,
-   "nS": 22,
-   "rS": 0.9091,
-   "p_emp": 0.8537,
-   "p_model": 0.895,
-   "prob": 0.8996,
-   "last10_games": [
-    {
-     "date": "13/11",
-     "opp": "HOU",
-     "home": 0,
-     "min": 35,
-     "v": 3
-    },
-    {
-     "date": "15/11",
-     "opp": "SA",
-     "home": 1,
-     "min": 30,
-     "v": 8
-    },
-    {
-     "date": "17/11",
-     "opp": "LAC",
-     "home": 0,
-     "min": 23,
-     "v": 1
-    },
-    {
-     "date": "18/11",
-     "opp": "LAL",
-     "home": 0,
-     "min": 27,
-     "v": 8
-    },
-    {
-     "date": "20/11",
-     "opp": "PHX",
-     "home": 1,
-     "min": 24,
-     "v": 7
-    },
-    {
-     "date": "22/11",
-     "opp": "DAL",
-     "home": 1,
-     "min": 33,
-     "v": 5
-    },
-    {
-     "date": "23/11",
-     "opp": "LAL",
-     "home": 0,
-     "min": 33,
-     "v": 5
-    },
-    {
-     "date": "27/11",
-     "opp": "DEN",
-     "home": 1,
-     "min": 24,
-     "v": 3
-    },
-    {
-     "date": "29/11",
-     "opp": "PHX",
-     "home": 1,
-     "min": 34,
-     "v": 6
-    },
-    {
-     "date": "01/12",
-     "opp": "GS",
-     "home": 0,
-     "min": 34,
-     "v": 6
-    }
-   ],
-   "avg5": 5.0,
-   "min5": 31.6,
-   "proj_min": 30.8,
-   "opp_factor": 0.992,
-   "b2b": false,
-   "key_out": [
-    "Svi Mykhailiuk"
-   ],
-   "starter_share": 1.0,
-   "odds_mkt": 1.08,
-   "odds_src": "exacta",
-   "odds_book": 1.08,
-   "matchup": "UTAH @ POR"
   },
   {
    "tier": "valor",
@@ -6147,146 +4503,6 @@
   },
   {
    "tier": "valor",
-   "game_id": "401910089",
-   "player_id": "4433627",
-   "player": "Keyonte George",
-   "team": "UTAH",
-   "team_id": "26",
-   "opp": "POR",
-   "pos": "G",
-   "stat": "REB",
-   "stat_name": "Rebotes",
-   "direction": "over",
-   "line": 3,
-   "label": "3+",
-   "avg10": 3.3,
-   "avgS": 4.0,
-   "proj": 3.9,
-   "min10": 35.8,
-   "last10": [
-    4,
-    4,
-    2,
-    1,
-    2,
-    5,
-    4,
-    4,
-    3,
-    4
-   ],
-   "last10_hit": [
-    true,
-    true,
-    false,
-    false,
-    false,
-    true,
-    true,
-    true,
-    true,
-    true
-   ],
-   "flags": [
-    "Sin Svi Mykhailiuk"
-   ],
-   "h10": 7,
-   "n10": 10,
-   "r10": 0.7,
-   "hS": 16,
-   "nS": 21,
-   "rS": 0.7619,
-   "p_emp": 0.7294,
-   "p_model": 0.7159,
-   "prob": 0.714,
-   "last10_games": [
-    {
-     "date": "13/11",
-     "opp": "HOU",
-     "home": 0,
-     "min": 38,
-     "v": 4
-    },
-    {
-     "date": "15/11",
-     "opp": "SA",
-     "home": 1,
-     "min": 34,
-     "v": 4
-    },
-    {
-     "date": "17/11",
-     "opp": "LAC",
-     "home": 0,
-     "min": 35,
-     "v": 2
-    },
-    {
-     "date": "18/11",
-     "opp": "LAL",
-     "home": 0,
-     "min": 39,
-     "v": 1
-    },
-    {
-     "date": "20/11",
-     "opp": "PHX",
-     "home": 1,
-     "min": 36,
-     "v": 2
-    },
-    {
-     "date": "22/11",
-     "opp": "DAL",
-     "home": 1,
-     "min": 26,
-     "v": 5
-    },
-    {
-     "date": "23/11",
-     "opp": "LAL",
-     "home": 0,
-     "min": 33,
-     "v": 4
-    },
-    {
-     "date": "27/11",
-     "opp": "DEN",
-     "home": 1,
-     "min": 38,
-     "v": 4
-    },
-    {
-     "date": "29/11",
-     "opp": "PHX",
-     "home": 1,
-     "min": 39,
-     "v": 3
-    },
-    {
-     "date": "01/12",
-     "opp": "GS",
-     "home": 0,
-     "min": 40,
-     "v": 4
-    }
-   ],
-   "avg5": 4.0,
-   "min5": 35.2,
-   "proj_min": 35.4,
-   "opp_factor": 0.992,
-   "b2b": false,
-   "key_out": [
-    "Svi Mykhailiuk"
-   ],
-   "starter_share": 1.0,
-   "odds_mkt": 1.4,
-   "odds_src": "exacta",
-   "odds_book": 1.4,
-   "matchup": "UTAH @ POR"
-  },
-  {
-   "tier": "valor",
    "game_id": "401910087",
    "player_id": "4576087",
    "player": "Peyton Watson",
@@ -6559,142 +4775,6 @@
   },
   {
    "tier": "valor",
-   "game_id": "401910089",
-   "player_id": "3995",
-   "player": "Jrue Holiday",
-   "team": "POR",
-   "team_id": "22",
-   "opp": "UTAH",
-   "pos": "G",
-   "stat": "3PM",
-   "stat_name": "Triples",
-   "direction": "over",
-   "line": 2,
-   "label": "2+",
-   "avg10": 2.2,
-   "avgS": 2.4,
-   "proj": 2.4,
-   "min10": 30.3,
-   "last10": [
-    0,
-    2,
-    5,
-    2,
-    1,
-    4,
-    3,
-    2,
-    2,
-    1
-   ],
-   "last10_hit": [
-    false,
-    true,
-    true,
-    true,
-    false,
-    true,
-    true,
-    true,
-    true,
-    false
-   ],
-   "flags": [],
-   "h10": 7,
-   "n10": 10,
-   "r10": 0.7,
-   "hS": 16,
-   "nS": 21,
-   "rS": 0.7619,
-   "p_emp": 0.7136,
-   "p_model": 0.6711,
-   "prob": 0.6991,
-   "last10_games": [
-    {
-     "date": "13/11",
-     "opp": "SAC",
-     "home": 0,
-     "min": 27,
-     "v": 0
-    },
-    {
-     "date": "16/11",
-     "opp": "MIN",
-     "home": 0,
-     "min": 25,
-     "v": 2
-    },
-    {
-     "date": "17/11",
-     "opp": "MIN",
-     "home": 0,
-     "min": 31,
-     "v": 5
-    },
-    {
-     "date": "19/11",
-     "opp": "MIL",
-     "home": 0,
-     "min": 31,
-     "v": 2
-    },
-    {
-     "date": "21/11",
-     "opp": "NY",
-     "home": 0,
-     "min": 31,
-     "v": 1
-    },
-    {
-     "date": "23/11",
-     "opp": "PHI",
-     "home": 0,
-     "min": 28,
-     "v": 4
-    },
-    {
-     "date": "25/11",
-     "opp": "SA",
-     "home": 1,
-     "min": 32,
-     "v": 3
-    },
-    {
-     "date": "27/11",
-     "opp": "GS",
-     "home": 1,
-     "min": 34,
-     "v": 2
-    },
-    {
-     "date": "29/11",
-     "opp": "NO",
-     "home": 1,
-     "min": 34,
-     "v": 2
-    },
-    {
-     "date": "01/12",
-     "opp": "MIN",
-     "home": 1,
-     "min": 30,
-     "v": 1
-    }
-   ],
-   "avg5": 2.4,
-   "min5": 31.6,
-   "proj_min": 31.1,
-   "opp_factor": 0.962,
-   "b2b": false,
-   "key_out": [],
-   "starter_share": 0.1,
-   "odds_mkt": 1.45,
-   "odds_src": "exacta",
-   "odds_book": 1.45,
-   "matchup": "UTAH @ POR"
-  },
-  {
-   "tier": "valor",
    "game_id": "401910087",
    "player_id": "4711294",
    "player": "Matas Buzelis",
@@ -6964,282 +5044,6 @@
    "odds_src": "exacta",
    "odds_book": 1.47,
    "matchup": "WSH @ MIA"
-  },
-  {
-   "tier": "valor",
-   "game_id": "401910089",
-   "player_id": "4873138",
-   "player": "Ace Bailey",
-   "team": "UTAH",
-   "team_id": "26",
-   "opp": "POR",
-   "pos": "G",
-   "stat": "REB1Q",
-   "stat_name": "Rebotes 1er cuarto",
-   "direction": "over",
-   "line": 1,
-   "label": "1+",
-   "avg10": 1.2,
-   "avgS": 1.5,
-   "proj": 1.3,
-   "min10": 29.7,
-   "last10": [
-    0,
-    1,
-    1,
-    2,
-    4,
-    0,
-    2,
-    1,
-    1,
-    0
-   ],
-   "last10_hit": [
-    false,
-    true,
-    true,
-    true,
-    true,
-    false,
-    true,
-    true,
-    true,
-    false
-   ],
-   "flags": [
-    "Sin Svi Mykhailiuk"
-   ],
-   "h10": 7,
-   "n10": 10,
-   "r10": 0.7,
-   "hS": 16,
-   "nS": 22,
-   "rS": 0.7273,
-   "p_emp": 0.6748,
-   "p_model": 0.6462,
-   "prob": 0.6788,
-   "last10_games": [
-    {
-     "date": "13/11",
-     "opp": "HOU",
-     "home": 0,
-     "min": 35,
-     "v": 0
-    },
-    {
-     "date": "15/11",
-     "opp": "SA",
-     "home": 1,
-     "min": 30,
-     "v": 1
-    },
-    {
-     "date": "17/11",
-     "opp": "LAC",
-     "home": 0,
-     "min": 23,
-     "v": 1
-    },
-    {
-     "date": "18/11",
-     "opp": "LAL",
-     "home": 0,
-     "min": 27,
-     "v": 2
-    },
-    {
-     "date": "20/11",
-     "opp": "PHX",
-     "home": 1,
-     "min": 24,
-     "v": 4
-    },
-    {
-     "date": "22/11",
-     "opp": "DAL",
-     "home": 1,
-     "min": 33,
-     "v": 0
-    },
-    {
-     "date": "23/11",
-     "opp": "LAL",
-     "home": 0,
-     "min": 33,
-     "v": 2
-    },
-    {
-     "date": "27/11",
-     "opp": "DEN",
-     "home": 1,
-     "min": 24,
-     "v": 1
-    },
-    {
-     "date": "29/11",
-     "opp": "PHX",
-     "home": 1,
-     "min": 34,
-     "v": 1
-    },
-    {
-     "date": "01/12",
-     "opp": "GS",
-     "home": 0,
-     "min": 34,
-     "v": 0
-    }
-   ],
-   "avg5": 0.8,
-   "min5": 31.6,
-   "proj_min": 30.8,
-   "opp_factor": 1.009,
-   "b2b": false,
-   "key_out": [
-    "Svi Mykhailiuk"
-   ],
-   "starter_share": 1.0,
-   "odds_mkt": null,
-   "odds_src": null,
-   "odds_book": 1.38,
-   "matchup": "UTAH @ POR"
-  },
-  {
-   "tier": "valor",
-   "game_id": "401910089",
-   "player_id": "5081727",
-   "player": "Sidy Cissoko",
-   "team": "POR",
-   "team_id": "22",
-   "opp": "UTAH",
-   "pos": "G",
-   "stat": "RA",
-   "stat_name": "Reb+Ast",
-   "direction": "over",
-   "line": 5,
-   "label": "5+",
-   "avg10": 5.4,
-   "avgS": 5.5,
-   "proj": 5.7,
-   "min10": 28.5,
-   "last10": [
-    5,
-    7,
-    6,
-    8,
-    3,
-    4,
-    6,
-    5,
-    6,
-    4
-   ],
-   "last10_hit": [
-    true,
-    true,
-    true,
-    true,
-    false,
-    false,
-    true,
-    true,
-    true,
-    false
-   ],
-   "flags": [],
-   "h10": 7,
-   "n10": 10,
-   "r10": 0.7,
-   "hS": 14,
-   "nS": 21,
-   "rS": 0.6667,
-   "p_emp": 0.6266,
-   "p_model": 0.6363,
-   "prob": 0.6663,
-   "last10_games": [
-    {
-     "date": "13/11",
-     "opp": "SAC",
-     "home": 0,
-     "min": 26,
-     "v": 5
-    },
-    {
-     "date": "16/11",
-     "opp": "MIN",
-     "home": 0,
-     "min": 28,
-     "v": 7
-    },
-    {
-     "date": "17/11",
-     "opp": "MIN",
-     "home": 0,
-     "min": 32,
-     "v": 6
-    },
-    {
-     "date": "19/11",
-     "opp": "MIL",
-     "home": 0,
-     "min": 31,
-     "v": 8
-    },
-    {
-     "date": "21/11",
-     "opp": "NY",
-     "home": 0,
-     "min": 23,
-     "v": 3
-    },
-    {
-     "date": "23/11",
-     "opp": "PHI",
-     "home": 0,
-     "min": 24,
-     "v": 4
-    },
-    {
-     "date": "25/11",
-     "opp": "SA",
-     "home": 1,
-     "min": 30,
-     "v": 6
-    },
-    {
-     "date": "27/11",
-     "opp": "GS",
-     "home": 1,
-     "min": 30,
-     "v": 5
-    },
-    {
-     "date": "29/11",
-     "opp": "NO",
-     "home": 1,
-     "min": 36,
-     "v": 6
-    },
-    {
-     "date": "01/12",
-     "opp": "MIN",
-     "home": 1,
-     "min": 25,
-     "v": 4
-    }
-   ],
-   "avg5": 5.0,
-   "min5": 29.0,
-   "proj_min": 28.8,
-   "opp_factor": 0.985,
-   "b2b": false,
-   "key_out": [],
-   "starter_share": 1.0,
-   "odds_mkt": null,
-   "odds_src": null,
-   "odds_book": 1.4,
-   "matchup": "UTAH @ POR"
   },
   {
    "tier": "valor",
@@ -8745,283 +6549,6 @@
   },
   {
    "tier": "alto",
-   "game_id": "401910089",
-   "player_id": "4683021",
-   "player": "Deni Avdija",
-   "team": "POR",
-   "team_id": "22",
-   "opp": "UTAH",
-   "pos": "F",
-   "stat": "PTS1Q",
-   "stat_name": "Puntos 1er cuarto",
-   "direction": "over",
-   "line": 7,
-   "label": "7+",
-   "avg10": 6.8,
-   "avgS": 6.4,
-   "proj": 6.7,
-   "min10": 32.3,
-   "last10": [
-    3,
-    3,
-    7,
-    7,
-    8,
-    11,
-    9,
-    9,
-    6,
-    5
-   ],
-   "last10_hit": [
-    false,
-    false,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    false,
-    false
-   ],
-   "flags": [],
-   "h10": 6,
-   "n10": 10,
-   "r10": 0.6,
-   "hS": 11,
-   "nS": 19,
-   "rS": 0.5789,
-   "p_emp": 0.5652,
-   "p_model": 0.4789,
-   "prob": 0.5094,
-   "last10_games": [
-    {
-     "date": "10/11",
-     "opp": "OKC",
-     "home": 1,
-     "min": 34,
-     "v": 3
-    },
-    {
-     "date": "11/11",
-     "opp": "OKC",
-     "home": 1,
-     "min": 35,
-     "v": 3
-    },
-    {
-     "date": "13/11",
-     "opp": "SAC",
-     "home": 0,
-     "min": 35,
-     "v": 7
-    },
-    {
-     "date": "16/11",
-     "opp": "MIN",
-     "home": 0,
-     "min": 30,
-     "v": 7
-    },
-    {
-     "date": "21/11",
-     "opp": "NY",
-     "home": 0,
-     "min": 36,
-     "v": 8
-    },
-    {
-     "date": "23/11",
-     "opp": "PHI",
-     "home": 0,
-     "min": 30,
-     "v": 11
-    },
-    {
-     "date": "25/11",
-     "opp": "SA",
-     "home": 1,
-     "min": 36,
-     "v": 9
-    },
-    {
-     "date": "27/11",
-     "opp": "GS",
-     "home": 1,
-     "min": 37,
-     "v": 9
-    },
-    {
-     "date": "29/11",
-     "opp": "NO",
-     "home": 1,
-     "min": 15,
-     "v": 6
-    },
-    {
-     "date": "01/12",
-     "opp": "MIN",
-     "home": 1,
-     "min": 35,
-     "v": 5
-    }
-   ],
-   "avg5": 8.0,
-   "min5": 30.6,
-   "proj_min": 31.3,
-   "opp_factor": 1.007,
-   "b2b": false,
-   "key_out": [],
-   "starter_share": 1.0,
-   "odds_mkt": 1.78,
-   "odds_src": "exacta",
-   "odds_book": 1.78,
-   "matchup": "UTAH @ POR"
-  },
-  {
-   "tier": "alto",
-   "game_id": "401910089",
-   "player_id": "4277919",
-   "player": "Mo Bamba",
-   "team": "UTAH",
-   "team_id": "26",
-   "opp": "POR",
-   "pos": "C",
-   "stat": "PRA",
-   "stat_name": "Pts+Reb+Ast",
-   "direction": "over",
-   "line": 15,
-   "label": "15+",
-   "avg10": 16.5,
-   "avgS": 15.7,
-   "proj": 15.3,
-   "min10": 22.1,
-   "last10": [
-    14,
-    7,
-    19,
-    35,
-    28,
-    22,
-    4,
-    17,
-    15,
-    4
-   ],
-   "last10_hit": [
-    false,
-    false,
-    true,
-    true,
-    true,
-    true,
-    false,
-    true,
-    true,
-    false
-   ],
-   "flags": [
-    "No jugó el último partido",
-    "Sin Svi Mykhailiuk"
-   ],
-   "h10": 6,
-   "n10": 10,
-   "r10": 0.6,
-   "hS": 9,
-   "nS": 16,
-   "rS": 0.5625,
-   "p_emp": 0.565,
-   "p_model": 0.4496,
-   "prob": 0.4675,
-   "last10_games": [
-    {
-     "date": "10/11",
-     "opp": "MIA",
-     "home": 1,
-     "min": 17,
-     "v": 14
-    },
-    {
-     "date": "11/11",
-     "opp": "ORL",
-     "home": 1,
-     "min": 18,
-     "v": 7
-    },
-    {
-     "date": "13/11",
-     "opp": "HOU",
-     "home": 0,
-     "min": 20,
-     "v": 19
-    },
-    {
-     "date": "15/11",
-     "opp": "SA",
-     "home": 1,
-     "min": 36,
-     "v": 35
-    },
-    {
-     "date": "17/11",
-     "opp": "LAC",
-     "home": 0,
-     "min": 31,
-     "v": 28
-    },
-    {
-     "date": "18/11",
-     "opp": "LAL",
-     "home": 0,
-     "min": 23,
-     "v": 22
-    },
-    {
-     "date": "20/11",
-     "opp": "PHX",
-     "home": 1,
-     "min": 20,
-     "v": 4
-    },
-    {
-     "date": "22/11",
-     "opp": "DAL",
-     "home": 1,
-     "min": 23,
-     "v": 17
-    },
-    {
-     "date": "23/11",
-     "opp": "LAL",
-     "home": 0,
-     "min": 29,
-     "v": 15
-    },
-    {
-     "date": "29/11",
-     "opp": "PHX",
-     "home": 1,
-     "min": 4,
-     "v": 4
-    }
-   ],
-   "avg5": 12.4,
-   "min5": 19.8,
-   "proj_min": 20.7,
-   "opp_factor": 0.98,
-   "b2b": false,
-   "key_out": [
-    "Svi Mykhailiuk"
-   ],
-   "starter_share": 0.4,
-   "odds_mkt": null,
-   "odds_src": null,
-   "odds_book": 1.91,
-   "matchup": "UTAH @ POR"
-  },
-  {
-   "tier": "alto",
    "game_id": "401910087",
    "player_id": "4066757",
    "player": "Sam Merrill",
@@ -9291,286 +6818,6 @@
    "odds_src": "exacta",
    "odds_book": 1.94,
    "matchup": "WSH @ MIA"
-  },
-  {
-   "tier": "alto",
-   "game_id": "401910089",
-   "player_id": "4433627",
-   "player": "Keyonte George",
-   "team": "UTAH",
-   "team_id": "26",
-   "opp": "POR",
-   "pos": "G",
-   "stat": "PRA",
-   "stat_name": "Pts+Reb+Ast",
-   "direction": "over",
-   "line": 30,
-   "label": "30+",
-   "avg10": 31.6,
-   "avgS": 31.5,
-   "proj": 31.4,
-   "min10": 35.8,
-   "last10": [
-    38,
-    25,
-    43,
-    41,
-    22,
-    27,
-    20,
-    33,
-    40,
-    27
-   ],
-   "last10_hit": [
-    true,
-    false,
-    true,
-    true,
-    false,
-    false,
-    false,
-    true,
-    true,
-    false
-   ],
-   "flags": [
-    "Sin Svi Mykhailiuk"
-   ],
-   "h10": 5,
-   "n10": 10,
-   "r10": 0.5,
-   "hS": 13,
-   "nS": 21,
-   "rS": 0.619,
-   "p_emp": 0.5564,
-   "p_model": 0.5305,
-   "prob": 0.6175,
-   "last10_games": [
-    {
-     "date": "13/11",
-     "opp": "HOU",
-     "home": 0,
-     "min": 38,
-     "v": 38
-    },
-    {
-     "date": "15/11",
-     "opp": "SA",
-     "home": 1,
-     "min": 34,
-     "v": 25
-    },
-    {
-     "date": "17/11",
-     "opp": "LAC",
-     "home": 0,
-     "min": 35,
-     "v": 43
-    },
-    {
-     "date": "18/11",
-     "opp": "LAL",
-     "home": 0,
-     "min": 39,
-     "v": 41
-    },
-    {
-     "date": "20/11",
-     "opp": "PHX",
-     "home": 1,
-     "min": 36,
-     "v": 22
-    },
-    {
-     "date": "22/11",
-     "opp": "DAL",
-     "home": 1,
-     "min": 26,
-     "v": 27
-    },
-    {
-     "date": "23/11",
-     "opp": "LAL",
-     "home": 0,
-     "min": 33,
-     "v": 20
-    },
-    {
-     "date": "27/11",
-     "opp": "DEN",
-     "home": 1,
-     "min": 38,
-     "v": 33
-    },
-    {
-     "date": "29/11",
-     "opp": "PHX",
-     "home": 1,
-     "min": 39,
-     "v": 40
-    },
-    {
-     "date": "01/12",
-     "opp": "GS",
-     "home": 0,
-     "min": 40,
-     "v": 27
-    }
-   ],
-   "avg5": 29.4,
-   "min5": 35.2,
-   "proj_min": 35.4,
-   "opp_factor": 0.98,
-   "b2b": false,
-   "key_out": [
-    "Svi Mykhailiuk"
-   ],
-   "starter_share": 1.0,
-   "odds_mkt": 1.86,
-   "odds_src": "exacta",
-   "odds_book": 1.86,
-   "matchup": "UTAH @ POR"
-  },
-  {
-   "tier": "alto",
-   "game_id": "401910089",
-   "player_id": "4433627",
-   "player": "Keyonte George",
-   "team": "UTAH",
-   "team_id": "26",
-   "opp": "POR",
-   "pos": "G",
-   "stat": "RA",
-   "stat_name": "Reb+Ast",
-   "direction": "over",
-   "line": 10,
-   "label": "10+",
-   "avg10": 9.8,
-   "avgS": 10.4,
-   "proj": 10.1,
-   "min10": 35.8,
-   "last10": [
-    11,
-    12,
-    13,
-    11,
-    8,
-    12,
-    6,
-    8,
-    8,
-    9
-   ],
-   "last10_hit": [
-    true,
-    true,
-    true,
-    true,
-    false,
-    true,
-    false,
-    false,
-    false,
-    false
-   ],
-   "flags": [
-    "Sin Svi Mykhailiuk"
-   ],
-   "h10": 5,
-   "n10": 10,
-   "r10": 0.5,
-   "hS": 11,
-   "nS": 21,
-   "rS": 0.5238,
-   "p_emp": 0.4919,
-   "p_model": 0.5263,
-   "prob": 0.579,
-   "last10_games": [
-    {
-     "date": "13/11",
-     "opp": "HOU",
-     "home": 0,
-     "min": 38,
-     "v": 11
-    },
-    {
-     "date": "15/11",
-     "opp": "SA",
-     "home": 1,
-     "min": 34,
-     "v": 12
-    },
-    {
-     "date": "17/11",
-     "opp": "LAC",
-     "home": 0,
-     "min": 35,
-     "v": 13
-    },
-    {
-     "date": "18/11",
-     "opp": "LAL",
-     "home": 0,
-     "min": 39,
-     "v": 11
-    },
-    {
-     "date": "20/11",
-     "opp": "PHX",
-     "home": 1,
-     "min": 36,
-     "v": 8
-    },
-    {
-     "date": "22/11",
-     "opp": "DAL",
-     "home": 1,
-     "min": 26,
-     "v": 12
-    },
-    {
-     "date": "23/11",
-     "opp": "LAL",
-     "home": 0,
-     "min": 33,
-     "v": 6
-    },
-    {
-     "date": "27/11",
-     "opp": "DEN",
-     "home": 1,
-     "min": 38,
-     "v": 8
-    },
-    {
-     "date": "29/11",
-     "opp": "PHX",
-     "home": 1,
-     "min": 39,
-     "v": 8
-    },
-    {
-     "date": "01/12",
-     "opp": "GS",
-     "home": 0,
-     "min": 40,
-     "v": 9
-    }
-   ],
-   "avg5": 8.6,
-   "min5": 35.2,
-   "proj_min": 35.4,
-   "opp_factor": 0.97,
-   "b2b": false,
-   "key_out": [
-    "Svi Mykhailiuk"
-   ],
-   "starter_share": 1.0,
-   "odds_mkt": 2.3,
-   "odds_src": "exacta",
-   "odds_book": 2.3,
-   "matchup": "UTAH @ POR"
   },
   {
    "tier": "alto",
@@ -10118,147 +7365,6 @@
   },
   {
    "tier": "alto",
-   "game_id": "401910089",
-   "player_id": "4277919",
-   "player": "Mo Bamba",
-   "team": "UTAH",
-   "team_id": "26",
-   "opp": "POR",
-   "pos": "C",
-   "stat": "PR",
-   "stat_name": "Pts+Reb",
-   "direction": "over",
-   "line": 15,
-   "label": "15+",
-   "avg10": 15.3,
-   "avgS": 14.7,
-   "proj": 14.4,
-   "min10": 22.1,
-   "last10": [
-    14,
-    6,
-    18,
-    31,
-    25,
-    22,
-    4,
-    16,
-    13,
-    4
-   ],
-   "last10_hit": [
-    false,
-    false,
-    true,
-    true,
-    true,
-    true,
-    false,
-    true,
-    false,
-    false
-   ],
-   "flags": [
-    "No jugó el último partido",
-    "Sin Svi Mykhailiuk"
-   ],
-   "h10": 5,
-   "n10": 10,
-   "r10": 0.5,
-   "hS": 8,
-   "nS": 16,
-   "rS": 0.5,
-   "p_emp": 0.491,
-   "p_model": 0.4112,
-   "prob": 0.4524,
-   "last10_games": [
-    {
-     "date": "10/11",
-     "opp": "MIA",
-     "home": 1,
-     "min": 17,
-     "v": 14
-    },
-    {
-     "date": "11/11",
-     "opp": "ORL",
-     "home": 1,
-     "min": 18,
-     "v": 6
-    },
-    {
-     "date": "13/11",
-     "opp": "HOU",
-     "home": 0,
-     "min": 20,
-     "v": 18
-    },
-    {
-     "date": "15/11",
-     "opp": "SA",
-     "home": 1,
-     "min": 36,
-     "v": 31
-    },
-    {
-     "date": "17/11",
-     "opp": "LAC",
-     "home": 0,
-     "min": 31,
-     "v": 25
-    },
-    {
-     "date": "18/11",
-     "opp": "LAL",
-     "home": 0,
-     "min": 23,
-     "v": 22
-    },
-    {
-     "date": "20/11",
-     "opp": "PHX",
-     "home": 1,
-     "min": 20,
-     "v": 4
-    },
-    {
-     "date": "22/11",
-     "opp": "DAL",
-     "home": 1,
-     "min": 23,
-     "v": 16
-    },
-    {
-     "date": "23/11",
-     "opp": "LAL",
-     "home": 0,
-     "min": 29,
-     "v": 13
-    },
-    {
-     "date": "29/11",
-     "opp": "PHX",
-     "home": 1,
-     "min": 4,
-     "v": 4
-    }
-   ],
-   "avg5": 11.8,
-   "min5": 19.8,
-   "proj_min": 20.7,
-   "opp_factor": 0.988,
-   "b2b": false,
-   "key_out": [
-    "Svi Mykhailiuk"
-   ],
-   "starter_share": 0.4,
-   "odds_mkt": null,
-   "odds_src": null,
-   "odds_book": 1.97,
-   "matchup": "UTAH @ POR"
-  },
-  {
-   "tier": "alto",
    "game_id": "401910087",
    "player_id": "5023693",
    "player": "Tyrese Proctor",
@@ -10803,6 +7909,3172 @@
   },
   {
    "tier": "alto",
+   "game_id": "401910087",
+   "player_id": "4711294",
+   "player": "Matas Buzelis",
+   "team": "CHI",
+   "team_id": "4",
+   "opp": "CLE",
+   "pos": "F",
+   "stat": "3PM",
+   "stat_name": "Triples",
+   "direction": "over",
+   "line": 3,
+   "label": "3+",
+   "avg10": 2.7,
+   "avgS": 2.1,
+   "proj": 2.6,
+   "min10": 31.1,
+   "last10": [
+    3,
+    2,
+    3,
+    5,
+    1,
+    4,
+    4,
+    0,
+    2,
+    3
+   ],
+   "last10_hit": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    true,
+    false,
+    false,
+    true
+   ],
+   "flags": [],
+   "h10": 6,
+   "n10": 10,
+   "r10": 0.6,
+   "hS": 9,
+   "nS": 20,
+   "rS": 0.45,
+   "p_emp": 0.5009,
+   "p_model": 0.4624,
+   "prob": 0.4334,
+   "last10_games": [
+    {
+     "date": "13/11",
+     "opp": "ATL",
+     "home": 1,
+     "min": 29,
+     "v": 3
+    },
+    {
+     "date": "14/11",
+     "opp": "MIN",
+     "home": 0,
+     "min": 30,
+     "v": 2
+    },
+    {
+     "date": "16/11",
+     "opp": "CLE",
+     "home": 0,
+     "min": 31,
+     "v": 3
+    },
+    {
+     "date": "18/11",
+     "opp": "BKN",
+     "home": 0,
+     "min": 30,
+     "v": 5
+    },
+    {
+     "date": "20/11",
+     "opp": "WSH",
+     "home": 1,
+     "min": 25,
+     "v": 1
+    },
+    {
+     "date": "22/11",
+     "opp": "DEN",
+     "home": 1,
+     "min": 38,
+     "v": 4
+    },
+    {
+     "date": "23/11",
+     "opp": "CLE",
+     "home": 1,
+     "min": 27,
+     "v": 4
+    },
+    {
+     "date": "25/11",
+     "opp": "CHA",
+     "home": 0,
+     "min": 34,
+     "v": 0
+    },
+    {
+     "date": "28/11",
+     "opp": "IND",
+     "home": 1,
+     "min": 35,
+     "v": 2
+    },
+    {
+     "date": "01/12",
+     "opp": "NY",
+     "home": 1,
+     "min": 32,
+     "v": 3
+    }
+   ],
+   "avg5": 2.6,
+   "min5": 33.2,
+   "proj_min": 32.4,
+   "opp_factor": 1.036,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 1.0,
+   "odds_mkt": 2.11,
+   "odds_src": "exacta",
+   "odds_book": 2.11,
+   "matchup": "CLE @ CHI"
+  },
+  {
+   "tier": "seguro",
+   "game_id": "401910089",
+   "player_id": "3995",
+   "player": "Jrue Holiday",
+   "team": "POR",
+   "team_id": "22",
+   "opp": "UTAH",
+   "pos": "G",
+   "stat": "PR",
+   "stat_name": "Pts+Reb",
+   "direction": "over",
+   "line": 10,
+   "label": "10+",
+   "avg10": 18.8,
+   "avgS": 17.7,
+   "proj": 19.4,
+   "min10": 30.3,
+   "last10": [
+    11,
+    14,
+    28,
+    24,
+    22,
+    20,
+    17,
+    16,
+    23,
+    13
+   ],
+   "last10_hit": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "flags": [],
+   "h10": 10,
+   "n10": 10,
+   "r10": 1.0,
+   "hS": 21,
+   "nS": 21,
+   "rS": 1.0,
+   "p_emp": 0.9311,
+   "p_model": 0.9441,
+   "prob": 0.961,
+   "last10_games": [
+    {
+     "date": "13/11",
+     "opp": "SAC",
+     "home": 0,
+     "min": 27,
+     "v": 11
+    },
+    {
+     "date": "16/11",
+     "opp": "MIN",
+     "home": 0,
+     "min": 25,
+     "v": 14
+    },
+    {
+     "date": "17/11",
+     "opp": "MIN",
+     "home": 0,
+     "min": 31,
+     "v": 28
+    },
+    {
+     "date": "19/11",
+     "opp": "MIL",
+     "home": 0,
+     "min": 31,
+     "v": 24
+    },
+    {
+     "date": "21/11",
+     "opp": "NY",
+     "home": 0,
+     "min": 31,
+     "v": 22
+    },
+    {
+     "date": "23/11",
+     "opp": "PHI",
+     "home": 0,
+     "min": 28,
+     "v": 20
+    },
+    {
+     "date": "25/11",
+     "opp": "SA",
+     "home": 1,
+     "min": 32,
+     "v": 17
+    },
+    {
+     "date": "27/11",
+     "opp": "GS",
+     "home": 1,
+     "min": 34,
+     "v": 16
+    },
+    {
+     "date": "29/11",
+     "opp": "NO",
+     "home": 1,
+     "min": 34,
+     "v": 23
+    },
+    {
+     "date": "01/12",
+     "opp": "MIN",
+     "home": 1,
+     "min": 30,
+     "v": 13
+    }
+   ],
+   "avg5": 17.8,
+   "min5": 31.6,
+   "proj_min": 31.1,
+   "opp_factor": 1.008,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 0.1,
+   "odds_mkt": 1.06,
+   "odds_src": "exacta",
+   "odds_book": 1.06,
+   "matchup": "UTAH @ POR"
+  },
+  {
+   "tier": "seguro",
+   "game_id": "401910089",
+   "player_id": "4683021",
+   "player": "Deni Avdija",
+   "team": "POR",
+   "team_id": "22",
+   "opp": "UTAH",
+   "pos": "F",
+   "stat": "PA",
+   "stat_name": "Pts+Ast",
+   "direction": "over",
+   "line": 15,
+   "label": "15+",
+   "avg10": 30.5,
+   "avgS": 29.6,
+   "proj": 28.7,
+   "min10": 32.3,
+   "last10": [
+    32,
+    34,
+    38,
+    31,
+    25,
+    38,
+    40,
+    33,
+    7,
+    27
+   ],
+   "last10_hit": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true
+   ],
+   "flags": [],
+   "h10": 9,
+   "n10": 10,
+   "r10": 0.9,
+   "hS": 18,
+   "nS": 19,
+   "rS": 0.9474,
+   "p_emp": 0.8599,
+   "p_model": 0.9343,
+   "prob": 0.9583,
+   "last10_games": [
+    {
+     "date": "10/11",
+     "opp": "OKC",
+     "home": 1,
+     "min": 34,
+     "v": 32
+    },
+    {
+     "date": "11/11",
+     "opp": "OKC",
+     "home": 1,
+     "min": 35,
+     "v": 34
+    },
+    {
+     "date": "13/11",
+     "opp": "SAC",
+     "home": 0,
+     "min": 35,
+     "v": 38
+    },
+    {
+     "date": "16/11",
+     "opp": "MIN",
+     "home": 0,
+     "min": 30,
+     "v": 31
+    },
+    {
+     "date": "21/11",
+     "opp": "NY",
+     "home": 0,
+     "min": 36,
+     "v": 25
+    },
+    {
+     "date": "23/11",
+     "opp": "PHI",
+     "home": 0,
+     "min": 30,
+     "v": 38
+    },
+    {
+     "date": "25/11",
+     "opp": "SA",
+     "home": 1,
+     "min": 36,
+     "v": 40
+    },
+    {
+     "date": "27/11",
+     "opp": "GS",
+     "home": 1,
+     "min": 37,
+     "v": 33
+    },
+    {
+     "date": "29/11",
+     "opp": "NO",
+     "home": 1,
+     "min": 15,
+     "v": 7
+    },
+    {
+     "date": "01/12",
+     "opp": "MIN",
+     "home": 1,
+     "min": 35,
+     "v": 27
+    }
+   ],
+   "avg5": 29.0,
+   "min5": 30.6,
+   "proj_min": 31.3,
+   "opp_factor": 0.999,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 1.0,
+   "odds_mkt": null,
+   "odds_src": null,
+   "odds_book": 1.03,
+   "matchup": "UTAH @ POR"
+  },
+  {
+   "tier": "seguro",
+   "game_id": "401910089",
+   "player_id": "3995",
+   "player": "Jrue Holiday",
+   "team": "POR",
+   "team_id": "22",
+   "opp": "UTAH",
+   "pos": "G",
+   "stat": "PA",
+   "stat_name": "Pts+Ast",
+   "direction": "over",
+   "line": 10,
+   "label": "10+",
+   "avg10": 19.9,
+   "avgS": 18.5,
+   "proj": 20.3,
+   "min10": 30.3,
+   "last10": [
+    11,
+    13,
+    29,
+    29,
+    20,
+    23,
+    18,
+    18,
+    20,
+    18
+   ],
+   "last10_hit": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "flags": [],
+   "h10": 10,
+   "n10": 10,
+   "r10": 1.0,
+   "hS": 20,
+   "nS": 21,
+   "rS": 0.9524,
+   "p_emp": 0.9094,
+   "p_model": 0.9496,
+   "prob": 0.9514,
+   "last10_games": [
+    {
+     "date": "13/11",
+     "opp": "SAC",
+     "home": 0,
+     "min": 27,
+     "v": 11
+    },
+    {
+     "date": "16/11",
+     "opp": "MIN",
+     "home": 0,
+     "min": 25,
+     "v": 13
+    },
+    {
+     "date": "17/11",
+     "opp": "MIN",
+     "home": 0,
+     "min": 31,
+     "v": 29
+    },
+    {
+     "date": "19/11",
+     "opp": "MIL",
+     "home": 0,
+     "min": 31,
+     "v": 29
+    },
+    {
+     "date": "21/11",
+     "opp": "NY",
+     "home": 0,
+     "min": 31,
+     "v": 20
+    },
+    {
+     "date": "23/11",
+     "opp": "PHI",
+     "home": 0,
+     "min": 28,
+     "v": 23
+    },
+    {
+     "date": "25/11",
+     "opp": "SA",
+     "home": 1,
+     "min": 32,
+     "v": 18
+    },
+    {
+     "date": "27/11",
+     "opp": "GS",
+     "home": 1,
+     "min": 34,
+     "v": 18
+    },
+    {
+     "date": "29/11",
+     "opp": "NO",
+     "home": 1,
+     "min": 34,
+     "v": 20
+    },
+    {
+     "date": "01/12",
+     "opp": "MIN",
+     "home": 1,
+     "min": 30,
+     "v": 18
+    }
+   ],
+   "avg5": 19.4,
+   "min5": 31.6,
+   "proj_min": 31.1,
+   "opp_factor": 0.999,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 0.1,
+   "odds_mkt": 1.04,
+   "odds_src": "exacta",
+   "odds_book": 1.04,
+   "matchup": "UTAH @ POR"
+  },
+  {
+   "tier": "seguro",
+   "game_id": "401910089",
+   "player_id": "4873138",
+   "player": "Ace Bailey",
+   "team": "UTAH",
+   "team_id": "26",
+   "opp": "POR",
+   "pos": "G",
+   "stat": "PR",
+   "stat_name": "Pts+Reb",
+   "direction": "over",
+   "line": 10,
+   "label": "10+",
+   "avg10": 19.7,
+   "avgS": 19.9,
+   "proj": 20.2,
+   "min10": 29.7,
+   "last10": [
+    24,
+    15,
+    6,
+    27,
+    14,
+    21,
+    23,
+    11,
+    24,
+    32
+   ],
+   "last10_hit": [
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "flags": [
+    "Sin Svi Mykhailiuk"
+   ],
+   "h10": 9,
+   "n10": 10,
+   "r10": 0.9,
+   "hS": 20,
+   "nS": 22,
+   "rS": 0.9091,
+   "p_emp": 0.8537,
+   "p_model": 0.9169,
+   "prob": 0.9314,
+   "last10_games": [
+    {
+     "date": "13/11",
+     "opp": "HOU",
+     "home": 0,
+     "min": 35,
+     "v": 24
+    },
+    {
+     "date": "15/11",
+     "opp": "SA",
+     "home": 1,
+     "min": 30,
+     "v": 15
+    },
+    {
+     "date": "17/11",
+     "opp": "LAC",
+     "home": 0,
+     "min": 23,
+     "v": 6
+    },
+    {
+     "date": "18/11",
+     "opp": "LAL",
+     "home": 0,
+     "min": 27,
+     "v": 27
+    },
+    {
+     "date": "20/11",
+     "opp": "PHX",
+     "home": 1,
+     "min": 24,
+     "v": 14
+    },
+    {
+     "date": "22/11",
+     "opp": "DAL",
+     "home": 1,
+     "min": 33,
+     "v": 21
+    },
+    {
+     "date": "23/11",
+     "opp": "LAL",
+     "home": 0,
+     "min": 33,
+     "v": 23
+    },
+    {
+     "date": "27/11",
+     "opp": "DEN",
+     "home": 1,
+     "min": 24,
+     "v": 11
+    },
+    {
+     "date": "29/11",
+     "opp": "PHX",
+     "home": 1,
+     "min": 34,
+     "v": 24
+    },
+    {
+     "date": "01/12",
+     "opp": "GS",
+     "home": 0,
+     "min": 34,
+     "v": 32
+    }
+   ],
+   "avg5": 22.2,
+   "min5": 31.6,
+   "proj_min": 30.8,
+   "opp_factor": 0.988,
+   "b2b": false,
+   "key_out": [
+    "Svi Mykhailiuk"
+   ],
+   "starter_share": 1.0,
+   "odds_mkt": 1.03,
+   "odds_src": "exacta",
+   "odds_book": 1.03,
+   "matchup": "UTAH @ POR"
+  },
+  {
+   "tier": "seguro",
+   "game_id": "401910089",
+   "player_id": "4683021",
+   "player": "Deni Avdija",
+   "team": "POR",
+   "team_id": "22",
+   "opp": "UTAH",
+   "pos": "F",
+   "stat": "PR",
+   "stat_name": "Pts+Reb",
+   "direction": "over",
+   "line": 20,
+   "label": "20+",
+   "avg10": 32.6,
+   "avgS": 30.8,
+   "proj": 30.5,
+   "min10": 32.3,
+   "last10": [
+    30,
+    31,
+    40,
+    35,
+    29,
+    34,
+    45,
+    33,
+    14,
+    35
+   ],
+   "last10_hit": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true
+   ],
+   "flags": [],
+   "h10": 9,
+   "n10": 10,
+   "r10": 0.9,
+   "hS": 17,
+   "nS": 19,
+   "rS": 0.8947,
+   "p_emp": 0.8194,
+   "p_model": 0.9036,
+   "prob": 0.9267,
+   "last10_games": [
+    {
+     "date": "10/11",
+     "opp": "OKC",
+     "home": 1,
+     "min": 34,
+     "v": 30
+    },
+    {
+     "date": "11/11",
+     "opp": "OKC",
+     "home": 1,
+     "min": 35,
+     "v": 31
+    },
+    {
+     "date": "13/11",
+     "opp": "SAC",
+     "home": 0,
+     "min": 35,
+     "v": 40
+    },
+    {
+     "date": "16/11",
+     "opp": "MIN",
+     "home": 0,
+     "min": 30,
+     "v": 35
+    },
+    {
+     "date": "21/11",
+     "opp": "NY",
+     "home": 0,
+     "min": 36,
+     "v": 29
+    },
+    {
+     "date": "23/11",
+     "opp": "PHI",
+     "home": 0,
+     "min": 30,
+     "v": 34
+    },
+    {
+     "date": "25/11",
+     "opp": "SA",
+     "home": 1,
+     "min": 36,
+     "v": 45
+    },
+    {
+     "date": "27/11",
+     "opp": "GS",
+     "home": 1,
+     "min": 37,
+     "v": 33
+    },
+    {
+     "date": "29/11",
+     "opp": "NO",
+     "home": 1,
+     "min": 15,
+     "v": 14
+    },
+    {
+     "date": "01/12",
+     "opp": "MIN",
+     "home": 1,
+     "min": 35,
+     "v": 35
+    }
+   ],
+   "avg5": 32.2,
+   "min5": 30.6,
+   "proj_min": 31.3,
+   "opp_factor": 1.008,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 1.0,
+   "odds_mkt": null,
+   "odds_src": null,
+   "odds_book": 1.06,
+   "matchup": "UTAH @ POR"
+  },
+  {
+   "tier": "seguro",
+   "game_id": "401910089",
+   "player_id": "5105565",
+   "player": "Donovan Clingan",
+   "team": "POR",
+   "team_id": "22",
+   "opp": "UTAH",
+   "pos": "C",
+   "stat": "REB",
+   "stat_name": "Rebotes",
+   "direction": "over",
+   "line": 7,
+   "label": "7+",
+   "avg10": 12.3,
+   "avgS": 11.3,
+   "proj": 12.5,
+   "min10": 29.0,
+   "last10": [
+    11,
+    10,
+    12,
+    13,
+    13,
+    18,
+    8,
+    12,
+    13,
+    13
+   ],
+   "last10_hit": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "flags": [],
+   "h10": 10,
+   "n10": 10,
+   "r10": 1.0,
+   "hS": 20,
+   "nS": 21,
+   "rS": 0.9524,
+   "p_emp": 0.8967,
+   "p_model": 0.9262,
+   "prob": 0.9248,
+   "last10_games": [
+    {
+     "date": "13/11",
+     "opp": "SAC",
+     "home": 0,
+     "min": 27,
+     "v": 11
+    },
+    {
+     "date": "16/11",
+     "opp": "MIN",
+     "home": 0,
+     "min": 22,
+     "v": 10
+    },
+    {
+     "date": "17/11",
+     "opp": "MIN",
+     "home": 0,
+     "min": 32,
+     "v": 12
+    },
+    {
+     "date": "19/11",
+     "opp": "MIL",
+     "home": 0,
+     "min": 26,
+     "v": 13
+    },
+    {
+     "date": "21/11",
+     "opp": "NY",
+     "home": 0,
+     "min": 31,
+     "v": 13
+    },
+    {
+     "date": "23/11",
+     "opp": "PHI",
+     "home": 0,
+     "min": 29,
+     "v": 18
+    },
+    {
+     "date": "25/11",
+     "opp": "SA",
+     "home": 1,
+     "min": 21,
+     "v": 8
+    },
+    {
+     "date": "27/11",
+     "opp": "GS",
+     "home": 1,
+     "min": 31,
+     "v": 12
+    },
+    {
+     "date": "29/11",
+     "opp": "NO",
+     "home": 1,
+     "min": 36,
+     "v": 13
+    },
+    {
+     "date": "01/12",
+     "opp": "MIN",
+     "home": 1,
+     "min": 35,
+     "v": 13
+    }
+   ],
+   "avg5": 12.8,
+   "min5": 30.4,
+   "proj_min": 29.8,
+   "opp_factor": 1.004,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 1.0,
+   "odds_mkt": 1.05,
+   "odds_src": "exacta",
+   "odds_book": 1.05,
+   "matchup": "UTAH @ POR"
+  },
+  {
+   "tier": "seguro",
+   "game_id": "401910089",
+   "player_id": "5041955",
+   "player": "Darryn Peterson",
+   "team": "UTAH",
+   "team_id": "26",
+   "opp": "POR",
+   "pos": "G",
+   "stat": "PRA",
+   "stat_name": "Pts+Reb+Ast",
+   "direction": "over",
+   "line": 15,
+   "label": "15+",
+   "avg10": 25.4,
+   "avgS": 24.7,
+   "proj": 25.1,
+   "min10": 31.1,
+   "last10": [
+    37,
+    26,
+    20,
+    15,
+    38,
+    14,
+    24,
+    28,
+    24,
+    28
+   ],
+   "last10_hit": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    true
+   ],
+   "flags": [
+    "Sin Svi Mykhailiuk"
+   ],
+   "h10": 9,
+   "n10": 10,
+   "r10": 0.9,
+   "hS": 20,
+   "nS": 22,
+   "rS": 0.9091,
+   "p_emp": 0.8564,
+   "p_model": 0.9074,
+   "prob": 0.9222,
+   "last10_games": [
+    {
+     "date": "13/11",
+     "opp": "HOU",
+     "home": 0,
+     "min": 34,
+     "v": 37
+    },
+    {
+     "date": "15/11",
+     "opp": "SA",
+     "home": 1,
+     "min": 34,
+     "v": 26
+    },
+    {
+     "date": "17/11",
+     "opp": "LAC",
+     "home": 0,
+     "min": 31,
+     "v": 20
+    },
+    {
+     "date": "18/11",
+     "opp": "LAL",
+     "home": 0,
+     "min": 19,
+     "v": 15
+    },
+    {
+     "date": "20/11",
+     "opp": "PHX",
+     "home": 1,
+     "min": 32,
+     "v": 38
+    },
+    {
+     "date": "22/11",
+     "opp": "DAL",
+     "home": 1,
+     "min": 25,
+     "v": 14
+    },
+    {
+     "date": "23/11",
+     "opp": "LAL",
+     "home": 0,
+     "min": 29,
+     "v": 24
+    },
+    {
+     "date": "27/11",
+     "opp": "DEN",
+     "home": 1,
+     "min": 34,
+     "v": 28
+    },
+    {
+     "date": "29/11",
+     "opp": "PHX",
+     "home": 1,
+     "min": 33,
+     "v": 24
+    },
+    {
+     "date": "01/12",
+     "opp": "GS",
+     "home": 0,
+     "min": 40,
+     "v": 28
+    }
+   ],
+   "avg5": 23.6,
+   "min5": 32.2,
+   "proj_min": 31.8,
+   "opp_factor": 0.98,
+   "b2b": false,
+   "key_out": [
+    "Svi Mykhailiuk"
+   ],
+   "starter_share": 1.0,
+   "odds_mkt": 1.04,
+   "odds_src": "exacta",
+   "odds_book": 1.04,
+   "matchup": "UTAH @ POR"
+  },
+  {
+   "tier": "seguro",
+   "game_id": "401910089",
+   "player_id": "5105565",
+   "player": "Donovan Clingan",
+   "team": "POR",
+   "team_id": "22",
+   "opp": "UTAH",
+   "pos": "C",
+   "stat": "PRA",
+   "stat_name": "Pts+Reb+Ast",
+   "direction": "over",
+   "line": 15,
+   "label": "15+",
+   "avg10": 27.3,
+   "avgS": 25.0,
+   "proj": 27.4,
+   "min10": 29.0,
+   "last10": [
+    26,
+    21,
+    29,
+    22,
+    39,
+    38,
+    15,
+    24,
+    26,
+    33
+   ],
+   "last10_hit": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "flags": [],
+   "h10": 10,
+   "n10": 10,
+   "r10": 1.0,
+   "hS": 19,
+   "nS": 21,
+   "rS": 0.9048,
+   "p_emp": 0.8694,
+   "p_model": 0.9227,
+   "prob": 0.921,
+   "last10_games": [
+    {
+     "date": "13/11",
+     "opp": "SAC",
+     "home": 0,
+     "min": 27,
+     "v": 26
+    },
+    {
+     "date": "16/11",
+     "opp": "MIN",
+     "home": 0,
+     "min": 22,
+     "v": 21
+    },
+    {
+     "date": "17/11",
+     "opp": "MIN",
+     "home": 0,
+     "min": 32,
+     "v": 29
+    },
+    {
+     "date": "19/11",
+     "opp": "MIL",
+     "home": 0,
+     "min": 26,
+     "v": 22
+    },
+    {
+     "date": "21/11",
+     "opp": "NY",
+     "home": 0,
+     "min": 31,
+     "v": 39
+    },
+    {
+     "date": "23/11",
+     "opp": "PHI",
+     "home": 0,
+     "min": 29,
+     "v": 38
+    },
+    {
+     "date": "25/11",
+     "opp": "SA",
+     "home": 1,
+     "min": 21,
+     "v": 15
+    },
+    {
+     "date": "27/11",
+     "opp": "GS",
+     "home": 1,
+     "min": 31,
+     "v": 24
+    },
+    {
+     "date": "29/11",
+     "opp": "NO",
+     "home": 1,
+     "min": 36,
+     "v": 26
+    },
+    {
+     "date": "01/12",
+     "opp": "MIN",
+     "home": 1,
+     "min": 35,
+     "v": 33
+    }
+   ],
+   "avg5": 27.2,
+   "min5": 30.4,
+   "proj_min": 29.8,
+   "opp_factor": 1.0,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 1.0,
+   "odds_mkt": 1.02,
+   "odds_src": "exacta",
+   "odds_book": 1.02,
+   "matchup": "UTAH @ POR"
+  },
+  {
+   "tier": "seguro",
+   "game_id": "401910089",
+   "player_id": "5105565",
+   "player": "Donovan Clingan",
+   "team": "POR",
+   "team_id": "22",
+   "opp": "UTAH",
+   "pos": "C",
+   "stat": "PR",
+   "stat_name": "Pts+Reb",
+   "direction": "over",
+   "line": 15,
+   "label": "15+",
+   "avg10": 24.5,
+   "avgS": 22.8,
+   "proj": 25.1,
+   "min10": 29.0,
+   "last10": [
+    24,
+    20,
+    24,
+    20,
+    35,
+    33,
+    13,
+    22,
+    24,
+    30
+   ],
+   "last10_hit": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true
+   ],
+   "flags": [],
+   "h10": 9,
+   "n10": 10,
+   "r10": 0.9,
+   "hS": 18,
+   "nS": 21,
+   "rS": 0.8571,
+   "p_emp": 0.8115,
+   "p_model": 0.9015,
+   "prob": 0.9131,
+   "last10_games": [
+    {
+     "date": "13/11",
+     "opp": "SAC",
+     "home": 0,
+     "min": 27,
+     "v": 24
+    },
+    {
+     "date": "16/11",
+     "opp": "MIN",
+     "home": 0,
+     "min": 22,
+     "v": 20
+    },
+    {
+     "date": "17/11",
+     "opp": "MIN",
+     "home": 0,
+     "min": 32,
+     "v": 24
+    },
+    {
+     "date": "19/11",
+     "opp": "MIL",
+     "home": 0,
+     "min": 26,
+     "v": 20
+    },
+    {
+     "date": "21/11",
+     "opp": "NY",
+     "home": 0,
+     "min": 31,
+     "v": 35
+    },
+    {
+     "date": "23/11",
+     "opp": "PHI",
+     "home": 0,
+     "min": 29,
+     "v": 33
+    },
+    {
+     "date": "25/11",
+     "opp": "SA",
+     "home": 1,
+     "min": 21,
+     "v": 13
+    },
+    {
+     "date": "27/11",
+     "opp": "GS",
+     "home": 1,
+     "min": 31,
+     "v": 22
+    },
+    {
+     "date": "29/11",
+     "opp": "NO",
+     "home": 1,
+     "min": 36,
+     "v": 24
+    },
+    {
+     "date": "01/12",
+     "opp": "MIN",
+     "home": 1,
+     "min": 35,
+     "v": 30
+    }
+   ],
+   "avg5": 24.4,
+   "min5": 30.4,
+   "proj_min": 29.8,
+   "opp_factor": 1.008,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 1.0,
+   "odds_mkt": 1.06,
+   "odds_src": "exacta",
+   "odds_book": 1.06,
+   "matchup": "UTAH @ POR"
+  },
+  {
+   "tier": "seguro",
+   "game_id": "401910089",
+   "player_id": "4683021",
+   "player": "Deni Avdija",
+   "team": "POR",
+   "team_id": "22",
+   "opp": "UTAH",
+   "pos": "F",
+   "stat": "PTS",
+   "stat_name": "Puntos",
+   "direction": "over",
+   "line": 15,
+   "label": "15+",
+   "avg10": 25.0,
+   "avgS": 23.7,
+   "proj": 23.3,
+   "min10": 32.3,
+   "last10": [
+    24,
+    28,
+    34,
+    27,
+    20,
+    31,
+    33,
+    26,
+    7,
+    20
+   ],
+   "last10_hit": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true
+   ],
+   "flags": [],
+   "h10": 9,
+   "n10": 10,
+   "r10": 0.9,
+   "hS": 18,
+   "nS": 19,
+   "rS": 0.9474,
+   "p_emp": 0.8599,
+   "p_model": 0.8724,
+   "prob": 0.9115,
+   "last10_games": [
+    {
+     "date": "10/11",
+     "opp": "OKC",
+     "home": 1,
+     "min": 34,
+     "v": 24
+    },
+    {
+     "date": "11/11",
+     "opp": "OKC",
+     "home": 1,
+     "min": 35,
+     "v": 28
+    },
+    {
+     "date": "13/11",
+     "opp": "SAC",
+     "home": 0,
+     "min": 35,
+     "v": 34
+    },
+    {
+     "date": "16/11",
+     "opp": "MIN",
+     "home": 0,
+     "min": 30,
+     "v": 27
+    },
+    {
+     "date": "21/11",
+     "opp": "NY",
+     "home": 0,
+     "min": 36,
+     "v": 20
+    },
+    {
+     "date": "23/11",
+     "opp": "PHI",
+     "home": 0,
+     "min": 30,
+     "v": 31
+    },
+    {
+     "date": "25/11",
+     "opp": "SA",
+     "home": 1,
+     "min": 36,
+     "v": 33
+    },
+    {
+     "date": "27/11",
+     "opp": "GS",
+     "home": 1,
+     "min": 37,
+     "v": 26
+    },
+    {
+     "date": "29/11",
+     "opp": "NO",
+     "home": 1,
+     "min": 15,
+     "v": 7
+    },
+    {
+     "date": "01/12",
+     "opp": "MIN",
+     "home": 1,
+     "min": 35,
+     "v": 20
+    }
+   ],
+   "avg5": 23.4,
+   "min5": 30.6,
+   "proj_min": 31.3,
+   "opp_factor": 1.01,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 1.0,
+   "odds_mkt": 1.07,
+   "odds_src": "exacta",
+   "odds_book": 1.07,
+   "matchup": "UTAH @ POR"
+  },
+  {
+   "tier": "seguro",
+   "game_id": "401910089",
+   "player_id": "3995",
+   "player": "Jrue Holiday",
+   "team": "POR",
+   "team_id": "22",
+   "opp": "UTAH",
+   "pos": "G",
+   "stat": "PRA",
+   "stat_name": "Pts+Reb+Ast",
+   "direction": "over",
+   "line": 15,
+   "label": "15+",
+   "avg10": 24.2,
+   "avgS": 22.3,
+   "proj": 24.4,
+   "min10": 30.3,
+   "last10": [
+    16,
+    17,
+    34,
+    31,
+    29,
+    25,
+    24,
+    22,
+    23,
+    21
+   ],
+   "last10_hit": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "flags": [],
+   "h10": 10,
+   "n10": 10,
+   "r10": 1.0,
+   "hS": 18,
+   "nS": 21,
+   "rS": 0.8571,
+   "p_emp": 0.8385,
+   "p_model": 0.9118,
+   "prob": 0.9035,
+   "last10_games": [
+    {
+     "date": "13/11",
+     "opp": "SAC",
+     "home": 0,
+     "min": 27,
+     "v": 16
+    },
+    {
+     "date": "16/11",
+     "opp": "MIN",
+     "home": 0,
+     "min": 25,
+     "v": 17
+    },
+    {
+     "date": "17/11",
+     "opp": "MIN",
+     "home": 0,
+     "min": 31,
+     "v": 34
+    },
+    {
+     "date": "19/11",
+     "opp": "MIL",
+     "home": 0,
+     "min": 31,
+     "v": 31
+    },
+    {
+     "date": "21/11",
+     "opp": "NY",
+     "home": 0,
+     "min": 31,
+     "v": 29
+    },
+    {
+     "date": "23/11",
+     "opp": "PHI",
+     "home": 0,
+     "min": 28,
+     "v": 25
+    },
+    {
+     "date": "25/11",
+     "opp": "SA",
+     "home": 1,
+     "min": 32,
+     "v": 24
+    },
+    {
+     "date": "27/11",
+     "opp": "GS",
+     "home": 1,
+     "min": 34,
+     "v": 22
+    },
+    {
+     "date": "29/11",
+     "opp": "NO",
+     "home": 1,
+     "min": 34,
+     "v": 23
+    },
+    {
+     "date": "01/12",
+     "opp": "MIN",
+     "home": 1,
+     "min": 30,
+     "v": 21
+    }
+   ],
+   "avg5": 23.0,
+   "min5": 31.6,
+   "proj_min": 31.1,
+   "opp_factor": 1.0,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 0.1,
+   "odds_mkt": null,
+   "odds_src": null,
+   "odds_book": 1.09,
+   "matchup": "UTAH @ POR"
+  },
+  {
+   "tier": "seguro",
+   "game_id": "401910089",
+   "player_id": "4873138",
+   "player": "Ace Bailey",
+   "team": "UTAH",
+   "team_id": "26",
+   "opp": "POR",
+   "pos": "G",
+   "stat": "REB",
+   "stat_name": "Rebotes",
+   "direction": "over",
+   "line": 3,
+   "label": "3+",
+   "avg10": 5.2,
+   "avgS": 6.0,
+   "proj": 5.7,
+   "min10": 29.7,
+   "last10": [
+    3,
+    8,
+    1,
+    8,
+    7,
+    5,
+    5,
+    3,
+    6,
+    6
+   ],
+   "last10_hit": [
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "flags": [
+    "Sin Svi Mykhailiuk"
+   ],
+   "h10": 9,
+   "n10": 10,
+   "r10": 0.9,
+   "hS": 20,
+   "nS": 22,
+   "rS": 0.9091,
+   "p_emp": 0.8537,
+   "p_model": 0.895,
+   "prob": 0.8996,
+   "last10_games": [
+    {
+     "date": "13/11",
+     "opp": "HOU",
+     "home": 0,
+     "min": 35,
+     "v": 3
+    },
+    {
+     "date": "15/11",
+     "opp": "SA",
+     "home": 1,
+     "min": 30,
+     "v": 8
+    },
+    {
+     "date": "17/11",
+     "opp": "LAC",
+     "home": 0,
+     "min": 23,
+     "v": 1
+    },
+    {
+     "date": "18/11",
+     "opp": "LAL",
+     "home": 0,
+     "min": 27,
+     "v": 8
+    },
+    {
+     "date": "20/11",
+     "opp": "PHX",
+     "home": 1,
+     "min": 24,
+     "v": 7
+    },
+    {
+     "date": "22/11",
+     "opp": "DAL",
+     "home": 1,
+     "min": 33,
+     "v": 5
+    },
+    {
+     "date": "23/11",
+     "opp": "LAL",
+     "home": 0,
+     "min": 33,
+     "v": 5
+    },
+    {
+     "date": "27/11",
+     "opp": "DEN",
+     "home": 1,
+     "min": 24,
+     "v": 3
+    },
+    {
+     "date": "29/11",
+     "opp": "PHX",
+     "home": 1,
+     "min": 34,
+     "v": 6
+    },
+    {
+     "date": "01/12",
+     "opp": "GS",
+     "home": 0,
+     "min": 34,
+     "v": 6
+    }
+   ],
+   "avg5": 5.0,
+   "min5": 31.6,
+   "proj_min": 30.8,
+   "opp_factor": 0.992,
+   "b2b": false,
+   "key_out": [
+    "Svi Mykhailiuk"
+   ],
+   "starter_share": 1.0,
+   "odds_mkt": 1.08,
+   "odds_src": "exacta",
+   "odds_book": 1.08,
+   "matchup": "UTAH @ POR"
+  },
+  {
+   "tier": "valor",
+   "game_id": "401910089",
+   "player_id": "4433627",
+   "player": "Keyonte George",
+   "team": "UTAH",
+   "team_id": "26",
+   "opp": "POR",
+   "pos": "G",
+   "stat": "REB",
+   "stat_name": "Rebotes",
+   "direction": "over",
+   "line": 3,
+   "label": "3+",
+   "avg10": 3.3,
+   "avgS": 4.0,
+   "proj": 3.9,
+   "min10": 35.8,
+   "last10": [
+    4,
+    4,
+    2,
+    1,
+    2,
+    5,
+    4,
+    4,
+    3,
+    4
+   ],
+   "last10_hit": [
+    true,
+    true,
+    false,
+    false,
+    false,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "flags": [
+    "Sin Svi Mykhailiuk"
+   ],
+   "h10": 7,
+   "n10": 10,
+   "r10": 0.7,
+   "hS": 16,
+   "nS": 21,
+   "rS": 0.7619,
+   "p_emp": 0.7294,
+   "p_model": 0.7159,
+   "prob": 0.714,
+   "last10_games": [
+    {
+     "date": "13/11",
+     "opp": "HOU",
+     "home": 0,
+     "min": 38,
+     "v": 4
+    },
+    {
+     "date": "15/11",
+     "opp": "SA",
+     "home": 1,
+     "min": 34,
+     "v": 4
+    },
+    {
+     "date": "17/11",
+     "opp": "LAC",
+     "home": 0,
+     "min": 35,
+     "v": 2
+    },
+    {
+     "date": "18/11",
+     "opp": "LAL",
+     "home": 0,
+     "min": 39,
+     "v": 1
+    },
+    {
+     "date": "20/11",
+     "opp": "PHX",
+     "home": 1,
+     "min": 36,
+     "v": 2
+    },
+    {
+     "date": "22/11",
+     "opp": "DAL",
+     "home": 1,
+     "min": 26,
+     "v": 5
+    },
+    {
+     "date": "23/11",
+     "opp": "LAL",
+     "home": 0,
+     "min": 33,
+     "v": 4
+    },
+    {
+     "date": "27/11",
+     "opp": "DEN",
+     "home": 1,
+     "min": 38,
+     "v": 4
+    },
+    {
+     "date": "29/11",
+     "opp": "PHX",
+     "home": 1,
+     "min": 39,
+     "v": 3
+    },
+    {
+     "date": "01/12",
+     "opp": "GS",
+     "home": 0,
+     "min": 40,
+     "v": 4
+    }
+   ],
+   "avg5": 4.0,
+   "min5": 35.2,
+   "proj_min": 35.4,
+   "opp_factor": 0.992,
+   "b2b": false,
+   "key_out": [
+    "Svi Mykhailiuk"
+   ],
+   "starter_share": 1.0,
+   "odds_mkt": 1.42,
+   "odds_src": "exacta",
+   "odds_book": 1.42,
+   "matchup": "UTAH @ POR"
+  },
+  {
+   "tier": "valor",
+   "game_id": "401910089",
+   "player_id": "3995",
+   "player": "Jrue Holiday",
+   "team": "POR",
+   "team_id": "22",
+   "opp": "UTAH",
+   "pos": "G",
+   "stat": "3PM",
+   "stat_name": "Triples",
+   "direction": "over",
+   "line": 2,
+   "label": "2+",
+   "avg10": 2.2,
+   "avgS": 2.4,
+   "proj": 2.4,
+   "min10": 30.3,
+   "last10": [
+    0,
+    2,
+    5,
+    2,
+    1,
+    4,
+    3,
+    2,
+    2,
+    1
+   ],
+   "last10_hit": [
+    false,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    false
+   ],
+   "flags": [],
+   "h10": 7,
+   "n10": 10,
+   "r10": 0.7,
+   "hS": 16,
+   "nS": 21,
+   "rS": 0.7619,
+   "p_emp": 0.7136,
+   "p_model": 0.6711,
+   "prob": 0.6991,
+   "last10_games": [
+    {
+     "date": "13/11",
+     "opp": "SAC",
+     "home": 0,
+     "min": 27,
+     "v": 0
+    },
+    {
+     "date": "16/11",
+     "opp": "MIN",
+     "home": 0,
+     "min": 25,
+     "v": 2
+    },
+    {
+     "date": "17/11",
+     "opp": "MIN",
+     "home": 0,
+     "min": 31,
+     "v": 5
+    },
+    {
+     "date": "19/11",
+     "opp": "MIL",
+     "home": 0,
+     "min": 31,
+     "v": 2
+    },
+    {
+     "date": "21/11",
+     "opp": "NY",
+     "home": 0,
+     "min": 31,
+     "v": 1
+    },
+    {
+     "date": "23/11",
+     "opp": "PHI",
+     "home": 0,
+     "min": 28,
+     "v": 4
+    },
+    {
+     "date": "25/11",
+     "opp": "SA",
+     "home": 1,
+     "min": 32,
+     "v": 3
+    },
+    {
+     "date": "27/11",
+     "opp": "GS",
+     "home": 1,
+     "min": 34,
+     "v": 2
+    },
+    {
+     "date": "29/11",
+     "opp": "NO",
+     "home": 1,
+     "min": 34,
+     "v": 2
+    },
+    {
+     "date": "01/12",
+     "opp": "MIN",
+     "home": 1,
+     "min": 30,
+     "v": 1
+    }
+   ],
+   "avg5": 2.4,
+   "min5": 31.6,
+   "proj_min": 31.1,
+   "opp_factor": 0.962,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 0.1,
+   "odds_mkt": 1.46,
+   "odds_src": "exacta",
+   "odds_book": 1.46,
+   "matchup": "UTAH @ POR"
+  },
+  {
+   "tier": "valor",
+   "game_id": "401910089",
+   "player_id": "4873138",
+   "player": "Ace Bailey",
+   "team": "UTAH",
+   "team_id": "26",
+   "opp": "POR",
+   "pos": "G",
+   "stat": "REB1Q",
+   "stat_name": "Rebotes 1er cuarto",
+   "direction": "over",
+   "line": 1,
+   "label": "1+",
+   "avg10": 1.2,
+   "avgS": 1.5,
+   "proj": 1.3,
+   "min10": 29.7,
+   "last10": [
+    0,
+    1,
+    1,
+    2,
+    4,
+    0,
+    2,
+    1,
+    1,
+    0
+   ],
+   "last10_hit": [
+    false,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    false
+   ],
+   "flags": [
+    "Sin Svi Mykhailiuk"
+   ],
+   "h10": 7,
+   "n10": 10,
+   "r10": 0.7,
+   "hS": 16,
+   "nS": 22,
+   "rS": 0.7273,
+   "p_emp": 0.6748,
+   "p_model": 0.6462,
+   "prob": 0.6788,
+   "last10_games": [
+    {
+     "date": "13/11",
+     "opp": "HOU",
+     "home": 0,
+     "min": 35,
+     "v": 0
+    },
+    {
+     "date": "15/11",
+     "opp": "SA",
+     "home": 1,
+     "min": 30,
+     "v": 1
+    },
+    {
+     "date": "17/11",
+     "opp": "LAC",
+     "home": 0,
+     "min": 23,
+     "v": 1
+    },
+    {
+     "date": "18/11",
+     "opp": "LAL",
+     "home": 0,
+     "min": 27,
+     "v": 2
+    },
+    {
+     "date": "20/11",
+     "opp": "PHX",
+     "home": 1,
+     "min": 24,
+     "v": 4
+    },
+    {
+     "date": "22/11",
+     "opp": "DAL",
+     "home": 1,
+     "min": 33,
+     "v": 0
+    },
+    {
+     "date": "23/11",
+     "opp": "LAL",
+     "home": 0,
+     "min": 33,
+     "v": 2
+    },
+    {
+     "date": "27/11",
+     "opp": "DEN",
+     "home": 1,
+     "min": 24,
+     "v": 1
+    },
+    {
+     "date": "29/11",
+     "opp": "PHX",
+     "home": 1,
+     "min": 34,
+     "v": 1
+    },
+    {
+     "date": "01/12",
+     "opp": "GS",
+     "home": 0,
+     "min": 34,
+     "v": 0
+    }
+   ],
+   "avg5": 0.8,
+   "min5": 31.6,
+   "proj_min": 30.8,
+   "opp_factor": 1.009,
+   "b2b": false,
+   "key_out": [
+    "Svi Mykhailiuk"
+   ],
+   "starter_share": 1.0,
+   "odds_mkt": null,
+   "odds_src": null,
+   "odds_book": 1.38,
+   "matchup": "UTAH @ POR"
+  },
+  {
+   "tier": "valor",
+   "game_id": "401910089",
+   "player_id": "5081727",
+   "player": "Sidy Cissoko",
+   "team": "POR",
+   "team_id": "22",
+   "opp": "UTAH",
+   "pos": "G",
+   "stat": "RA",
+   "stat_name": "Reb+Ast",
+   "direction": "over",
+   "line": 5,
+   "label": "5+",
+   "avg10": 5.4,
+   "avgS": 5.5,
+   "proj": 5.7,
+   "min10": 28.5,
+   "last10": [
+    5,
+    7,
+    6,
+    8,
+    3,
+    4,
+    6,
+    5,
+    6,
+    4
+   ],
+   "last10_hit": [
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    true,
+    true,
+    true,
+    false
+   ],
+   "flags": [],
+   "h10": 7,
+   "n10": 10,
+   "r10": 0.7,
+   "hS": 14,
+   "nS": 21,
+   "rS": 0.6667,
+   "p_emp": 0.6266,
+   "p_model": 0.6363,
+   "prob": 0.6663,
+   "last10_games": [
+    {
+     "date": "13/11",
+     "opp": "SAC",
+     "home": 0,
+     "min": 26,
+     "v": 5
+    },
+    {
+     "date": "16/11",
+     "opp": "MIN",
+     "home": 0,
+     "min": 28,
+     "v": 7
+    },
+    {
+     "date": "17/11",
+     "opp": "MIN",
+     "home": 0,
+     "min": 32,
+     "v": 6
+    },
+    {
+     "date": "19/11",
+     "opp": "MIL",
+     "home": 0,
+     "min": 31,
+     "v": 8
+    },
+    {
+     "date": "21/11",
+     "opp": "NY",
+     "home": 0,
+     "min": 23,
+     "v": 3
+    },
+    {
+     "date": "23/11",
+     "opp": "PHI",
+     "home": 0,
+     "min": 24,
+     "v": 4
+    },
+    {
+     "date": "25/11",
+     "opp": "SA",
+     "home": 1,
+     "min": 30,
+     "v": 6
+    },
+    {
+     "date": "27/11",
+     "opp": "GS",
+     "home": 1,
+     "min": 30,
+     "v": 5
+    },
+    {
+     "date": "29/11",
+     "opp": "NO",
+     "home": 1,
+     "min": 36,
+     "v": 6
+    },
+    {
+     "date": "01/12",
+     "opp": "MIN",
+     "home": 1,
+     "min": 25,
+     "v": 4
+    }
+   ],
+   "avg5": 5.0,
+   "min5": 29.0,
+   "proj_min": 28.8,
+   "opp_factor": 0.985,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 1.0,
+   "odds_mkt": null,
+   "odds_src": null,
+   "odds_book": 1.4,
+   "matchup": "UTAH @ POR"
+  },
+  {
+   "tier": "alto",
+   "game_id": "401910089",
+   "player_id": "4683021",
+   "player": "Deni Avdija",
+   "team": "POR",
+   "team_id": "22",
+   "opp": "UTAH",
+   "pos": "F",
+   "stat": "PTS1Q",
+   "stat_name": "Puntos 1er cuarto",
+   "direction": "over",
+   "line": 7,
+   "label": "7+",
+   "avg10": 6.8,
+   "avgS": 6.4,
+   "proj": 6.7,
+   "min10": 32.3,
+   "last10": [
+    3,
+    3,
+    7,
+    7,
+    8,
+    11,
+    9,
+    9,
+    6,
+    5
+   ],
+   "last10_hit": [
+    false,
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   "flags": [],
+   "h10": 6,
+   "n10": 10,
+   "r10": 0.6,
+   "hS": 11,
+   "nS": 19,
+   "rS": 0.5789,
+   "p_emp": 0.5652,
+   "p_model": 0.4789,
+   "prob": 0.5094,
+   "last10_games": [
+    {
+     "date": "10/11",
+     "opp": "OKC",
+     "home": 1,
+     "min": 34,
+     "v": 3
+    },
+    {
+     "date": "11/11",
+     "opp": "OKC",
+     "home": 1,
+     "min": 35,
+     "v": 3
+    },
+    {
+     "date": "13/11",
+     "opp": "SAC",
+     "home": 0,
+     "min": 35,
+     "v": 7
+    },
+    {
+     "date": "16/11",
+     "opp": "MIN",
+     "home": 0,
+     "min": 30,
+     "v": 7
+    },
+    {
+     "date": "21/11",
+     "opp": "NY",
+     "home": 0,
+     "min": 36,
+     "v": 8
+    },
+    {
+     "date": "23/11",
+     "opp": "PHI",
+     "home": 0,
+     "min": 30,
+     "v": 11
+    },
+    {
+     "date": "25/11",
+     "opp": "SA",
+     "home": 1,
+     "min": 36,
+     "v": 9
+    },
+    {
+     "date": "27/11",
+     "opp": "GS",
+     "home": 1,
+     "min": 37,
+     "v": 9
+    },
+    {
+     "date": "29/11",
+     "opp": "NO",
+     "home": 1,
+     "min": 15,
+     "v": 6
+    },
+    {
+     "date": "01/12",
+     "opp": "MIN",
+     "home": 1,
+     "min": 35,
+     "v": 5
+    }
+   ],
+   "avg5": 8.0,
+   "min5": 30.6,
+   "proj_min": 31.3,
+   "opp_factor": 1.007,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 1.0,
+   "odds_mkt": 1.77,
+   "odds_src": "exacta",
+   "odds_book": 1.77,
+   "matchup": "UTAH @ POR"
+  },
+  {
+   "tier": "alto",
+   "game_id": "401910089",
+   "player_id": "5105565",
+   "player": "Donovan Clingan",
+   "team": "POR",
+   "team_id": "22",
+   "opp": "UTAH",
+   "pos": "C",
+   "stat": "PTS1Q",
+   "stat_name": "Puntos 1er cuarto",
+   "direction": "over",
+   "line": 3,
+   "label": "3+",
+   "avg10": 4.1,
+   "avgS": 3.0,
+   "proj": 3.4,
+   "min10": 29.0,
+   "last10": [
+    6,
+    6,
+    2,
+    2,
+    3,
+    4,
+    0,
+    6,
+    5,
+    7
+   ],
+   "last10_hit": [
+    true,
+    true,
+    false,
+    false,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true
+   ],
+   "flags": [],
+   "h10": 7,
+   "n10": 10,
+   "r10": 0.7,
+   "hS": 12,
+   "nS": 21,
+   "rS": 0.5714,
+   "p_emp": 0.6018,
+   "p_model": 0.5667,
+   "prob": 0.5524,
+   "last10_games": [
+    {
+     "date": "13/11",
+     "opp": "SAC",
+     "home": 0,
+     "min": 27,
+     "v": 6
+    },
+    {
+     "date": "16/11",
+     "opp": "MIN",
+     "home": 0,
+     "min": 22,
+     "v": 6
+    },
+    {
+     "date": "17/11",
+     "opp": "MIN",
+     "home": 0,
+     "min": 32,
+     "v": 2
+    },
+    {
+     "date": "19/11",
+     "opp": "MIL",
+     "home": 0,
+     "min": 26,
+     "v": 2
+    },
+    {
+     "date": "21/11",
+     "opp": "NY",
+     "home": 0,
+     "min": 31,
+     "v": 3
+    },
+    {
+     "date": "23/11",
+     "opp": "PHI",
+     "home": 0,
+     "min": 29,
+     "v": 4
+    },
+    {
+     "date": "25/11",
+     "opp": "SA",
+     "home": 1,
+     "min": 21,
+     "v": 0
+    },
+    {
+     "date": "27/11",
+     "opp": "GS",
+     "home": 1,
+     "min": 31,
+     "v": 6
+    },
+    {
+     "date": "29/11",
+     "opp": "NO",
+     "home": 1,
+     "min": 36,
+     "v": 5
+    },
+    {
+     "date": "01/12",
+     "opp": "MIN",
+     "home": 1,
+     "min": 35,
+     "v": 7
+    }
+   ],
+   "avg5": 4.4,
+   "min5": 30.4,
+   "proj_min": 29.8,
+   "opp_factor": 1.007,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 1.0,
+   "odds_mkt": 1.74,
+   "odds_src": "exacta",
+   "odds_book": 1.74,
+   "matchup": "UTAH @ POR"
+  },
+  {
+   "tier": "alto",
+   "game_id": "401910089",
+   "player_id": "4277919",
+   "player": "Mo Bamba",
+   "team": "UTAH",
+   "team_id": "26",
+   "opp": "POR",
+   "pos": "C",
+   "stat": "PRA",
+   "stat_name": "Pts+Reb+Ast",
+   "direction": "over",
+   "line": 15,
+   "label": "15+",
+   "avg10": 16.5,
+   "avgS": 15.7,
+   "proj": 15.3,
+   "min10": 22.1,
+   "last10": [
+    14,
+    7,
+    19,
+    35,
+    28,
+    22,
+    4,
+    17,
+    15,
+    4
+   ],
+   "last10_hit": [
+    false,
+    false,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "flags": [
+    "No jugó el último partido",
+    "Sin Svi Mykhailiuk"
+   ],
+   "h10": 6,
+   "n10": 10,
+   "r10": 0.6,
+   "hS": 9,
+   "nS": 16,
+   "rS": 0.5625,
+   "p_emp": 0.565,
+   "p_model": 0.4496,
+   "prob": 0.4675,
+   "last10_games": [
+    {
+     "date": "10/11",
+     "opp": "MIA",
+     "home": 1,
+     "min": 17,
+     "v": 14
+    },
+    {
+     "date": "11/11",
+     "opp": "ORL",
+     "home": 1,
+     "min": 18,
+     "v": 7
+    },
+    {
+     "date": "13/11",
+     "opp": "HOU",
+     "home": 0,
+     "min": 20,
+     "v": 19
+    },
+    {
+     "date": "15/11",
+     "opp": "SA",
+     "home": 1,
+     "min": 36,
+     "v": 35
+    },
+    {
+     "date": "17/11",
+     "opp": "LAC",
+     "home": 0,
+     "min": 31,
+     "v": 28
+    },
+    {
+     "date": "18/11",
+     "opp": "LAL",
+     "home": 0,
+     "min": 23,
+     "v": 22
+    },
+    {
+     "date": "20/11",
+     "opp": "PHX",
+     "home": 1,
+     "min": 20,
+     "v": 4
+    },
+    {
+     "date": "22/11",
+     "opp": "DAL",
+     "home": 1,
+     "min": 23,
+     "v": 17
+    },
+    {
+     "date": "23/11",
+     "opp": "LAL",
+     "home": 0,
+     "min": 29,
+     "v": 15
+    },
+    {
+     "date": "29/11",
+     "opp": "PHX",
+     "home": 1,
+     "min": 4,
+     "v": 4
+    }
+   ],
+   "avg5": 12.4,
+   "min5": 19.8,
+   "proj_min": 20.7,
+   "opp_factor": 0.98,
+   "b2b": false,
+   "key_out": [
+    "Svi Mykhailiuk"
+   ],
+   "starter_share": 0.4,
+   "odds_mkt": null,
+   "odds_src": null,
+   "odds_book": 1.91,
+   "matchup": "UTAH @ POR"
+  },
+  {
+   "tier": "alto",
+   "game_id": "401910089",
+   "player_id": "4433627",
+   "player": "Keyonte George",
+   "team": "UTAH",
+   "team_id": "26",
+   "opp": "POR",
+   "pos": "G",
+   "stat": "PRA",
+   "stat_name": "Pts+Reb+Ast",
+   "direction": "over",
+   "line": 30,
+   "label": "30+",
+   "avg10": 31.6,
+   "avgS": 31.5,
+   "proj": 31.4,
+   "min10": 35.8,
+   "last10": [
+    38,
+    25,
+    43,
+    41,
+    22,
+    27,
+    20,
+    33,
+    40,
+    27
+   ],
+   "last10_hit": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    false,
+    false,
+    true,
+    true,
+    false
+   ],
+   "flags": [
+    "Sin Svi Mykhailiuk"
+   ],
+   "h10": 5,
+   "n10": 10,
+   "r10": 0.5,
+   "hS": 13,
+   "nS": 21,
+   "rS": 0.619,
+   "p_emp": 0.5564,
+   "p_model": 0.5305,
+   "prob": 0.6175,
+   "last10_games": [
+    {
+     "date": "13/11",
+     "opp": "HOU",
+     "home": 0,
+     "min": 38,
+     "v": 38
+    },
+    {
+     "date": "15/11",
+     "opp": "SA",
+     "home": 1,
+     "min": 34,
+     "v": 25
+    },
+    {
+     "date": "17/11",
+     "opp": "LAC",
+     "home": 0,
+     "min": 35,
+     "v": 43
+    },
+    {
+     "date": "18/11",
+     "opp": "LAL",
+     "home": 0,
+     "min": 39,
+     "v": 41
+    },
+    {
+     "date": "20/11",
+     "opp": "PHX",
+     "home": 1,
+     "min": 36,
+     "v": 22
+    },
+    {
+     "date": "22/11",
+     "opp": "DAL",
+     "home": 1,
+     "min": 26,
+     "v": 27
+    },
+    {
+     "date": "23/11",
+     "opp": "LAL",
+     "home": 0,
+     "min": 33,
+     "v": 20
+    },
+    {
+     "date": "27/11",
+     "opp": "DEN",
+     "home": 1,
+     "min": 38,
+     "v": 33
+    },
+    {
+     "date": "29/11",
+     "opp": "PHX",
+     "home": 1,
+     "min": 39,
+     "v": 40
+    },
+    {
+     "date": "01/12",
+     "opp": "GS",
+     "home": 0,
+     "min": 40,
+     "v": 27
+    }
+   ],
+   "avg5": 29.4,
+   "min5": 35.2,
+   "proj_min": 35.4,
+   "opp_factor": 0.98,
+   "b2b": false,
+   "key_out": [
+    "Svi Mykhailiuk"
+   ],
+   "starter_share": 1.0,
+   "odds_mkt": 1.81,
+   "odds_src": "exacta",
+   "odds_book": 1.81,
+   "matchup": "UTAH @ POR"
+  },
+  {
+   "tier": "alto",
+   "game_id": "401910089",
+   "player_id": "4433627",
+   "player": "Keyonte George",
+   "team": "UTAH",
+   "team_id": "26",
+   "opp": "POR",
+   "pos": "G",
+   "stat": "RA",
+   "stat_name": "Reb+Ast",
+   "direction": "over",
+   "line": 10,
+   "label": "10+",
+   "avg10": 9.8,
+   "avgS": 10.4,
+   "proj": 10.1,
+   "min10": 35.8,
+   "last10": [
+    11,
+    12,
+    13,
+    11,
+    8,
+    12,
+    6,
+    8,
+    8,
+    9
+   ],
+   "last10_hit": [
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    false,
+    false,
+    false,
+    false
+   ],
+   "flags": [
+    "Sin Svi Mykhailiuk"
+   ],
+   "h10": 5,
+   "n10": 10,
+   "r10": 0.5,
+   "hS": 11,
+   "nS": 21,
+   "rS": 0.5238,
+   "p_emp": 0.4919,
+   "p_model": 0.5263,
+   "prob": 0.579,
+   "last10_games": [
+    {
+     "date": "13/11",
+     "opp": "HOU",
+     "home": 0,
+     "min": 38,
+     "v": 11
+    },
+    {
+     "date": "15/11",
+     "opp": "SA",
+     "home": 1,
+     "min": 34,
+     "v": 12
+    },
+    {
+     "date": "17/11",
+     "opp": "LAC",
+     "home": 0,
+     "min": 35,
+     "v": 13
+    },
+    {
+     "date": "18/11",
+     "opp": "LAL",
+     "home": 0,
+     "min": 39,
+     "v": 11
+    },
+    {
+     "date": "20/11",
+     "opp": "PHX",
+     "home": 1,
+     "min": 36,
+     "v": 8
+    },
+    {
+     "date": "22/11",
+     "opp": "DAL",
+     "home": 1,
+     "min": 26,
+     "v": 12
+    },
+    {
+     "date": "23/11",
+     "opp": "LAL",
+     "home": 0,
+     "min": 33,
+     "v": 6
+    },
+    {
+     "date": "27/11",
+     "opp": "DEN",
+     "home": 1,
+     "min": 38,
+     "v": 8
+    },
+    {
+     "date": "29/11",
+     "opp": "PHX",
+     "home": 1,
+     "min": 39,
+     "v": 8
+    },
+    {
+     "date": "01/12",
+     "opp": "GS",
+     "home": 0,
+     "min": 40,
+     "v": 9
+    }
+   ],
+   "avg5": 8.6,
+   "min5": 35.2,
+   "proj_min": 35.4,
+   "opp_factor": 0.97,
+   "b2b": false,
+   "key_out": [
+    "Svi Mykhailiuk"
+   ],
+   "starter_share": 1.0,
+   "odds_mkt": 2.25,
+   "odds_src": "exacta",
+   "odds_book": 2.25,
+   "matchup": "UTAH @ POR"
+  },
+  {
+   "tier": "alto",
+   "game_id": "401910089",
+   "player_id": "4277919",
+   "player": "Mo Bamba",
+   "team": "UTAH",
+   "team_id": "26",
+   "opp": "POR",
+   "pos": "C",
+   "stat": "PR",
+   "stat_name": "Pts+Reb",
+   "direction": "over",
+   "line": 15,
+   "label": "15+",
+   "avg10": 15.3,
+   "avgS": 14.7,
+   "proj": 14.4,
+   "min10": 22.1,
+   "last10": [
+    14,
+    6,
+    18,
+    31,
+    25,
+    22,
+    4,
+    16,
+    13,
+    4
+   ],
+   "last10_hit": [
+    false,
+    false,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    false,
+    false
+   ],
+   "flags": [
+    "No jugó el último partido",
+    "Sin Svi Mykhailiuk"
+   ],
+   "h10": 5,
+   "n10": 10,
+   "r10": 0.5,
+   "hS": 8,
+   "nS": 16,
+   "rS": 0.5,
+   "p_emp": 0.491,
+   "p_model": 0.4112,
+   "prob": 0.4524,
+   "last10_games": [
+    {
+     "date": "10/11",
+     "opp": "MIA",
+     "home": 1,
+     "min": 17,
+     "v": 14
+    },
+    {
+     "date": "11/11",
+     "opp": "ORL",
+     "home": 1,
+     "min": 18,
+     "v": 6
+    },
+    {
+     "date": "13/11",
+     "opp": "HOU",
+     "home": 0,
+     "min": 20,
+     "v": 18
+    },
+    {
+     "date": "15/11",
+     "opp": "SA",
+     "home": 1,
+     "min": 36,
+     "v": 31
+    },
+    {
+     "date": "17/11",
+     "opp": "LAC",
+     "home": 0,
+     "min": 31,
+     "v": 25
+    },
+    {
+     "date": "18/11",
+     "opp": "LAL",
+     "home": 0,
+     "min": 23,
+     "v": 22
+    },
+    {
+     "date": "20/11",
+     "opp": "PHX",
+     "home": 1,
+     "min": 20,
+     "v": 4
+    },
+    {
+     "date": "22/11",
+     "opp": "DAL",
+     "home": 1,
+     "min": 23,
+     "v": 16
+    },
+    {
+     "date": "23/11",
+     "opp": "LAL",
+     "home": 0,
+     "min": 29,
+     "v": 13
+    },
+    {
+     "date": "29/11",
+     "opp": "PHX",
+     "home": 1,
+     "min": 4,
+     "v": 4
+    }
+   ],
+   "avg5": 11.8,
+   "min5": 19.8,
+   "proj_min": 20.7,
+   "opp_factor": 0.988,
+   "b2b": false,
+   "key_out": [
+    "Svi Mykhailiuk"
+   ],
+   "starter_share": 0.4,
+   "odds_mkt": null,
+   "odds_src": null,
+   "odds_book": 1.97,
+   "matchup": "UTAH @ POR"
+  },
+  {
+   "tier": "alto",
    "game_id": "401910089",
    "player_id": "5041955",
    "player": "Darryn Peterson",
@@ -10940,142 +11212,6 @@
    "odds_src": null,
    "odds_book": 2.08,
    "matchup": "UTAH @ POR"
-  },
-  {
-   "tier": "alto",
-   "game_id": "401910087",
-   "player_id": "4711294",
-   "player": "Matas Buzelis",
-   "team": "CHI",
-   "team_id": "4",
-   "opp": "CLE",
-   "pos": "F",
-   "stat": "3PM",
-   "stat_name": "Triples",
-   "direction": "over",
-   "line": 3,
-   "label": "3+",
-   "avg10": 2.7,
-   "avgS": 2.1,
-   "proj": 2.6,
-   "min10": 31.1,
-   "last10": [
-    3,
-    2,
-    3,
-    5,
-    1,
-    4,
-    4,
-    0,
-    2,
-    3
-   ],
-   "last10_hit": [
-    true,
-    false,
-    true,
-    true,
-    false,
-    true,
-    true,
-    false,
-    false,
-    true
-   ],
-   "flags": [],
-   "h10": 6,
-   "n10": 10,
-   "r10": 0.6,
-   "hS": 9,
-   "nS": 20,
-   "rS": 0.45,
-   "p_emp": 0.5009,
-   "p_model": 0.4624,
-   "prob": 0.4334,
-   "last10_games": [
-    {
-     "date": "13/11",
-     "opp": "ATL",
-     "home": 1,
-     "min": 29,
-     "v": 3
-    },
-    {
-     "date": "14/11",
-     "opp": "MIN",
-     "home": 0,
-     "min": 30,
-     "v": 2
-    },
-    {
-     "date": "16/11",
-     "opp": "CLE",
-     "home": 0,
-     "min": 31,
-     "v": 3
-    },
-    {
-     "date": "18/11",
-     "opp": "BKN",
-     "home": 0,
-     "min": 30,
-     "v": 5
-    },
-    {
-     "date": "20/11",
-     "opp": "WSH",
-     "home": 1,
-     "min": 25,
-     "v": 1
-    },
-    {
-     "date": "22/11",
-     "opp": "DEN",
-     "home": 1,
-     "min": 38,
-     "v": 4
-    },
-    {
-     "date": "23/11",
-     "opp": "CLE",
-     "home": 1,
-     "min": 27,
-     "v": 4
-    },
-    {
-     "date": "25/11",
-     "opp": "CHA",
-     "home": 0,
-     "min": 34,
-     "v": 0
-    },
-    {
-     "date": "28/11",
-     "opp": "IND",
-     "home": 1,
-     "min": 35,
-     "v": 2
-    },
-    {
-     "date": "01/12",
-     "opp": "NY",
-     "home": 1,
-     "min": 32,
-     "v": 3
-    }
-   ],
-   "avg5": 2.6,
-   "min5": 33.2,
-   "proj_min": 32.4,
-   "opp_factor": 1.036,
-   "b2b": false,
-   "key_out": [],
-   "starter_share": 1.0,
-   "odds_mkt": 2.11,
-   "odds_src": "exacta",
-   "odds_book": 2.11,
-   "matchup": "CLE @ CHI"
   },
   {
    "tier": "alto",
@@ -11540,15 +11676,15 @@
    "market": "over",
    "line": 198.5,
    "label": "Más de 198.5 puntos",
-   "prob": 0.9025
+   "prob": 0.9084
   },
   {
    "game_id": "401910089",
    "matchup": "UTAH @ POR",
    "market": "under",
-   "line": 250.5,
-   "label": "Menos de 250.5 puntos",
-   "prob": 0.9007
+   "line": 251.5,
+   "label": "Menos de 251.5 puntos",
+   "prob": 0.9033
   }
  ],
  "combinada": {
