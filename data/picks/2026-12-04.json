@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "generated": "2026-12-04T16:37:31.912233-05:00",
+ "generated": "2026-12-04T16:39:09.788884-05:00",
  "props": [
   {
    "tier": "seguro",
@@ -185,9 +185,7 @@
     true,
     true
    ],
-   "flags": [
-    "No jugó el último partido"
-   ],
+   "flags": [],
    "h10": 10,
    "n10": 10,
    "r10": 1.0,
@@ -467,9 +465,7 @@
     true,
     true
    ],
-   "flags": [
-    "No jugó el último partido"
-   ],
+   "flags": [],
    "h10": 9,
    "n10": 10,
    "r10": 0.9,
@@ -608,9 +604,7 @@
     true,
     true
    ],
-   "flags": [
-    "No jugó el último partido"
-   ],
+   "flags": [],
    "h10": 10,
    "n10": 10,
    "r10": 1.0,
@@ -1721,9 +1715,7 @@
     true,
     true
    ],
-   "flags": [
-    "No jugó el último partido"
-   ],
+   "flags": [],
    "h10": 10,
    "n10": 10,
    "r10": 1.0,
@@ -2000,9 +1992,7 @@
     true,
     true
    ],
-   "flags": [
-    "No jugó el último partido"
-   ],
+   "flags": [],
    "h10": 10,
    "n10": 10,
    "r10": 1.0,
@@ -2978,9 +2968,7 @@
     true,
     true
    ],
-   "flags": [
-    "No jugó el último partido"
-   ],
+   "flags": [],
    "h10": 9,
    "n10": 10,
    "r10": 0.9,
@@ -3676,9 +3664,7 @@
     true,
     true
    ],
-   "flags": [
-    "No jugó el último partido"
-   ],
+   "flags": [],
    "h10": 7,
    "n10": 10,
    "r10": 0.7,
@@ -3817,9 +3803,7 @@
     false,
     true
    ],
-   "flags": [
-    "No jugó el último partido"
-   ],
+   "flags": [],
    "h10": 7,
    "n10": 10,
    "r10": 0.7,
@@ -4510,9 +4494,7 @@
     true,
     true
    ],
-   "flags": [
-    "No jugó el último partido"
-   ],
+   "flags": [],
    "h10": 7,
    "n10": 10,
    "r10": 0.7,
@@ -6183,9 +6165,7 @@
     true,
     true
    ],
-   "flags": [
-    "No jugó el último partido"
-   ],
+   "flags": [],
    "h10": 6,
    "n10": 10,
    "r10": 0.6,
