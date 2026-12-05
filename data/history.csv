@@ -1357,3 +1357,63 @@ date,game_id,partido,tipo,nivel,mercado,seleccion,prob,resultado,real
 2026-12-03,401910087,CLE @ CHI,partido,partido,Total (menos de),Menos de 263.5 puntos,0.9,1,220
 2026-12-03,401910089,UTAH @ POR,partido,partido,Total (más de),Más de 198.5 puntos,0.9084,1,227
 2026-12-03,401910089,UTAH @ POR,partido,partido,Total (menos de),Menos de 251.5 puntos,0.9033,1,227
+2026-12-04,401909450,PHI @ ATL,jugador,seguro,Pts+Reb+Ast,LeBron James 20+ pts+reb+ast,0.9728,1,36
+2026-12-04,401909450,PHI @ ATL,jugador,seguro,Pts+Ast,LeBron James 15+ pts+ast,0.9725,1,32
+2026-12-04,401909450,PHI @ ATL,jugador,seguro,Reb+Ast,Tyrese Maxey 5+ reb+ast,0.9706,1,8
+2026-12-04,401909450,PHI @ ATL,jugador,seguro,Pts+Reb,Dyson Daniels 10+ pts+reb,0.9702,1,27
+2026-12-04,401909450,PHI @ ATL,jugador,seguro,Pts+Reb+Ast,Jalen Johnson 25+ pts+reb+ast,0.9699,1,38
+2026-12-04,401909450,PHI @ ATL,jugador,seguro,Reb+Ast,Jalen Johnson 10+ reb+ast,0.9696,1,15
+2026-12-04,401909450,PHI @ ATL,jugador,seguro,Pts+Reb,Joel Embiid 20+ pts+reb,0.9652,1,31
+2026-12-04,401909450,PHI @ ATL,jugador,seguro,Pts+Reb,Jalen Johnson 20+ pts+reb,0.9613,1,32
+2026-12-04,401909450,PHI @ ATL,jugador,seguro,Pts+Reb+Ast,Dyson Daniels 15+ pts+reb+ast,0.958,1,30
+2026-12-04,401909450,PHI @ ATL,jugador,seguro,Pts+Reb,Tyrese Maxey 15+ pts+reb,0.9575,1,19
+2026-12-04,401909450,PHI @ ATL,jugador,seguro,Pts+Ast,VJ Edgecombe 10+ pts+ast,0.956,1,21
+2026-12-04,401909450,PHI @ ATL,jugador,seguro,Pts+Reb,LeBron James 15+ pts+reb,0.9547,1,32
+2026-12-04,401909450,PHI @ ATL,jugador,valor,Pts+Reb,Nickeil Alexander-Walker 20+ pts+reb,0.6819,1,24
+2026-12-04,401909450,PHI @ ATL,jugador,valor,Puntos,Kentavious Caldwell-Pope 5+ puntos,0.6728,0,4
+2026-12-04,401909450,PHI @ ATL,jugador,valor,Rebotes 1er cuarto,Tyrese Maxey 1+ rebotes 1er cuarto,0.6595,1,1
+2026-12-04,401909450,PHI @ ATL,jugador,valor,Puntos 1er cuarto,Onyeka Okongwu 3+ puntos 1er cuarto,0.6652,1,4
+2026-12-04,401909450,PHI @ ATL,jugador,valor,Pts+Reb+Ast,Anfernee Simons 10+ pts+reb+ast,0.6379,0,2
+2026-12-04,401909450,PHI @ ATL,jugador,alto,Rebotes,Kingston Flemings 3+ rebotes,0.5327,1,6
+2026-12-04,401909450,PHI @ ATL,jugador,alto,Pts+Reb,Kingston Flemings 10+ pts+reb,0.5221,1,10
+2026-12-04,401909450,PHI @ ATL,jugador,alto,Pts+Ast,Anfernee Simons 10+ pts+ast,0.5203,0,2
+2026-12-04,401909450,PHI @ ATL,jugador,alto,Puntos 1er cuarto,Tyrese Maxey 7+ puntos 1er cuarto,0.527,1,8
+2026-12-04,401909450,PHI @ ATL,jugador,alto,Robos,Dyson Daniels 3+ robos,0.4609,0,0
+2026-12-04,401909450,PHI @ ATL,jugador,alto,Rebotes,Kentavious Caldwell-Pope 3+ rebotes,0.4394,0,0
+2026-12-04,401909450,PHI @ ATL,jugador,alto,Puntos,Anfernee Simons 10+ puntos,0.4242,0,0
+2026-12-04,401909450,PHI @ ATL,jugador,alto,Puntos,Luguentz Dort 10+ puntos,0.5066,0,3
+2026-12-04,401909450,PHI @ ATL,jugador,alto,Triples,Luguentz Dort 2+ triples,0.5058,0,1
+2026-12-04,401909450,PHI @ ATL,jugador,alto,Puntos 1er cuarto,Dyson Daniels 3+ puntos 1er cuarto,0.419,0,2
+2026-12-04,401909451,SA @ DAL,jugador,seguro,Rebotes,Victor Wembanyama 7+ rebotes,0.9725,0,6
+2026-12-04,401909451,SA @ DAL,jugador,seguro,Pts+Ast,Victor Wembanyama 20+ pts+ast,0.9714,1,42
+2026-12-04,401909451,SA @ DAL,jugador,seguro,Reb+Ast,Dylan Harper 5+ reb+ast,0.9707,1,7
+2026-12-04,401909451,SA @ DAL,jugador,seguro,Pts+Reb+Ast,Devin Vassell 10+ pts+reb+ast,0.9643,1,11
+2026-12-04,401909451,SA @ DAL,jugador,seguro,Pts+Reb+Ast,Stephon Castle 15+ pts+reb+ast,0.964,1,27
+2026-12-04,401909451,SA @ DAL,jugador,seguro,Pts+Reb+Ast,Cooper Flagg 20+ pts+reb+ast,0.9633,1,53
+2026-12-04,401909451,SA @ DAL,jugador,seguro,Pts+Reb+Ast,Dylan Harper 15+ pts+reb+ast,0.9621,1,38
+2026-12-04,401909451,SA @ DAL,jugador,seguro,Pts+Reb+Ast,Victor Wembanyama 30+ pts+reb+ast,0.9591,1,48
+2026-12-04,401909451,SA @ DAL,jugador,seguro,Pts+Ast,Kyrie Irving 15+ pts+ast,0.956,1,24
+2026-12-04,401909451,SA @ DAL,jugador,seguro,Pts+Reb,Kyrie Irving 15+ pts+reb,0.9314,1,20
+2026-12-04,401909451,SA @ DAL,jugador,seguro,Rebotes,Daniel Gafford 3+ rebotes,0.9314,1,11
+2026-12-04,401909451,SA @ DAL,jugador,seguro,Pts+Ast,Stephon Castle 15+ pts+ast,0.9304,1,18
+2026-12-04,401909451,SA @ DAL,jugador,valor,Puntos,Dylan Harper 15+ puntos,0.6899,1,31
+2026-12-04,401909451,SA @ DAL,jugador,valor,Rebotes 1er cuarto,Dylan Harper 1+ rebotes 1er cuarto,0.6598,1,1
+2026-12-04,401909451,SA @ DAL,jugador,valor,Pts+Ast,Victor Wembanyama 30+ pts+ast,0.6788,1,42
+2026-12-04,401909451,SA @ DAL,jugador,valor,Triples,Victor Wembanyama 2+ triples,0.6397,1,3
+2026-12-04,401909451,SA @ DAL,jugador,valor,Triples,Zaccharie Risacher 1+ triples,0.6304,0,0
+2026-12-04,401909451,SA @ DAL,jugador,alto,Tapones,Cooper Flagg 1+ tapones,0.5424,1,1
+2026-12-04,401909451,SA @ DAL,jugador,alto,Pts+Ast,Keldon Johnson 10+ pts+ast,0.5317,0,9
+2026-12-04,401909451,SA @ DAL,jugador,alto,Pts+Ast,Cooper Flagg 30+ pts+ast,0.5255,1,46
+2026-12-04,401909451,SA @ DAL,jugador,alto,Puntos,Naji Marshall 10+ puntos,0.5169,0,0
+2026-12-04,401909451,SA @ DAL,jugador,alto,Pts+Reb+Ast,Devin Vassell 20+ pts+reb+ast,0.5091,0,11
+2026-12-04,401909451,SA @ DAL,jugador,alto,Pts+Ast,Devin Vassell 15+ pts+ast,0.4861,0,9
+2026-12-04,401909451,SA @ DAL,jugador,alto,Pts+Ast,Zaccharie Risacher 10+ pts+ast,0.4629,0,8
+2026-12-04,401909451,SA @ DAL,jugador,alto,Tapones,Zaccharie Risacher 1+ tapones,0.5221,0,0
+2026-12-04,401909451,SA @ DAL,jugador,alto,Robos,Daniel Gafford 1+ robos,0.519,1,3
+2026-12-04,401909451,SA @ DAL,jugador,alto,Pts+Reb+Ast,P.J. Washington 20+ pts+reb+ast,0.4439,1,28
+2026-12-04,,4 partidos,combinada,combinada,Combinada,Combinada de 4 (cuota justa 5.74),0.1743,0,2/4
+2026-12-04,401909450,PHI @ ATL,partido,partido,Total (más de),Más de 200.5 puntos,0.9001,1,205
+2026-12-04,401909450,PHI @ ATL,partido,partido,Total (menos de),Menos de 252.5 puntos,0.9034,1,205
+2026-12-04,401909450,PHI @ ATL,partido,partido_alto,Ganador,Gana ATL,0.5154,1,98-107
+2026-12-04,401909451,SA @ DAL,partido,partido,Total (más de),Más de 197.5 puntos,0.9078,1,251
+2026-12-04,401909451,SA @ DAL,partido,partido,Total (menos de),Menos de 250.5 puntos,0.9042,0,251
