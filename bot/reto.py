@@ -28,7 +28,10 @@ def pick(player_picks: list[dict], game_picks: list[dict], slate: list[dict], cf
     if not rc.get("activo", True):
         return None
     lo, hi, target = rc.get("cuota_min", 1.40), rc.get("cuota_max", 1.60), rc.get("cuota_objetivo", 1.50)
-    abiertos = {g["game_id"] for g in slate if g.get("status", "STATUS_SCHEDULED") == "STATUS_SCHEDULED"}
+    max_hcp = rc.get("max_handicap", 9.5)
+    # sin partidos con pinta de paliza: el favorito descansa a sus titulares en el último cuarto
+    abiertos = {g["game_id"] for g in slate if g.get("status", "STATUS_SCHEDULED") == "STATUS_SCHEDULED"
+                and abs(g.get("market_spread") or 0) <= max_hcp}
     by_id = {g["game_id"]: g for g in slate}
     cands = []
     for p in player_picks:
@@ -38,7 +41,10 @@ def pick(player_picks: list[dict], game_picks: list[dict], slate: list[dict], cf
         if any(f.startswith(AVISOS_GRAVES) for f in p.get("flags", [])):
             continue
         dis = abs(p.get("prob_model", p["prob"]) - (p.get("prob_mkt") or p["prob"]))
-        score = p["prob"] - 0.5 * dis - 0.3 * abs(o - target) + 0.02 * min(p["r10"], p["rS"])
+        l5 = [v >= p["line"] for v in p.get("last10", [])[-5:]]
+        forma = sum(l5) / len(l5) if l5 else 0.5  # forma reciente: que venga cumpliéndolo
+        score = (p["prob"] - 0.5 * dis - 0.3 * abs(o - target) + 0.02 * min(p["r10"], p["rS"])
+                 + 0.05 * forma)
         cands.append((score, {"tipo": "jugador", "game_id": p["game_id"], "player_id": p["player_id"],
                               "player": p["player"], "team": p["team"], "stat": p["stat"], "line": p["line"],
                               "label": f"{p['player']} {p['label']} {p['stat_name'].lower()}",

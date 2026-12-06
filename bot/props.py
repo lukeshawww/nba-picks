@@ -184,8 +184,12 @@ def analyze(players: pd.DataFrame, games: pd.DataFrame, slate: list[dict], injur
                 proj_min = 0.6 * mins[-5:].mean() + 0.4 * mins[-10:].mean()
                 if b2b:
                     proj_min *= 0.97
-                if abs(g.get("market_spread") or 0) >= 11:
-                    proj_min *= 0.96
+                # posible paliza: los titulares juegan menos cuanto mayor es el hándicap
+                # (p. ej. Jokic esta temporada: 38,8 min y 30+ pts+ast en el 89% de partidos ajustados;
+                # 35,6 min y solo el 55% en los decididos por 10-20 puntos)
+                spread = abs(g.get("market_spread") or 0)
+                if spread > 6:
+                    proj_min *= max(0.88, 1 - 0.007 * (spread - 6))
 
                 starter_share = float(hist["starter"].tail(10).mean())
                 for stat in stats:
