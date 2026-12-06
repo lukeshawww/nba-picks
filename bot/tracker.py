@@ -179,6 +179,21 @@ BANCA = DATA / "banca.csv"
 BANCA_COLS = ["date", "selecciones", "validas", "aciertos", "cuota", "apuesta", "resultado", "retorno", "beneficio"]
 
 
+def _bet(dk: float) -> float:
+    from .main import load_config
+    from .odds import bet365
+    return bet365(dk, load_config())
+
+
+def _leg_odds(l: dict, cfg: dict, rc: float) -> float:
+    """Cuota bet365 de una selección: estimada desde DraftKings si la hay (también en combinadas
+    antiguas que guardaban la de DK); si no, la estimación por margen."""
+    from .odds import bet365, book
+    if l.get("odds_mkt"):
+        return bet365(l["odds_mkt"], cfg)
+    return l.get("odds_book") or book(l["prob"], rc)
+
+
 def update_banca(players: pd.DataFrame, games: pd.DataFrame, today: str, cfg: dict) -> pd.DataFrame:
     """Apuesta ficticia diaria a la combinada; se liquida cuando terminan sus partidos.
 
@@ -222,7 +237,7 @@ def update_banca(players: pd.DataFrame, games: pd.DataFrame, today: str, cfg: di
                 continue
             valid += 1
             hits += int(float(row[l["stat"]]) >= l["line"])
-            cuota *= l.get("odds_book") or book(l["prob"], rc)
+            cuota *= _leg_odds(l, cfg, rc)
         if valid == 0:
             res, ret = "Nula", stake
         elif hits == valid:
@@ -254,7 +269,8 @@ def combo_detalle(day: str, players: pd.DataFrame) -> list[dict]:
     for l in cb["legs"]:
         d = {"player": l["player"], "team": l.get("team", ""), "matchup": l.get("matchup", ""),
              "label": l["label"], "stat_name": l["stat_name"], "line": l["line"],
-             "cuota": l.get("odds_book") or l.get("odds_mkt"), "estado": "pendiente", "real": None, "min": None}
+             "cuota": l.get("odds_book") if not l.get("odds_mkt") else _bet(l["odds_mkt"]),
+             "estado": "pendiente", "real": None, "min": None}
         key = (l["game_id"], l["player_id"])
         if key in pidx.index:
             row = pidx.loc[key]

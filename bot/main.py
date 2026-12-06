@@ -229,6 +229,14 @@ def run(day: date | None = None, modo: str = "normal", respaldo: int | None = No
         if started:
             print(f"   {len(started)} partidos ya empezados: se mantienen sus picks guardados")
 
+    if combinada and combinada.get("legs"):  # cuota total siempre como bet365 (también si se fijó antes)
+        import math
+        for l in combinada["legs"]:
+            if l.get("odds_mkt"):
+                l["odds_book"] = odds_mod.bet365(l["odds_mkt"], cfg)
+        combinada["cuota_casa"] = math.prod(l.get("odds_book") or odds_mod.book(l["prob"], odds_mod.recorte(cfg))
+                                            for l in combinada["legs"])
+
     print("6) Generando web...")
     report.render(
         out_dir=ROOT / "site", day=today, generated=datetime.now(tz).strftime("%d/%m/%Y %H:%M"),
