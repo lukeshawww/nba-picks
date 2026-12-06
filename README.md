@@ -72,7 +72,7 @@ En los niveles valor y altos, el historial tiene que cuadrar con la probabilidad
 ## Cuotas
 
 - **DK 1,36:** cuota real de DraftKings para ese mismo hito, sacada de la API pública de ESPN (`bot/market.py`). "DK ≈" significa que DraftKings no ofrece esa línea exacta y se interpola entre sus dos líneas más cercanas.
-- **bet365 ≈ 1,34 (DK 1,42):** estimación de lo que paga bet365 a partir de la cuota real de DraftKings: `1 + (DK − 1) × factor_bet365` (0,80 en `[casa]`), calibrado con cuotas reales comparadas (Harden 15+: DK 1,42 / bet365 1,32). Los niveles, la combinada, la banca y el reto usan esta cuota estimada de bet365.
+- **bet365 ≈ 1,34 (DK 1,42):** estimación de lo que paga bet365 a partir de la cuota real de DraftKings: `1 + (DK − 1) × factor_bet365` (0,90 en `[casa]`), calibrado con cuotas reales comparadas. Varía según el mercado: a veces bet365 paga más que DK y a veces menos. Los niveles, la combinada, la banca y el reto usan esta cuota estimada de bet365.
 - **≈ 1,39:** DraftKings no la ofrece y se estima con un margen de casa (`[casa] recorte`).
 - **Justa:** 1 / probabilidad del modelo. Si la justa es menor que la cuota real, el modelo ve valor.
 
@@ -99,6 +99,7 @@ Si un día no se llega a cuota 4 con los partidos que hay (`cuota_minima`), no h
 Un pick al día de cuota ~1,5 (entre 1,40 y 1,60, solo con cuota real de DraftKings), reinvirtiendo lo ganado. Se elige el más fiable de ese rango: modelo y mercado de acuerdo y sin avisos de lesión. Se fija con la combinada, en la publicación de la tarde.
 - **Hasta 100 €** se apuesta todo el saldo; después, el 50% (`[reto]` en `config.toml`).
 - **Si se pierde,** empieza otro intento con 5 €. La web lleva el número de intento, la racha y lo puesto en total.
+- **Saldo y cuotas reales:** apúntalos en `data/reto_real.json` (por ejemplo `{"2026-12-05": {"cuota": 1.47, "saldo_tras": 10.80}}`). Mandan sobre cualquier estimación; se puede editar desde la web de GitHub.
 - **Las cuentas:** cada pick sale ~2 de cada 3 veces, así que llegar a 100 € (9 aciertos seguidos) pasa ~1 de cada 40 intentos.
 
 ## Banca ficticia

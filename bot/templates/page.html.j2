@@ -570,7 +570,7 @@ td.r, th.r { text-align: right }
       <tbody>
       {% for r in reto.filas %}
         <tr><td class="muted">{{ r.date[8:10] }}/{{ r.date[5:7] }}<br><span class="small">int. {{ r.intento }}</span></td>
-        <td style="white-space: normal; min-width: 160px">{{ r.pick }}</td><td class="r">{{ "%.2f" | format(r.cuota) }}</td>
+        <td style="white-space: normal; min-width: 160px">{{ r.pick }}{% if r.nota %}<br><span class="muted small">{{ r.nota }}</span>{% endif %}</td><td class="r">{{ "%.2f" | format(r.cuota) }}{% if r.real %}<br><span class="src dk">real</span>{% endif %}</td>
         <td class="r">{{ "%.2f" | format(r.apuesta) }} €</td>
         <td class="{{ 'res-1' if r.resultado.startswith('gana') else ('res-0' if r.resultado == 'pierde' else 'res-nula') }}">{{ {'gana': 'Ganada', 'pierde': 'Perdida', 'nula': 'Nula'}.get(r.resultado, r.resultado) }}</td>
         <td class="r">{{ "%.2f" | format(r.saldo) }} €</td></tr>

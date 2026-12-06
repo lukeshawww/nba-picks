@@ -103,6 +103,11 @@ def ledger(players: pd.DataFrame, games: pd.DataFrame, today: str, cfg: dict) ->
     pidx = pl.set_index(["game_id", "player_id"])
     gidx = games.set_index("game_id")
 
+    # datos reales que apuntas tú (data/reto_real.json): mandan sobre cualquier estimación
+    #   {"AAAA-MM-DD": {"cuota": 1.47, "saldo_tras": 10.80, "nota": "..."}}
+    real_f = PICKS_DIR.parent / "reto_real.json"
+    reales = json.loads(real_f.read_text()) if real_f.exists() else {}
+
     saldo, aportado, intento, racha = cap0, cap0, 1, 0
     filas, mejor_racha, max_saldo = [], 0, cap0
     pendiente = None
@@ -116,6 +121,9 @@ def ledger(players: pd.DataFrame, games: pd.DataFrame, today: str, cfg: dict) ->
         if "cuota_dk" not in rp:  # picks antiguos guardaban la cuota de DraftKings: se pasa a bet365
             from .odds import bet365
             rp = {**rp, "cuota_dk": rp["cuota"], "cuota": bet365(rp["cuota"], cfg)}
+        real = reales.get(day, {})
+        if real.get("cuota"):
+            rp = {**rp, "cuota": float(real["cuota"])}
         stake = saldo if saldo < todo_hasta else round(saldo * pct, 2)
         res = _resultado(rp, pidx, gidx) if day < today else None
         if res is None:
@@ -129,9 +137,11 @@ def ledger(players: pd.DataFrame, games: pd.DataFrame, today: str, cfg: dict) ->
         elif res == "pierde":
             saldo -= stake
             racha = 0
+        if real.get("saldo_tras") is not None:
+            saldo = float(real["saldo_tras"])
         filas.append({"date": day, "intento": intento, "pick": rp["label"], "cuota": rp["cuota"],
                       "saldo_antes": round(antes, 2), "apuesta": round(stake, 2), "resultado": res,
-                      "saldo": round(saldo, 2)})
+                      "saldo": round(saldo, 2), "real": bool(real), "nota": real.get("nota", "")})
         mejor_racha = max(mejor_racha, racha)
         max_saldo = max(max_saldo, saldo)
         if saldo >= goal:

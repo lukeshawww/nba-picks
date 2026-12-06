@@ -23,8 +23,9 @@ def prob_for_book(o: float, r: float) -> float:
 def bet365(dk: float, cfg: dict) -> float:
     """Cuota estimada en bet365 a partir de la de DraftKings: bet365 paga una parte de la ganancia.
     Calibrado con cuotas reales que has visto en bet365 (Harden 15+: DK 1,42 -> bet365 1,32, un 76%;
-    combinada del 1/12: DK 6,90 -> bet365 5,80, ~89% por selección). Se usa 0,80 ([casa] factor_bet365)."""
-    k = float(cfg.get("casa", {}).get("factor_bet365", 0.8))
+    combinada del 1/12: DK 6,90 -> bet365 5,80, ~89% por selección; reto del 4-5/12: ~112%). Varía según
+    el mercado; se usa el término medio ([casa] factor_bet365)."""
+    k = float(cfg.get("casa", {}).get("factor_bet365", 0.9))
     return round(1 + (dk - 1) * k, 2)
 
 

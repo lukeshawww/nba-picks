@@ -18,8 +18,9 @@ recalibrar_cada_dias = 7
 # que la estimación de la web, ajusta este número.
 recorte = 0.20
 # bet365 frente a DraftKings: cuota bet365 ≈ 1 + (cuota DK - 1) x factor. Con las cuotas reales que has
-# comparado: Harden 15+ (DK 1,42 / bet365 1,32 = 0,76) y la combinada del 1/12 (~0,89 por selección).
-factor_bet365 = 0.80
+# comparado: Harden 15+ (DK 1,42 / bet365 1,32 = 0,76), combinada del 1/12 (~0,89 por selección) y el
+# reto del 4 y 5/12 (DK 1,42 / bet365 ~1,47 = ~1,12). Varía según el mercado; 0,90 es el término medio.
+factor_bet365 = 0.90
 
 [mercado_props]
 # Con cuota real de DraftKings, la probabilidad final es una mezcla de modelo y mercado (escala logit).
