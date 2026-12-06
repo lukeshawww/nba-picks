@@ -293,7 +293,7 @@ def analyze(players: pd.DataFrame, games: pd.DataFrame, slate: list[dict], injur
                             # cuota de referencia: la real de DraftKings si existe; si no, la estimada
                             mp = market_mod.price(market, pid, stat, line) if (market and direction == "over") else None
                             if mp:
-                                book_o = mp[0]
+                                book_o = odds.bet365(mp[0], cfg)  # lo que pagaría bet365
                                 # si modelo y mercado discrepan mucho (en cualquier sentido), el pick es poco
                                 # fiable: en los resultados reales esos casos fallaban bastante más
                                 if abs(r.get("desacuerdo", 0.0)) > tc.get("max_desacuerdo_mercado", 1.0):
@@ -346,7 +346,7 @@ def analyze(players: pd.DataFrame, games: pd.DataFrame, slate: list[dict], injur
                             "odds_mkt": mp[0] if mp else None, "odds_src": mp[1] if mp else None,
                             "prob_model": round(r.get("prob_model", r["prob"]), 4),
                             "prob_mkt": round(r["prob_mkt"], 4) if "prob_mkt" in r else None,
-                            "odds_book": round(mp[0] if mp else odds.book(r["prob"], rc), 2),
+                            "odds_book": odds.bet365(mp[0], cfg) if mp else round(odds.book(r["prob"], rc), 2),
                         })
         context[g["game_id"]] = gctx
 

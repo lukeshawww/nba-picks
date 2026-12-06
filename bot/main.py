@@ -182,8 +182,9 @@ def run(day: date | None = None, modo: str = "normal", respaldo: int | None = No
         base = {"game_id": g["game_id"], "matchup": g["matchup"], "start_local": g.get("start_local", "")}
         # bajos: totales alternativos al ~90% y ganador muy claro
         if p >= pmin:
+            o = _american_to_dec(g["ml_home" if fav_home else "ml_away"])
             game_picks.append({**base, "tier": "seguro", "market": "ganador", "team_id": tid, "label": f"Gana {team}",
-                               "prob": round(p, 4), "odds": _american_to_dec(g["ml_home" if fav_home else "ml_away"])})
+                               "prob": round(p, 4), "odds": o, "odds_book": odds_mod.bet365(o, cfg) if o else None})
         for mk, line, pp in (("over", gi["over_line"], gi["p_over"]), ("under", gi["under_line"], gi["p_under"])):
             game_picks.append({**base, "tier": "seguro", "market": mk, "line": line, "prob": round(pp, 4),
                                "label": f"{'Más' if mk == 'over' else 'Menos'} de {line} puntos",
@@ -196,7 +197,8 @@ def run(day: date | None = None, modo: str = "normal", respaldo: int | None = No
             for side in ("home", "away"):
                 o = _american_to_dec(g.get(f"ml_{side}"))
                 ps = gi["p_home"] if side == "home" else gi["p_away"]
-                if not o or not (tc.get("cuota_min", 9) <= o <= tc.get("cuota_max", 0)):
+                ob = odds_mod.bet365(o, cfg) if o else None
+                if not o or not (tc.get("cuota_min", 9) <= ob <= tc.get("cuota_max", 0)):
                     continue
                 ev = ps * o - 1
                 if ev >= -0.05 and (best is None or ev > best[0]):
@@ -204,7 +206,8 @@ def run(day: date | None = None, modo: str = "normal", respaldo: int | None = No
             if best:
                 _, side, o, ps = best
                 game_picks.append({**base, "tier": tname, "market": "ganador", "team_id": g[f"{side}_id"],
-                                   "label": f"Gana {g[side]}", "prob": round(ps, 4), "odds": o})
+                                   "label": f"Gana {g[side]}", "prob": round(ps, 4), "odds": o,
+                                   "odds_book": odds_mod.bet365(o, cfg)})
 
     reto_pick = reto.pick(player_picks, game_picks, slate, cfg) if (slate and not revision) else None
 

@@ -20,6 +20,14 @@ def prob_for_book(o: float, r: float) -> float:
     return 1 / (1 + (o - 1) / (1 - r))
 
 
+def bet365(dk: float, cfg: dict) -> float:
+    """Cuota estimada en bet365 a partir de la de DraftKings: bet365 paga una parte de la ganancia.
+    Calibrado con cuotas reales que has visto en bet365 (Harden 15+: DK 1,42 -> bet365 1,32, un 76%;
+    combinada del 1/12: DK 6,90 -> bet365 5,80, ~89% por selección). Se usa 0,80 ([casa] factor_bet365)."""
+    k = float(cfg.get("casa", {}).get("factor_bet365", 0.8))
+    return round(1 + (dk - 1) * k, 2)
+
+
 def band(tc: dict, r: float) -> tuple[float, float, float]:
     """(prob_min, prob_max, prob_objetivo) de un nivel, a partir de su rango de cuota en la casa."""
     if "cuota_min" in tc:

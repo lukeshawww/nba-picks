@@ -35,7 +35,8 @@ def pick(player_picks: list[dict], game_picks: list[dict], slate: list[dict], cf
     by_id = {g["game_id"]: g for g in slate}
     cands = []
     for p in player_picks:
-        o = p.get("odds_mkt")  # solo cuotas reales: el reto se juega con dinero de verdad
+        # solo picks con cuota real de DraftKings; se compara con lo que pagaría bet365
+        o = p.get("odds_book") if p.get("odds_mkt") else None
         if not o or not (lo <= o <= hi) or p["game_id"] not in abiertos:
             continue
         if any(f.startswith(AVISOS_GRAVES) for f in p.get("flags", [])):
@@ -48,16 +49,17 @@ def pick(player_picks: list[dict], game_picks: list[dict], slate: list[dict], cf
         cands.append((score, {"tipo": "jugador", "game_id": p["game_id"], "player_id": p["player_id"],
                               "player": p["player"], "team": p["team"], "stat": p["stat"], "line": p["line"],
                               "label": f"{p['player']} {p['label']} {p['stat_name'].lower()}",
-                              "cuota": o, "prob": p["prob"], "matchup": p.get("matchup", ""),
+                              "cuota": o, "cuota_dk": p["odds_mkt"], "prob": p["prob"], "matchup": p.get("matchup", ""),
                               "h10": p["h10"], "n10": p["n10"], "hS": p["hS"], "nS": p["nS"],
                               "prob_model": p.get("prob_model"), "prob_mkt": p.get("prob_mkt")}))
     for gp in game_picks:
-        o = gp.get("odds")
+        o = gp.get("odds_book")
         if gp.get("market") != "ganador" or not o or not (lo <= o <= hi) or gp["game_id"] not in abiertos:
             continue
         score = gp["prob"] - 0.3 * abs(o - target)
         cands.append((score, {"tipo": "partido", "game_id": gp["game_id"], "team_id": gp["team_id"],
-                              "label": f"{gp['label']} ({gp['matchup']})", "cuota": o, "prob": gp["prob"],
+                              "label": f"{gp['label']} ({gp['matchup']})", "cuota": o, "cuota_dk": gp.get("odds"),
+                              "prob": gp["prob"],
                               "matchup": gp["matchup"]}))
     if not cands:
         return None
@@ -111,6 +113,9 @@ def ledger(players: pd.DataFrame, games: pd.DataFrame, today: str, cfg: dict) ->
         rp = json.loads(f.read_text()).get("reto")
         if not rp:
             continue
+        if "cuota_dk" not in rp:  # picks antiguos guardaban la cuota de DraftKings: se pasa a bet365
+            from .odds import bet365
+            rp = {**rp, "cuota_dk": rp["cuota"], "cuota": bet365(rp["cuota"], cfg)}
         stake = saldo if saldo < todo_hasta else round(saldo * pct, 2)
         res = _resultado(rp, pidx, gidx) if day < today else None
         if res is None:

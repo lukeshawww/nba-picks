@@ -239,7 +239,7 @@ td.r, th.r { text-align: right }
 @media (prefers-reduced-motion: no-preference) { .chip, .tab, .gcard { transition: background .15s, border-color .15s } }
 </style>
 
-{% macro mkt(p) %}{% if p.odds_mkt %}<span class="src dk" title="Cuota real de DraftKings{{ ' (interpolada entre sus líneas más cercanas)' if p.odds_src == 'interpolada' else '' }}">DK{{ ' ≈' if p.odds_src == 'interpolada' else '' }}</span> <b>{{ "%.2f" | format(p.odds_mkt) }}</b>{% else %}<span class="src est" title="Sin cuota de DraftKings: estimación">≈</span> <b>{{ p.prob | book }}</b>{% endif %}{% endmacro %}
+{% macro mkt(p) %}{% if p.odds_mkt %}<span class="src dk" title="Estimación de bet365 a partir de la cuota real de DraftKings ({{ "%.2f" | format(p.odds_mkt) }}{{ ', interpolada' if p.odds_src == 'interpolada' else '' }})">bet365 ≈</span> <b>{{ "%.2f" | format(p.odds_book or p.odds_mkt) }}</b> <span class="muted small">DK {{ "%.2f" | format(p.odds_mkt) }}</span>{% else %}<span class="src est" title="Sin cuota de DraftKings: estimación">≈</span> <b>{{ p.prob | book }}</b>{% endif %}{% endmacro %}
 
 {% macro legres(legs) %}
 <ul class="legres">
@@ -399,7 +399,7 @@ td.r, th.r { text-align: right }
         <h2 id="combo-t">{{ combo.legs | length }} selecciones de {{ ngames }} partidos</h2>
       </div>
       <div class="combo-total">
-        <div><b>{{ "%.2f" | format(combo.cuota_casa or combo.cuota_justa) }}</b><span>Cuota (DraftKings)</span></div>
+        <div><b>{{ "%.2f" | format(combo.cuota_casa or combo.cuota_justa) }}</b><span>≈ Cuota bet365</span></div>
         <div><b>{{ "%.2f" | format(combo.cuota_justa) }}</b><span>Cuota justa</span></div>
         <div><b>{{ combo.prob | pct }}</b><span>Probabilidad</span></div>
       </div>
@@ -497,7 +497,7 @@ td.r, th.r { text-align: right }
     <div class="row">
       <span class="tag {{ tag }}">{{ tname }}</span>
       <span><span class="sel {{ 'under' if x.market == 'under' else 'over' }}">{{ x.label }}</span></span>
-      <span class="odds">{% if x.odds %}<span><span class="src dk">DK</span> <b>{{ "%.2f" | format(x.odds) }}</b></span>{% else %}<span><span class="src est">≈</span> <b>{{ "%.2f" | format(x.odds_est) }}</b></span>{% endif %}<span class="muted small">{{ x.prob | pct }} · justa {{ x.prob | odds }}</span></span>
+      <span class="odds">{% if x.odds %}<span><span class="src dk">bet365 ≈</span> <b>{{ "%.2f" | format(x.odds_book or x.odds) }}</b> <span class="muted small">DK {{ "%.2f" | format(x.odds) }}</span></span>{% else %}<span><span class="src est">≈</span> <b>{{ "%.2f" | format(x.odds_est) }}</b></span>{% endif %}<span class="muted small">{{ x.prob | pct }} · justa {{ x.prob | odds }}</span></span>
     </div>
     {% endfor %}
     {% endfor %}
@@ -550,9 +550,9 @@ td.r, th.r { text-align: right }
   <section class="reto-hoy">
     <span class="eyebrow">Pick del reto · {{ rp.start_local }}</span>
     <span class="big">Mete {{ "%.2f" | format(rp.apuesta) }} € a {{ rp.label }}</span>
-    <span>Cuota <b>{{ "%.2f" | format(rp.cuota) }}</b> (DraftKings) · probabilidad {{ rp.prob | pct }}{% if rp.prob_model %} (modelo {{ rp.prob_model | pct }} · mercado {{ rp.prob_mkt | pct }}){% endif %}{% if rp.h10 is defined %} · últimos 10: {{ rp.h10 }}/{{ rp.n10 }} · temporada {{ rp.hS }}/{{ rp.nS }}{% endif %}</span>
+    <span>Cuota bet365 ≈ <b>{{ "%.2f" | format(rp.cuota) }}</b>{% if rp.cuota_dk %} (DraftKings {{ "%.2f" | format(rp.cuota_dk) }}){% endif %} · probabilidad {{ rp.prob | pct }}{% if rp.prob_model %} (modelo {{ rp.prob_model | pct }} · mercado {{ rp.prob_mkt | pct }}){% endif %}{% if rp.h10 is defined %} · últimos 10: {{ rp.h10 }}/{{ rp.n10 }} · temporada {{ rp.hS }}/{{ rp.nS }}{% endif %}</span>
     <span>Si sale: <b>{{ "%.2f" | format(rp.si_gana) }} €</b>{% if rp.apuesta < rp.saldo %} (apartas {{ "%.2f" | format(rp.saldo - rp.apuesta) }} € que no se arriesgan){% endif %}</span>
-    <span class="muted small">Busca en bet365 la misma línea: si paga menos de {{ "%.2f" | format(rp.cuota - 0.05) }}, mejor no entrar hoy y esperar al pick de mañana.</span>
+    <span class="muted small">La cuota de bet365 es una estimación a partir de DraftKings. Si en bet365 la ves por debajo de {{ "%.2f" | format(rp.cuota - 0.05) }}, mejor no entrar hoy.</span>
   </section>
   {% else %}
   <p class="hint">El pick del reto se publica por la tarde junto a la combinada (20:37 entre semana, 17:37 sábados y domingos). Si ningún pick de cuota ~1,5 es fiable, ese día no se apuesta.</p>
@@ -589,7 +589,7 @@ td.r, th.r { text-align: right }
   <header class="top"><div class="meta">
     <span class="eyebrow">Banca ficticia · {{ "%.0f" | format(banca.apuesta or 10) }} € al día a la combinada</span>
     <h1>Balance</h1>
-    <span class="muted small">Desde el {{ banca.inicio[8:10] }}/{{ banca.inicio[5:7] }} · se cobra la cuota de DraftKings de cada selección (o la estimada si no la hay) · dinero ficticio</span>
+    <span class="muted small">Desde el {{ banca.inicio[8:10] }}/{{ banca.inicio[5:7] }} · se cobra la cuota estimada de bet365 de cada selección (a partir de DraftKings) · dinero ficticio</span>
   </div>
   <div class="kpis">
     <div class="kpi"><b class="money {{ 'pos' if (banca.balance or 0) > 0 else ('neg' if (banca.balance or 0) < 0 else '') }}">{{ "%+.2f" | format(banca.balance or 0) }} €</b><span>Balance</span></div>
