@@ -17,10 +17,11 @@ recalibrar_cada_dias = 7
 # Con 0.20: justa 1,38 -> bet365 ~1,30. Si ves que bet365 paga sistemáticamente más o menos
 # que la estimación de la web, ajusta este número.
 recorte = 0.20
-# bet365 frente a DraftKings: cuota bet365 ≈ 1 + (cuota DK - 1) x factor. Con las cuotas reales que has
-# comparado: Harden 15+ (DK 1,42 / bet365 1,32 = 0,76), combinada del 1/12 (~0,89 por selección) y el
-# reto del 4 y 5/12 (DK 1,42 / bet365 ~1,47 = ~1,12). Varía según el mercado; 0,90 es el término medio.
-factor_bet365 = 0.90
+# bet365 frente a DraftKings: cuota bet365 ≈ 1 + (cuota DK - 1) x factor. Cuotas reales comparadas:
+#   Okongwu/Huerter 4-5/12: DK 1,42 -> bet365 ~1,47 (1,12) · Bane 6/12: DK 1,54 -> 1,62 (1,15)
+#   Harden 15+: DK 1,42 -> 1,32 (0,76) · combinada 1/12: ~0,89 por selección
+# Media ~1,0: en estos hitos bet365 paga más o menos como DraftKings, con diferencias según el mercado.
+factor_bet365 = 1.00
 
 [mercado_props]
 # Con cuota real de DraftKings, la probabilidad final es una mezcla de modelo y mercado (escala logit).
