@@ -124,8 +124,20 @@ def ledger(players: pd.DataFrame, games: pd.DataFrame, today: str, cfg: dict) ->
         real = reales.get(day, {})
         if real.get("cuota"):
             rp = {**rp, "cuota": float(real["cuota"])}
+        if real.get("label"):
+            rp = {**rp, "label": real["label"]}
         stake = saldo if saldo < todo_hasta else round(saldo * pct, 2)
         res = _resultado(rp, pidx, gidx) if day < today else None
+        # selecciones extra que añadiste tú (p. ej. una doble): hay que acertarlas todas
+        for extra in real.get("extra", []):
+            if res is None:
+                break
+            rx = _resultado({"tipo": "jugador", **extra}, pidx, gidx)
+            if rx is None:
+                res = None
+            elif rx == "pierde":
+                res = "pierde"
+            # una extra nula no cambia el resultado (bet365 la anula y baja la cuota: apúntala en "cuota")
         if res is None:
             pendiente = {**rp, "date": day, "apuesta": round(stake, 2), "saldo": round(saldo, 2),
                          "si_gana": round(saldo - stake + stake * rp["cuota"], 2), "intento": intento}

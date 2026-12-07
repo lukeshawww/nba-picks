@@ -12,5 +12,18 @@
   "cuota": 1.62,
   "saldo_tras": 17.6,
   "nota": "Cuota real en bet365: 1,62 · saldo real 17,60 €"
+ },
+ "2026-12-07": {
+  "cuota": 1.45,
+  "label": "Doble: Julius Randle 25+ pts+reb (1,35) + Brandin Podziemski 15+ pts+reb+ast (1,071)",
+  "extra": [
+   {
+    "game_id": "401937106",
+    "player_id": "4709138",
+    "stat": "PRA",
+    "line": 15
+   }
+  ],
+  "nota": "Cuota real en bet365: 1,45 (doble)"
  }
 }
