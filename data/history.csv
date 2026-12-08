@@ -1681,3 +1681,132 @@ date,game_id,partido,tipo,nivel,mercado,seleccion,prob,resultado,real
 2026-12-06,401937101,LAL @ OKC,partido,partido_alto,Ganador,Gana LAL,0.4999,1,117-113
 2026-12-06,401937102,SAC @ DEN,partido,partido,Total (más de),Más de 203.5 puntos,0.9013,1,217
 2026-12-06,401937102,SAC @ DEN,partido,partido,Total (menos de),Menos de 256.5 puntos,0.9074,1,217
+2026-12-07,401937105,BKN @ CHI,jugador,seguro,Pts+Ast,Julius Randle 15+ pts+ast,0.9755,1,28
+2026-12-07,401937105,BKN @ CHI,jugador,seguro,Pts+Reb+Ast,Tre Jones 10+ pts+reb+ast,0.9739,1,21
+2026-12-07,401937105,BKN @ CHI,jugador,seguro,Pts+Ast,Matas Buzelis 10+ pts+ast,0.9731,1,11
+2026-12-07,401937103,MIA @ IND,jugador,seguro,Pts+Reb,Davion Mitchell 10+ pts+reb,0.9708,1,13
+2026-12-07,401937105,BKN @ CHI,jugador,seguro,Pts+Reb,Julius Randle 15+ pts+reb,0.9702,1,32
+2026-12-07,401937105,BKN @ CHI,jugador,seguro,Reb+Ast,Jalen Smith 5+ reb+ast,0.9697,1,6
+2026-12-07,401937105,BKN @ CHI,jugador,seguro,Pts+Reb+Ast,Julius Randle 20+ pts+reb+ast,0.9651,1,36
+2026-12-07,401937103,MIA @ IND,jugador,seguro,Pts+Reb,Pascal Siakam 15+ pts+reb,0.9637,1,23
+2026-12-07,401937104,CHA @ TOR,jugador,seguro,Pts+Reb+Ast,Immanuel Quickley 15+ pts+reb+ast,0.9633,1,22
+2026-12-07,401937103,MIA @ IND,jugador,seguro,Pts+Ast,Pascal Siakam 15+ pts+ast,0.9628,1,26
+2026-12-07,401937103,MIA @ IND,jugador,seguro,Pts+Ast,Giannis Antetokounmpo 20+ pts+ast,0.9626,nula,
+2026-12-07,401937103,MIA @ IND,jugador,seguro,Pts+Reb+Ast,Pascal Siakam 20+ pts+reb+ast,0.9611,1,27
+2026-12-07,401937103,MIA @ IND,jugador,seguro,Puntos,Giannis Antetokounmpo 15+ puntos,0.96,nula,
+2026-12-07,401937106,GS @ NO,jugador,seguro,Pts+Reb+Ast,Jeremiah Fears 15+ pts+reb+ast,0.9598,1,21
+2026-12-07,401937106,GS @ NO,jugador,seguro,Pts+Reb,Yaxel Lendeborg 15+ pts+reb,0.9593,1,17
+2026-12-07,401937105,BKN @ CHI,jugador,seguro,Pts+Reb+Ast,Matas Buzelis 15+ pts+reb+ast,0.9592,1,15
+2026-12-07,401937103,MIA @ IND,jugador,seguro,Pts+Reb+Ast,Davion Mitchell 15+ pts+reb+ast,0.9582,1,21
+2026-12-07,401937104,CHA @ TOR,jugador,seguro,Pts+Reb+Ast,Naz Reid 15+ pts+reb+ast,0.9577,1,39
+2026-12-07,401937105,BKN @ CHI,jugador,seguro,Asistencias,Josh Giddey 5+ asistencias,0.9549,nula,
+2026-12-07,401937103,MIA @ IND,jugador,seguro,Pts+Reb,Giannis Antetokounmpo 25+ pts+reb,0.9536,nula,
+2026-12-07,401937105,BKN @ CHI,jugador,seguro,Pts+Reb+Ast,Michael Porter Jr. 15+ pts+reb+ast,0.9515,1,28
+2026-12-07,401937103,MIA @ IND,jugador,seguro,Reb+Ast,Andrew Nembhard 5+ reb+ast,0.9509,1,8
+2026-12-07,401937104,CHA @ TOR,jugador,seguro,Reb+Ast,Jakob Poeltl 5+ reb+ast,0.949,1,12
+2026-12-07,401937103,MIA @ IND,jugador,seguro,Pts+Reb+Ast,Klay Thompson 10+ pts+reb+ast,0.9475,1,11
+2026-12-07,401937104,CHA @ TOR,jugador,seguro,Pts+Ast,Immanuel Quickley 15+ pts+ast,0.9449,1,18
+2026-12-07,401937103,MIA @ IND,jugador,seguro,Pts+Reb+Ast,Bam Adebayo 20+ pts+reb+ast,0.9424,1,22
+2026-12-07,401937106,GS @ NO,jugador,seguro,Pts+Ast,Draymond Green 5+ pts+ast,0.9399,1,14
+2026-12-07,401937106,GS @ NO,jugador,seguro,Reb+Ast,Zion Williamson 5+ reb+ast,0.9389,1,12
+2026-12-07,401937106,GS @ NO,jugador,seguro,Rebotes,Zion Williamson 3+ rebotes,0.9379,1,9
+2026-12-07,401937106,GS @ NO,jugador,seguro,Pts+Reb+Ast,Brandin Podziemski 15+ pts+reb+ast,0.9378,1,22
+2026-12-07,401937106,GS @ NO,jugador,seguro,Puntos,Zion Williamson 15+ puntos,0.937,1,29
+2026-12-07,401937103,MIA @ IND,jugador,seguro,Pts+Reb+Ast,Andrew Nembhard 15+ pts+reb+ast,0.936,0,13
+2026-12-07,401937105,BKN @ CHI,jugador,seguro,Pts+Reb+Ast,Jalen Smith 15+ pts+reb+ast,0.9349,0,8
+2026-12-07,401937105,BKN @ CHI,jugador,seguro,Pts+Reb,Michael Porter Jr. 15+ pts+reb,0.9322,1,27
+2026-12-07,401937104,CHA @ TOR,jugador,seguro,Puntos,Scottie Barnes 15+ puntos,0.9312,1,54
+2026-12-07,401937105,BKN @ CHI,jugador,seguro,Puntos,Matas Buzelis 10+ puntos,0.9309,0,8
+2026-12-07,401937106,GS @ NO,jugador,seguro,Pts+Reb+Ast,Trey Murphy III 15+ pts+reb+ast,0.9293,1,16
+2026-12-07,401937104,CHA @ TOR,jugador,seguro,Pts+Ast,Scottie Barnes 20+ pts+ast,0.9285,1,61
+2026-12-07,401937106,GS @ NO,jugador,seguro,Pts+Ast,Saddiq Bey 10+ pts+ast,0.9281,1,11
+2026-12-07,401937104,CHA @ TOR,jugador,seguro,Pts+Reb+Ast,Scottie Barnes 25+ pts+reb+ast,0.9276,1,68
+2026-12-07,401937104,CHA @ TOR,jugador,seguro,Puntos,Immanuel Quickley 10+ puntos,0.9209,0,8
+2026-12-07,401937106,GS @ NO,jugador,seguro,Pts+Reb,Saddiq Bey 10+ pts+reb,0.9194,1,10
+2026-12-07,401937106,GS @ NO,jugador,seguro,Pts+Reb,Draymond Green 5+ pts+reb,0.9146,1,15
+2026-12-07,401937106,GS @ NO,jugador,seguro,Pts+Reb+Ast,Yaxel Lendeborg 20+ pts+reb+ast,0.9124,1,21
+2026-12-07,401937104,CHA @ TOR,jugador,seguro,Pts+Reb,Naz Reid 15+ pts+reb,0.9118,1,38
+2026-12-07,401937104,CHA @ TOR,jugador,seguro,Pts+Reb+Ast,Ja'Kobe Walter 10+ pts+reb+ast,0.9079,1,10
+2026-12-07,401937104,CHA @ TOR,jugador,seguro,Puntos,Moussa Diabate 5+ puntos,0.8988,1,19
+2026-12-07,401937104,CHA @ TOR,jugador,seguro,Puntos,Naz Reid 10+ puntos,0.8831,1,24
+2026-12-07,401937106,GS @ NO,jugador,valor,Rebotes,Derik Queen 5+ rebotes,0.7138,0,4
+2026-12-07,401937103,MIA @ IND,jugador,valor,Reb+Ast,Davion Mitchell 10+ reb+ast,0.6731,1,10
+2026-12-07,401937103,MIA @ IND,jugador,valor,Pts+Ast,Giannis Antetokounmpo 30+ pts+ast,0.6835,nula,
+2026-12-07,401937104,CHA @ TOR,jugador,valor,Pts+Reb,Scottie Barnes 30+ pts+reb,0.6568,1,61
+2026-12-07,401937105,BKN @ CHI,jugador,valor,Robos,Day'Ron Sharpe 1+ robos,0.7075,1,1
+2026-12-07,401937105,BKN @ CHI,jugador,valor,Pts+Reb,Julius Randle 25+ pts+reb,0.6985,1,32
+2026-12-07,401937103,MIA @ IND,jugador,valor,Pts+Reb,Bam Adebayo 25+ pts+reb,0.6725,0,21
+2026-12-07,401937106,GS @ NO,jugador,valor,Pts+Reb+Ast,Jordan Poole 15+ pts+reb+ast,0.6276,1,17
+2026-12-07,401937106,GS @ NO,jugador,valor,Puntos 1er cuarto,Jeremiah Fears 3+ puntos 1er cuarto,0.7214,0,2
+2026-12-07,401937106,GS @ NO,jugador,valor,Tapones,Yves Missi 1+ tapones,0.691,0,0
+2026-12-07,401937106,GS @ NO,jugador,valor,Rebotes,Zion Williamson 5+ rebotes,0.6889,1,9
+2026-12-07,401937106,GS @ NO,jugador,valor,Pts+Reb,Yves Missi 10+ pts+reb,0.6855,0,7
+2026-12-07,401937106,GS @ NO,jugador,valor,Asistencias 1er cuarto,Yaxel Lendeborg 1+ asistencias 1er cuarto,0.6733,1,2
+2026-12-07,401937103,MIA @ IND,jugador,valor,Tapones,Giannis Antetokounmpo 1+ tapones,0.6694,nula,
+2026-12-07,401937103,MIA @ IND,jugador,valor,Puntos,Pascal Siakam 20+ puntos,0.6673,1,22
+2026-12-07,401937106,GS @ NO,jugador,valor,Asistencias 1er cuarto,Zion Williamson 1+ asistencias 1er cuarto,0.6609,1,1
+2026-12-07,401937104,CHA @ TOR,jugador,valor,Reb+Ast,Sion James 5+ reb+ast,0.6209,0,2
+2026-12-07,401937105,BKN @ CHI,jugador,valor,Pts+Reb,Noah Clowney 10+ pts+reb,0.7098,1,13
+2026-12-07,401937105,BKN @ CHI,jugador,valor,Pts+Reb+Ast,Julius Randle 30+ pts+reb+ast,0.6944,1,36
+2026-12-07,401937103,MIA @ IND,jugador,valor,Robos,Davion Mitchell 1+ robos,0.6878,0,0
+2026-12-07,401937105,BKN @ CHI,jugador,valor,Triples,Jalen Smith 2+ triples,0.6861,0,0
+2026-12-07,401937103,MIA @ IND,jugador,valor,Pts+Ast,Bam Adebayo 20+ pts+ast,0.6756,1,21
+2026-12-07,401937105,BKN @ CHI,jugador,valor,Triples,Matas Buzelis 2+ triples,0.6747,1,2
+2026-12-07,401937106,GS @ NO,jugador,valor,Robos,Yaxel Lendeborg 1+ robos,0.6745,0,0
+2026-12-07,401937104,CHA @ TOR,jugador,valor,Puntos,Immanuel Quickley 15+ puntos,0.6724,0,8
+2026-12-07,401937104,CHA @ TOR,jugador,valor,Pts+Reb+Ast,Immanuel Quickley 25+ pts+reb+ast,0.6563,0,22
+2026-12-07,401937104,CHA @ TOR,jugador,valor,Triples,Scottie Barnes 1+ triples,0.6458,1,1
+2026-12-07,401937103,MIA @ IND,jugador,valor,Pts+Reb+Ast,Pascal Siakam 30+ pts+reb+ast,0.6358,0,27
+2026-12-07,401937104,CHA @ TOR,jugador,valor,Pts+Reb+Ast,Naz Reid 25+ pts+reb+ast,0.6636,1,39
+2026-12-07,401937104,CHA @ TOR,jugador,valor,Asistencias 1er cuarto,Sion James 1+ asistencias 1er cuarto,0.6376,0,0
+2026-12-07,401937103,MIA @ IND,jugador,alto,Triples,Pascal Siakam 2+ triples,0.5368,1,3
+2026-12-07,401937104,CHA @ TOR,jugador,alto,Tapones,Jakob Poeltl 1+ tapones,0.5269,1,3
+2026-12-07,401937106,GS @ NO,jugador,alto,Pts+Ast,Trey Murphy III 20+ pts+ast,0.53,0,14
+2026-12-07,401937106,GS @ NO,jugador,alto,Pts+Reb+Ast,Trey Murphy III 25+ pts+reb+ast,0.5127,0,16
+2026-12-07,401937103,MIA @ IND,jugador,alto,Pts+Ast,Andrew Wiggins 10+ pts+ast,0.5112,1,12
+2026-12-07,401937104,CHA @ TOR,jugador,alto,Reb+Ast,Immanuel Quickley 10+ reb+ast,0.5459,1,14
+2026-12-07,401937103,MIA @ IND,jugador,alto,Rebotes 1er cuarto,Pelle Larsson 1+ rebotes 1er cuarto,0.5015,1,1
+2026-12-07,401937103,MIA @ IND,jugador,alto,Pts+Reb+Ast,Braden Smith 10+ pts+reb+ast,0.5046,0,0
+2026-12-07,401937106,GS @ NO,jugador,alto,Robos,Jordan Poole 1+ robos,0.4807,1,1
+2026-12-07,401937106,GS @ NO,jugador,alto,Robos,De'Anthony Melton 2+ robos,0.4287,1,3
+2026-12-07,401937106,GS @ NO,jugador,alto,Pts+Reb,Jeremiah Fears 20+ pts+reb,0.5546,0,18
+2026-12-07,401937106,GS @ NO,jugador,alto,Puntos 1er cuarto,Jeremiah Fears 5+ puntos 1er cuarto,0.4766,0,2
+2026-12-07,401937105,BKN @ CHI,jugador,alto,Pts+Reb+Ast,Jalen Smith 25+ pts+reb+ast,0.56,0,8
+2026-12-07,401937106,GS @ NO,jugador,alto,Triples,De'Anthony Melton 2+ triples,0.5427,0,0
+2026-12-07,401937104,CHA @ TOR,jugador,alto,Reb+Ast,Naz Reid 10+ reb+ast,0.5309,1,15
+2026-12-07,401937105,BKN @ CHI,jugador,alto,Asistencias 1er cuarto,Josh Giddey 3+ asistencias 1er cuarto,0.5235,nula,
+2026-12-07,401937104,CHA @ TOR,jugador,alto,Rebotes 1er cuarto,Ja'Kobe Walter 1+ rebotes 1er cuarto,0.5172,1,1
+2026-12-07,401937105,BKN @ CHI,jugador,alto,Pts+Ast,Michael Porter Jr. 25+ pts+ast,0.5041,0,22
+2026-12-07,401937104,CHA @ TOR,jugador,alto,Asistencias 1er cuarto,Naz Reid 1+ asistencias 1er cuarto,0.5008,0,0
+2026-12-07,401937104,CHA @ TOR,jugador,alto,Puntos,Sion James 5+ puntos,0.4852,0,4
+2026-12-07,401937104,CHA @ TOR,jugador,alto,Puntos,Moussa Diabate 10+ puntos,0.4556,1,19
+2026-12-07,401937103,MIA @ IND,jugador,alto,Pts+Ast,Giannis Antetokounmpo 35+ pts+ast,0.452,nula,
+2026-12-07,401937104,CHA @ TOR,jugador,alto,Pts+Reb+Ast,Grayson Allen 20+ pts+reb+ast,0.4507,1,20
+2026-12-07,401937106,GS @ NO,jugador,alto,Pts+Reb,Saddiq Bey 20+ pts+reb,0.5211,0,10
+2026-12-07,401937106,GS @ NO,jugador,alto,Rebotes,Saddiq Bey 5+ rebotes,0.4454,0,3
+2026-12-07,401937105,BKN @ CHI,jugador,alto,Pts+Reb+Ast,Tre Jones 20+ pts+reb+ast,0.5448,1,21
+2026-12-07,401937105,BKN @ CHI,jugador,alto,Pts+Ast,Noah Clowney 10+ pts+ast,0.5359,1,10
+2026-12-07,401937105,BKN @ CHI,jugador,alto,Puntos 1er cuarto,Day'Ron Sharpe 3+ puntos 1er cuarto,0.4985,0,2
+2026-12-07,401937103,MIA @ IND,jugador,alto,Puntos,Bam Adebayo 20+ puntos,0.486,1,20
+2026-12-07,401937105,BKN @ CHI,jugador,alto,Reb+Ast,Isaac Okoro 5+ reb+ast,0.4833,1,6
+2026-12-07,401937103,MIA @ IND,jugador,alto,Asistencias 1er cuarto,Pascal Siakam 1+ asistencias 1er cuarto,0.4808,1,1
+2026-12-07,401937105,BKN @ CHI,jugador,alto,Rebotes 1er cuarto,Isaac Okoro 1+ rebotes 1er cuarto,0.4726,1,1
+2026-12-07,401937105,BKN @ CHI,jugador,alto,Tapones,Noah Clowney 1+ tapones,0.4445,0,0
+2026-12-07,401937103,MIA @ IND,jugador,alto,Robos,Andrew Wiggins 1+ robos,0.4122,1,1
+2026-12-07,401937104,CHA @ TOR,jugador,alto,Robos,Jamison Battle 1+ robos,0.4041,0,0
+2026-12-07,401937104,CHA @ TOR,jugador,alto,Puntos,Jakob Poeltl 10+ puntos,0.4781,1,18
+2026-12-07,401937103,MIA @ IND,jugador,alto,Pts+Reb+Ast,Ivica Zubac 25+ pts+reb+ast,0.5161,1,32
+2026-12-07,401937105,BKN @ CHI,jugador,alto,Puntos,Mikel Brown Jr. 15+ puntos,0.5112,0,12
+2026-12-07,401937103,MIA @ IND,jugador,alto,Asistencias 1er cuarto,Ivica Zubac 1+ asistencias 1er cuarto,0.4389,0,0
+2026-12-07,401937106,GS @ NO,jugador,alto,Pts+Reb+Ast,Will Richard 10+ pts+reb+ast,0.4673,0,3
+2026-12-07,,6 partidos,combinada,combinada,Combinada,Combinada de 6 (cuota justa 11.71),0.0854,0,4/6
+2026-12-07,401937103,MIA @ IND,partido,partido,Total (más de),Más de 208.5 puntos,0.9072,1,248
+2026-12-07,401937103,MIA @ IND,partido,partido,Total (menos de),Menos de 261.5 puntos,0.9047,1,248
+2026-12-07,401937103,MIA @ IND,partido,partido_alto,Ganador,Gana MIA,0.4865,0,110-138
+2026-12-07,401937104,CHA @ TOR,partido,partido,Total (más de),Más de 183.5 puntos,0.9036,1,228
+2026-12-07,401937104,CHA @ TOR,partido,partido,Total (menos de),Menos de 236.5 puntos,0.9082,1,228
+2026-12-07,401937104,CHA @ TOR,partido,partido_valor,Ganador,Gana TOR,0.6972,1,111-117
+2026-12-07,401937105,BKN @ CHI,partido,partido,Total (más de),Más de 205.5 puntos,0.9015,1,209
+2026-12-07,401937105,BKN @ CHI,partido,partido,Total (menos de),Menos de 257.5 puntos,0.9019,1,209
+2026-12-07,401937106,GS @ NO,partido,partido,Total (más de),Más de 205.5 puntos,0.9082,1,239
+2026-12-07,401937106,GS @ NO,partido,partido,Total (menos de),Menos de 258.5 puntos,0.9036,1,239
