@@ -24,6 +24,27 @@
     "line": 15
    }
   ],
-  "nota": "Cuota real en bet365: 1,45 (doble)"
+  "nota": "Cuota real en bet365: 1,45 (doble) · saldo real 25,60 €",
+  "saldo_tras": 25.6
+ },
+ "2026-12-08": {
+  "cuota": 1.48,
+  "label": "Doble: Stephon Castle 15+ puntos (1,41) + Jalen Johnson 10+ reb+ast (1,045)",
+  "pick": {
+   "game_id": "401937080",
+   "player_id": "4845367",
+   "player": "Stephon Castle",
+   "stat": "PTS",
+   "line": 15
+  },
+  "extra": [
+   {
+    "game_id": "401937079",
+    "player_id": "4701230",
+    "stat": "RA",
+    "line": 10
+   }
+  ],
+  "nota": "Cambiado por ti: Castle en lugar de Hendricks (pocos minutos). Cuota real 1,48 (doble)"
  }
 }
