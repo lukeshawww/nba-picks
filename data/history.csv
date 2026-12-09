@@ -1810,3 +1810,68 @@ date,game_id,partido,tipo,nivel,mercado,seleccion,prob,resultado,real
 2026-12-07,401937105,BKN @ CHI,partido,partido,Total (menos de),Menos de 257.5 puntos,0.9019,1,209
 2026-12-07,401937106,GS @ NO,partido,partido,Total (más de),Más de 205.5 puntos,0.9082,1,239
 2026-12-07,401937106,GS @ NO,partido,partido,Total (menos de),Menos de 258.5 puntos,0.9036,1,239
+2026-12-08,401937079,BOS @ ATL,jugador,seguro,Pts+Reb+Ast,Aaron Wiggins 10+ pts+reb+ast,0.9733,1,18
+2026-12-08,401937079,BOS @ ATL,jugador,seguro,Pts+Reb+Ast,Paul George 15+ pts+reb+ast,0.9707,1,17
+2026-12-08,401937079,BOS @ ATL,jugador,seguro,Pts+Ast,Jalen Johnson 15+ pts+ast,0.9623,1,18
+2026-12-08,401937080,SA @ MEM,jugador,seguro,Pts+Ast,Victor Wembanyama 20+ pts+ast,0.9605,1,36
+2026-12-08,401937079,BOS @ ATL,jugador,seguro,Rebotes,Jalen Johnson 5+ rebotes,0.9601,1,7
+2026-12-08,401937080,SA @ MEM,jugador,seguro,Pts+Reb+Ast,Victor Wembanyama 30+ pts+reb+ast,0.9582,1,50
+2026-12-08,401937080,SA @ MEM,jugador,seguro,Reb+Ast,Dylan Harper 5+ reb+ast,0.9574,0,1
+2026-12-08,401937080,SA @ MEM,jugador,seguro,Pts+Reb+Ast,Stephon Castle 15+ pts+reb+ast,0.9568,1,28
+2026-12-08,401937079,BOS @ ATL,jugador,seguro,Pts+Ast,Jayson Tatum 20+ pts+ast,0.9533,1,36
+2026-12-08,401937080,SA @ MEM,jugador,seguro,Rebotes,Victor Wembanyama 7+ rebotes,0.9497,1,14
+2026-12-08,401937080,SA @ MEM,jugador,seguro,Pts+Ast,Cam Spencer 10+ pts+ast,0.9494,1,21
+2026-12-08,401937079,BOS @ ATL,jugador,seguro,Pts+Reb,Dyson Daniels 10+ pts+reb,0.9484,1,21
+2026-12-08,401937079,BOS @ ATL,jugador,seguro,Pts+Ast,Payton Pritchard 10+ pts+ast,0.9482,1,25
+2026-12-08,401937079,BOS @ ATL,jugador,seguro,Reb+Ast,Paul George 5+ reb+ast,0.947,1,8
+2026-12-08,401937080,SA @ MEM,jugador,seguro,Pts+Reb+Ast,Cedric Coward 15+ pts+reb+ast,0.9455,1,29
+2026-12-08,401937079,BOS @ ATL,jugador,seguro,Pts+Reb,Jayson Tatum 20+ pts+reb,0.943,1,43
+2026-12-08,401937080,SA @ MEM,jugador,seguro,Pts+Reb+Ast,Devin Vassell 10+ pts+reb+ast,0.9426,1,24
+2026-12-08,401937079,BOS @ ATL,jugador,seguro,Pts+Reb+Ast,Neemias Queta 10+ pts+reb+ast,0.942,1,17
+2026-12-08,401937079,BOS @ ATL,jugador,seguro,Asistencias,Dyson Daniels 3+ asistencias,0.9406,1,4
+2026-12-08,401937080,SA @ MEM,jugador,seguro,Pts+Ast,Cedric Coward 10+ pts+ast,0.9388,1,21
+2026-12-08,401937080,SA @ MEM,jugador,seguro,Puntos,Dylan Harper 10+ puntos,0.9382,0,5
+2026-12-08,401937079,BOS @ ATL,jugador,seguro,Pts+Reb+Ast,Nickeil Alexander-Walker 15+ pts+reb+ast,0.9375,1,30
+2026-12-08,401937080,SA @ MEM,jugador,seguro,Pts+Reb,Dylan Harper 15+ pts+reb,0.9201,0,6
+2026-12-08,401937080,SA @ MEM,jugador,seguro,Pts+Ast,Stephon Castle 15+ pts+ast,0.9164,1,24
+2026-12-08,401937079,BOS @ ATL,jugador,valor,Puntos,Onyeka Okongwu 10+ puntos,0.6933,1,19
+2026-12-08,401937080,SA @ MEM,jugador,valor,Rebotes,Devin Vassell 3+ rebotes,0.699,1,3
+2026-12-08,401937080,SA @ MEM,jugador,valor,Pts+Ast,Dylan Harper 20+ pts+ast,0.7,0,5
+2026-12-08,401937080,SA @ MEM,jugador,valor,Triples,Julian Champagnie 2+ triples,0.6807,1,2
+2026-12-08,401937080,SA @ MEM,jugador,valor,Rebotes 1er cuarto,Dylan Harper 1+ rebotes 1er cuarto,0.6484,1,1
+2026-12-08,401937080,SA @ MEM,jugador,valor,Robos,Cedric Coward 1+ robos,0.6401,1,1
+2026-12-08,401937080,SA @ MEM,jugador,valor,Puntos 1er cuarto,Cedric Coward 3+ puntos 1er cuarto,0.6985,0,0
+2026-12-08,401937080,SA @ MEM,jugador,valor,Puntos,Stephon Castle 15+ puntos,0.6582,1,20
+2026-12-08,401937079,BOS @ ATL,jugador,valor,Asistencias,Jalen Johnson 5+ asistencias,0.6849,0,4
+2026-12-08,401937080,SA @ MEM,jugador,valor,Pts+Reb+Ast,Taylor Hendricks 10+ pts+reb+ast,0.6839,1,19
+2026-12-08,401937080,SA @ MEM,jugador,valor,Triples,Taylor Hendricks 1+ triples,0.6587,0,0
+2026-12-08,401937079,BOS @ ATL,jugador,valor,Puntos,Derrick White 10+ puntos,0.6981,1,16
+2026-12-08,401937080,SA @ MEM,jugador,valor,Pts+Ast,Victor Wembanyama 30+ pts+ast,0.6739,1,36
+2026-12-08,401937079,BOS @ ATL,jugador,valor,Reb+Ast,Nickeil Alexander-Walker 5+ reb+ast,0.6509,1,10
+2026-12-08,401937079,BOS @ ATL,jugador,valor,Pts+Reb,Jayson Tatum 30+ pts+reb,0.7021,1,43
+2026-12-08,401937079,BOS @ ATL,jugador,valor,Triples,Payton Pritchard 2+ triples,0.6845,1,2
+2026-12-08,401937079,BOS @ ATL,jugador,alto,Pts+Ast,Onyeka Okongwu 15+ pts+ast,0.5389,1,27
+2026-12-08,401937079,BOS @ ATL,jugador,alto,Asistencias,Derrick White 5+ asistencias,0.5204,1,5
+2026-12-08,401937080,SA @ MEM,jugador,alto,Pts+Reb+Ast,Julian Champagnie 15+ pts+reb+ast,0.5331,1,15
+2026-12-08,401937079,BOS @ ATL,jugador,alto,Puntos,Jalen Johnson 20+ puntos,0.5338,0,14
+2026-12-08,401937079,BOS @ ATL,jugador,alto,Pts+Reb,Jalen Johnson 30+ pts+reb,0.5121,0,21
+2026-12-08,401937079,BOS @ ATL,jugador,alto,Pts+Reb,Kingston Flemings 10+ pts+reb,0.4951,0,5
+2026-12-08,401937080,SA @ MEM,jugador,alto,Pts+Reb+Ast,Victor Wembanyama 45+ pts+reb+ast,0.5362,1,50
+2026-12-08,401937080,SA @ MEM,jugador,alto,Asistencias 1er cuarto,Devin Vassell 1+ asistencias 1er cuarto,0.5075,0,0
+2026-12-08,401937080,SA @ MEM,jugador,alto,Puntos 1er cuarto,Jaylen Wells 3+ puntos 1er cuarto,0.4904,0,2
+2026-12-08,401937079,BOS @ ATL,jugador,alto,Pts+Reb,Onyeka Okongwu 20+ pts+reb,0.5338,1,33
+2026-12-08,401937080,SA @ MEM,jugador,alto,Rebotes 1er cuarto,Jaylen Wells 1+ rebotes 1er cuarto,0.5277,1,1
+2026-12-08,401937080,SA @ MEM,jugador,alto,Pts+Reb,Devin Vassell 15+ pts+reb,0.5211,1,19
+2026-12-08,401937079,BOS @ ATL,jugador,alto,Pts+Reb+Ast,Kingston Flemings 15+ pts+reb+ast,0.4939,0,8
+2026-12-08,401937079,BOS @ ATL,jugador,alto,Pts+Reb+Ast,Dyson Daniels 25+ pts+reb+ast,0.458,1,25
+2026-12-08,401937080,SA @ MEM,jugador,alto,Puntos,Julian Champagnie 10+ puntos,0.4569,0,6
+2026-12-08,401937080,SA @ MEM,jugador,alto,Pts+Ast,Cedric Coward 20+ pts+ast,0.4598,1,21
+2026-12-08,401937080,SA @ MEM,jugador,alto,Pts+Reb,Cedric Coward 25+ pts+reb,0.4268,1,25
+2026-12-08,401937079,BOS @ ATL,jugador,alto,Puntos 1er cuarto,Jayson Tatum 9+ puntos 1er cuarto,0.4954,0,7
+2026-12-08,401937079,BOS @ ATL,jugador,alto,Pts+Reb,Paul George 25+ pts+reb,0.4724,0,14
+2026-12-08,401937080,SA @ MEM,jugador,alto,Puntos,Dylan Harper 20+ puntos,0.4425,0,5
+2026-12-08,,4 partidos,combinada,combinada,Combinada,Combinada de 4 (cuota justa 5.16),0.1937,0,3/4
+2026-12-08,401937079,BOS @ ATL,partido,partido,Total (más de),Más de 190.5 puntos,0.9061,1,208
+2026-12-08,401937079,BOS @ ATL,partido,partido,Total (menos de),Menos de 243.5 puntos,0.9051,1,208
+2026-12-08,401937080,SA @ MEM,partido,partido,Total (más de),Más de 194.5 puntos,0.9035,1,200
+2026-12-08,401937080,SA @ MEM,partido,partido,Total (menos de),Menos de 247.5 puntos,0.9077,1,200
