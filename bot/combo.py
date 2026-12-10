@@ -125,6 +125,11 @@ def explain(p: dict, g: dict, info: dict | None, rc: float = 0.0) -> list[str]:
     # 6. descanso y bajas
     if p.get("b2b"):
         r.append("Juega el segundo de dos días seguidos: el modelo le resta un 3% de minutos.")
+    si = p.get("sin_compa")
+    if si:
+        r.append(f"Sin {', '.join(si['quien'])} esta noche: en los {si['n_sin']} partidos sin ellos promedia "
+                 f"{si['media_sin']} {stat} ({si['min_sin']:.0f} min), frente a {si['media_con']} con ellos "
+                 f"({si['n_con']} partidos). El modelo lo tiene en cuenta.")
     if p.get("key_out"):
         r.append(f"Baja en su equipo de {', '.join(p['key_out'][:2])}: más protagonismo para él.")
 

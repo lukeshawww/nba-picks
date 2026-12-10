@@ -37,6 +37,9 @@ constante = -0.15
 partidos_minimos = 8
 # Minutos medios mínimos en los últimos 10 partidos
 minutos_minimos_l10 = 20
+# Ajustar cada estadística según lo que hace el jugador en los partidos SIN los compañeros
+# importantes que esa noche no juegan (p. ej. Ausar Thompson sin Cade Cunningham)
+ajuste_sin_companeros = true
 # Excluir jugadores "Day-To-Day" / dudosos (si false, salen pero marcados con aviso)
 excluir_dudosos = false
 

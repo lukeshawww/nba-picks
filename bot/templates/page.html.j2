@@ -271,6 +271,7 @@ td.r, th.r { text-align: right }
     <div class="detail">
       <span class="strip" title="Últimos 10 partidos, del más antiguo al más reciente">{% for v in p.last10 %}{% set gx = p.last10_games[loop.index0] if p.last10_games and p.last10_games | length == p.last10 | length else none %}<span class="{{ 'h' if p.last10_hit[loop.index0] else 'm' }}"{% if gx %} title="{{ gx.date }} · {{ 'vs' if gx.home else '@' }} {{ gx.opp }} · {{ gx.min }} min"{% endif %}>{{ v }}</span>{% endfor %}</span>
       <span>L10 <b>{{ p.h10 }}/{{ p.n10 }}</b> · Temp. {{ p.hS }}/{{ p.nS }} · media {{ p.avgS }} · {{ p.min10 | round | int }} min{% if p.prob_mkt %} · modelo {{ p.prob_model | pct }} · mercado {{ p.prob_mkt | pct }}{% endif %}</span>
+      {% if p.sin_compa %}<span class="flag info" title="Partidos sin {{ p.sin_compa.quien | join(', ') }}: {{ p.sin_compa.n_sin }}; con ellos: {{ p.sin_compa.n_con }}">Sin {{ p.sin_compa.quien | join(', ') }}: {{ p.sin_compa.media_sin }} de media ({{ p.sin_compa.n_sin }} part.) · con: {{ p.sin_compa.media_con }}</span>{% endif %}
       {% for f in p.flags %}<span class="flag{% if f.startswith('Sin ') %} info{% endif %}">{{ f }}</span>{% endfor %}
     </div>
   </div>

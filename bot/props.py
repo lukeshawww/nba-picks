@@ -144,6 +144,11 @@ def analyze(players: pd.DataFrame, games: pd.DataFrame, slate: list[dict], injur
                 recent = bool(set(pl_team.loc[pl_team["player_id"] == pid, "game_id"]) & last3_ids)
                 if inj and inj["out"] and avg_min.get(pid, 0) >= 24 and recent:
                     key_out.append(latest.loc[pid, "player"])
+            # compañeros importantes que NO juegan esta noche (de baja larga o nueva): para cada jugador
+            # se mira qué hace en los partidos en los que esos compañeros no jugaron
+            avg_min_season = pl_team.groupby("player_id")["min"].mean()
+            out_mates = [p for p in roster if injuries.get(p, {}).get("out") and avg_min_season.get(p, 0) >= 22]
+            mate_games = {m: set(pl_team.loc[pl_team["player_id"] == m, "game_id"]) for m in out_mates}
             gctx["bajas"][tid] = [latest.loc[p, "player"] for p in roster
                                   if injuries.get(p, {}).get("out") and avg_min.get(p, 0) >= 12]
             gctx["dudosos"][tid] = [latest.loc[p, "player"] for p in roster
@@ -191,6 +196,15 @@ def analyze(players: pd.DataFrame, games: pd.DataFrame, slate: list[dict], injur
                 if spread > 6:
                     proj_min *= max(0.88, 1 - 0.007 * (spread - 6))
 
+                base_min = 0.6 * mins[-5:].mean() + 0.4 * mins[-10:].mean()
+                ctx_mult = proj_min / base_min if base_min else 1.0  # back-to-back / paliza
+                # partidos de este jugador SIN los compañeros que hoy no juegan
+                wo_ids = {gid for gid in pgames if all(gid not in mate_games[m] for m in out_mates)}
+                n_min_sin = fj.get("partidos_minimos_sin", 6)
+                usar_sin = (fj.get("ajuste_sin_companeros", True) and bool(out_mates)
+                            and len(wo_ids) >= n_min_sin and len(pgames - wo_ids) >= n_min_sin)
+                sin_nombres = [latest.loc[m, "player"] for m in out_mates]
+
                 starter_share = float(hist["starter"].tail(10).mean())
                 for stat in stats:
                     if stat in Q1_STATS and starter_share < min_starter_1q:
@@ -208,6 +222,22 @@ def analyze(players: pd.DataFrame, games: pd.DataFrame, slate: list[dict], injur
                     else:
                         rate = float((w * s).sum() / max((w * smins).sum(), 1e-6))
                         mu = rate * proj_min * opp_f.get(opp_id, {}).get(stat, 1.0)
+                    sin_info = None
+                    if usar_sin:
+                        hw = hs[hs["game_id"].isin(wo_ids)]
+                        hc = hs[~hs["game_id"].isin(wo_ids)]
+                        if len(hw) >= n_min_sin and len(hc) >= n_min_sin:
+                            if stat in Q1_STATS:
+                                mu_wo = float(hw[stat].mean()) * opp_f.get(opp_id, {}).get(stat, 1.0)
+                            else:
+                                rate_wo = float(hw[stat].sum() / max(hw["min"].sum(), 1e-6))
+                                mu_wo = rate_wo * float(hw["min"].mean()) * ctx_mult * opp_f.get(opp_id, {}).get(stat, 1.0)
+                            k = fj.get("peso_sin_k", 20)
+                            peso = len(hw) / (len(hw) + k)  # más partidos sin ellos -> más peso
+                            mu = (1 - peso) * mu + peso * mu_wo
+                            sin_info = {"quien": sin_nombres[:3], "n_sin": len(hw), "media_sin": round(float(hw[stat].mean()), 1),
+                                        "n_con": len(hc), "media_con": round(float(hc[stat].mean()), 1),
+                                        "min_sin": round(float(hw["min"].mean()), 1), "min_con": round(float(hc["min"].mean()), 1)}
                     disp = var_w / mean_w if mean_w > 0 else 1.0
                     var = max(disp * mu, mu * 1.05)
                     avg_s = float(s.mean())
@@ -342,6 +372,7 @@ def analyze(players: pd.DataFrame, games: pd.DataFrame, slate: list[dict], injur
                             "proj_min": round(float(proj_min), 1),
                             "opp_factor": round(float(opp_f.get(opp_id, {}).get(stat, 1.0)), 3),
                             "b2b": bool(b2b), "key_out": list(key_out), "starter_share": round(starter_share, 2),
+                            "sin_compa": sin_info,
                             # cuota real de mercado (DraftKings) o estimada
                             "odds_mkt": mp[0] if mp else None, "odds_src": mp[1] if mp else None,
                             "prob_model": round(r.get("prob_model", r["prob"]), 4),
