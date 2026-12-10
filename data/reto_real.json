@@ -45,6 +45,27 @@
     "line": 10
    }
   ],
-  "nota": "Cambiado por ti: Castle en lugar de Hendricks (pocos minutos). Cuota real 1,48 (doble)"
+  "nota": "Cambiado por ti: Castle en lugar de Hendricks. Cuota real 1,48 (doble) · saldo real 37,92 €",
+  "saldo_tras": 37.92
+ },
+ "2026-12-10": {
+  "cuota": 1.41,
+  "label": "Doble: Jakob Poeltl 7+ rebotes (1,36) + Zion Williamson 15+ pts+ast (1,035)",
+  "pick": {
+   "game_id": "401937112",
+   "player_id": "3134908",
+   "player": "Jakob Poeltl",
+   "stat": "REB",
+   "line": 7
+  },
+  "extra": [
+   {
+    "game_id": "401937110",
+    "player_id": "4395628",
+    "stat": "PA",
+    "line": 15
+   }
+  ],
+  "nota": "Cambiado por ti: Poeltl + Zion en lugar de Ausar 1+ tapón. Cuota real 1,41 (doble)"
  }
 }
