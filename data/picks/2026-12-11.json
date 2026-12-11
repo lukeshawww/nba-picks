@@ -1,289 +1,7 @@
 {
  "date": "2026-12-11",
- "generated": "2026-12-11T04:52:24.676906-05:00",
+ "generated": "2026-12-11T07:16:55.043957-05:00",
  "props": [
-  {
-   "tier": "seguro",
-   "game_id": "401909456",
-   "player_id": "5104157",
-   "player": "Victor Wembanyama",
-   "team": "SA",
-   "team_id": "24",
-   "opp": "BOS",
-   "pos": "F",
-   "stat": "REB",
-   "stat_name": "Rebotes",
-   "direction": "over",
-   "line": 7,
-   "label": "7+",
-   "avg10": 13.0,
-   "avgS": 12.3,
-   "proj": 13.1,
-   "min10": 34.1,
-   "last10": [
-    10,
-    18,
-    11,
-    18,
-    16,
-    16,
-    10,
-    11,
-    6,
-    14
-   ],
-   "last10_hit": [
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    false,
-    true
-   ],
-   "flags": [
-    "Dudoso: Day-To-Day"
-   ],
-   "h10": 9,
-   "n10": 10,
-   "r10": 0.9,
-   "hS": 22,
-   "nS": 23,
-   "rS": 0.9565,
-   "p_emp": 0.8712,
-   "p_model": 0.9241,
-   "prob": 0.9723,
-   "prob_model": 0.9474,
-   "prob_mkt": 0.9773,
-   "desacuerdo": -0.0299,
-   "last10_games": [
-    {
-     "date": "15/11",
-     "opp": "UTAH",
-     "home": 0,
-     "min": 35,
-     "v": 10
-    },
-    {
-     "date": "17/11",
-     "opp": "DET",
-     "home": 1,
-     "min": 34,
-     "v": 18
-    },
-    {
-     "date": "19/11",
-     "opp": "LAC",
-     "home": 1,
-     "min": 33,
-     "v": 11
-    },
-    {
-     "date": "21/11",
-     "opp": "NO",
-     "home": 1,
-     "min": 32,
-     "v": 18
-    },
-    {
-     "date": "25/11",
-     "opp": "POR",
-     "home": 0,
-     "min": 35,
-     "v": 16
-    },
-    {
-     "date": "27/11",
-     "opp": "LAL",
-     "home": 1,
-     "min": 35,
-     "v": 16
-    },
-    {
-     "date": "29/11",
-     "opp": "BOS",
-     "home": 1,
-     "min": 31,
-     "v": 10
-    },
-    {
-     "date": "02/12",
-     "opp": "TOR",
-     "home": 1,
-     "min": 35,
-     "v": 11
-    },
-    {
-     "date": "04/12",
-     "opp": "DAL",
-     "home": 0,
-     "min": 36,
-     "v": 6
-    },
-    {
-     "date": "08/12",
-     "opp": "MEM",
-     "home": 0,
-     "min": 35,
-     "v": 14
-    }
-   ],
-   "avg5": 11.4,
-   "min5": 34.4,
-   "proj_min": 34.3,
-   "opp_factor": 0.993,
-   "b2b": false,
-   "key_out": [],
-   "starter_share": 1.0,
-   "sin_compa": null,
-   "odds_mkt": 1.02,
-   "odds_src": "exacta",
-   "odds_book": 1.02,
-   "matchup": "SA @ BOS"
-  },
-  {
-   "tier": "seguro",
-   "game_id": "401909456",
-   "player_id": "4065648",
-   "player": "Jayson Tatum",
-   "team": "BOS",
-   "team_id": "2",
-   "opp": "SA",
-   "pos": "F",
-   "stat": "PR",
-   "stat_name": "Pts+Reb",
-   "direction": "over",
-   "line": 20,
-   "label": "20+",
-   "avg10": 34.4,
-   "avgS": 33.5,
-   "proj": 33.6,
-   "min10": 36.2,
-   "last10": [
-    36,
-    32,
-    37,
-    47,
-    29,
-    30,
-    29,
-    28,
-    33,
-    43
-   ],
-   "last10_hit": [
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true
-   ],
-   "flags": [],
-   "h10": 10,
-   "n10": 10,
-   "r10": 1.0,
-   "hS": 21,
-   "nS": 22,
-   "rS": 0.9545,
-   "p_emp": 0.9124,
-   "p_model": 0.9424,
-   "prob": 0.9719,
-   "prob_model": 0.9433,
-   "prob_mkt": 0.9773,
-   "desacuerdo": -0.0339,
-   "last10_games": [
-    {
-     "date": "16/11",
-     "opp": "ORL",
-     "home": 1,
-     "min": 36,
-     "v": 36
-    },
-    {
-     "date": "18/11",
-     "opp": "DEN",
-     "home": 0,
-     "min": 37,
-     "v": 32
-    },
-    {
-     "date": "22/11",
-     "opp": "GS",
-     "home": 0,
-     "min": 38,
-     "v": 37
-    },
-    {
-     "date": "24/11",
-     "opp": "WSH",
-     "home": 0,
-     "min": 37,
-     "v": 47
-    },
-    {
-     "date": "27/11",
-     "opp": "ATL",
-     "home": 1,
-     "min": 38,
-     "v": 29
-    },
-    {
-     "date": "29/11",
-     "opp": "SA",
-     "home": 0,
-     "min": 31,
-     "v": 30
-    },
-    {
-     "date": "30/11",
-     "opp": "DAL",
-     "home": 0,
-     "min": 33,
-     "v": 29
-    },
-    {
-     "date": "02/12",
-     "opp": "CHA",
-     "home": 1,
-     "min": 38,
-     "v": 28
-    },
-    {
-     "date": "05/12",
-     "opp": "DET",
-     "home": 0,
-     "min": 37,
-     "v": 33
-    },
-    {
-     "date": "08/12",
-     "opp": "ATL",
-     "home": 0,
-     "min": 37,
-     "v": 43
-    }
-   ],
-   "avg5": 32.6,
-   "min5": 35.2,
-   "proj_min": 35.6,
-   "opp_factor": 0.982,
-   "b2b": false,
-   "key_out": [],
-   "starter_share": 1.0,
-   "sin_compa": null,
-   "odds_mkt": 1.02,
-   "odds_src": "exacta",
-   "odds_book": 1.02,
-   "matchup": "SA @ BOS"
-  },
   {
    "tier": "seguro",
    "game_id": "401909456",
@@ -435,26 +153,26 @@
    "team_id": "2",
    "opp": "SA",
    "pos": "F",
-   "stat": "PA",
-   "stat_name": "Pts+Ast",
+   "stat": "PRA",
+   "stat_name": "Pts+Reb+Ast",
    "direction": "over",
-   "line": 20,
-   "label": "20+",
-   "avg10": 31.7,
-   "avgS": 33.0,
-   "proj": 32.3,
+   "line": 25,
+   "label": "25+",
+   "avg10": 40.3,
+   "avgS": 40.2,
+   "proj": 40.1,
    "min10": 36.2,
    "last10": [
-    28,
-    27,
-    33,
-    49,
-    25,
-    30,
-    32,
-    24,
-    33,
-    36
+    40,
+    35,
+    43,
+    55,
+    34,
+    37,
+    39,
+    35,
+    39,
+    46
    ],
    "last10_hit": [
     true,
@@ -476,87 +194,87 @@
    "nS": 22,
    "rS": 1.0,
    "p_emp": 0.9325,
-   "p_model": 0.9315,
-   "prob": 0.963,
-   "prob_model": 0.9537,
+   "p_model": 0.9451,
+   "prob": 0.9647,
+   "prob_model": 0.9631,
    "prob_mkt": 0.9663,
-   "desacuerdo": -0.0126,
+   "desacuerdo": -0.0032,
    "last10_games": [
     {
      "date": "16/11",
      "opp": "ORL",
      "home": 1,
      "min": 36,
-     "v": 28
+     "v": 40
     },
     {
      "date": "18/11",
      "opp": "DEN",
      "home": 0,
      "min": 37,
-     "v": 27
+     "v": 35
     },
     {
      "date": "22/11",
      "opp": "GS",
      "home": 0,
      "min": 38,
-     "v": 33
+     "v": 43
     },
     {
      "date": "24/11",
      "opp": "WSH",
      "home": 0,
      "min": 37,
-     "v": 49
+     "v": 55
     },
     {
      "date": "27/11",
      "opp": "ATL",
      "home": 1,
      "min": 38,
-     "v": 25
+     "v": 34
     },
     {
      "date": "29/11",
      "opp": "SA",
      "home": 0,
      "min": 31,
-     "v": 30
+     "v": 37
     },
     {
      "date": "30/11",
      "opp": "DAL",
      "home": 0,
      "min": 33,
-     "v": 32
+     "v": 39
     },
     {
      "date": "02/12",
      "opp": "CHA",
      "home": 1,
      "min": 38,
-     "v": 24
+     "v": 35
     },
     {
      "date": "05/12",
      "opp": "DET",
      "home": 0,
      "min": 37,
-     "v": 33
+     "v": 39
     },
     {
      "date": "08/12",
      "opp": "ATL",
      "home": 0,
      "min": 37,
-     "v": 36
+     "v": 46
     }
    ],
-   "avg5": 31.0,
+   "avg5": 39.2,
    "min5": 35.2,
    "proj_min": 35.6,
-   "opp_factor": 0.976,
+   "opp_factor": 0.982,
    "b2b": false,
    "key_out": [],
    "starter_share": 1.0,
@@ -569,32 +287,32 @@
   {
    "tier": "seguro",
    "game_id": "401909456",
-   "player_id": "4395630",
-   "player": "Devin Vassell",
+   "player_id": "5104157",
+   "player": "Victor Wembanyama",
    "team": "SA",
    "team_id": "24",
    "opp": "BOS",
-   "pos": "G",
-   "stat": "PRA",
-   "stat_name": "Pts+Reb+Ast",
+   "pos": "F",
+   "stat": "REB",
+   "stat_name": "Rebotes",
    "direction": "over",
-   "line": 10,
-   "label": "10+",
-   "avg10": 19.9,
-   "avgS": 18.8,
-   "proj": 18.6,
-   "min10": 32.3,
+   "line": 7,
+   "label": "7+",
+   "avg10": 13.0,
+   "avgS": 12.3,
+   "proj": 13.1,
+   "min10": 34.1,
    "last10": [
-    23,
-    16,
-    24,
-    22,
-    13,
-    13,
-    30,
-    23,
+    10,
+    18,
     11,
-    24
+    18,
+    16,
+    16,
+    10,
+    11,
+    6,
+    14
    ],
    "last10_hit": [
     true,
@@ -605,98 +323,100 @@
     true,
     true,
     true,
-    true,
+    false,
     true
    ],
-   "flags": [],
-   "h10": 10,
+   "flags": [
+    "Dudoso: Day-To-Day"
+   ],
+   "h10": 9,
    "n10": 10,
-   "r10": 1.0,
-   "hS": 23,
+   "r10": 0.9,
+   "hS": 22,
    "nS": 23,
-   "rS": 1.0,
-   "p_emp": 0.9338,
-   "p_model": 0.924,
-   "prob": 0.9622,
-   "prob_model": 0.9485,
+   "rS": 0.9565,
+   "p_emp": 0.8712,
+   "p_model": 0.9241,
+   "prob": 0.9621,
+   "prob_model": 0.9474,
    "prob_mkt": 0.9663,
-   "desacuerdo": -0.0178,
+   "desacuerdo": -0.019,
    "last10_games": [
+    {
+     "date": "15/11",
+     "opp": "UTAH",
+     "home": 0,
+     "min": 35,
+     "v": 10
+    },
+    {
+     "date": "17/11",
+     "opp": "DET",
+     "home": 1,
+     "min": 34,
+     "v": 18
+    },
     {
      "date": "19/11",
      "opp": "LAC",
      "home": 1,
-     "min": 32,
-     "v": 23
+     "min": 33,
+     "v": 11
     },
     {
      "date": "21/11",
      "opp": "NO",
      "home": 1,
-     "min": 26,
-     "v": 16
-    },
-    {
-     "date": "23/11",
-     "opp": "SAC",
-     "home": 0,
-     "min": 34,
-     "v": 24
+     "min": 32,
+     "v": 18
     },
     {
      "date": "25/11",
      "opp": "POR",
      "home": 0,
-     "min": 38,
-     "v": 22
+     "min": 35,
+     "v": 16
     },
     {
      "date": "27/11",
      "opp": "LAL",
      "home": 1,
      "min": 35,
-     "v": 13
+     "v": 16
     },
     {
      "date": "29/11",
      "opp": "BOS",
      "home": 1,
-     "min": 23,
-     "v": 13
-    },
-    {
-     "date": "30/11",
-     "opp": "MIL",
-     "home": 0,
-     "min": 36,
-     "v": 30
+     "min": 31,
+     "v": 10
     },
     {
      "date": "02/12",
      "opp": "TOR",
      "home": 1,
-     "min": 32,
-     "v": 23
+     "min": 35,
+     "v": 11
     },
     {
      "date": "04/12",
      "opp": "DAL",
      "home": 0,
-     "min": 32,
-     "v": 11
+     "min": 36,
+     "v": 6
     },
     {
      "date": "08/12",
      "opp": "MEM",
      "home": 0,
      "min": 35,
-     "v": 24
+     "v": 14
     }
    ],
-   "avg5": 20.2,
-   "min5": 31.6,
-   "proj_min": 31.9,
-   "opp_factor": 0.966,
+   "avg5": 11.4,
+   "min5": 34.4,
+   "proj_min": 34.3,
+   "opp_factor": 0.993,
    "b2b": false,
    "key_out": [],
    "starter_share": 1.0,
@@ -990,6 +710,286 @@
   {
    "tier": "seguro",
    "game_id": "401909456",
+   "player_id": "4065648",
+   "player": "Jayson Tatum",
+   "team": "BOS",
+   "team_id": "2",
+   "opp": "SA",
+   "pos": "F",
+   "stat": "PA",
+   "stat_name": "Pts+Ast",
+   "direction": "over",
+   "line": 20,
+   "label": "20+",
+   "avg10": 31.7,
+   "avgS": 33.0,
+   "proj": 32.3,
+   "min10": 36.2,
+   "last10": [
+    28,
+    27,
+    33,
+    49,
+    25,
+    30,
+    32,
+    24,
+    33,
+    36
+   ],
+   "last10_hit": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "flags": [],
+   "h10": 10,
+   "n10": 10,
+   "r10": 1.0,
+   "hS": 22,
+   "nS": 22,
+   "rS": 1.0,
+   "p_emp": 0.9325,
+   "p_model": 0.9315,
+   "prob": 0.9539,
+   "prob_model": 0.9537,
+   "prob_mkt": 0.9556,
+   "desacuerdo": -0.0019,
+   "last10_games": [
+    {
+     "date": "16/11",
+     "opp": "ORL",
+     "home": 1,
+     "min": 36,
+     "v": 28
+    },
+    {
+     "date": "18/11",
+     "opp": "DEN",
+     "home": 0,
+     "min": 37,
+     "v": 27
+    },
+    {
+     "date": "22/11",
+     "opp": "GS",
+     "home": 0,
+     "min": 38,
+     "v": 33
+    },
+    {
+     "date": "24/11",
+     "opp": "WSH",
+     "home": 0,
+     "min": 37,
+     "v": 49
+    },
+    {
+     "date": "27/11",
+     "opp": "ATL",
+     "home": 1,
+     "min": 38,
+     "v": 25
+    },
+    {
+     "date": "29/11",
+     "opp": "SA",
+     "home": 0,
+     "min": 31,
+     "v": 30
+    },
+    {
+     "date": "30/11",
+     "opp": "DAL",
+     "home": 0,
+     "min": 33,
+     "v": 32
+    },
+    {
+     "date": "02/12",
+     "opp": "CHA",
+     "home": 1,
+     "min": 38,
+     "v": 24
+    },
+    {
+     "date": "05/12",
+     "opp": "DET",
+     "home": 0,
+     "min": 37,
+     "v": 33
+    },
+    {
+     "date": "08/12",
+     "opp": "ATL",
+     "home": 0,
+     "min": 37,
+     "v": 36
+    }
+   ],
+   "avg5": 31.0,
+   "min5": 35.2,
+   "proj_min": 35.6,
+   "opp_factor": 0.976,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 1.0,
+   "sin_compa": null,
+   "odds_mkt": 1.04,
+   "odds_src": "exacta",
+   "odds_book": 1.04,
+   "matchup": "SA @ BOS"
+  },
+  {
+   "tier": "seguro",
+   "game_id": "401909456",
+   "player_id": "4395630",
+   "player": "Devin Vassell",
+   "team": "SA",
+   "team_id": "24",
+   "opp": "BOS",
+   "pos": "G",
+   "stat": "PRA",
+   "stat_name": "Pts+Reb+Ast",
+   "direction": "over",
+   "line": 10,
+   "label": "10+",
+   "avg10": 19.9,
+   "avgS": 18.8,
+   "proj": 18.6,
+   "min10": 32.3,
+   "last10": [
+    23,
+    16,
+    24,
+    22,
+    13,
+    13,
+    30,
+    23,
+    11,
+    24
+   ],
+   "last10_hit": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "flags": [],
+   "h10": 10,
+   "n10": 10,
+   "r10": 1.0,
+   "hS": 23,
+   "nS": 23,
+   "rS": 1.0,
+   "p_emp": 0.9338,
+   "p_model": 0.924,
+   "prob": 0.9529,
+   "prob_model": 0.9485,
+   "prob_mkt": 0.9556,
+   "desacuerdo": -0.0071,
+   "last10_games": [
+    {
+     "date": "19/11",
+     "opp": "LAC",
+     "home": 1,
+     "min": 32,
+     "v": 23
+    },
+    {
+     "date": "21/11",
+     "opp": "NO",
+     "home": 1,
+     "min": 26,
+     "v": 16
+    },
+    {
+     "date": "23/11",
+     "opp": "SAC",
+     "home": 0,
+     "min": 34,
+     "v": 24
+    },
+    {
+     "date": "25/11",
+     "opp": "POR",
+     "home": 0,
+     "min": 38,
+     "v": 22
+    },
+    {
+     "date": "27/11",
+     "opp": "LAL",
+     "home": 1,
+     "min": 35,
+     "v": 13
+    },
+    {
+     "date": "29/11",
+     "opp": "BOS",
+     "home": 1,
+     "min": 23,
+     "v": 13
+    },
+    {
+     "date": "30/11",
+     "opp": "MIL",
+     "home": 0,
+     "min": 36,
+     "v": 30
+    },
+    {
+     "date": "02/12",
+     "opp": "TOR",
+     "home": 1,
+     "min": 32,
+     "v": 23
+    },
+    {
+     "date": "04/12",
+     "opp": "DAL",
+     "home": 0,
+     "min": 32,
+     "v": 11
+    },
+    {
+     "date": "08/12",
+     "opp": "MEM",
+     "home": 0,
+     "min": 35,
+     "v": 24
+    }
+   ],
+   "avg5": 20.2,
+   "min5": 31.6,
+   "proj_min": 31.9,
+   "opp_factor": 0.966,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 1.0,
+   "sin_compa": null,
+   "odds_mkt": 1.04,
+   "odds_src": "exacta",
+   "odds_book": 1.04,
+   "matchup": "SA @ BOS"
+  },
+  {
+   "tier": "seguro",
+   "game_id": "401909456",
    "player_id": "5104157",
    "player": "Victor Wembanyama",
    "team": "SA",
@@ -1132,32 +1132,32 @@
   {
    "tier": "seguro",
    "game_id": "401909456",
-   "player_id": "4251",
-   "player": "Paul George",
+   "player_id": "4065648",
+   "player": "Jayson Tatum",
    "team": "BOS",
    "team_id": "2",
    "opp": "SA",
    "pos": "F",
-   "stat": "PRA",
-   "stat_name": "Pts+Reb+Ast",
+   "stat": "PR",
+   "stat_name": "Pts+Reb",
    "direction": "over",
-   "line": 15,
-   "label": "15+",
-   "avg10": 24.5,
-   "avgS": 27.8,
-   "proj": 26.5,
-   "min10": 31.0,
+   "line": 20,
+   "label": "20+",
+   "avg10": 34.4,
+   "avgS": 33.5,
+   "proj": 33.6,
+   "min10": 36.2,
    "last10": [
-    20,
-    33,
-    15,
+    36,
     32,
-    41,
-    12,
-    19,
-    27,
+    37,
+    47,
     29,
-    17
+    30,
+    29,
+    28,
+    33,
+    43
    ],
    "last10_hit": [
     true,
@@ -1165,108 +1165,107 @@
     true,
     true,
     true,
-    false,
+    true,
     true,
     true,
     true,
     true
    ],
    "flags": [],
-   "h10": 9,
+   "h10": 10,
    "n10": 10,
-   "r10": 0.9,
-   "hS": 18,
-   "nS": 20,
-   "rS": 0.9,
-   "p_emp": 0.8385,
-   "p_model": 0.8868,
-   "prob": 0.9468,
-   "prob_model": 0.9068,
-   "prob_mkt": 0.9556,
-   "desacuerdo": -0.0488,
+   "r10": 1.0,
+   "hS": 21,
+   "nS": 22,
+   "rS": 0.9545,
+   "p_emp": 0.9124,
+   "p_model": 0.9424,
+   "prob": 0.9433,
    "last10_games": [
-    {
-     "date": "15/11",
-     "opp": "DAL",
-     "home": 1,
-     "min": 25,
-     "v": 20
-    },
     {
      "date": "16/11",
      "opp": "ORL",
      "home": 1,
      "min": 36,
-     "v": 33
+     "v": 36
     },
     {
      "date": "18/11",
      "opp": "DEN",
      "home": 0,
-     "min": 23,
-     "v": 15
-    },
-    {
-     "date": "21/11",
-     "opp": "SAC",
-     "home": 0,
      "min": 37,
      "v": 32
+    },
+    {
+     "date": "22/11",
+     "opp": "GS",
+     "home": 0,
+     "min": 38,
+     "v": 37
     },
     {
      "date": "24/11",
      "opp": "WSH",
      "home": 0,
-     "min": 33,
-     "v": 41
+     "min": 37,
+     "v": 47
     },
     {
      "date": "27/11",
      "opp": "ATL",
      "home": 1,
-     "min": 29,
-     "v": 12
+     "min": 38,
+     "v": 29
     },
     {
      "date": "29/11",
      "opp": "SA",
      "home": 0,
-     "min": 26,
-     "v": 19
+     "min": 31,
+     "v": 30
+    },
+    {
+     "date": "30/11",
+     "opp": "DAL",
+     "home": 0,
+     "min": 33,
+     "v": 29
     },
     {
      "date": "02/12",
      "opp": "CHA",
      "home": 1,
-     "min": 33,
-     "v": 27
+     "min": 38,
+     "v": 28
     },
     {
      "date": "05/12",
      "opp": "DET",
      "home": 0,
-     "min": 34,
-     "v": 29
+     "min": 37,
+     "v": 33
     },
     {
      "date": "08/12",
      "opp": "ATL",
      "home": 0,
-     "min": 34,
-     "v": 17
+     "min": 37,
+     "v": 43
     }
    ],
-   "avg5": 20.8,
-   "min5": 31.2,
-   "proj_min": 31.1,
+   "avg5": 32.6,
+   "min5": 35.2,
+   "proj_min": 35.6,
    "opp_factor": 0.982,
    "b2b": false,
    "key_out": [],
    "starter_share": 1.0,
    "sin_compa": null,
-   "odds_mkt": 1.04,
-   "odds_src": "exacta",
-   "odds_book": 1.04,
+   "odds_mkt": null,
+   "odds_src": null,
+   "prob_model": 0.9433,
+   "prob_mkt": null,
+   "odds_book": 1.05,
    "matchup": "SA @ BOS"
   },
   {
@@ -1554,32 +1553,32 @@
   {
    "tier": "seguro",
    "game_id": "401909456",
-   "player_id": "4065648",
-   "player": "Jayson Tatum",
+   "player_id": "4251",
+   "player": "Paul George",
    "team": "BOS",
    "team_id": "2",
    "opp": "SA",
    "pos": "F",
-   "stat": "PTS",
-   "stat_name": "Puntos",
+   "stat": "PRA",
+   "stat_name": "Pts+Reb+Ast",
    "direction": "over",
    "line": 15,
    "label": "15+",
-   "avg10": 25.8,
-   "avgS": 26.3,
-   "proj": 25.9,
-   "min10": 36.2,
+   "avg10": 24.5,
+   "avgS": 27.8,
+   "proj": 26.5,
+   "min10": 31.0,
    "last10": [
-    24,
-    24,
-    27,
-    41,
     20,
-    23,
-    22,
-    17,
+    33,
+    15,
+    32,
+    41,
+    12,
+    19,
     27,
-    33
+    29,
+    17
    ],
    "last10_hit": [
     true,
@@ -1587,6 +1586,146 @@
     true,
     true,
     true,
+    false,
+    true,
+    true,
+    true,
+    true
+   ],
+   "flags": [],
+   "h10": 9,
+   "n10": 10,
+   "r10": 0.9,
+   "hS": 18,
+   "nS": 20,
+   "rS": 0.9,
+   "p_emp": 0.8385,
+   "p_model": 0.8868,
+   "prob": 0.9371,
+   "prob_model": 0.9068,
+   "prob_mkt": 0.9451,
+   "desacuerdo": -0.0383,
+   "last10_games": [
+    {
+     "date": "15/11",
+     "opp": "DAL",
+     "home": 1,
+     "min": 25,
+     "v": 20
+    },
+    {
+     "date": "16/11",
+     "opp": "ORL",
+     "home": 1,
+     "min": 36,
+     "v": 33
+    },
+    {
+     "date": "18/11",
+     "opp": "DEN",
+     "home": 0,
+     "min": 23,
+     "v": 15
+    },
+    {
+     "date": "21/11",
+     "opp": "SAC",
+     "home": 0,
+     "min": 37,
+     "v": 32
+    },
+    {
+     "date": "24/11",
+     "opp": "WSH",
+     "home": 0,
+     "min": 33,
+     "v": 41
+    },
+    {
+     "date": "27/11",
+     "opp": "ATL",
+     "home": 1,
+     "min": 29,
+     "v": 12
+    },
+    {
+     "date": "29/11",
+     "opp": "SA",
+     "home": 0,
+     "min": 26,
+     "v": 19
+    },
+    {
+     "date": "02/12",
+     "opp": "CHA",
+     "home": 1,
+     "min": 33,
+     "v": 27
+    },
+    {
+     "date": "05/12",
+     "opp": "DET",
+     "home": 0,
+     "min": 34,
+     "v": 29
+    },
+    {
+     "date": "08/12",
+     "opp": "ATL",
+     "home": 0,
+     "min": 34,
+     "v": 17
+    }
+   ],
+   "avg5": 20.8,
+   "min5": 31.2,
+   "proj_min": 31.1,
+   "opp_factor": 0.982,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 1.0,
+   "sin_compa": null,
+   "odds_mkt": 1.05,
+   "odds_src": "exacta",
+   "odds_book": 1.05,
+   "matchup": "SA @ BOS"
+  },
+  {
+   "tier": "valor",
+   "game_id": "401909456",
+   "player_id": "4065648",
+   "player": "Jayson Tatum",
+   "team": "BOS",
+   "team_id": "2",
+   "opp": "SA",
+   "pos": "F",
+   "stat": "PRA",
+   "stat_name": "Pts+Reb+Ast",
+   "direction": "over",
+   "line": 35,
+   "label": "35+",
+   "avg10": 40.3,
+   "avgS": 40.2,
+   "proj": 40.1,
+   "min10": 36.2,
+   "last10": [
+    40,
+    35,
+    43,
+    55,
+    34,
+    37,
+    39,
+    35,
+    39,
+    46
+   ],
+   "last10_hit": [
+    true,
+    true,
+    true,
+    true,
+    false,
     true,
     true,
     true,
@@ -1594,100 +1733,101 @@
     true
    ],
    "flags": [],
-   "h10": 10,
+   "h10": 9,
    "n10": 10,
-   "r10": 1.0,
-   "hS": 21,
+   "r10": 0.9,
+   "hS": 17,
    "nS": 22,
-   "rS": 0.9545,
-   "p_emp": 0.9124,
-   "p_model": 0.9261,
-   "prob": 0.9269,
+   "rS": 0.7727,
+   "p_emp": 0.7679,
+   "p_model": 0.7523,
+   "prob": 0.7055,
+   "prob_model": 0.7371,
+   "prob_mkt": 0.7051,
+   "desacuerdo": 0.0321,
    "last10_games": [
     {
      "date": "16/11",
      "opp": "ORL",
      "home": 1,
      "min": 36,
-     "v": 24
+     "v": 40
     },
     {
      "date": "18/11",
      "opp": "DEN",
      "home": 0,
      "min": 37,
-     "v": 24
+     "v": 35
     },
     {
      "date": "22/11",
      "opp": "GS",
      "home": 0,
      "min": 38,
-     "v": 27
+     "v": 43
     },
     {
      "date": "24/11",
      "opp": "WSH",
      "home": 0,
      "min": 37,
-     "v": 41
+     "v": 55
     },
     {
      "date": "27/11",
      "opp": "ATL",
      "home": 1,
      "min": 38,
-     "v": 20
+     "v": 34
     },
     {
      "date": "29/11",
      "opp": "SA",
      "home": 0,
      "min": 31,
-     "v": 23
+     "v": 37
     },
     {
      "date": "30/11",
      "opp": "DAL",
      "home": 0,
      "min": 33,
-     "v": 22
+     "v": 39
     },
     {
      "date": "02/12",
      "opp": "CHA",
      "home": 1,
      "min": 38,
-     "v": 17
+     "v": 35
     },
     {
      "date": "05/12",
      "opp": "DET",
      "home": 0,
      "min": 37,
-     "v": 27
+     "v": 39
     },
     {
      "date": "08/12",
      "opp": "ATL",
      "home": 0,
      "min": 37,
-     "v": 33
+     "v": 46
     }
    ],
-   "avg5": 24.4,
+   "avg5": 39.2,
    "min5": 35.2,
    "proj_min": 35.6,
-   "opp_factor": 0.974,
+   "opp_factor": 0.982,
    "b2b": false,
    "key_out": [],
    "starter_share": 1.0,
    "sin_compa": null,
-   "odds_mkt": null,
-   "odds_src": null,
-   "prob_model": 0.9269,
-   "prob_mkt": null,
-   "odds_book": 1.06,
+   "odds_mkt": 1.36,
+   "odds_src": "exacta",
+   "odds_book": 1.36,
    "matchup": "SA @ BOS"
   },
   {
@@ -1741,10 +1881,10 @@
    "rS": 0.75,
    "p_emp": 0.7565,
    "p_model": 0.6899,
-   "prob": 0.671,
+   "prob": 0.6753,
    "prob_model": 0.6784,
-   "prob_mkt": 0.6773,
-   "desacuerdo": 0.001,
+   "prob_mkt": 0.6827,
+   "desacuerdo": -0.0043,
    "last10_games": [
     {
      "date": "18/11",
@@ -1825,9 +1965,9 @@
    "key_out": [],
    "starter_share": 0.1,
    "sin_compa": null,
-   "odds_mkt": 1.41,
+   "odds_mkt": 1.4,
    "odds_src": "exacta",
-   "odds_book": 1.41,
+   "odds_book": 1.4,
    "matchup": "SA @ BOS"
   },
   {
@@ -1881,10 +2021,10 @@
    "rS": 0.7083,
    "p_emp": 0.6978,
    "p_model": 0.6796,
-   "prob": 0.6722,
+   "prob": 0.6766,
    "prob_model": 0.6847,
-   "prob_mkt": 0.6773,
-   "desacuerdo": 0.0073,
+   "prob_mkt": 0.6827,
+   "desacuerdo": 0.002,
    "last10_games": [
     {
      "date": "17/11",
@@ -1965,9 +2105,149 @@
    "key_out": [],
    "starter_share": 1.0,
    "sin_compa": null,
-   "odds_mkt": 1.41,
+   "odds_mkt": 1.4,
    "odds_src": "exacta",
-   "odds_book": 1.41,
+   "odds_book": 1.4,
+   "matchup": "SA @ BOS"
+  },
+  {
+   "tier": "valor",
+   "game_id": "401909456",
+   "player_id": "3078576",
+   "player": "Derrick White",
+   "team": "BOS",
+   "team_id": "2",
+   "opp": "SA",
+   "pos": "G",
+   "stat": "PTS",
+   "stat_name": "Puntos",
+   "direction": "over",
+   "line": 10,
+   "label": "10+",
+   "avg10": 12.6,
+   "avgS": 12.8,
+   "proj": 12.7,
+   "min10": 30.9,
+   "last10": [
+    9,
+    12,
+    14,
+    6,
+    13,
+    14,
+    12,
+    18,
+    12,
+    16
+   ],
+   "last10_hit": [
+    false,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "flags": [],
+   "h10": 8,
+   "n10": 10,
+   "r10": 0.8,
+   "hS": 16,
+   "nS": 23,
+   "rS": 0.6957,
+   "p_emp": 0.7126,
+   "p_model": 0.7263,
+   "prob": 0.6954,
+   "prob_model": 0.7112,
+   "prob_mkt": 0.6994,
+   "desacuerdo": 0.0118,
+   "last10_games": [
+    {
+     "date": "16/11",
+     "opp": "ORL",
+     "home": 1,
+     "min": 32,
+     "v": 9
+    },
+    {
+     "date": "18/11",
+     "opp": "DEN",
+     "home": 0,
+     "min": 35,
+     "v": 12
+    },
+    {
+     "date": "22/11",
+     "opp": "GS",
+     "home": 0,
+     "min": 32,
+     "v": 14
+    },
+    {
+     "date": "24/11",
+     "opp": "WSH",
+     "home": 0,
+     "min": 30,
+     "v": 6
+    },
+    {
+     "date": "27/11",
+     "opp": "ATL",
+     "home": 1,
+     "min": 31,
+     "v": 13
+    },
+    {
+     "date": "29/11",
+     "opp": "SA",
+     "home": 0,
+     "min": 27,
+     "v": 14
+    },
+    {
+     "date": "30/11",
+     "opp": "DAL",
+     "home": 0,
+     "min": 28,
+     "v": 12
+    },
+    {
+     "date": "02/12",
+     "opp": "CHA",
+     "home": 1,
+     "min": 28,
+     "v": 18
+    },
+    {
+     "date": "05/12",
+     "opp": "DET",
+     "home": 0,
+     "min": 34,
+     "v": 12
+    },
+    {
+     "date": "08/12",
+     "opp": "ATL",
+     "home": 0,
+     "min": 32,
+     "v": 16
+    }
+   ],
+   "avg5": 14.4,
+   "min5": 29.8,
+   "proj_min": 30.2,
+   "opp_factor": 0.974,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 1.0,
+   "sin_compa": null,
+   "odds_mkt": 1.37,
+   "odds_src": "exacta",
+   "odds_book": 1.37,
    "matchup": "SA @ BOS"
   },
   {
@@ -2165,10 +2445,10 @@
    "rS": 0.6957,
    "p_emp": 0.7044,
    "p_model": 0.6994,
-   "prob": 0.6528,
+   "prob": 0.6652,
    "prob_model": 0.671,
-   "prob_mkt": 0.6567,
-   "desacuerdo": 0.0143,
+   "prob_mkt": 0.6721,
+   "desacuerdo": -0.0011,
    "last10_games": [
     {
      "date": "15/11",
@@ -2249,149 +2529,9 @@
    "key_out": [],
    "starter_share": 1.0,
    "sin_compa": null,
-   "odds_mkt": 1.45,
+   "odds_mkt": 1.42,
    "odds_src": "exacta",
-   "odds_book": 1.45,
-   "matchup": "SA @ BOS"
-  },
-  {
-   "tier": "valor",
-   "game_id": "401909456",
-   "player_id": "4065648",
-   "player": "Jayson Tatum",
-   "team": "BOS",
-   "team_id": "2",
-   "opp": "SA",
-   "pos": "F",
-   "stat": "PR",
-   "stat_name": "Pts+Reb",
-   "direction": "over",
-   "line": 30,
-   "label": "30+",
-   "avg10": 34.4,
-   "avgS": 33.5,
-   "proj": 33.6,
-   "min10": 36.2,
-   "last10": [
-    36,
-    32,
-    37,
-    47,
-    29,
-    30,
-    29,
-    28,
-    33,
-    43
-   ],
-   "last10_hit": [
-    true,
-    true,
-    true,
-    true,
-    false,
-    true,
-    false,
-    false,
-    true,
-    true
-   ],
-   "flags": [],
-   "h10": 7,
-   "n10": 10,
-   "r10": 0.7,
-   "hS": 15,
-   "nS": 22,
-   "rS": 0.6818,
-   "p_emp": 0.651,
-   "p_model": 0.6805,
-   "prob": 0.6779,
-   "prob_model": 0.7117,
-   "prob_mkt": 0.6773,
-   "desacuerdo": 0.0344,
-   "last10_games": [
-    {
-     "date": "16/11",
-     "opp": "ORL",
-     "home": 1,
-     "min": 36,
-     "v": 36
-    },
-    {
-     "date": "18/11",
-     "opp": "DEN",
-     "home": 0,
-     "min": 37,
-     "v": 32
-    },
-    {
-     "date": "22/11",
-     "opp": "GS",
-     "home": 0,
-     "min": 38,
-     "v": 37
-    },
-    {
-     "date": "24/11",
-     "opp": "WSH",
-     "home": 0,
-     "min": 37,
-     "v": 47
-    },
-    {
-     "date": "27/11",
-     "opp": "ATL",
-     "home": 1,
-     "min": 38,
-     "v": 29
-    },
-    {
-     "date": "29/11",
-     "opp": "SA",
-     "home": 0,
-     "min": 31,
-     "v": 30
-    },
-    {
-     "date": "30/11",
-     "opp": "DAL",
-     "home": 0,
-     "min": 33,
-     "v": 29
-    },
-    {
-     "date": "02/12",
-     "opp": "CHA",
-     "home": 1,
-     "min": 38,
-     "v": 28
-    },
-    {
-     "date": "05/12",
-     "opp": "DET",
-     "home": 0,
-     "min": 37,
-     "v": 33
-    },
-    {
-     "date": "08/12",
-     "opp": "ATL",
-     "home": 0,
-     "min": 37,
-     "v": 43
-    }
-   ],
-   "avg5": 32.6,
-   "min5": 35.2,
-   "proj_min": 35.6,
-   "opp_factor": 0.982,
-   "b2b": false,
-   "key_out": [],
-   "starter_share": 1.0,
-   "sin_compa": null,
-   "odds_mkt": 1.41,
-   "odds_src": "exacta",
-   "odds_book": 1.41,
+   "odds_book": 1.42,
    "matchup": "SA @ BOS"
   },
   {
@@ -2445,10 +2585,10 @@
    "rS": 0.6667,
    "p_emp": 0.677,
    "p_model": 0.6424,
-   "prob": 0.639,
+   "prob": 0.6311,
    "prob_model": 0.6222,
-   "prob_mkt": 0.6517,
-   "desacuerdo": -0.0295,
+   "prob_mkt": 0.642,
+   "desacuerdo": -0.0198,
    "last10_games": [
     {
      "date": "18/11",
@@ -2529,9 +2669,9 @@
    "key_out": [],
    "starter_share": 0.1,
    "sin_compa": null,
-   "odds_mkt": 1.46,
+   "odds_mkt": 1.48,
    "odds_src": "exacta",
-   "odds_book": 1.46,
+   "odds_book": 1.48,
    "matchup": "SA @ BOS"
   },
   {
@@ -2585,10 +2725,10 @@
    "rS": 0.6522,
    "p_emp": 0.6296,
    "p_model": 0.6186,
-   "prob": 0.6691,
+   "prob": 0.6781,
    "prob_model": 0.6469,
-   "prob_mkt": 0.6827,
-   "desacuerdo": -0.0359,
+   "prob_mkt": 0.6937,
+   "desacuerdo": -0.0469,
    "last10_games": [
     {
      "date": "19/11",
@@ -2669,9 +2809,9 @@
    "key_out": [],
    "starter_share": 1.0,
    "sin_compa": null,
-   "odds_mkt": 1.4,
+   "odds_mkt": 1.38,
    "odds_src": "exacta",
-   "odds_book": 1.4,
+   "odds_book": 1.38,
    "matchup": "SA @ BOS"
   },
   {
@@ -2725,10 +2865,7 @@
    "rS": 0.6522,
    "p_emp": 0.6694,
    "p_model": 0.6769,
-   "prob": 0.6501,
-   "prob_model": 0.6773,
-   "prob_mkt": 0.6517,
-   "desacuerdo": 0.0256,
+   "prob": 0.6773,
    "last10_games": [
     {
      "date": "16/11",
@@ -2809,9 +2946,11 @@
    "key_out": [],
    "starter_share": 1.0,
    "sin_compa": null,
-   "odds_mkt": 1.46,
-   "odds_src": "exacta",
-   "odds_book": 1.46,
+   "odds_mkt": null,
+   "odds_src": null,
+   "prob_model": 0.6773,
+   "prob_mkt": null,
+   "odds_book": 1.38,
    "matchup": "SA @ BOS"
   },
   {
@@ -2865,10 +3004,10 @@
    "rS": 0.65,
    "p_emp": 0.6635,
    "p_model": 0.648,
-   "prob": 0.6669,
+   "prob": 0.6714,
    "prob_model": 0.6357,
-   "prob_mkt": 0.6827,
-   "desacuerdo": -0.047,
+   "prob_mkt": 0.6882,
+   "desacuerdo": -0.0524,
    "last10_games": [
     {
      "date": "15/11",
@@ -2949,9 +3088,9 @@
    "key_out": [],
    "starter_share": 1.0,
    "sin_compa": null,
-   "odds_mkt": 1.4,
+   "odds_mkt": 1.39,
    "odds_src": "exacta",
-   "odds_book": 1.4,
+   "odds_book": 1.39,
    "matchup": "SA @ BOS"
   },
   {
@@ -3007,10 +3146,10 @@
    "rS": 0.5652,
    "p_emp": 0.6241,
    "p_model": 0.6028,
-   "prob": 0.5309,
+   "prob": 0.5258,
    "prob_model": 0.5675,
-   "prob_mkt": 0.5311,
-   "desacuerdo": 0.0364,
+   "prob_mkt": 0.5246,
+   "desacuerdo": 0.0429,
    "last10_games": [
     {
      "date": "15/11",
@@ -3091,149 +3230,9 @@
    "key_out": [],
    "starter_share": 1.0,
    "sin_compa": null,
-   "odds_mkt": 1.76,
+   "odds_mkt": 1.78,
    "odds_src": "exacta",
-   "odds_book": 1.76,
-   "matchup": "SA @ BOS"
-  },
-  {
-   "tier": "alto",
-   "game_id": "401909456",
-   "player_id": "4395630",
-   "player": "Devin Vassell",
-   "team": "SA",
-   "team_id": "24",
-   "opp": "BOS",
-   "pos": "G",
-   "stat": "PTS1Q",
-   "stat_name": "Puntos 1er cuarto",
-   "direction": "over",
-   "line": 3,
-   "label": "3+",
-   "avg10": 3.0,
-   "avgS": 3.3,
-   "proj": 2.9,
-   "min10": 32.3,
-   "last10": [
-    0,
-    6,
-    3,
-    2,
-    0,
-    5,
-    3,
-    8,
-    3,
-    0
-   ],
-   "last10_hit": [
-    false,
-    true,
-    true,
-    false,
-    false,
-    true,
-    true,
-    true,
-    true,
-    false
-   ],
-   "flags": [],
-   "h10": 6,
-   "n10": 10,
-   "r10": 0.6,
-   "hS": 13,
-   "nS": 23,
-   "rS": 0.5652,
-   "p_emp": 0.5502,
-   "p_model": 0.444,
-   "prob": 0.5294,
-   "prob_model": 0.4782,
-   "prob_mkt": 0.5515,
-   "desacuerdo": -0.0733,
-   "last10_games": [
-    {
-     "date": "19/11",
-     "opp": "LAC",
-     "home": 1,
-     "min": 32,
-     "v": 0
-    },
-    {
-     "date": "21/11",
-     "opp": "NO",
-     "home": 1,
-     "min": 26,
-     "v": 6
-    },
-    {
-     "date": "23/11",
-     "opp": "SAC",
-     "home": 0,
-     "min": 34,
-     "v": 3
-    },
-    {
-     "date": "25/11",
-     "opp": "POR",
-     "home": 0,
-     "min": 38,
-     "v": 2
-    },
-    {
-     "date": "27/11",
-     "opp": "LAL",
-     "home": 1,
-     "min": 35,
-     "v": 0
-    },
-    {
-     "date": "29/11",
-     "opp": "BOS",
-     "home": 1,
-     "min": 23,
-     "v": 5
-    },
-    {
-     "date": "30/11",
-     "opp": "MIL",
-     "home": 0,
-     "min": 36,
-     "v": 3
-    },
-    {
-     "date": "02/12",
-     "opp": "TOR",
-     "home": 1,
-     "min": 32,
-     "v": 8
-    },
-    {
-     "date": "04/12",
-     "opp": "DAL",
-     "home": 0,
-     "min": 32,
-     "v": 3
-    },
-    {
-     "date": "08/12",
-     "opp": "MEM",
-     "home": 0,
-     "min": 35,
-     "v": 0
-    }
-   ],
-   "avg5": 3.8,
-   "min5": 31.6,
-   "proj_min": 31.9,
-   "opp_factor": 0.925,
-   "b2b": false,
-   "key_out": [],
-   "starter_share": 1.0,
-   "sin_compa": null,
-   "odds_mkt": 1.7,
-   "odds_src": "exacta",
-   "odds_book": 1.7,
+   "odds_book": 1.78,
    "matchup": "SA @ BOS"
   },
   {
@@ -3378,141 +3377,281 @@
   {
    "tier": "alto",
    "game_id": "401909456",
-   "player_id": "4845367",
-   "player": "Stephon Castle",
+   "player_id": "4395630",
+   "player": "Devin Vassell",
    "team": "SA",
    "team_id": "24",
    "opp": "BOS",
    "pos": "G",
-   "stat": "AST",
-   "stat_name": "Asistencias",
+   "stat": "PA",
+   "stat_name": "Pts+Ast",
    "direction": "over",
-   "line": 7,
-   "label": "7+",
-   "avg10": 7.9,
-   "avgS": 6.4,
-   "proj": 7.0,
-   "min10": 33.3,
+   "line": 15,
+   "label": "15+",
+   "avg10": 16.3,
+   "avgS": 15.0,
+   "proj": 14.9,
+   "min10": 32.3,
    "last10": [
-    7,
+    19,
     12,
-    6,
-    11,
-    9,
-    9,
-    9,
+    18,
+    19,
     8,
-    4,
-    4
+    11,
+    26,
+    20,
+    9,
+    21
    ],
    "last10_hit": [
     true,
-    true,
     false,
     true,
     true,
-    true,
+    false,
+    false,
     true,
     true,
     false,
-    false
+    true
    ],
    "flags": [],
-   "h10": 7,
+   "h10": 6,
    "n10": 10,
-   "r10": 0.7,
+   "r10": 0.6,
    "hS": 12,
-   "nS": 24,
-   "rS": 0.5,
-   "p_emp": 0.5397,
-   "p_model": 0.5179,
-   "prob": 0.5077,
-   "prob_model": 0.5027,
-   "prob_mkt": 0.5183,
-   "desacuerdo": -0.0155,
+   "nS": 23,
+   "rS": 0.5217,
+   "p_emp": 0.5419,
+   "p_model": 0.4656,
+   "prob": 0.4998,
+   "prob_model": 0.4757,
+   "prob_mkt": 0.5152,
+   "desacuerdo": -0.0395,
    "last10_games": [
-    {
-     "date": "17/11",
-     "opp": "DET",
-     "home": 1,
-     "min": 31,
-     "v": 7
-    },
     {
      "date": "19/11",
      "opp": "LAC",
      "home": 1,
-     "min": 33,
-     "v": 12
+     "min": 32,
+     "v": 19
     },
     {
      "date": "21/11",
      "opp": "NO",
      "home": 1,
-     "min": 29,
-     "v": 6
+     "min": 26,
+     "v": 12
     },
     {
      "date": "23/11",
      "opp": "SAC",
      "home": 0,
-     "min": 37,
-     "v": 11
+     "min": 34,
+     "v": 18
     },
     {
      "date": "25/11",
      "opp": "POR",
      "home": 0,
-     "min": 34,
-     "v": 9
+     "min": 38,
+     "v": 19
     },
     {
      "date": "27/11",
      "opp": "LAL",
      "home": 1,
-     "min": 36,
-     "v": 9
+     "min": 35,
+     "v": 8
     },
     {
      "date": "29/11",
      "opp": "BOS",
      "home": 1,
-     "min": 31,
-     "v": 9
+     "min": 23,
+     "v": 11
     },
     {
      "date": "30/11",
      "opp": "MIL",
      "home": 0,
      "min": 36,
-     "v": 8
+     "v": 26
+    },
+    {
+     "date": "02/12",
+     "opp": "TOR",
+     "home": 1,
+     "min": 32,
+     "v": 20
     },
     {
      "date": "04/12",
      "opp": "DAL",
      "home": 0,
-     "min": 34,
-     "v": 4
+     "min": 32,
+     "v": 9
     },
     {
      "date": "08/12",
      "opp": "MEM",
      "home": 0,
-     "min": 32,
-     "v": 4
+     "min": 35,
+     "v": 21
     }
    ],
-   "avg5": 6.8,
-   "min5": 33.8,
-   "proj_min": 33.6,
-   "opp_factor": 0.97,
+   "avg5": 17.4,
+   "min5": 31.6,
+   "proj_min": 31.9,
+   "opp_factor": 0.958,
    "b2b": false,
    "key_out": [],
    "starter_share": 1.0,
    "sin_compa": null,
-   "odds_mkt": 1.8,
+   "odds_mkt": 1.81,
    "odds_src": "exacta",
-   "odds_book": 1.8,
+   "odds_book": 1.81,
+   "matchup": "SA @ BOS"
+  },
+  {
+   "tier": "alto",
+   "game_id": "401909456",
+   "player_id": "4065648",
+   "player": "Jayson Tatum",
+   "team": "BOS",
+   "team_id": "2",
+   "opp": "SA",
+   "pos": "F",
+   "stat": "3PM",
+   "stat_name": "Triples",
+   "direction": "over",
+   "line": 3,
+   "label": "3+",
+   "avg10": 3.1,
+   "avgS": 2.8,
+   "proj": 3.0,
+   "min10": 36.2,
+   "last10": [
+    3,
+    3,
+    4,
+    6,
+    1,
+    1,
+    2,
+    0,
+    4,
+    7
+   ],
+   "last10_hit": [
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    true,
+    true
+   ],
+   "flags": [],
+   "h10": 6,
+   "n10": 10,
+   "r10": 0.6,
+   "hS": 11,
+   "nS": 22,
+   "rS": 0.5,
+   "p_emp": 0.5289,
+   "p_model": 0.5167,
+   "prob": 0.5335,
+   "prob_model": 0.4983,
+   "prob_mkt": 0.5515,
+   "desacuerdo": -0.0531,
+   "last10_games": [
+    {
+     "date": "16/11",
+     "opp": "ORL",
+     "home": 1,
+     "min": 36,
+     "v": 3
+    },
+    {
+     "date": "18/11",
+     "opp": "DEN",
+     "home": 0,
+     "min": 37,
+     "v": 3
+    },
+    {
+     "date": "22/11",
+     "opp": "GS",
+     "home": 0,
+     "min": 38,
+     "v": 4
+    },
+    {
+     "date": "24/11",
+     "opp": "WSH",
+     "home": 0,
+     "min": 37,
+     "v": 6
+    },
+    {
+     "date": "27/11",
+     "opp": "ATL",
+     "home": 1,
+     "min": 38,
+     "v": 1
+    },
+    {
+     "date": "29/11",
+     "opp": "SA",
+     "home": 0,
+     "min": 31,
+     "v": 1
+    },
+    {
+     "date": "30/11",
+     "opp": "DAL",
+     "home": 0,
+     "min": 33,
+     "v": 2
+    },
+    {
+     "date": "02/12",
+     "opp": "CHA",
+     "home": 1,
+     "min": 38,
+     "v": 0
+    },
+    {
+     "date": "05/12",
+     "opp": "DET",
+     "home": 0,
+     "min": 37,
+     "v": 4
+    },
+    {
+     "date": "08/12",
+     "opp": "ATL",
+     "home": 0,
+     "min": 37,
+     "v": 7
+    }
+   ],
+   "avg5": 2.8,
+   "min5": 35.2,
+   "proj_min": 35.6,
+   "opp_factor": 0.977,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 1.0,
+   "sin_compa": null,
+   "odds_mkt": 1.7,
+   "odds_src": "exacta",
+   "odds_book": 1.7,
    "matchup": "SA @ BOS"
   },
   {
@@ -3653,146 +3792,6 @@
    "odds_mkt": 1.81,
    "odds_src": "exacta",
    "odds_book": 1.81,
-   "matchup": "SA @ BOS"
-  },
-  {
-   "tier": "alto",
-   "game_id": "401909456",
-   "player_id": "4065648",
-   "player": "Jayson Tatum",
-   "team": "BOS",
-   "team_id": "2",
-   "opp": "SA",
-   "pos": "F",
-   "stat": "3PM",
-   "stat_name": "Triples",
-   "direction": "over",
-   "line": 3,
-   "label": "3+",
-   "avg10": 3.1,
-   "avgS": 2.8,
-   "proj": 3.0,
-   "min10": 36.2,
-   "last10": [
-    3,
-    3,
-    4,
-    6,
-    1,
-    1,
-    2,
-    0,
-    4,
-    7
-   ],
-   "last10_hit": [
-    true,
-    true,
-    true,
-    true,
-    false,
-    false,
-    false,
-    false,
-    true,
-    true
-   ],
-   "flags": [],
-   "h10": 6,
-   "n10": 10,
-   "r10": 0.6,
-   "hS": 11,
-   "nS": 22,
-   "rS": 0.5,
-   "p_emp": 0.5289,
-   "p_model": 0.5167,
-   "prob": 0.4994,
-   "prob_model": 0.4983,
-   "prob_mkt": 0.5091,
-   "desacuerdo": -0.0107,
-   "last10_games": [
-    {
-     "date": "16/11",
-     "opp": "ORL",
-     "home": 1,
-     "min": 36,
-     "v": 3
-    },
-    {
-     "date": "18/11",
-     "opp": "DEN",
-     "home": 0,
-     "min": 37,
-     "v": 3
-    },
-    {
-     "date": "22/11",
-     "opp": "GS",
-     "home": 0,
-     "min": 38,
-     "v": 4
-    },
-    {
-     "date": "24/11",
-     "opp": "WSH",
-     "home": 0,
-     "min": 37,
-     "v": 6
-    },
-    {
-     "date": "27/11",
-     "opp": "ATL",
-     "home": 1,
-     "min": 38,
-     "v": 1
-    },
-    {
-     "date": "29/11",
-     "opp": "SA",
-     "home": 0,
-     "min": 31,
-     "v": 1
-    },
-    {
-     "date": "30/11",
-     "opp": "DAL",
-     "home": 0,
-     "min": 33,
-     "v": 2
-    },
-    {
-     "date": "02/12",
-     "opp": "CHA",
-     "home": 1,
-     "min": 38,
-     "v": 0
-    },
-    {
-     "date": "05/12",
-     "opp": "DET",
-     "home": 0,
-     "min": 37,
-     "v": 4
-    },
-    {
-     "date": "08/12",
-     "opp": "ATL",
-     "home": 0,
-     "min": 37,
-     "v": 7
-    }
-   ],
-   "avg5": 2.8,
-   "min5": 35.2,
-   "proj_min": 35.6,
-   "opp_factor": 0.977,
-   "b2b": false,
-   "key_out": [],
-   "starter_share": 1.0,
-   "sin_compa": null,
-   "odds_mkt": 1.83,
-   "odds_src": "exacta",
-   "odds_book": 1.83,
    "matchup": "SA @ BOS"
   },
   {
@@ -4076,6 +4075,146 @@
   {
    "tier": "alto",
    "game_id": "401909456",
+   "player_id": "4845367",
+   "player": "Stephon Castle",
+   "team": "SA",
+   "team_id": "24",
+   "opp": "BOS",
+   "pos": "G",
+   "stat": "PRA",
+   "stat_name": "Pts+Reb+Ast",
+   "direction": "over",
+   "line": 30,
+   "label": "30+",
+   "avg10": 33.8,
+   "avgS": 29.5,
+   "proj": 31.7,
+   "min10": 33.3,
+   "last10": [
+    19,
+    39,
+    28,
+    47,
+    35,
+    39,
+    30,
+    46,
+    27,
+    28
+   ],
+   "last10_hit": [
+    false,
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   "flags": [],
+   "h10": 6,
+   "n10": 10,
+   "r10": 0.6,
+   "hS": 11,
+   "nS": 24,
+   "rS": 0.4583,
+   "p_emp": 0.4987,
+   "p_model": 0.5376,
+   "prob": 0.5326,
+   "prob_model": 0.5359,
+   "prob_mkt": 0.5411,
+   "desacuerdo": -0.0052,
+   "last10_games": [
+    {
+     "date": "17/11",
+     "opp": "DET",
+     "home": 1,
+     "min": 31,
+     "v": 19
+    },
+    {
+     "date": "19/11",
+     "opp": "LAC",
+     "home": 1,
+     "min": 33,
+     "v": 39
+    },
+    {
+     "date": "21/11",
+     "opp": "NO",
+     "home": 1,
+     "min": 29,
+     "v": 28
+    },
+    {
+     "date": "23/11",
+     "opp": "SAC",
+     "home": 0,
+     "min": 37,
+     "v": 47
+    },
+    {
+     "date": "25/11",
+     "opp": "POR",
+     "home": 0,
+     "min": 34,
+     "v": 35
+    },
+    {
+     "date": "27/11",
+     "opp": "LAL",
+     "home": 1,
+     "min": 36,
+     "v": 39
+    },
+    {
+     "date": "29/11",
+     "opp": "BOS",
+     "home": 1,
+     "min": 31,
+     "v": 30
+    },
+    {
+     "date": "30/11",
+     "opp": "MIL",
+     "home": 0,
+     "min": 36,
+     "v": 46
+    },
+    {
+     "date": "04/12",
+     "opp": "DAL",
+     "home": 0,
+     "min": 34,
+     "v": 27
+    },
+    {
+     "date": "08/12",
+     "opp": "MEM",
+     "home": 0,
+     "min": 32,
+     "v": 28
+    }
+   ],
+   "avg5": 34.0,
+   "min5": 33.8,
+   "proj_min": 33.6,
+   "opp_factor": 0.966,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 1.0,
+   "sin_compa": null,
+   "odds_mkt": 1.73,
+   "odds_src": "exacta",
+   "odds_book": 1.73,
+   "matchup": "SA @ BOS"
+  },
+  {
+   "tier": "alto",
+   "game_id": "401909456",
    "player_id": "4066354",
    "player": "Payton Pritchard",
    "team": "BOS",
@@ -4124,10 +4263,10 @@
    "rS": 0.4583,
    "p_emp": 0.5177,
    "p_model": 0.4337,
-   "prob": 0.4111,
+   "prob": 0.3942,
    "prob_model": 0.4212,
-   "prob_mkt": 0.4177,
-   "desacuerdo": 0.0035,
+   "prob_mkt": 0.3965,
+   "desacuerdo": 0.0247,
    "last10_games": [
     {
      "date": "18/11",
@@ -4208,9 +4347,9 @@
    "key_out": [],
    "starter_share": 0.1,
    "sin_compa": null,
-   "odds_mkt": 2.2,
+   "odds_mkt": 2.31,
    "odds_src": "exacta",
-   "odds_book": 2.2,
+   "odds_book": 2.31,
    "matchup": "SA @ BOS"
   },
   {
@@ -4391,9 +4530,9 @@
    "market": "ganador",
    "team_id": "2",
    "label": "Gana BOS",
-   "prob": 0.4592,
-   "odds": 2.14,
-   "odds_book": 2.14
+   "prob": 0.4653,
+   "odds": 2.1,
+   "odds_book": 2.1
   }
  ],
  "combinada": null,
