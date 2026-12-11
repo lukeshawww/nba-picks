@@ -67,5 +67,17 @@
    }
   ],
   "nota": "Cambiado por ti: Poeltl + Zion en lugar de Ausar 1+ tapón. Cuota real 1,41 (doble)"
+ },
+ "2026-12-11": {
+  "cuota": 1.42,
+  "label": "Derrick White 15+ pts+ast",
+  "pick": {
+   "game_id": "401909456",
+   "player_id": "3078576",
+   "player": "Derrick White",
+   "stat": "PA",
+   "line": 15
+  },
+  "nota": "Cambiado por ti: White en lugar de Pritchard (1,35). Cuota real 1,42"
  }
 }
