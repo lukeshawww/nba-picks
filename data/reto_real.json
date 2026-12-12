@@ -79,6 +79,25 @@
    "stat": "PA",
    "line": 15
   },
-  "nota": "Cambiado por ti: White en lugar de Pritchard (1,35). Cuota real 1,42 · ganancia potencial en bet365 76,73 €"
+  "nota": "Cambiado por ti: White en lugar de Pritchard (1,35). Cuota real 1,42 · saldo real 76,74 €",
+  "saldo_tras": 76.74
+ },
+ "2026-12-12": {
+  "cuota": 1.58,
+  "label": "Doble: Donovan Mitchell 25+ pts+reb (1,38) + Barcelona gana al Málaga (1,14)",
+  "pick": {
+   "game_id": "401910093",
+   "player_id": "3908809",
+   "player": "Donovan Mitchell",
+   "stat": "PR",
+   "line": 25
+  },
+  "manual": [
+   {
+    "desc": "Barcelona gana en Málaga (fútbol, 18:30)",
+    "resultado": null
+   }
+  ],
+  "nota": "Cambiado por ti: Mitchell + Barça en lugar de Diabate 1+ robo. Cuota real 1,58 · ganancia potencial 121,43 €"
  }
 }

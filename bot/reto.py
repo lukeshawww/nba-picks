@@ -140,6 +140,14 @@ def ledger(players: pd.DataFrame, games: pd.DataFrame, today: str, cfg: dict) ->
             elif rx == "pierde":
                 res = "pierde"
             # una extra nula no cambia el resultado (bet365 la anula y baja la cuota: apúntala en "cuota")
+        # selecciones que el bot no puede comprobar (p. ej. fútbol): las confirmas tú con "resultado"
+        for m in real.get("manual", []):
+            if res is None:
+                break
+            if m.get("resultado") is None:
+                res = None  # pendiente hasta que confirmes el resultado
+            elif m["resultado"] == "pierde":
+                res = "pierde"
         if res is None:
             pendiente = {**rp, "date": day, "apuesta": round(stake, 2), "saldo": round(saldo, 2),
                          "si_gana": round(saldo - stake + stake * rp["cuota"], 2), "intento": intento}
