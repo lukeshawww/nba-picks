@@ -98,10 +98,27 @@
     "resultado": "gana"
    }
   ],
-  "nota": "Cambiado por ti: Mitchell + Barça en lugar de Diabate 1+ robo. Cuota real 1,58 · ganancia potencial 121,43 €"
+  "nota": "Cambiado por ti: Mitchell + Barça en lugar de Diabate. Cuota real 1,58 · saldo real 121,44 €",
+  "saldo_tras": 121.44
  },
  "2026-12-13": {
-  "sin_apuesta": true,
-  "nota": "Descanso: el pick era «Gana SA» con Wembanyama y Harper en duda, fijado a las 07:36 por un retraso de GitHub. Sin alternativas fiables hoy."
+  "cuota": 1.3,
+  "label": "Doble: Andrew Nembhard 5+ asistencias (1,22) + Darius Garland 15+ pts+ast (1,062)",
+  "pick": {
+   "game_id": "401910100",
+   "player_id": "4395712",
+   "player": "Andrew Nembhard",
+   "stat": "AST",
+   "line": 5
+  },
+  "extra": [
+   {
+    "game_id": "401910102",
+    "player_id": "4396907",
+    "stat": "PA",
+    "line": 15
+   }
+  ],
+  "nota": "Cambiado por ti: el pick fijado era «Gana SA» (Wembanyama y Harper en duda). Nembhard sin Haliburton + Garland. Cuota real 1,30 · se apuesta la mitad del saldo"
  }
 }
