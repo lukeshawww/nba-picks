@@ -157,7 +157,8 @@ def build(player_picks: list[dict], slate: list[dict], cfg: dict, game_info: dic
     by_id = {g["game_id"]: g for g in slate}
 
     cands = [p for p in player_picks if p.get("tier") == "valor" and p["game_id"] in abiertos
-             and not any(f.startswith(AVISOS_GRAVES) for f in p.get("flags", []))]
+             and not any(f.startswith(AVISOS_GRAVES) for f in p.get("flags", []))
+             and not p.get("companeros_duda")]
     cands.sort(key=lambda p: _score(p, by_id[p["game_id"]], game_info.get(p["game_id"])), reverse=True)
 
     legs, players_used = [], set()

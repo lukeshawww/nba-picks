@@ -168,6 +168,17 @@ def run(day: date | None = None, modo: str = "normal", respaldo: int | None = No
         p["matchup"] = by_id[p["game_id"]]["matchup"]
 
     revision = modo == "revision"
+    # nada se fija (combinada, reto) antes de la hora mínima: los partes de lesiones salen durante el
+    # día y GitHub a veces lanza de madrugada ejecuciones retrasadas de la noche anterior
+    hora_local = datetime.now(tz).hour
+    if not revision and modo != "normal" and hora_local < cfg["general"].get("hora_minima_fijar", 17):
+        print(f"   Son las {hora_local}h en {cfg['general']['zona_horaria']}: aún no se fija nada (modo revisión)")
+        revision = True
+        modo = "revision"
+    # partidos con titulares en duda: el reto y la combinada los evitan
+    for g in slate:
+        c = ctx.get(g["game_id"], {}).get("dudosos_clave", {})
+        g["dudas_clave"] = [n for names in c.values() for n in names]
     combinada = combo.build(player_picks, slate, cfg, game_info) if (slate and not revision) else None
 
     game_picks = []

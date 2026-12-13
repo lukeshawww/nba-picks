@@ -153,6 +153,10 @@ def analyze(players: pd.DataFrame, games: pd.DataFrame, slate: list[dict], injur
                                   if injuries.get(p, {}).get("out") and avg_min.get(p, 0) >= 12]
             gctx["dudosos"][tid] = [latest.loc[p, "player"] for p in roster
                                     if p in injuries and not injuries[p]["out"] and avg_min.get(p, 0) >= 12]
+            # dudosos importantes (titulares): si juegan o no cambia el partido y el papel de los demás
+            dudas_clave = {p: latest.loc[p, "player"] for p in roster
+                           if p in injuries and not injuries[p]["out"] and avg_min.get(p, 0) >= 25}
+            gctx.setdefault("dudosos_clave", {})[tid] = list(dudas_clave.values())
 
             for pid in roster:
                 hist = played[played["player_id"] == pid]
@@ -183,6 +187,9 @@ def analyze(players: pd.DataFrame, games: pd.DataFrame, slate: list[dict], injur
                     flags.append("Posible paliza: menos minutos")
                 if key_out:
                     flags.append("Sin " + ", ".join(key_out[:3]))
+                companeros_duda = [n for q, n in dudas_clave.items() if q != pid]
+                if companeros_duda:
+                    flags.append("Compañero clave en duda: " + ", ".join(companeros_duda[:3]))
 
                 mins = hist["min"].to_numpy()
                 w = _weights(len(hist))
@@ -372,7 +379,7 @@ def analyze(players: pd.DataFrame, games: pd.DataFrame, slate: list[dict], injur
                             "proj_min": round(float(proj_min), 1),
                             "opp_factor": round(float(opp_f.get(opp_id, {}).get(stat, 1.0)), 3),
                             "b2b": bool(b2b), "key_out": list(key_out), "starter_share": round(starter_share, 2),
-                            "sin_compa": sin_info,
+                            "sin_compa": sin_info, "companeros_duda": companeros_duda,
                             # cuota real de mercado (DraftKings) o estimada
                             "odds_mkt": mp[0] if mp else None, "odds_src": mp[1] if mp else None,
                             "prob_model": round(r.get("prob_model", r["prob"]), 4),

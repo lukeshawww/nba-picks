@@ -97,6 +97,9 @@ Si un día no se llega a cuota 4 con los partidos que hay (`cuota_minima`), no h
 ## Reto de 5 € a 1.000 €
 
 Un pick al día de cuota ~1,5 (entre 1,40 y 1,60, solo con cuota real de DraftKings), reinvirtiendo lo ganado. Se elige el más fiable de ese rango: modelo y mercado de acuerdo y sin avisos de lesión. Se fija con la combinada, en la publicación de la tarde.
+- **Titulares en duda:** el reto y la combinada evitan el ganador de un partido si cualquiera de los dos equipos tiene un titular en duda, y los picks de jugador si un compañero clave suyo está en duda.
+- **Nada se fija antes de las 17:00** (`hora_minima_fijar`): los partes de lesiones salen durante el día.
+- **Días sin apuesta:** se marcan con `"sin_apuesta": true` en `data/reto_real.json`.
 - **Hasta 100 €** se apuesta todo el saldo; después, el 50% (`[reto]` en `config.toml`).
 - **Si se pierde,** empieza otro intento con 5 €. La web lleva el número de intento, la racha y lo puesto en total.
 - **Saldo y cuotas reales:** apúntalos en `data/reto_real.json` (por ejemplo `{"2026-12-05": {"cuota": 1.47, "saldo_tras": 10.80}}`). Mandan sobre cualquier estimación; se puede editar desde la web de GitHub.

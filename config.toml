@@ -10,6 +10,8 @@ zona_horaria = "Europe/Madrid"
 inicio_temporada = "2026-10-20"
 # Cada cuántos días se reaprende la calibración de probabilidades con los resultados reales
 recalibrar_cada_dias = 7
+# Hora (de la zona_horaria) a partir de la cual se fijan la combinada y el pick del reto
+hora_minima_fijar = 17
 
 [casa]
 # bet365 paga menos que la cuota justa (1 / probabilidad): se queda parte de la ganancia.

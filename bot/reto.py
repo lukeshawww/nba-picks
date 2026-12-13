@@ -41,6 +41,8 @@ def pick(player_picks: list[dict], game_picks: list[dict], slate: list[dict], cf
             continue
         if any(f.startswith(AVISOS_GRAVES) for f in p.get("flags", [])):
             continue
+        if p.get("companeros_duda"):
+            continue  # un compañero clave en duda cambia minutos y papel: demasiada incertidumbre
         dis = abs(p.get("prob_model", p["prob"]) - (p.get("prob_mkt") or p["prob"]))
         l5 = [v >= p["line"] for v in p.get("last10", [])[-5:]]
         forma = sum(l5) / len(l5) if l5 else 0.5  # forma reciente: que venga cumpliéndolo
@@ -56,6 +58,8 @@ def pick(player_picks: list[dict], game_picks: list[dict], slate: list[dict], cf
         o = gp.get("odds_book")
         if gp.get("market") != "ganador" or not o or not (lo <= o <= hi) or gp["game_id"] not in abiertos:
             continue
+        if by_id.get(gp["game_id"], {}).get("dudas_clave"):
+            continue  # titulares en duda en el partido (p. ej. Wembanyama): el ganador es una lotería
         score = gp["prob"] - 0.3 * abs(o - target)
         cands.append((score, {"tipo": "partido", "game_id": gp["game_id"], "team_id": gp["team_id"],
                               "label": f"{gp['label']} ({gp['matchup']})", "cuota": o, "cuota_dk": gp.get("odds"),
@@ -111,6 +115,7 @@ def ledger(players: pd.DataFrame, games: pd.DataFrame, today: str, cfg: dict) ->
     saldo, aportado, intento, racha = cap0, cap0, 1, 0
     filas, mejor_racha, max_saldo = [], 0, cap0
     pendiente = None
+    descanso = None
     for f in sorted(PICKS_DIR.glob("*.json")) if PICKS_DIR.exists() else []:
         day = f.stem
         if day < inicio:
@@ -122,6 +127,10 @@ def ledger(players: pd.DataFrame, games: pd.DataFrame, today: str, cfg: dict) ->
             from .odds import bet365
             rp = {**rp, "cuota_dk": rp["cuota"], "cuota": bet365(rp["cuota"], cfg)}
         real = reales.get(day, {})
+        if real.get("sin_apuesta"):  # ese día no se apostó (o no había un pick fiable)
+            if day >= today:
+                descanso = {"date": day, "nota": real.get("nota", "Hoy no se apuesta")}
+            continue
         if real.get("cuota"):
             rp = {**rp, "cuota": float(real["cuota"])}
         if real.get("pick"):  # cambiaste la selección principal del día
@@ -184,6 +193,6 @@ def ledger(players: pd.DataFrame, games: pd.DataFrame, today: str, cfg: dict) ->
     return {"capital_inicial": cap0, "objetivo": goal, "saldo": round(saldo, 2), "intento": intento,
             "racha": racha, "mejor_racha": mejor_racha, "aportado": round(aportado, 2),
             "max_saldo": round(max_saldo, 2), "filas": filas[::-1], "pendiente": pendiente,
-            "pasos_restantes": pasos, "plan": plan, "todo_hasta": todo_hasta, "pct": pct, "cuota_objetivo": q,
+            "pasos_restantes": pasos, "plan": plan, "descanso": descanso, "todo_hasta": todo_hasta, "pct": pct, "cuota_objetivo": q,
             # progreso en escala logarítmica: cada acierto a 1,5 avanza lo mismo
             "progreso": min(1.0, max(0.0, math.log(max(saldo, 0.01) / cap0) / math.log(goal / cap0)))}

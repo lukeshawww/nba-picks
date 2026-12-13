@@ -555,6 +555,8 @@ td.r, th.r { text-align: right }
     <span>Si sale: <b>{{ "%.2f" | format(rp.si_gana) }} €</b>{% if rp.apuesta < rp.saldo %} (apartas {{ "%.2f" | format(rp.saldo - rp.apuesta) }} € que no se arriesgan){% endif %}</span>
     <span class="muted small">La cuota de bet365 es una estimación a partir de DraftKings. Si en bet365 la ves por debajo de {{ "%.2f" | format(rp.cuota - 0.05) }}, mejor no entrar hoy.</span>
   </section>
+  {% elif reto.descanso %}
+  <section class="reto-hoy"><span class="eyebrow">Hoy no se apuesta</span><span class="big">{{ reto.descanso.nota }}</span></section>
   {% else %}
   <p class="hint">El pick del reto se publica por la tarde junto a la combinada (20:37 entre semana, 17:37 sábados y domingos). Si ningún pick de cuota ~1,5 es fiable, ese día no se apuesta.</p>
   {% endif %}
