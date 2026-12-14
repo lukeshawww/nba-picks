@@ -119,6 +119,28 @@
     "line": 15
    }
   ],
-  "nota": "Cambiado por ti: el pick fijado era «Gana SA» (Wembanyama y Harper en duda). Nembhard sin Haliburton + Garland. Cuota real 1,30 · se apuesta la mitad del saldo"
+  "nota": "Cambiado por ti: el pick fijado era «Gana SA» (Wembanyama y Harper en duda). Nembhard sin Haliburton + Garland. Cuota real 1,30 · se apuesta la mitad del saldo · saldo real 139,90 €",
+  "saldo_tras": 139.9
+ },
+ "2026-12-14": {
+  "cuota": 1.425,
+  "apuesta": 79.18,
+  "label": "Doble: Dillon Brooks 15+ puntos (1,35) + Naz Reid 15+ pts+reb (~1,05)",
+  "pick": {
+   "game_id": "401910112",
+   "player_id": "3155526",
+   "player": "Dillon Brooks",
+   "stat": "PTS",
+   "line": 15
+  },
+  "extra": [
+   {
+    "game_id": "401910104",
+    "player_id": "4396971",
+    "stat": "PR",
+    "line": 15
+   }
+  ],
+  "nota": "Cambiado por ti: Brooks en puntos (no en rebotes) + Naz Reid. Cuota real 1,42 · apuestas 79,18 € (lo ganado ayer) · ganancia potencial 112,83 €"
  }
 }

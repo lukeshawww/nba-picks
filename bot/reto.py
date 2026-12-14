@@ -138,6 +138,8 @@ def ledger(players: pd.DataFrame, games: pd.DataFrame, today: str, cfg: dict) ->
         if real.get("label"):
             rp = {**rp, "label": real["label"]}
         stake = saldo if saldo < todo_hasta else round(saldo * pct, 2)
+        if real.get("apuesta") is not None:  # cantidad que decidiste apostar tú
+            stake = min(float(real["apuesta"]), saldo)
         res = _resultado(rp, pidx, gidx) if day < today else None
         # selecciones extra que añadiste tú (p. ej. una doble): hay que acertarlas todas
         for extra in real.get("extra", []):
