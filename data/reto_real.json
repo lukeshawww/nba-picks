@@ -141,6 +141,34 @@
     "line": 15
    }
   ],
-  "nota": "Cambiado por ti: Brooks en puntos (no en rebotes) + Naz Reid. Cuota real 1,42 · apuestas 79,18 € (lo ganado ayer) · ganancia potencial 112,83 €"
+  "nota": "Cambiado por ti: Brooks en puntos (no en rebotes) + Naz Reid. Cuota real 1,42 · apuestas 79,18 € (lo ganado ayer) · ganancia potencial 112,83 €",
+  "saldo_tras": 60.72
+ },
+ "2026-12-15": {
+  "cuota": 2.03,
+  "apuesta": 50,
+  "label": "Doble: Deni Avdija 30+ pts+reb + Victor Wembanyama 25+ puntos y 10+ rebotes",
+  "pick": {
+   "game_id": "401910116",
+   "player_id": "4683021",
+   "player": "Deni Avdija",
+   "stat": "PR",
+   "line": 30
+  },
+  "extra": [
+   {
+    "game_id": "401910115",
+    "player_id": "5104157",
+    "stat": "PTS",
+    "line": 25
+   },
+   {
+    "game_id": "401910115",
+    "player_id": "5104157",
+    "stat": "REB",
+    "line": 10
+   }
+  ],
+  "nota": "Cambiado por ti: Avdija + Wembanyama en lugar de Braun 10+. Cuota real 2,03 · apuestas 50 € y apartas 10,72 €"
  }
 }
