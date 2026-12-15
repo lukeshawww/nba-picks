@@ -1,155 +1,7 @@
 {
  "date": "2026-12-15",
- "generated": "2026-12-15T11:58:37.702301-05:00",
+ "generated": "2026-12-15T14:41:00.804528-05:00",
  "props": [
-  {
-   "tier": "seguro",
-   "game_id": "401910115",
-   "player_id": "5104157",
-   "player": "Victor Wembanyama",
-   "team": "SA",
-   "team_id": "24",
-   "opp": "CLE",
-   "pos": "F",
-   "stat": "PRA",
-   "stat_name": "Pts+Reb+Ast",
-   "direction": "over",
-   "line": 30,
-   "label": "30+",
-   "avg10": 53.6,
-   "avgS": 47.7,
-   "proj": 55.3,
-   "min10": 35.0,
-   "last10": [
-    46,
-    69,
-    63,
-    43,
-    53,
-    50,
-    48,
-    50,
-    45,
-    69
-   ],
-   "last10_hit": [
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true
-   ],
-   "flags": [
-    "Sin De'Aaron Fox",
-    "Compañero clave en duda: Dylan Harper"
-   ],
-   "h10": 10,
-   "n10": 10,
-   "r10": 1.0,
-   "hS": 23,
-   "nS": 25,
-   "rS": 0.92,
-   "p_emp": 0.8973,
-   "p_model": 0.9502,
-   "prob": 0.9722,
-   "prob_model": 0.9463,
-   "prob_mkt": 0.9773,
-   "desacuerdo": -0.031,
-   "last10_games": [
-    {
-     "date": "19/11",
-     "opp": "LAC",
-     "home": 1,
-     "min": 33,
-     "v": 46
-    },
-    {
-     "date": "21/11",
-     "opp": "NO",
-     "home": 1,
-     "min": 32,
-     "v": 69
-    },
-    {
-     "date": "25/11",
-     "opp": "POR",
-     "home": 0,
-     "min": 35,
-     "v": 63
-    },
-    {
-     "date": "27/11",
-     "opp": "LAL",
-     "home": 1,
-     "min": 35,
-     "v": 43
-    },
-    {
-     "date": "29/11",
-     "opp": "BOS",
-     "home": 1,
-     "min": 31,
-     "v": 53
-    },
-    {
-     "date": "02/12",
-     "opp": "TOR",
-     "home": 1,
-     "min": 35,
-     "v": 50
-    },
-    {
-     "date": "04/12",
-     "opp": "DAL",
-     "home": 0,
-     "min": 36,
-     "v": 48
-    },
-    {
-     "date": "08/12",
-     "opp": "MEM",
-     "home": 0,
-     "min": 35,
-     "v": 50
-    },
-    {
-     "date": "11/12",
-     "opp": "BOS",
-     "home": 0,
-     "min": 39,
-     "v": 45
-    },
-    {
-     "date": "13/12",
-     "opp": "LAC",
-     "home": 1,
-     "min": 39,
-     "v": 69
-    }
-   ],
-   "avg5": 52.4,
-   "min5": 36.8,
-   "proj_min": 36.1,
-   "opp_factor": 1.021,
-   "b2b": false,
-   "key_out": [
-    "De'Aaron Fox"
-   ],
-   "starter_share": 1.0,
-   "sin_compa": null,
-   "companeros_duda": [
-    "Dylan Harper"
-   ],
-   "odds_mkt": 1.02,
-   "odds_src": "exacta",
-   "odds_book": 1.02,
-   "matchup": "SA @ CLE"
-  },
   {
    "tier": "seguro",
    "game_id": "401910116",
@@ -741,147 +593,6 @@
    "team_id": "7",
    "opp": "POR",
    "pos": "G",
-   "stat": "RA",
-   "stat_name": "Reb+Ast",
-   "direction": "over",
-   "line": 5,
-   "label": "5+",
-   "avg10": 8.1,
-   "avgS": 9.7,
-   "proj": 8.8,
-   "min10": 36.0,
-   "last10": [
-    9,
-    9,
-    12,
-    5,
-    6,
-    7,
-    6,
-    9,
-    9,
-    9
-   ],
-   "last10_hit": [
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true
-   ],
-   "flags": [],
-   "h10": 10,
-   "n10": 10,
-   "r10": 1.0,
-   "hS": 21,
-   "nS": 22,
-   "rS": 0.9545,
-   "p_emp": 0.9007,
-   "p_model": 0.8987,
-   "prob": 0.9686,
-   "prob_model": 0.9048,
-   "prob_mkt": 0.9773,
-   "desacuerdo": -0.0725,
-   "last10_games": [
-    {
-     "date": "18/11",
-     "opp": "BOS",
-     "home": 1,
-     "min": 38,
-     "v": 9
-    },
-    {
-     "date": "20/11",
-     "opp": "HOU",
-     "home": 1,
-     "min": 36,
-     "v": 9
-    },
-    {
-     "date": "22/11",
-     "opp": "CHI",
-     "home": 0,
-     "min": 45,
-     "v": 12
-    },
-    {
-     "date": "24/11",
-     "opp": "DAL",
-     "home": 1,
-     "min": 36,
-     "v": 5
-    },
-    {
-     "date": "27/11",
-     "opp": "UTAH",
-     "home": 0,
-     "min": 35,
-     "v": 6
-    },
-    {
-     "date": "29/11",
-     "opp": "TOR",
-     "home": 0,
-     "min": 34,
-     "v": 7
-    },
-    {
-     "date": "02/12",
-     "opp": "PHI",
-     "home": 0,
-     "min": 36,
-     "v": 6
-    },
-    {
-     "date": "06/12",
-     "opp": "SAC",
-     "home": 1,
-     "min": 31,
-     "v": 9
-    },
-    {
-     "date": "10/12",
-     "opp": "GS",
-     "home": 0,
-     "min": 37,
-     "v": 9
-    },
-    {
-     "date": "12/12",
-     "opp": "UTAH",
-     "home": 0,
-     "min": 32,
-     "v": 9
-    }
-   ],
-   "avg5": 8.0,
-   "min5": 34.0,
-   "proj_min": 34.8,
-   "opp_factor": 0.975,
-   "b2b": false,
-   "key_out": [],
-   "starter_share": 1.0,
-   "sin_compa": null,
-   "companeros_duda": [],
-   "odds_mkt": 1.02,
-   "odds_src": "exacta",
-   "odds_book": 1.02,
-   "matchup": "DEN @ POR"
-  },
-  {
-   "tier": "seguro",
-   "game_id": "401910116",
-   "player_id": "3936299",
-   "player": "Jamal Murray",
-   "team": "DEN",
-   "team_id": "7",
-   "opp": "POR",
-   "pos": "G",
    "stat": "PRA",
    "stat_name": "Pts+Reb+Ast",
    "direction": "over",
@@ -1160,295 +871,6 @@
    "prob_mkt": null,
    "odds_book": 1.03,
    "matchup": "SA @ CLE"
-  },
-  {
-   "tier": "seguro",
-   "game_id": "401910116",
-   "player_id": "4279888",
-   "player": "Ja Morant",
-   "team": "POR",
-   "team_id": "22",
-   "opp": "DEN",
-   "pos": "G",
-   "stat": "PA",
-   "stat_name": "Pts+Ast",
-   "direction": "over",
-   "line": 15,
-   "label": "15+",
-   "avg10": 21.8,
-   "avgS": 21.8,
-   "proj": 23.0,
-   "min10": 29.1,
-   "last10": [
-    22,
-    19,
-    27,
-    17,
-    34,
-    15,
-    18,
-    27,
-    12,
-    27
-   ],
-   "last10_hit": [
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    false,
-    true
-   ],
-   "flags": [
-    "Compañero clave en duda: Toumani Camara"
-   ],
-   "h10": 9,
-   "n10": 10,
-   "r10": 0.9,
-   "hS": 9,
-   "nS": 10,
-   "rS": 0.9,
-   "p_emp": 0.802,
-   "p_model": 0.8667,
-   "prob": 0.9677,
-   "prob_model": 0.8913,
-   "prob_mkt": 0.9773,
-   "desacuerdo": -0.086,
-   "last10_games": [
-    {
-     "date": "21/10",
-     "opp": "PHX",
-     "home": 1,
-     "min": 23,
-     "v": 22
-    },
-    {
-     "date": "23/10",
-     "opp": "SAC",
-     "home": 0,
-     "min": 27,
-     "v": 19
-    },
-    {
-     "date": "27/10",
-     "opp": "LAL",
-     "home": 0,
-     "min": 31,
-     "v": 27
-    },
-    {
-     "date": "29/10",
-     "opp": "MEM",
-     "home": 1,
-     "min": 23,
-     "v": 17
-    },
-    {
-     "date": "29/11",
-     "opp": "NO",
-     "home": 1,
-     "min": 28,
-     "v": 34
-    },
-    {
-     "date": "01/12",
-     "opp": "MIN",
-     "home": 1,
-     "min": 29,
-     "v": 15
-    },
-    {
-     "date": "03/12",
-     "opp": "UTAH",
-     "home": 1,
-     "min": 26,
-     "v": 18
-    },
-    {
-     "date": "05/12",
-     "opp": "MEM",
-     "home": 1,
-     "min": 33,
-     "v": 27
-    },
-    {
-     "date": "10/12",
-     "opp": "DAL",
-     "home": 0,
-     "min": 32,
-     "v": 12
-    },
-    {
-     "date": "12/12",
-     "opp": "ATL",
-     "home": 1,
-     "min": 39,
-     "v": 27
-    }
-   ],
-   "avg5": 19.8,
-   "min5": 31.8,
-   "proj_min": 30.7,
-   "opp_factor": 1.023,
-   "b2b": false,
-   "key_out": [],
-   "starter_share": 1.0,
-   "sin_compa": null,
-   "companeros_duda": [
-    "Toumani Camara"
-   ],
-   "odds_mkt": 1.02,
-   "odds_src": "exacta",
-   "odds_book": 1.02,
-   "matchup": "DEN @ POR"
-  },
-  {
-   "tier": "seguro",
-   "game_id": "401910116",
-   "player_id": "4279888",
-   "player": "Ja Morant",
-   "team": "POR",
-   "team_id": "22",
-   "opp": "DEN",
-   "pos": "G",
-   "stat": "PR",
-   "stat_name": "Pts+Reb",
-   "direction": "over",
-   "line": 10,
-   "label": "10+",
-   "avg10": 19.6,
-   "avgS": 19.6,
-   "proj": 20.6,
-   "min10": 29.1,
-   "last10": [
-    19,
-    15,
-    23,
-    16,
-    27,
-    16,
-    15,
-    29,
-    15,
-    21
-   ],
-   "last10_hit": [
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true
-   ],
-   "flags": [
-    "Compañero clave en duda: Toumani Camara"
-   ],
-   "h10": 10,
-   "n10": 10,
-   "r10": 1.0,
-   "hS": 10,
-   "nS": 10,
-   "rS": 1.0,
-   "p_emp": 0.8981,
-   "p_model": 0.9587,
-   "prob": 0.9652,
-   "last10_games": [
-    {
-     "date": "21/10",
-     "opp": "PHX",
-     "home": 1,
-     "min": 23,
-     "v": 19
-    },
-    {
-     "date": "23/10",
-     "opp": "SAC",
-     "home": 0,
-     "min": 27,
-     "v": 15
-    },
-    {
-     "date": "27/10",
-     "opp": "LAL",
-     "home": 0,
-     "min": 31,
-     "v": 23
-    },
-    {
-     "date": "29/10",
-     "opp": "MEM",
-     "home": 1,
-     "min": 23,
-     "v": 16
-    },
-    {
-     "date": "29/11",
-     "opp": "NO",
-     "home": 1,
-     "min": 28,
-     "v": 27
-    },
-    {
-     "date": "01/12",
-     "opp": "MIN",
-     "home": 1,
-     "min": 29,
-     "v": 16
-    },
-    {
-     "date": "03/12",
-     "opp": "UTAH",
-     "home": 1,
-     "min": 26,
-     "v": 15
-    },
-    {
-     "date": "05/12",
-     "opp": "MEM",
-     "home": 1,
-     "min": 33,
-     "v": 29
-    },
-    {
-     "date": "10/12",
-     "opp": "DAL",
-     "home": 0,
-     "min": 32,
-     "v": 15
-    },
-    {
-     "date": "12/12",
-     "opp": "ATL",
-     "home": 1,
-     "min": 39,
-     "v": 21
-    }
-   ],
-   "avg5": 19.2,
-   "min5": 31.8,
-   "proj_min": 30.7,
-   "opp_factor": 1.012,
-   "b2b": false,
-   "key_out": [],
-   "starter_share": 1.0,
-   "sin_compa": null,
-   "companeros_duda": [
-    "Toumani Camara"
-   ],
-   "odds_mkt": null,
-   "odds_src": null,
-   "prob_model": 0.9652,
-   "prob_mkt": null,
-   "odds_book": 1.03,
-   "matchup": "DEN @ POR"
   },
   {
    "tier": "seguro",
@@ -2028,33 +1450,33 @@
   },
   {
    "tier": "seguro",
-   "game_id": "401910115",
-   "player_id": "3908809",
-   "player": "Donovan Mitchell",
-   "team": "CLE",
-   "team_id": "5",
-   "opp": "SA",
+   "game_id": "401910116",
+   "player_id": "3936299",
+   "player": "Jamal Murray",
+   "team": "DEN",
+   "team_id": "7",
+   "opp": "POR",
    "pos": "G",
-   "stat": "PRA",
-   "stat_name": "Pts+Reb+Ast",
+   "stat": "RA",
+   "stat_name": "Reb+Ast",
    "direction": "over",
-   "line": 20,
-   "label": "20+",
-   "avg10": 36.2,
-   "avgS": 35.2,
-   "proj": 36.0,
-   "min10": 34.5,
+   "line": 5,
+   "label": "5+",
+   "avg10": 8.1,
+   "avgS": 9.7,
+   "proj": 8.8,
+   "min10": 36.0,
    "last10": [
-    41,
-    26,
-    36,
-    38,
-    40,
-    31,
-    32,
-    44,
-    28,
-    46
+    9,
+    9,
+    12,
+    5,
+    6,
+    7,
+    6,
+    9,
+    9,
+    9
    ],
    "last10_hit": [
     true,
@@ -2072,130 +1494,130 @@
    "h10": 10,
    "n10": 10,
    "r10": 1.0,
-   "hS": 23,
-   "nS": 24,
-   "rS": 0.9583,
-   "p_emp": 0.9042,
-   "p_model": 0.95,
-   "prob": 0.9549,
-   "prob_model": 0.9586,
-   "prob_mkt": 0.9556,
-   "desacuerdo": 0.003,
+   "hS": 21,
+   "nS": 22,
+   "rS": 0.9545,
+   "p_emp": 0.9007,
+   "p_model": 0.8987,
+   "prob": 0.9571,
+   "prob_model": 0.9048,
+   "prob_mkt": 0.9663,
+   "desacuerdo": -0.0615,
    "last10_games": [
     {
      "date": "18/11",
-     "opp": "MEM",
+     "opp": "BOS",
      "home": 1,
-     "min": 35,
-     "v": 41
+     "min": 38,
+     "v": 9
     },
     {
      "date": "20/11",
-     "opp": "IND",
+     "opp": "HOU",
      "home": 1,
-     "min": 29,
-     "v": 26
+     "min": 36,
+     "v": 9
     },
     {
-     "date": "23/11",
+     "date": "22/11",
      "opp": "CHI",
      "home": 0,
-     "min": 37,
-     "v": 36
+     "min": 45,
+     "v": 12
     },
     {
-     "date": "25/11",
-     "opp": "NY",
+     "date": "24/11",
+     "opp": "DAL",
+     "home": 1,
+     "min": 36,
+     "v": 5
+    },
+    {
+     "date": "27/11",
+     "opp": "UTAH",
      "home": 0,
-     "min": 34,
-     "v": 38
+     "min": 35,
+     "v": 6
     },
     {
      "date": "29/11",
-     "opp": "MIA",
-     "home": 1,
-     "min": 35,
-     "v": 40
+     "opp": "TOR",
+     "home": 0,
+     "min": 34,
+     "v": 7
     },
     {
-     "date": "01/12",
-     "opp": "IND",
-     "home": 1,
-     "min": 36,
-     "v": 31
-    },
-    {
-     "date": "03/12",
-     "opp": "CHI",
+     "date": "02/12",
+     "opp": "PHI",
      "home": 0,
      "min": 36,
-     "v": 32
+     "v": 6
     },
     {
      "date": "06/12",
-     "opp": "ORL",
+     "opp": "SAC",
      "home": 1,
-     "min": 37,
-     "v": 44
+     "min": 31,
+     "v": 9
     },
     {
      "date": "10/12",
-     "opp": "MIA",
+     "opp": "GS",
      "home": 0,
-     "min": 29,
-     "v": 28
+     "min": 37,
+     "v": 9
     },
     {
      "date": "12/12",
-     "opp": "GS",
-     "home": 1,
-     "min": 37,
-     "v": 46
+     "opp": "UTAH",
+     "home": 0,
+     "min": 32,
+     "v": 9
     }
    ],
-   "avg5": 36.2,
-   "min5": 35.0,
+   "avg5": 8.0,
+   "min5": 34.0,
    "proj_min": 34.8,
-   "opp_factor": 0.982,
+   "opp_factor": 0.975,
    "b2b": false,
    "key_out": [],
    "starter_share": 1.0,
    "sin_compa": null,
    "companeros_duda": [],
-   "odds_mkt": 1.04,
+   "odds_mkt": 1.03,
    "odds_src": "exacta",
-   "odds_book": 1.04,
-   "matchup": "SA @ CLE"
+   "odds_book": 1.03,
+   "matchup": "DEN @ POR"
   },
   {
    "tier": "seguro",
    "game_id": "401910116",
-   "player_id": "3112335",
-   "player": "Nikola Jokic",
-   "team": "DEN",
-   "team_id": "7",
-   "opp": "POR",
-   "pos": "C",
-   "stat": "AST",
-   "stat_name": "Asistencias",
+   "player_id": "4683021",
+   "player": "Deni Avdija",
+   "team": "POR",
+   "team_id": "22",
+   "opp": "DEN",
+   "pos": "F",
+   "stat": "PTS",
+   "stat_name": "Puntos",
    "direction": "over",
-   "line": 5,
-   "label": "5+",
-   "avg10": 8.9,
-   "avgS": 8.9,
-   "proj": 8.1,
-   "min10": 36.0,
+   "line": 15,
+   "label": "15+",
+   "avg10": 23.9,
+   "avgS": 24.0,
+   "proj": 25.5,
+   "min10": 32.9,
    "last10": [
-    11,
-    11,
-    5,
-    15,
-    4,
-    5,
-    11,
-    10,
+    20,
+    31,
+    33,
+    26,
     7,
-    10
+    20,
+    27,
+    23,
+    27,
+    25
    ],
    "last10_hit": [
     true,
@@ -2209,7 +1631,9 @@
     true,
     true
    ],
-   "flags": [],
+   "flags": [
+    "Compañero clave en duda: Toumani Camara"
+   ],
    "h10": 9,
    "n10": 10,
    "r10": 0.9,
@@ -2217,94 +1641,95 @@
    "nS": 23,
    "rS": 0.9565,
    "p_emp": 0.8841,
-   "p_model": 0.866,
-   "prob": 0.9466,
-   "prob_model": 0.9047,
-   "prob_mkt": 0.9556,
-   "desacuerdo": -0.0509,
+   "p_model": 0.932,
+   "prob": 0.9541,
    "last10_games": [
     {
-     "date": "20/11",
-     "opp": "HOU",
-     "home": 1,
-     "min": 38,
-     "v": 11
-    },
-    {
-     "date": "22/11",
-     "opp": "CHI",
+     "date": "21/11",
+     "opp": "NY",
      "home": 0,
-     "min": 42,
-     "v": 11
+     "min": 36,
+     "v": 20
     },
     {
-     "date": "24/11",
-     "opp": "DAL",
+     "date": "23/11",
+     "opp": "PHI",
+     "home": 0,
+     "min": 30,
+     "v": 31
+    },
+    {
+     "date": "25/11",
+     "opp": "SA",
      "home": 1,
-     "min": 33,
-     "v": 5
+     "min": 36,
+     "v": 33
     },
     {
      "date": "27/11",
-     "opp": "UTAH",
-     "home": 0,
-     "min": 36,
-     "v": 15
+     "opp": "GS",
+     "home": 1,
+     "min": 37,
+     "v": 26
     },
     {
      "date": "29/11",
-     "opp": "TOR",
-     "home": 0,
-     "min": 39,
-     "v": 4
-    },
-    {
-     "date": "30/11",
-     "opp": "DET",
-     "home": 0,
-     "min": 36,
-     "v": 5
-    },
-    {
-     "date": "02/12",
-     "opp": "PHI",
-     "home": 0,
-     "min": 39,
-     "v": 11
-    },
-    {
-     "date": "06/12",
-     "opp": "SAC",
+     "opp": "NO",
      "home": 1,
-     "min": 35,
-     "v": 10
-    },
-    {
-     "date": "10/12",
-     "opp": "GS",
-     "home": 0,
-     "min": 32,
+     "min": 15,
      "v": 7
     },
     {
-     "date": "12/12",
+     "date": "01/12",
+     "opp": "MIN",
+     "home": 1,
+     "min": 35,
+     "v": 20
+    },
+    {
+     "date": "03/12",
      "opp": "UTAH",
+     "home": 1,
+     "min": 33,
+     "v": 27
+    },
+    {
+     "date": "05/12",
+     "opp": "MEM",
+     "home": 1,
+     "min": 39,
+     "v": 23
+    },
+    {
+     "date": "10/12",
+     "opp": "DAL",
      "home": 0,
-     "min": 30,
-     "v": 10
+     "min": 33,
+     "v": 27
+    },
+    {
+     "date": "12/12",
+     "opp": "ATL",
+     "home": 1,
+     "min": 35,
+     "v": 25
     }
    ],
-   "avg5": 8.6,
-   "min5": 34.4,
-   "proj_min": 35.0,
-   "opp_factor": 0.939,
+   "avg5": 24.4,
+   "min5": 35.0,
+   "proj_min": 34.2,
+   "opp_factor": 1.015,
    "b2b": false,
    "key_out": [],
    "starter_share": 1.0,
    "sin_compa": null,
-   "companeros_duda": [],
-   "odds_mkt": 1.04,
-   "odds_src": "exacta",
+   "companeros_duda": [
+    "Toumani Camara"
+   ],
+   "odds_mkt": null,
+   "odds_src": null,
+   "prob_model": 0.9541,
+   "prob_mkt": null,
    "odds_book": 1.04,
    "matchup": "DEN @ POR"
   },
@@ -2350,7 +1775,9 @@
     true,
     true
    ],
-   "flags": [],
+   "flags": [
+    "Compañero clave en duda: Evan Mobley"
+   ],
    "h10": 9,
    "n10": 10,
    "r10": 0.9,
@@ -2359,10 +1786,10 @@
    "rS": 0.9583,
    "p_emp": 0.8832,
    "p_model": 0.9257,
-   "prob": 0.9444,
+   "prob": 0.9531,
    "prob_model": 0.9494,
-   "prob_mkt": 0.9451,
-   "desacuerdo": 0.0043,
+   "prob_mkt": 0.9556,
+   "desacuerdo": -0.0062,
    "last10_games": [
     {
      "date": "18/11",
@@ -2443,10 +1870,12 @@
    "key_out": [],
    "starter_share": 1.0,
    "sin_compa": null,
-   "companeros_duda": [],
-   "odds_mkt": 1.05,
+   "companeros_duda": [
+    "Evan Mobley"
+   ],
+   "odds_mkt": 1.04,
    "odds_src": "exacta",
-   "odds_book": 1.05,
+   "odds_book": 1.04,
    "matchup": "SA @ CLE"
   },
   {
@@ -2502,10 +1931,10 @@
    "rS": 0.913,
    "p_emp": 0.8546,
    "p_model": 0.934,
-   "prob": 0.9442,
+   "prob": 0.9529,
    "prob_model": 0.9485,
-   "prob_mkt": 0.9451,
-   "desacuerdo": 0.0034,
+   "prob_mkt": 0.9556,
+   "desacuerdo": -0.0071,
    "last10_games": [
     {
      "date": "21/11",
@@ -2589,10 +2018,158 @@
    "companeros_duda": [
     "Toumani Camara"
    ],
-   "odds_mkt": 1.05,
+   "odds_mkt": 1.04,
    "odds_src": "exacta",
-   "odds_book": 1.05,
+   "odds_book": 1.04,
    "matchup": "DEN @ POR"
+  },
+  {
+   "tier": "seguro",
+   "game_id": "401910115",
+   "player_id": "5104157",
+   "player": "Victor Wembanyama",
+   "team": "SA",
+   "team_id": "24",
+   "opp": "CLE",
+   "pos": "F",
+   "stat": "PR",
+   "stat_name": "Pts+Reb",
+   "direction": "over",
+   "line": 30,
+   "label": "30+",
+   "avg10": 50.7,
+   "avgS": 44.5,
+   "proj": 51.6,
+   "min10": 35.0,
+   "last10": [
+    43,
+    68,
+    60,
+    41,
+    50,
+    45,
+    46,
+    49,
+    44,
+    61
+   ],
+   "last10_hit": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "flags": [
+    "Sin De'Aaron Fox",
+    "Compañero clave en duda: Dylan Harper"
+   ],
+   "h10": 10,
+   "n10": 10,
+   "r10": 1.0,
+   "hS": 22,
+   "nS": 25,
+   "rS": 0.88,
+   "p_emp": 0.8653,
+   "p_model": 0.9355,
+   "prob": 0.9496,
+   "prob_model": 0.9277,
+   "prob_mkt": 0.9556,
+   "desacuerdo": -0.0278,
+   "last10_games": [
+    {
+     "date": "19/11",
+     "opp": "LAC",
+     "home": 1,
+     "min": 33,
+     "v": 43
+    },
+    {
+     "date": "21/11",
+     "opp": "NO",
+     "home": 1,
+     "min": 32,
+     "v": 68
+    },
+    {
+     "date": "25/11",
+     "opp": "POR",
+     "home": 0,
+     "min": 35,
+     "v": 60
+    },
+    {
+     "date": "27/11",
+     "opp": "LAL",
+     "home": 1,
+     "min": 35,
+     "v": 41
+    },
+    {
+     "date": "29/11",
+     "opp": "BOS",
+     "home": 1,
+     "min": 31,
+     "v": 50
+    },
+    {
+     "date": "02/12",
+     "opp": "TOR",
+     "home": 1,
+     "min": 35,
+     "v": 45
+    },
+    {
+     "date": "04/12",
+     "opp": "DAL",
+     "home": 0,
+     "min": 36,
+     "v": 46
+    },
+    {
+     "date": "08/12",
+     "opp": "MEM",
+     "home": 0,
+     "min": 35,
+     "v": 49
+    },
+    {
+     "date": "11/12",
+     "opp": "BOS",
+     "home": 0,
+     "min": 39,
+     "v": 44
+    },
+    {
+     "date": "13/12",
+     "opp": "LAC",
+     "home": 1,
+     "min": 39,
+     "v": 61
+    }
+   ],
+   "avg5": 49.0,
+   "min5": 36.8,
+   "proj_min": 36.1,
+   "opp_factor": 1.017,
+   "b2b": false,
+   "key_out": [
+    "De'Aaron Fox"
+   ],
+   "starter_share": 1.0,
+   "sin_compa": null,
+   "companeros_duda": [
+    "Dylan Harper"
+   ],
+   "odds_mkt": 1.04,
+   "odds_src": "exacta",
+   "odds_book": 1.04,
+   "matchup": "SA @ CLE"
   },
   {
    "tier": "seguro",
@@ -2743,143 +2320,148 @@
   },
   {
    "tier": "seguro",
-   "game_id": "401910115",
-   "player_id": "3992",
-   "player": "James Harden",
-   "team": "CLE",
-   "team_id": "5",
-   "opp": "SA",
-   "pos": "G",
-   "stat": "PRA",
-   "stat_name": "Pts+Reb+Ast",
+   "game_id": "401910116",
+   "player_id": "4683021",
+   "player": "Deni Avdija",
+   "team": "POR",
+   "team_id": "22",
+   "opp": "DEN",
+   "pos": "F",
+   "stat": "PA",
+   "stat_name": "Pts+Ast",
    "direction": "over",
-   "line": 15,
-   "label": "15+",
-   "avg10": 32.6,
-   "avgS": 29.7,
-   "proj": 29.6,
-   "min10": 34.7,
+   "line": 20,
+   "label": "20+",
+   "avg10": 30.2,
+   "avgS": 30.2,
+   "proj": 32.3,
+   "min10": 32.9,
    "last10": [
-    23,
-    29,
-    63,
-    32,
-    34,
+    25,
+    38,
+    40,
     33,
-    33,
-    22,
-    29,
-    28
+    7,
+    27,
+    37,
+    28,
+    31,
+    36
    ],
    "last10_hit": [
     true,
     true,
     true,
     true,
-    true,
+    false,
     true,
     true,
     true,
     true,
     true
    ],
-   "flags": [],
-   "h10": 10,
+   "flags": [
+    "Compañero clave en duda: Toumani Camara"
+   ],
+   "h10": 9,
    "n10": 10,
-   "r10": 1.0,
-   "hS": 22,
+   "r10": 0.9,
+   "hS": 21,
    "nS": 23,
-   "rS": 0.9565,
-   "p_emp": 0.9025,
-   "p_model": 0.9345,
-   "prob": 0.9437,
+   "rS": 0.913,
+   "p_emp": 0.8546,
+   "p_model": 0.9167,
+   "prob": 0.9415,
+   "prob_model": 0.9348,
+   "prob_mkt": 0.9451,
+   "desacuerdo": -0.0103,
    "last10_games": [
     {
-     "date": "16/11",
-     "opp": "CHI",
-     "home": 1,
-     "min": 34,
-     "v": 23
-    },
-    {
-     "date": "18/11",
-     "opp": "MEM",
-     "home": 1,
-     "min": 36,
-     "v": 29
-    },
-    {
-     "date": "20/11",
-     "opp": "IND",
-     "home": 1,
-     "min": 40,
-     "v": 63
-    },
-    {
-     "date": "23/11",
-     "opp": "CHI",
-     "home": 0,
-     "min": 37,
-     "v": 32
-    },
-    {
-     "date": "25/11",
+     "date": "21/11",
      "opp": "NY",
      "home": 0,
      "min": 36,
-     "v": 34
+     "v": 25
     },
     {
-     "date": "29/11",
-     "opp": "MIA",
-     "home": 1,
-     "min": 34,
-     "v": 33
-    },
-    {
-     "date": "03/12",
-     "opp": "CHI",
+     "date": "23/11",
+     "opp": "PHI",
      "home": 0,
-     "min": 32,
-     "v": 33
+     "min": 30,
+     "v": 38
     },
     {
-     "date": "06/12",
-     "opp": "ORL",
+     "date": "25/11",
+     "opp": "SA",
      "home": 1,
-     "min": 35,
-     "v": 22
+     "min": 36,
+     "v": 40
     },
     {
-     "date": "10/12",
-     "opp": "MIA",
-     "home": 0,
-     "min": 26,
-     "v": 29
-    },
-    {
-     "date": "12/12",
+     "date": "27/11",
      "opp": "GS",
      "home": 1,
      "min": 37,
+     "v": 33
+    },
+    {
+     "date": "29/11",
+     "opp": "NO",
+     "home": 1,
+     "min": 15,
+     "v": 7
+    },
+    {
+     "date": "01/12",
+     "opp": "MIN",
+     "home": 1,
+     "min": 35,
+     "v": 27
+    },
+    {
+     "date": "03/12",
+     "opp": "UTAH",
+     "home": 1,
+     "min": 33,
+     "v": 37
+    },
+    {
+     "date": "05/12",
+     "opp": "MEM",
+     "home": 1,
+     "min": 39,
      "v": 28
+    },
+    {
+     "date": "10/12",
+     "opp": "DAL",
+     "home": 0,
+     "min": 33,
+     "v": 31
+    },
+    {
+     "date": "12/12",
+     "opp": "ATL",
+     "home": 1,
+     "min": 35,
+     "v": 36
     }
    ],
-   "avg5": 29.0,
-   "min5": 32.8,
-   "proj_min": 33.6,
-   "opp_factor": 0.982,
+   "avg5": 31.8,
+   "min5": 35.0,
+   "proj_min": 34.2,
+   "opp_factor": 1.023,
    "b2b": false,
    "key_out": [],
    "starter_share": 1.0,
    "sin_compa": null,
-   "companeros_duda": [],
-   "odds_mkt": null,
-   "odds_src": null,
-   "prob_model": 0.9437,
-   "prob_mkt": null,
+   "companeros_duda": [
+    "Toumani Camara"
+   ],
+   "odds_mkt": 1.05,
+   "odds_src": "exacta",
    "odds_book": 1.05,
-   "matchup": "SA @ CLE"
+   "matchup": "DEN @ POR"
   },
   {
    "tier": "seguro",
@@ -3028,151 +2610,6 @@
   },
   {
    "tier": "seguro",
-   "game_id": "401910116",
-   "player_id": "4683021",
-   "player": "Deni Avdija",
-   "team": "POR",
-   "team_id": "22",
-   "opp": "DEN",
-   "pos": "F",
-   "stat": "PR",
-   "stat_name": "Pts+Reb",
-   "direction": "over",
-   "line": 20,
-   "label": "20+",
-   "avg10": 32.6,
-   "avgS": 31.3,
-   "proj": 33.5,
-   "min10": 32.9,
-   "last10": [
-    29,
-    34,
-    45,
-    33,
-    14,
-    35,
-    35,
-    32,
-    36,
-    33
-   ],
-   "last10_hit": [
-    true,
-    true,
-    true,
-    true,
-    false,
-    true,
-    true,
-    true,
-    true,
-    true
-   ],
-   "flags": [
-    "Compañero clave en duda: Toumani Camara"
-   ],
-   "h10": 9,
-   "n10": 10,
-   "r10": 0.9,
-   "hS": 21,
-   "nS": 23,
-   "rS": 0.913,
-   "p_emp": 0.8546,
-   "p_model": 0.9443,
-   "prob": 0.9381,
-   "prob_model": 0.9565,
-   "prob_mkt": 0.9348,
-   "desacuerdo": 0.0217,
-   "last10_games": [
-    {
-     "date": "21/11",
-     "opp": "NY",
-     "home": 0,
-     "min": 36,
-     "v": 29
-    },
-    {
-     "date": "23/11",
-     "opp": "PHI",
-     "home": 0,
-     "min": 30,
-     "v": 34
-    },
-    {
-     "date": "25/11",
-     "opp": "SA",
-     "home": 1,
-     "min": 36,
-     "v": 45
-    },
-    {
-     "date": "27/11",
-     "opp": "GS",
-     "home": 1,
-     "min": 37,
-     "v": 33
-    },
-    {
-     "date": "29/11",
-     "opp": "NO",
-     "home": 1,
-     "min": 15,
-     "v": 14
-    },
-    {
-     "date": "01/12",
-     "opp": "MIN",
-     "home": 1,
-     "min": 35,
-     "v": 35
-    },
-    {
-     "date": "03/12",
-     "opp": "UTAH",
-     "home": 1,
-     "min": 33,
-     "v": 35
-    },
-    {
-     "date": "05/12",
-     "opp": "MEM",
-     "home": 1,
-     "min": 39,
-     "v": 32
-    },
-    {
-     "date": "10/12",
-     "opp": "DAL",
-     "home": 0,
-     "min": 33,
-     "v": 36
-    },
-    {
-     "date": "12/12",
-     "opp": "ATL",
-     "home": 1,
-     "min": 35,
-     "v": 33
-    }
-   ],
-   "avg5": 34.2,
-   "min5": 35.0,
-   "proj_min": 34.2,
-   "opp_factor": 1.012,
-   "b2b": false,
-   "key_out": [],
-   "starter_share": 1.0,
-   "sin_compa": null,
-   "companeros_duda": [
-    "Toumani Camara"
-   ],
-   "odds_mkt": 1.06,
-   "odds_src": "exacta",
-   "odds_book": 1.06,
-   "matchup": "DEN @ POR"
-  },
-  {
-   "tier": "seguro",
    "game_id": "401910115",
    "player_id": "4845367",
    "player": "Stephon Castle",
@@ -3225,7 +2662,10 @@
    "rS": 0.8846,
    "p_emp": 0.8624,
    "p_model": 0.9238,
-   "prob": 0.9203,
+   "prob": 0.9391,
+   "prob_model": 0.9203,
+   "prob_mkt": 0.9451,
+   "desacuerdo": -0.0248,
    "last10_games": [
     {
      "date": "21/11",
@@ -3311,42 +2751,40 @@
    "companeros_duda": [
     "Dylan Harper"
    ],
-   "odds_mkt": null,
-   "odds_src": null,
-   "prob_model": 0.9203,
-   "prob_mkt": null,
-   "odds_book": 1.07,
+   "odds_mkt": 1.05,
+   "odds_src": "exacta",
+   "odds_book": 1.05,
    "matchup": "SA @ CLE"
   },
   {
    "tier": "seguro",
-   "game_id": "401910115",
-   "player_id": "4395630",
-   "player": "Devin Vassell",
-   "team": "SA",
-   "team_id": "24",
-   "opp": "CLE",
-   "pos": "G",
+   "game_id": "401910116",
+   "player_id": "3112335",
+   "player": "Nikola Jokic",
+   "team": "DEN",
+   "team_id": "7",
+   "opp": "POR",
+   "pos": "C",
    "stat": "PR",
    "stat_name": "Pts+Reb",
    "direction": "over",
-   "line": 10,
-   "label": "10+",
-   "avg10": 16.8,
-   "avgS": 15.8,
-   "proj": 17.3,
-   "min10": 33.5,
+   "line": 20,
+   "label": "20+",
+   "avg10": 34.1,
+   "avgS": 34.5,
+   "proj": 32.9,
+   "min10": 36.0,
    "last10": [
+    33,
+    55,
+    29,
+    26,
+    32,
+    46,
+    31,
+    43,
     22,
-    21,
-    10,
-    10,
-    21,
-    20,
-    9,
-    19,
-    19,
-    17
+    24
    ],
    "last10_hit": [
     true,
@@ -3355,119 +2793,399 @@
     true,
     true,
     true,
-    false,
+    true,
+    true,
+    true,
+    true
+   ],
+   "flags": [],
+   "h10": 10,
+   "n10": 10,
+   "r10": 1.0,
+   "hS": 23,
+   "nS": 23,
+   "rS": 1.0,
+   "p_emp": 0.9338,
+   "p_model": 0.9101,
+   "prob": 0.9375,
+   "last10_games": [
+    {
+     "date": "20/11",
+     "opp": "HOU",
+     "home": 1,
+     "min": 38,
+     "v": 33
+    },
+    {
+     "date": "22/11",
+     "opp": "CHI",
+     "home": 0,
+     "min": 42,
+     "v": 55
+    },
+    {
+     "date": "24/11",
+     "opp": "DAL",
+     "home": 1,
+     "min": 33,
+     "v": 29
+    },
+    {
+     "date": "27/11",
+     "opp": "UTAH",
+     "home": 0,
+     "min": 36,
+     "v": 26
+    },
+    {
+     "date": "29/11",
+     "opp": "TOR",
+     "home": 0,
+     "min": 39,
+     "v": 32
+    },
+    {
+     "date": "30/11",
+     "opp": "DET",
+     "home": 0,
+     "min": 36,
+     "v": 46
+    },
+    {
+     "date": "02/12",
+     "opp": "PHI",
+     "home": 0,
+     "min": 39,
+     "v": 31
+    },
+    {
+     "date": "06/12",
+     "opp": "SAC",
+     "home": 1,
+     "min": 35,
+     "v": 43
+    },
+    {
+     "date": "10/12",
+     "opp": "GS",
+     "home": 0,
+     "min": 32,
+     "v": 22
+    },
+    {
+     "date": "12/12",
+     "opp": "UTAH",
+     "home": 0,
+     "min": 30,
+     "v": 24
+    }
+   ],
+   "avg5": 33.2,
+   "min5": 34.4,
+   "proj_min": 35.0,
+   "opp_factor": 0.992,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 1.0,
+   "sin_compa": null,
+   "companeros_duda": [],
+   "odds_mkt": null,
+   "odds_src": null,
+   "prob_model": 0.9375,
+   "prob_mkt": null,
+   "odds_book": 1.05,
+   "matchup": "DEN @ POR"
+  },
+  {
+   "tier": "seguro",
+   "game_id": "401910116",
+   "player_id": "4431736",
+   "player": "Toumani Camara",
+   "team": "POR",
+   "team_id": "22",
+   "opp": "DEN",
+   "pos": "F",
+   "stat": "PR",
+   "stat_name": "Pts+Reb",
+   "direction": "over",
+   "line": 10,
+   "label": "10+",
+   "avg10": 18.4,
+   "avgS": 17.1,
+   "proj": 19.3,
+   "min10": 33.7,
+   "last10": [
+    11,
+    10,
+    12,
+    28,
+    11,
+    30,
+    26,
+    11,
+    21,
+    24
+   ],
+   "last10_hit": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
     true,
     true,
     true
    ],
    "flags": [
-    "Sin De'Aaron Fox",
-    "Compañero clave en duda: Dylan Harper"
+    "Dudoso: Day-To-Day"
    ],
-   "h10": 9,
+   "h10": 10,
    "n10": 10,
-   "r10": 0.9,
-   "hS": 22,
+   "r10": 1.0,
+   "hS": 23,
    "nS": 25,
-   "rS": 0.88,
-   "p_emp": 0.8296,
-   "p_model": 0.9215,
-   "prob": 0.917,
-   "prob_model": 0.9347,
-   "prob_mkt": 0.915,
-   "desacuerdo": 0.0198,
+   "rS": 0.92,
+   "p_emp": 0.8785,
+   "p_model": 0.8992,
+   "prob": 0.9364,
+   "prob_model": 0.9019,
+   "prob_mkt": 0.9451,
+   "desacuerdo": -0.0432,
    "last10_games": [
     {
-     "date": "23/11",
-     "opp": "SAC",
+     "date": "21/11",
+     "opp": "NY",
      "home": 0,
-     "min": 34,
-     "v": 22
+     "min": 35,
+     "v": 11
+    },
+    {
+     "date": "23/11",
+     "opp": "PHI",
+     "home": 0,
+     "min": 29,
+     "v": 10
     },
     {
      "date": "25/11",
-     "opp": "POR",
-     "home": 0,
-     "min": 38,
-     "v": 21
+     "opp": "SA",
+     "home": 1,
+     "min": 31,
+     "v": 12
     },
     {
      "date": "27/11",
-     "opp": "LAL",
+     "opp": "GS",
      "home": 1,
-     "min": 35,
-     "v": 10
+     "min": 31,
+     "v": 28
     },
     {
      "date": "29/11",
-     "opp": "BOS",
+     "opp": "NO",
      "home": 1,
-     "min": 23,
-     "v": 10
+     "min": 33,
+     "v": 11
     },
     {
-     "date": "30/11",
-     "opp": "MIL",
-     "home": 0,
-     "min": 36,
-     "v": 21
-    },
-    {
-     "date": "02/12",
-     "opp": "TOR",
+     "date": "01/12",
+     "opp": "MIN",
      "home": 1,
-     "min": 32,
-     "v": 20
+     "min": 38,
+     "v": 30
     },
     {
-     "date": "04/12",
+     "date": "03/12",
+     "opp": "UTAH",
+     "home": 1,
+     "min": 34,
+     "v": 26
+    },
+    {
+     "date": "05/12",
+     "opp": "MEM",
+     "home": 1,
+     "min": 37,
+     "v": 11
+    },
+    {
+     "date": "10/12",
      "opp": "DAL",
      "home": 0,
      "min": 32,
-     "v": 9
+     "v": 21
     },
     {
-     "date": "08/12",
-     "opp": "MEM",
-     "home": 0,
-     "min": 35,
-     "v": 19
-    },
-    {
-     "date": "11/12",
-     "opp": "BOS",
-     "home": 0,
-     "min": 32,
-     "v": 19
-    },
-    {
-     "date": "13/12",
-     "opp": "LAC",
+     "date": "12/12",
+     "opp": "ATL",
      "home": 1,
-     "min": 38,
-     "v": 17
+     "min": 37,
+     "v": 24
     }
    ],
-   "avg5": 16.8,
-   "min5": 33.8,
-   "proj_min": 33.7,
-   "opp_factor": 1.017,
+   "avg5": 22.4,
+   "min5": 35.6,
+   "proj_min": 34.8,
+   "opp_factor": 1.012,
    "b2b": false,
-   "key_out": [
-    "De'Aaron Fox"
+   "key_out": [],
+   "starter_share": 1.0,
+   "sin_compa": null,
+   "companeros_duda": [],
+   "odds_mkt": 1.05,
+   "odds_src": "exacta",
+   "odds_book": 1.05,
+   "matchup": "DEN @ POR"
+  },
+  {
+   "tier": "seguro",
+   "game_id": "401910115",
+   "player_id": "3908809",
+   "player": "Donovan Mitchell",
+   "team": "CLE",
+   "team_id": "5",
+   "opp": "SA",
+   "pos": "G",
+   "stat": "PTS",
+   "stat_name": "Puntos",
+   "direction": "over",
+   "line": 15,
+   "label": "15+",
+   "avg10": 27.7,
+   "avgS": 25.6,
+   "proj": 26.3,
+   "min10": 34.5,
+   "last10": [
+    34,
+    20,
+    28,
+    30,
+    27,
+    27,
+    22,
+    31,
+    20,
+    38
    ],
+   "last10_hit": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "flags": [
+    "Compañero clave en duda: Evan Mobley"
+   ],
+   "h10": 10,
+   "n10": 10,
+   "r10": 1.0,
+   "hS": 23,
+   "nS": 24,
+   "rS": 0.9583,
+   "p_emp": 0.9042,
+   "p_model": 0.9289,
+   "prob": 0.9259,
+   "prob_model": 0.9395,
+   "prob_mkt": 0.9248,
+   "desacuerdo": 0.0147,
+   "last10_games": [
+    {
+     "date": "18/11",
+     "opp": "MEM",
+     "home": 1,
+     "min": 35,
+     "v": 34
+    },
+    {
+     "date": "20/11",
+     "opp": "IND",
+     "home": 1,
+     "min": 29,
+     "v": 20
+    },
+    {
+     "date": "23/11",
+     "opp": "CHI",
+     "home": 0,
+     "min": 37,
+     "v": 28
+    },
+    {
+     "date": "25/11",
+     "opp": "NY",
+     "home": 0,
+     "min": 34,
+     "v": 30
+    },
+    {
+     "date": "29/11",
+     "opp": "MIA",
+     "home": 1,
+     "min": 35,
+     "v": 27
+    },
+    {
+     "date": "01/12",
+     "opp": "IND",
+     "home": 1,
+     "min": 36,
+     "v": 27
+    },
+    {
+     "date": "03/12",
+     "opp": "CHI",
+     "home": 0,
+     "min": 36,
+     "v": 22
+    },
+    {
+     "date": "06/12",
+     "opp": "ORL",
+     "home": 1,
+     "min": 37,
+     "v": 31
+    },
+    {
+     "date": "10/12",
+     "opp": "MIA",
+     "home": 0,
+     "min": 29,
+     "v": 20
+    },
+    {
+     "date": "12/12",
+     "opp": "GS",
+     "home": 1,
+     "min": 37,
+     "v": 38
+    }
+   ],
+   "avg5": 27.6,
+   "min5": 35.0,
+   "proj_min": 34.8,
+   "opp_factor": 0.971,
+   "b2b": false,
+   "key_out": [],
    "starter_share": 1.0,
    "sin_compa": null,
    "companeros_duda": [
-    "Dylan Harper"
+    "Evan Mobley"
    ],
-   "odds_mkt": 1.08,
+   "odds_mkt": 1.07,
    "odds_src": "exacta",
-   "odds_book": 1.08,
+   "odds_book": 1.07,
    "matchup": "SA @ CLE"
   },
   {
-   "tier": "valor",
+   "tier": "seguro",
    "game_id": "401910115",
    "player_id": "3992",
    "player": "James Harden",
@@ -3478,8 +3196,8 @@
    "stat": "PA",
    "stat_name": "Pts+Ast",
    "direction": "over",
-   "line": 20,
-   "label": "20+",
+   "line": 15,
+   "label": "15+",
    "avg10": 28.1,
    "avgS": 25.0,
    "proj": 25.0,
@@ -3497,30 +3215,32 @@
     25
    ],
    "last10_hit": [
-    false,
     true,
     true,
     true,
     true,
     true,
     true,
-    false,
+    true,
+    true,
     true,
     true
    ],
-   "flags": [],
-   "h10": 8,
+   "flags": [
+    "Compañero clave en duda: Evan Mobley"
+   ],
+   "h10": 10,
    "n10": 10,
-   "r10": 0.8,
-   "hS": 18,
+   "r10": 1.0,
+   "hS": 22,
    "nS": 23,
-   "rS": 0.7826,
-   "p_emp": 0.7513,
-   "p_model": 0.6775,
-   "prob": 0.6975,
-   "prob_model": 0.6987,
-   "prob_mkt": 0.7051,
-   "desacuerdo": -0.0064,
+   "rS": 0.9565,
+   "p_emp": 0.9025,
+   "p_model": 0.8587,
+   "prob": 0.9233,
+   "prob_model": 0.8738,
+   "prob_mkt": 0.9348,
+   "desacuerdo": -0.0611,
    "last10_games": [
     {
      "date": "16/11",
@@ -3601,11 +3321,303 @@
    "key_out": [],
    "starter_share": 1.0,
    "sin_compa": null,
-   "companeros_duda": [],
-   "odds_mkt": 1.36,
+   "companeros_duda": [
+    "Evan Mobley"
+   ],
+   "odds_mkt": 1.06,
    "odds_src": "exacta",
-   "odds_book": 1.36,
+   "odds_book": 1.06,
    "matchup": "SA @ CLE"
+  },
+  {
+   "tier": "seguro",
+   "game_id": "401910115",
+   "player_id": "4576087",
+   "player": "Peyton Watson",
+   "team": "CLE",
+   "team_id": "5",
+   "opp": "SA",
+   "pos": "G",
+   "stat": "PRA",
+   "stat_name": "Pts+Reb+Ast",
+   "direction": "over",
+   "line": 10,
+   "label": "10+",
+   "avg10": 18.0,
+   "avgS": 17.8,
+   "proj": 17.4,
+   "min10": 27.4,
+   "last10": [
+    18,
+    22,
+    21,
+    15,
+    14,
+    22,
+    24,
+    22,
+    7,
+    15
+   ],
+   "last10_hit": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true
+   ],
+   "flags": [
+    "Compañero clave en duda: Evan Mobley"
+   ],
+   "h10": 9,
+   "n10": 10,
+   "r10": 0.9,
+   "hS": 20,
+   "nS": 21,
+   "rS": 0.9524,
+   "p_emp": 0.8661,
+   "p_model": 0.902,
+   "prob": 0.9174,
+   "prob_model": 0.9361,
+   "prob_mkt": 0.915,
+   "desacuerdo": 0.0211,
+   "last10_games": [
+    {
+     "date": "16/11",
+     "opp": "CHI",
+     "home": 1,
+     "min": 22,
+     "v": 18
+    },
+    {
+     "date": "20/11",
+     "opp": "IND",
+     "home": 1,
+     "min": 29,
+     "v": 22
+    },
+    {
+     "date": "23/11",
+     "opp": "CHI",
+     "home": 0,
+     "min": 29,
+     "v": 21
+    },
+    {
+     "date": "25/11",
+     "opp": "NY",
+     "home": 0,
+     "min": 27,
+     "v": 15
+    },
+    {
+     "date": "29/11",
+     "opp": "MIA",
+     "home": 1,
+     "min": 27,
+     "v": 14
+    },
+    {
+     "date": "01/12",
+     "opp": "IND",
+     "home": 1,
+     "min": 28,
+     "v": 22
+    },
+    {
+     "date": "03/12",
+     "opp": "CHI",
+     "home": 0,
+     "min": 28,
+     "v": 24
+    },
+    {
+     "date": "06/12",
+     "opp": "ORL",
+     "home": 1,
+     "min": 31,
+     "v": 22
+    },
+    {
+     "date": "10/12",
+     "opp": "MIA",
+     "home": 0,
+     "min": 22,
+     "v": 7
+    },
+    {
+     "date": "12/12",
+     "opp": "GS",
+     "home": 1,
+     "min": 31,
+     "v": 15
+    }
+   ],
+   "avg5": 18.0,
+   "min5": 28.0,
+   "proj_min": 27.8,
+   "opp_factor": 0.982,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 0.9,
+   "sin_compa": null,
+   "companeros_duda": [
+    "Evan Mobley"
+   ],
+   "odds_mkt": 1.08,
+   "odds_src": "exacta",
+   "odds_book": 1.08,
+   "matchup": "SA @ CLE"
+  },
+  {
+   "tier": "valor",
+   "game_id": "401910116",
+   "player_id": "4683021",
+   "player": "Deni Avdija",
+   "team": "POR",
+   "team_id": "22",
+   "opp": "DEN",
+   "pos": "F",
+   "stat": "PTS1Q",
+   "stat_name": "Puntos 1er cuarto",
+   "direction": "over",
+   "line": 5,
+   "label": "5+",
+   "avg10": 7.6,
+   "avgS": 6.5,
+   "proj": 6.8,
+   "min10": 32.9,
+   "last10": [
+    8,
+    11,
+    9,
+    9,
+    6,
+    5,
+    3,
+    7,
+    7,
+    11
+   ],
+   "last10_hit": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true
+   ],
+   "flags": [
+    "Compañero clave en duda: Toumani Camara"
+   ],
+   "h10": 9,
+   "n10": 10,
+   "r10": 0.9,
+   "hS": 18,
+   "nS": 23,
+   "rS": 0.7826,
+   "p_emp": 0.7731,
+   "p_model": 0.7666,
+   "prob": 0.7011,
+   "prob_model": 0.7579,
+   "prob_mkt": 0.6937,
+   "desacuerdo": 0.0642,
+   "last10_games": [
+    {
+     "date": "21/11",
+     "opp": "NY",
+     "home": 0,
+     "min": 36,
+     "v": 8
+    },
+    {
+     "date": "23/11",
+     "opp": "PHI",
+     "home": 0,
+     "min": 30,
+     "v": 11
+    },
+    {
+     "date": "25/11",
+     "opp": "SA",
+     "home": 1,
+     "min": 36,
+     "v": 9
+    },
+    {
+     "date": "27/11",
+     "opp": "GS",
+     "home": 1,
+     "min": 37,
+     "v": 9
+    },
+    {
+     "date": "29/11",
+     "opp": "NO",
+     "home": 1,
+     "min": 15,
+     "v": 6
+    },
+    {
+     "date": "01/12",
+     "opp": "MIN",
+     "home": 1,
+     "min": 35,
+     "v": 5
+    },
+    {
+     "date": "03/12",
+     "opp": "UTAH",
+     "home": 1,
+     "min": 33,
+     "v": 3
+    },
+    {
+     "date": "05/12",
+     "opp": "MEM",
+     "home": 1,
+     "min": 39,
+     "v": 7
+    },
+    {
+     "date": "10/12",
+     "opp": "DAL",
+     "home": 0,
+     "min": 33,
+     "v": 7
+    },
+    {
+     "date": "12/12",
+     "opp": "ATL",
+     "home": 1,
+     "min": 35,
+     "v": 11
+    }
+   ],
+   "avg5": 6.6,
+   "min5": 35.0,
+   "proj_min": 34.2,
+   "opp_factor": 0.997,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 1.0,
+   "sin_compa": null,
+   "companeros_duda": [
+    "Toumani Camara"
+   ],
+   "odds_mkt": 1.38,
+   "odds_src": "exacta",
+   "odds_book": 1.38,
+   "matchup": "DEN @ POR"
   },
   {
    "tier": "valor",
@@ -3660,10 +3672,10 @@
    "rS": 0.7826,
    "p_emp": 0.7733,
    "p_model": 0.7107,
-   "prob": 0.6904,
+   "prob": 0.6995,
    "prob_model": 0.7086,
-   "prob_mkt": 0.6937,
-   "desacuerdo": 0.0149,
+   "prob_mkt": 0.7051,
+   "desacuerdo": 0.0035,
    "last10_games": [
     {
      "date": "21/11",
@@ -3747,9 +3759,9 @@
    "companeros_duda": [
     "Toumani Camara"
    ],
-   "odds_mkt": 1.38,
+   "odds_mkt": 1.36,
    "odds_src": "exacta",
-   "odds_book": 1.38,
+   "odds_book": 1.36,
    "matchup": "DEN @ POR"
   },
   {
@@ -3902,6 +3914,147 @@
   {
    "tier": "valor",
    "game_id": "401910116",
+   "player_id": "3936299",
+   "player": "Jamal Murray",
+   "team": "DEN",
+   "team_id": "7",
+   "opp": "POR",
+   "pos": "G",
+   "stat": "STL",
+   "stat_name": "Robos",
+   "direction": "over",
+   "line": 1,
+   "label": "1+",
+   "avg10": 1.8,
+   "avgS": 1.3,
+   "proj": 1.5,
+   "min10": 36.0,
+   "last10": [
+    4,
+    0,
+    3,
+    0,
+    3,
+    2,
+    1,
+    1,
+    2,
+    2
+   ],
+   "last10_hit": [
+    true,
+    false,
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "flags": [],
+   "h10": 8,
+   "n10": 10,
+   "r10": 0.8,
+   "hS": 16,
+   "nS": 22,
+   "rS": 0.7273,
+   "p_emp": 0.7189,
+   "p_model": 0.7464,
+   "prob": 0.708,
+   "prob_model": 0.727,
+   "prob_mkt": 0.7109,
+   "desacuerdo": 0.0161,
+   "last10_games": [
+    {
+     "date": "18/11",
+     "opp": "BOS",
+     "home": 1,
+     "min": 38,
+     "v": 4
+    },
+    {
+     "date": "20/11",
+     "opp": "HOU",
+     "home": 1,
+     "min": 36,
+     "v": 0
+    },
+    {
+     "date": "22/11",
+     "opp": "CHI",
+     "home": 0,
+     "min": 45,
+     "v": 3
+    },
+    {
+     "date": "24/11",
+     "opp": "DAL",
+     "home": 1,
+     "min": 36,
+     "v": 0
+    },
+    {
+     "date": "27/11",
+     "opp": "UTAH",
+     "home": 0,
+     "min": 35,
+     "v": 3
+    },
+    {
+     "date": "29/11",
+     "opp": "TOR",
+     "home": 0,
+     "min": 34,
+     "v": 2
+    },
+    {
+     "date": "02/12",
+     "opp": "PHI",
+     "home": 0,
+     "min": 36,
+     "v": 1
+    },
+    {
+     "date": "06/12",
+     "opp": "SAC",
+     "home": 1,
+     "min": 31,
+     "v": 1
+    },
+    {
+     "date": "10/12",
+     "opp": "GS",
+     "home": 0,
+     "min": 37,
+     "v": 2
+    },
+    {
+     "date": "12/12",
+     "opp": "UTAH",
+     "home": 0,
+     "min": 32,
+     "v": 2
+    }
+   ],
+   "avg5": 1.6,
+   "min5": 34.0,
+   "proj_min": 34.8,
+   "opp_factor": 1.067,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 1.0,
+   "sin_compa": null,
+   "companeros_duda": [],
+   "odds_mkt": 1.35,
+   "odds_src": "exacta",
+   "odds_book": 1.35,
+   "matchup": "DEN @ POR"
+  },
+  {
+   "tier": "valor",
+   "game_id": "401910116",
    "player_id": "4431767",
    "player": "Christian Braun",
    "team": "DEN",
@@ -3950,10 +4103,10 @@
    "rS": 0.7273,
    "p_emp": 0.7111,
    "p_model": 0.6767,
-   "prob": 0.6515,
+   "prob": 0.6475,
    "prob_model": 0.6838,
-   "prob_mkt": 0.6517,
-   "desacuerdo": 0.0321,
+   "prob_mkt": 0.6468,
+   "desacuerdo": 0.037,
    "last10_games": [
     {
      "date": "18/11",
@@ -4035,150 +4188,154 @@
    "starter_share": 1.0,
    "sin_compa": null,
    "companeros_duda": [],
-   "odds_mkt": 1.46,
+   "odds_mkt": 1.47,
    "odds_src": "exacta",
-   "odds_book": 1.46,
+   "odds_book": 1.47,
    "matchup": "DEN @ POR"
   },
   {
    "tier": "valor",
    "game_id": "401910115",
-   "player_id": "3908809",
-   "player": "Donovan Mitchell",
+   "player_id": "4576087",
+   "player": "Peyton Watson",
    "team": "CLE",
    "team_id": "5",
    "opp": "SA",
    "pos": "G",
-   "stat": "3PM",
-   "stat_name": "Triples",
+   "stat": "PRA",
+   "stat_name": "Pts+Reb+Ast",
    "direction": "over",
-   "line": 2,
-   "label": "2+",
-   "avg10": 2.3,
-   "avgS": 2.6,
-   "proj": 2.6,
-   "min10": 34.5,
+   "line": 15,
+   "label": "15+",
+   "avg10": 18.0,
+   "avgS": 17.8,
+   "proj": 17.4,
+   "min10": 27.4,
    "last10": [
-    2,
-    2,
-    1,
-    1,
-    2,
-    1,
-    2,
-    4,
-    2,
-    6
+    18,
+    22,
+    21,
+    15,
+    14,
+    22,
+    24,
+    22,
+    7,
+    15
    ],
    "last10_hit": [
     true,
     true,
+    true,
+    true,
     false,
+    true,
+    true,
+    true,
     false,
-    true,
-    false,
-    true,
-    true,
-    true,
     true
    ],
-   "flags": [],
-   "h10": 7,
+   "flags": [
+    "Compañero clave en duda: Evan Mobley"
+   ],
+   "h10": 8,
    "n10": 10,
-   "r10": 0.7,
-   "hS": 18,
-   "nS": 24,
-   "rS": 0.75,
-   "p_emp": 0.714,
-   "p_model": 0.7058,
-   "prob": 0.6979,
-   "prob_model": 0.7232,
-   "prob_mkt": 0.6994,
-   "desacuerdo": 0.0239,
+   "r10": 0.8,
+   "hS": 15,
+   "nS": 21,
+   "rS": 0.7143,
+   "p_emp": 0.6979,
+   "p_model": 0.6456,
+   "prob": 0.6659,
+   "prob_model": 0.6531,
+   "prob_mkt": 0.6773,
+   "desacuerdo": -0.0243,
    "last10_games": [
     {
-     "date": "18/11",
-     "opp": "MEM",
+     "date": "16/11",
+     "opp": "CHI",
      "home": 1,
-     "min": 35,
-     "v": 2
+     "min": 22,
+     "v": 18
     },
     {
      "date": "20/11",
      "opp": "IND",
      "home": 1,
      "min": 29,
-     "v": 2
+     "v": 22
     },
     {
      "date": "23/11",
      "opp": "CHI",
      "home": 0,
-     "min": 37,
-     "v": 1
+     "min": 29,
+     "v": 21
     },
     {
      "date": "25/11",
      "opp": "NY",
      "home": 0,
-     "min": 34,
-     "v": 1
+     "min": 27,
+     "v": 15
     },
     {
      "date": "29/11",
      "opp": "MIA",
      "home": 1,
-     "min": 35,
-     "v": 2
+     "min": 27,
+     "v": 14
     },
     {
      "date": "01/12",
      "opp": "IND",
      "home": 1,
-     "min": 36,
-     "v": 1
+     "min": 28,
+     "v": 22
     },
     {
      "date": "03/12",
      "opp": "CHI",
      "home": 0,
-     "min": 36,
-     "v": 2
+     "min": 28,
+     "v": 24
     },
     {
      "date": "06/12",
      "opp": "ORL",
      "home": 1,
-     "min": 37,
-     "v": 4
+     "min": 31,
+     "v": 22
     },
     {
      "date": "10/12",
      "opp": "MIA",
      "home": 0,
-     "min": 29,
-     "v": 2
+     "min": 22,
+     "v": 7
     },
     {
      "date": "12/12",
      "opp": "GS",
      "home": 1,
-     "min": 37,
-     "v": 6
+     "min": 31,
+     "v": 15
     }
    ],
-   "avg5": 3.0,
-   "min5": 35.0,
-   "proj_min": 34.8,
-   "opp_factor": 0.977,
+   "avg5": 18.0,
+   "min5": 28.0,
+   "proj_min": 27.8,
+   "opp_factor": 0.982,
    "b2b": false,
    "key_out": [],
-   "starter_share": 1.0,
+   "starter_share": 0.9,
    "sin_compa": null,
-   "companeros_duda": [],
-   "odds_mkt": 1.37,
+   "companeros_duda": [
+    "Evan Mobley"
+   ],
+   "odds_mkt": 1.41,
    "odds_src": "exacta",
-   "odds_book": 1.37,
+   "odds_book": 1.41,
    "matchup": "SA @ CLE"
   },
   {
@@ -4327,40 +4484,40 @@
   },
   {
    "tier": "valor",
-   "game_id": "401910116",
-   "player_id": "4683021",
-   "player": "Deni Avdija",
-   "team": "POR",
-   "team_id": "22",
-   "opp": "DEN",
-   "pos": "F",
+   "game_id": "401910115",
+   "player_id": "3908809",
+   "player": "Donovan Mitchell",
+   "team": "CLE",
+   "team_id": "5",
+   "opp": "SA",
+   "pos": "G",
    "stat": "3PM",
    "stat_name": "Triples",
    "direction": "over",
    "line": 2,
    "label": "2+",
-   "avg10": 2.5,
-   "avgS": 2.3,
+   "avg10": 2.3,
+   "avgS": 2.6,
    "proj": 2.6,
-   "min10": 32.9,
+   "min10": 34.5,
    "last10": [
     2,
-    5,
-    5,
-    0,
-    0,
-    0,
-    3,
+    2,
+    1,
+    1,
+    2,
+    1,
+    2,
     4,
-    3,
-    3
+    2,
+    6
    ],
    "last10_hit": [
     true,
     true,
+    false,
+    false,
     true,
-    false,
-    false,
     false,
     true,
     true,
@@ -4368,106 +4525,246 @@
     true
    ],
    "flags": [
-    "Compañero clave en duda: Toumani Camara"
+    "Compañero clave en duda: Evan Mobley"
    ],
    "h10": 7,
    "n10": 10,
    "r10": 0.7,
-   "hS": 16,
-   "nS": 23,
-   "rS": 0.6957,
-   "p_emp": 0.6888,
-   "p_model": 0.694,
-   "prob": 0.6449,
-   "prob_model": 0.6893,
-   "prob_mkt": 0.642,
-   "desacuerdo": 0.0474,
+   "hS": 18,
+   "nS": 24,
+   "rS": 0.75,
+   "p_emp": 0.714,
+   "p_model": 0.7058,
+   "prob": 0.6846,
+   "prob_model": 0.7232,
+   "prob_mkt": 0.6827,
+   "desacuerdo": 0.0405,
    "last10_games": [
     {
-     "date": "21/11",
+     "date": "18/11",
+     "opp": "MEM",
+     "home": 1,
+     "min": 35,
+     "v": 2
+    },
+    {
+     "date": "20/11",
+     "opp": "IND",
+     "home": 1,
+     "min": 29,
+     "v": 2
+    },
+    {
+     "date": "23/11",
+     "opp": "CHI",
+     "home": 0,
+     "min": 37,
+     "v": 1
+    },
+    {
+     "date": "25/11",
      "opp": "NY",
+     "home": 0,
+     "min": 34,
+     "v": 1
+    },
+    {
+     "date": "29/11",
+     "opp": "MIA",
+     "home": 1,
+     "min": 35,
+     "v": 2
+    },
+    {
+     "date": "01/12",
+     "opp": "IND",
+     "home": 1,
+     "min": 36,
+     "v": 1
+    },
+    {
+     "date": "03/12",
+     "opp": "CHI",
      "home": 0,
      "min": 36,
      "v": 2
     },
     {
-     "date": "23/11",
-     "opp": "PHI",
-     "home": 0,
-     "min": 30,
-     "v": 5
-    },
-    {
-     "date": "25/11",
-     "opp": "SA",
-     "home": 1,
-     "min": 36,
-     "v": 5
-    },
-    {
-     "date": "27/11",
-     "opp": "GS",
+     "date": "06/12",
+     "opp": "ORL",
      "home": 1,
      "min": 37,
-     "v": 0
-    },
-    {
-     "date": "29/11",
-     "opp": "NO",
-     "home": 1,
-     "min": 15,
-     "v": 0
-    },
-    {
-     "date": "01/12",
-     "opp": "MIN",
-     "home": 1,
-     "min": 35,
-     "v": 0
-    },
-    {
-     "date": "03/12",
-     "opp": "UTAH",
-     "home": 1,
-     "min": 33,
-     "v": 3
-    },
-    {
-     "date": "05/12",
-     "opp": "MEM",
-     "home": 1,
-     "min": 39,
      "v": 4
     },
     {
      "date": "10/12",
-     "opp": "DAL",
+     "opp": "MIA",
      "home": 0,
-     "min": 33,
-     "v": 3
+     "min": 29,
+     "v": 2
     },
     {
      "date": "12/12",
-     "opp": "ATL",
+     "opp": "GS",
      "home": 1,
-     "min": 35,
-     "v": 3
+     "min": 37,
+     "v": 6
     }
    ],
-   "avg5": 2.6,
+   "avg5": 3.0,
    "min5": 35.0,
-   "proj_min": 34.2,
-   "opp_factor": 1.036,
+   "proj_min": 34.8,
+   "opp_factor": 0.977,
    "b2b": false,
    "key_out": [],
    "starter_share": 1.0,
    "sin_compa": null,
    "companeros_duda": [
-    "Toumani Camara"
+    "Evan Mobley"
    ],
-   "odds_mkt": 1.48,
+   "odds_mkt": 1.4,
    "odds_src": "exacta",
-   "odds_book": 1.48,
+   "odds_book": 1.4,
+   "matchup": "SA @ CLE"
+  },
+  {
+   "tier": "valor",
+   "game_id": "401910116",
+   "player_id": "3978",
+   "player": "DeMar DeRozan",
+   "team": "DEN",
+   "team_id": "7",
+   "opp": "POR",
+   "pos": "G",
+   "stat": "PA",
+   "stat_name": "Pts+Ast",
+   "direction": "over",
+   "line": 10,
+   "label": "10+",
+   "avg10": 12.8,
+   "avgS": 12.3,
+   "proj": 11.8,
+   "min10": 20.9,
+   "last10": [
+    20,
+    17,
+    5,
+    10,
+    10,
+    8,
+    6,
+    21,
+    18,
+    13
+   ],
+   "last10_hit": [
+    true,
+    true,
+    false,
+    true,
+    true,
+    false,
+    false,
+    true,
+    true,
+    true
+   ],
+   "flags": [],
+   "h10": 7,
+   "n10": 10,
+   "r10": 0.7,
+   "hS": 15,
+   "nS": 21,
+   "rS": 0.7143,
+   "p_emp": 0.6741,
+   "p_model": 0.6121,
+   "prob": 0.6542,
+   "last10_games": [
+    {
+     "date": "18/11",
+     "opp": "BOS",
+     "home": 1,
+     "min": 25,
+     "v": 20
+    },
+    {
+     "date": "20/11",
+     "opp": "HOU",
+     "home": 1,
+     "min": 22,
+     "v": 17
+    },
+    {
+     "date": "22/11",
+     "opp": "CHI",
+     "home": 0,
+     "min": 18,
+     "v": 5
+    },
+    {
+     "date": "24/11",
+     "opp": "DAL",
+     "home": 1,
+     "min": 17,
+     "v": 10
+    },
+    {
+     "date": "27/11",
+     "opp": "UTAH",
+     "home": 0,
+     "min": 22,
+     "v": 10
+    },
+    {
+     "date": "29/11",
+     "opp": "TOR",
+     "home": 0,
+     "min": 21,
+     "v": 8
+    },
+    {
+     "date": "02/12",
+     "opp": "PHI",
+     "home": 0,
+     "min": 10,
+     "v": 6
+    },
+    {
+     "date": "06/12",
+     "opp": "SAC",
+     "home": 1,
+     "min": 30,
+     "v": 21
+    },
+    {
+     "date": "10/12",
+     "opp": "GS",
+     "home": 0,
+     "min": 23,
+     "v": 18
+    },
+    {
+     "date": "12/12",
+     "opp": "UTAH",
+     "home": 0,
+     "min": 21,
+     "v": 13
+    }
+   ],
+   "avg5": 13.2,
+   "min5": 21.0,
+   "proj_min": 21.0,
+   "opp_factor": 0.981,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 0.0,
+   "sin_compa": null,
+   "companeros_duda": [],
+   "odds_mkt": null,
+   "odds_src": null,
+   "prob_model": 0.6542,
+   "prob_mkt": null,
+   "odds_book": 1.42,
    "matchup": "DEN @ POR"
   },
   {
@@ -4512,7 +4809,9 @@
     true,
     true
    ],
-   "flags": [],
+   "flags": [
+    "Compañero clave en duda: Evan Mobley"
+   ],
    "h10": 8,
    "n10": 10,
    "r10": 0.8,
@@ -4521,7 +4820,10 @@
    "rS": 0.6957,
    "p_emp": 0.704,
    "p_model": 0.6561,
-   "prob": 0.6443,
+   "prob": 0.6918,
+   "prob_model": 0.6443,
+   "prob_mkt": 0.7109,
+   "desacuerdo": -0.0666,
    "last10_games": [
     {
      "date": "16/11",
@@ -4602,12 +4904,12 @@
    "key_out": [],
    "starter_share": 1.0,
    "sin_compa": null,
-   "companeros_duda": [],
-   "odds_mkt": null,
-   "odds_src": null,
-   "prob_model": 0.6443,
-   "prob_mkt": null,
-   "odds_book": 1.44,
+   "companeros_duda": [
+    "Evan Mobley"
+   ],
+   "odds_mkt": 1.35,
+   "odds_src": "exacta",
+   "odds_book": 1.35,
    "matchup": "SA @ CLE"
   },
   {
@@ -4749,154 +5051,6 @@
    "prob_mkt": null,
    "odds_book": 1.5,
    "matchup": "DEN @ POR"
-  },
-  {
-   "tier": "valor",
-   "game_id": "401910115",
-   "player_id": "4395630",
-   "player": "Devin Vassell",
-   "team": "SA",
-   "team_id": "24",
-   "opp": "CLE",
-   "pos": "G",
-   "stat": "PTS",
-   "stat_name": "Puntos",
-   "direction": "over",
-   "line": 10,
-   "label": "10+",
-   "avg10": 12.9,
-   "avgS": 11.9,
-   "proj": 13.1,
-   "min10": 33.5,
-   "last10": [
-    16,
-    18,
-    5,
-    8,
-    17,
-    17,
-    7,
-    16,
-    13,
-    12
-   ],
-   "last10_hit": [
-    true,
-    true,
-    false,
-    false,
-    true,
-    true,
-    false,
-    true,
-    true,
-    true
-   ],
-   "flags": [
-    "Sin De'Aaron Fox",
-    "Compañero clave en duda: Dylan Harper"
-   ],
-   "h10": 7,
-   "n10": 10,
-   "r10": 0.7,
-   "hS": 17,
-   "nS": 25,
-   "rS": 0.68,
-   "p_emp": 0.6739,
-   "p_model": 0.7338,
-   "prob": 0.7036,
-   "prob_model": 0.7494,
-   "prob_mkt": 0.6994,
-   "desacuerdo": 0.05,
-   "last10_games": [
-    {
-     "date": "23/11",
-     "opp": "SAC",
-     "home": 0,
-     "min": 34,
-     "v": 16
-    },
-    {
-     "date": "25/11",
-     "opp": "POR",
-     "home": 0,
-     "min": 38,
-     "v": 18
-    },
-    {
-     "date": "27/11",
-     "opp": "LAL",
-     "home": 1,
-     "min": 35,
-     "v": 5
-    },
-    {
-     "date": "29/11",
-     "opp": "BOS",
-     "home": 1,
-     "min": 23,
-     "v": 8
-    },
-    {
-     "date": "30/11",
-     "opp": "MIL",
-     "home": 0,
-     "min": 36,
-     "v": 17
-    },
-    {
-     "date": "02/12",
-     "opp": "TOR",
-     "home": 1,
-     "min": 32,
-     "v": 17
-    },
-    {
-     "date": "04/12",
-     "opp": "DAL",
-     "home": 0,
-     "min": 32,
-     "v": 7
-    },
-    {
-     "date": "08/12",
-     "opp": "MEM",
-     "home": 0,
-     "min": 35,
-     "v": 16
-    },
-    {
-     "date": "11/12",
-     "opp": "BOS",
-     "home": 0,
-     "min": 32,
-     "v": 13
-    },
-    {
-     "date": "13/12",
-     "opp": "LAC",
-     "home": 1,
-     "min": 38,
-     "v": 12
-    }
-   ],
-   "avg5": 13.0,
-   "min5": 33.8,
-   "proj_min": 33.7,
-   "opp_factor": 1.023,
-   "b2b": false,
-   "key_out": [
-    "De'Aaron Fox"
-   ],
-   "starter_share": 1.0,
-   "sin_compa": null,
-   "companeros_duda": [
-    "Dylan Harper"
-   ],
-   "odds_mkt": 1.37,
-   "odds_src": "exacta",
-   "odds_book": 1.37,
-   "matchup": "SA @ CLE"
   },
   {
    "tier": "valor",
@@ -5227,7 +5381,8 @@
     true
    ],
    "flags": [
-    "No jugó el último partido"
+    "No jugó el último partido",
+    "Compañero clave en duda: Evan Mobley"
    ],
    "h10": 7,
    "n10": 10,
@@ -5318,12 +5473,159 @@
    "key_out": [],
    "starter_share": 0.6,
    "sin_compa": null,
-   "companeros_duda": [],
+   "companeros_duda": [
+    "Evan Mobley"
+   ],
    "odds_mkt": null,
    "odds_src": null,
    "prob_model": 0.6763,
    "prob_mkt": null,
    "odds_book": 1.38,
+   "matchup": "SA @ CLE"
+  },
+  {
+   "tier": "valor",
+   "game_id": "401910115",
+   "player_id": "3992",
+   "player": "James Harden",
+   "team": "CLE",
+   "team_id": "5",
+   "opp": "SA",
+   "pos": "G",
+   "stat": "PTS",
+   "stat_name": "Puntos",
+   "direction": "over",
+   "line": 15,
+   "label": "15+",
+   "avg10": 21.0,
+   "avgS": 18.7,
+   "proj": 18.6,
+   "min10": 34.7,
+   "last10": [
+    9,
+    14,
+    51,
+    21,
+    28,
+    20,
+    19,
+    12,
+    20,
+    16
+   ],
+   "last10_hit": [
+    false,
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true
+   ],
+   "flags": [
+    "Compañero clave en duda: Evan Mobley"
+   ],
+   "h10": 7,
+   "n10": 10,
+   "r10": 0.7,
+   "hS": 15,
+   "nS": 23,
+   "rS": 0.6522,
+   "p_emp": 0.6585,
+   "p_model": 0.6072,
+   "prob": 0.6532,
+   "prob_model": 0.6097,
+   "prob_mkt": 0.6721,
+   "desacuerdo": -0.0624,
+   "last10_games": [
+    {
+     "date": "16/11",
+     "opp": "CHI",
+     "home": 1,
+     "min": 34,
+     "v": 9
+    },
+    {
+     "date": "18/11",
+     "opp": "MEM",
+     "home": 1,
+     "min": 36,
+     "v": 14
+    },
+    {
+     "date": "20/11",
+     "opp": "IND",
+     "home": 1,
+     "min": 40,
+     "v": 51
+    },
+    {
+     "date": "23/11",
+     "opp": "CHI",
+     "home": 0,
+     "min": 37,
+     "v": 21
+    },
+    {
+     "date": "25/11",
+     "opp": "NY",
+     "home": 0,
+     "min": 36,
+     "v": 28
+    },
+    {
+     "date": "29/11",
+     "opp": "MIA",
+     "home": 1,
+     "min": 34,
+     "v": 20
+    },
+    {
+     "date": "03/12",
+     "opp": "CHI",
+     "home": 0,
+     "min": 32,
+     "v": 19
+    },
+    {
+     "date": "06/12",
+     "opp": "ORL",
+     "home": 1,
+     "min": 35,
+     "v": 12
+    },
+    {
+     "date": "10/12",
+     "opp": "MIA",
+     "home": 0,
+     "min": 26,
+     "v": 20
+    },
+    {
+     "date": "12/12",
+     "opp": "GS",
+     "home": 1,
+     "min": 37,
+     "v": 16
+    }
+   ],
+   "avg5": 17.4,
+   "min5": 32.8,
+   "proj_min": 33.6,
+   "opp_factor": 0.971,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 1.0,
+   "sin_compa": null,
+   "companeros_duda": [
+    "Evan Mobley"
+   ],
+   "odds_mkt": 1.42,
+   "odds_src": "exacta",
+   "odds_book": 1.42,
    "matchup": "SA @ CLE"
   },
   {
@@ -5377,10 +5679,10 @@
    "rS": 0.65,
    "p_emp": 0.6424,
    "p_model": 0.6259,
-   "prob": 0.6406,
+   "prob": 0.6446,
    "prob_model": 0.6302,
-   "prob_mkt": 0.6517,
-   "desacuerdo": -0.0215,
+   "prob_mkt": 0.6567,
+   "desacuerdo": -0.0264,
    "last10_games": [
     {
      "date": "20/11",
@@ -5462,10 +5764,155 @@
    "starter_share": 1.0,
    "sin_compa": null,
    "companeros_duda": [],
-   "odds_mkt": 1.46,
+   "odds_mkt": 1.45,
    "odds_src": "exacta",
-   "odds_book": 1.46,
+   "odds_book": 1.45,
    "matchup": "DEN @ POR"
+  },
+  {
+   "tier": "alto",
+   "game_id": "401910115",
+   "player_id": "4066328",
+   "player": "Jarrett Allen",
+   "team": "CLE",
+   "team_id": "5",
+   "opp": "SA",
+   "pos": "C",
+   "stat": "PR",
+   "stat_name": "Pts+Reb",
+   "direction": "over",
+   "line": 20,
+   "label": "20+",
+   "avg10": 20.5,
+   "avgS": 21.0,
+   "proj": 20.8,
+   "min10": 29.9,
+   "last10": [
+    28,
+    14,
+    20,
+    15,
+    32,
+    21,
+    34,
+    23,
+    11,
+    7
+   ],
+   "last10_hit": [
+    true,
+    false,
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   "flags": [
+    "Compañero clave en duda: Evan Mobley"
+   ],
+   "h10": 6,
+   "n10": 10,
+   "r10": 0.6,
+   "hS": 14,
+   "nS": 22,
+   "rS": 0.6364,
+   "p_emp": 0.5909,
+   "p_model": 0.4886,
+   "prob": 0.5421,
+   "prob_model": 0.5419,
+   "prob_mkt": 0.5515,
+   "desacuerdo": -0.0096,
+   "last10_games": [
+    {
+     "date": "18/11",
+     "opp": "MEM",
+     "home": 1,
+     "min": 30,
+     "v": 28
+    },
+    {
+     "date": "20/11",
+     "opp": "IND",
+     "home": 1,
+     "min": 31,
+     "v": 14
+    },
+    {
+     "date": "23/11",
+     "opp": "CHI",
+     "home": 0,
+     "min": 29,
+     "v": 20
+    },
+    {
+     "date": "25/11",
+     "opp": "NY",
+     "home": 0,
+     "min": 32,
+     "v": 15
+    },
+    {
+     "date": "29/11",
+     "opp": "MIA",
+     "home": 1,
+     "min": 33,
+     "v": 32
+    },
+    {
+     "date": "01/12",
+     "opp": "IND",
+     "home": 1,
+     "min": 32,
+     "v": 21
+    },
+    {
+     "date": "03/12",
+     "opp": "CHI",
+     "home": 0,
+     "min": 32,
+     "v": 34
+    },
+    {
+     "date": "06/12",
+     "opp": "ORL",
+     "home": 1,
+     "min": 32,
+     "v": 23
+    },
+    {
+     "date": "10/12",
+     "opp": "MIA",
+     "home": 0,
+     "min": 24,
+     "v": 11
+    },
+    {
+     "date": "12/12",
+     "opp": "GS",
+     "home": 1,
+     "min": 24,
+     "v": 7
+    }
+   ],
+   "avg5": 19.2,
+   "min5": 28.8,
+   "proj_min": 29.2,
+   "opp_factor": 0.982,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 1.0,
+   "sin_compa": null,
+   "companeros_duda": [
+    "Evan Mobley"
+   ],
+   "odds_mkt": 1.7,
+   "odds_src": "exacta",
+   "odds_book": 1.7,
+   "matchup": "SA @ CLE"
   },
   {
    "tier": "alto",
@@ -5520,10 +5967,10 @@
    "rS": 0.6,
    "p_emp": 0.5912,
    "p_model": 0.521,
-   "prob": 0.5134,
+   "prob": 0.5288,
    "prob_model": 0.5437,
-   "prob_mkt": 0.5152,
-   "desacuerdo": 0.0285,
+   "prob_mkt": 0.5344,
+   "desacuerdo": 0.0093,
    "last10_games": [
     {
      "date": "21/10",
@@ -5607,150 +6054,299 @@
    "companeros_duda": [
     "Toumani Camara"
    ],
-   "odds_mkt": 1.81,
+   "odds_mkt": 1.75,
    "odds_src": "exacta",
-   "odds_book": 1.81,
+   "odds_book": 1.75,
    "matchup": "DEN @ POR"
   },
   {
    "tier": "alto",
    "game_id": "401910115",
-   "player_id": "4576087",
-   "player": "Peyton Watson",
+   "player_id": "3908809",
+   "player": "Donovan Mitchell",
    "team": "CLE",
    "team_id": "5",
    "opp": "SA",
    "pos": "G",
-   "stat": "PTS",
-   "stat_name": "Puntos",
+   "stat": "PA",
+   "stat_name": "Pts+Ast",
    "direction": "over",
-   "line": 10,
-   "label": "10+",
-   "avg10": 11.8,
-   "avgS": 11.0,
-   "proj": 10.7,
-   "min10": 27.4,
+   "line": 30,
+   "label": "30+",
+   "avg10": 32.3,
+   "avgS": 30.8,
+   "proj": 31.4,
+   "min10": 34.5,
    "last10": [
-    14,
-    15,
-    8,
-    8,
-    11,
-    17,
-    18,
-    18,
-    2,
-    7
+    37,
+    23,
+    33,
+    34,
+    36,
+    30,
+    26,
+    39,
+    23,
+    42
    ],
    "last10_hit": [
     true,
-    true,
-    false,
     false,
     true,
     true,
     true,
     true,
     false,
-    false
+    true,
+    false,
+    true
    ],
-   "flags": [],
-   "h10": 6,
+   "flags": [
+    "Compañero clave en duda: Evan Mobley"
+   ],
+   "h10": 7,
    "n10": 10,
-   "r10": 0.6,
-   "hS": 12,
-   "nS": 21,
-   "rS": 0.5714,
-   "p_emp": 0.5495,
-   "p_model": 0.5193,
-   "prob": 0.5191,
-   "prob_model": 0.5598,
-   "prob_mkt": 0.5183,
-   "desacuerdo": 0.0415,
+   "r10": 0.7,
+   "hS": 14,
+   "nS": 24,
+   "rS": 0.5833,
+   "p_emp": 0.6066,
+   "p_model": 0.5565,
+   "prob": 0.5306,
+   "prob_model": 0.5526,
+   "prob_mkt": 0.5344,
+   "desacuerdo": 0.0182,
    "last10_games": [
     {
-     "date": "16/11",
-     "opp": "CHI",
+     "date": "18/11",
+     "opp": "MEM",
      "home": 1,
-     "min": 22,
-     "v": 14
+     "min": 35,
+     "v": 37
     },
     {
      "date": "20/11",
      "opp": "IND",
      "home": 1,
      "min": 29,
-     "v": 15
+     "v": 23
     },
     {
      "date": "23/11",
      "opp": "CHI",
      "home": 0,
-     "min": 29,
-     "v": 8
+     "min": 37,
+     "v": 33
     },
     {
      "date": "25/11",
      "opp": "NY",
      "home": 0,
-     "min": 27,
-     "v": 8
+     "min": 34,
+     "v": 34
     },
     {
      "date": "29/11",
      "opp": "MIA",
      "home": 1,
-     "min": 27,
-     "v": 11
+     "min": 35,
+     "v": 36
     },
     {
      "date": "01/12",
      "opp": "IND",
      "home": 1,
-     "min": 28,
-     "v": 17
+     "min": 36,
+     "v": 30
     },
     {
      "date": "03/12",
      "opp": "CHI",
      "home": 0,
-     "min": 28,
-     "v": 18
+     "min": 36,
+     "v": 26
     },
     {
      "date": "06/12",
      "opp": "ORL",
      "home": 1,
-     "min": 31,
-     "v": 18
+     "min": 37,
+     "v": 39
     },
     {
      "date": "10/12",
      "opp": "MIA",
      "home": 0,
-     "min": 22,
-     "v": 2
+     "min": 29,
+     "v": 23
     },
     {
      "date": "12/12",
      "opp": "GS",
      "home": 1,
-     "min": 31,
-     "v": 7
+     "min": 37,
+     "v": 42
     }
    ],
-   "avg5": 12.4,
-   "min5": 28.0,
-   "proj_min": 27.8,
-   "opp_factor": 0.971,
+   "avg5": 32.0,
+   "min5": 35.0,
+   "proj_min": 34.8,
+   "opp_factor": 0.973,
    "b2b": false,
    "key_out": [],
-   "starter_share": 0.9,
+   "starter_share": 1.0,
    "sin_compa": null,
-   "companeros_duda": [],
-   "odds_mkt": 1.8,
+   "companeros_duda": [
+    "Evan Mobley"
+   ],
+   "odds_mkt": 1.75,
    "odds_src": "exacta",
-   "odds_book": 1.8,
+   "odds_book": 1.75,
+   "matchup": "SA @ CLE"
+  },
+  {
+   "tier": "alto",
+   "game_id": "401910115",
+   "player_id": "3908809",
+   "player": "Donovan Mitchell",
+   "team": "CLE",
+   "team_id": "5",
+   "opp": "SA",
+   "pos": "G",
+   "stat": "PRA",
+   "stat_name": "Pts+Reb+Ast",
+   "direction": "over",
+   "line": 35,
+   "label": "35+",
+   "avg10": 36.2,
+   "avgS": 35.2,
+   "proj": 36.0,
+   "min10": 34.5,
+   "last10": [
+    41,
+    26,
+    36,
+    38,
+    40,
+    31,
+    32,
+    44,
+    28,
+    46
+   ],
+   "last10_hit": [
+    true,
+    false,
+    true,
+    true,
+    true,
+    false,
+    false,
+    true,
+    false,
+    true
+   ],
+   "flags": [
+    "Compañero clave en duda: Evan Mobley"
+   ],
+   "h10": 6,
+   "n10": 10,
+   "r10": 0.6,
+   "hS": 14,
+   "nS": 24,
+   "rS": 0.5833,
+   "p_emp": 0.5875,
+   "p_model": 0.5329,
+   "prob": 0.5226,
+   "prob_model": 0.5521,
+   "prob_mkt": 0.5246,
+   "desacuerdo": 0.0275,
+   "last10_games": [
+    {
+     "date": "18/11",
+     "opp": "MEM",
+     "home": 1,
+     "min": 35,
+     "v": 41
+    },
+    {
+     "date": "20/11",
+     "opp": "IND",
+     "home": 1,
+     "min": 29,
+     "v": 26
+    },
+    {
+     "date": "23/11",
+     "opp": "CHI",
+     "home": 0,
+     "min": 37,
+     "v": 36
+    },
+    {
+     "date": "25/11",
+     "opp": "NY",
+     "home": 0,
+     "min": 34,
+     "v": 38
+    },
+    {
+     "date": "29/11",
+     "opp": "MIA",
+     "home": 1,
+     "min": 35,
+     "v": 40
+    },
+    {
+     "date": "01/12",
+     "opp": "IND",
+     "home": 1,
+     "min": 36,
+     "v": 31
+    },
+    {
+     "date": "03/12",
+     "opp": "CHI",
+     "home": 0,
+     "min": 36,
+     "v": 32
+    },
+    {
+     "date": "06/12",
+     "opp": "ORL",
+     "home": 1,
+     "min": 37,
+     "v": 44
+    },
+    {
+     "date": "10/12",
+     "opp": "MIA",
+     "home": 0,
+     "min": 29,
+     "v": 28
+    },
+    {
+     "date": "12/12",
+     "opp": "GS",
+     "home": 1,
+     "min": 37,
+     "v": 46
+    }
+   ],
+   "avg5": 36.2,
+   "min5": 35.0,
+   "proj_min": 34.8,
+   "opp_factor": 0.982,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 1.0,
+   "sin_compa": null,
+   "companeros_duda": [
+    "Evan Mobley"
+   ],
+   "odds_mkt": 1.78,
+   "odds_src": "exacta",
+   "odds_book": 1.78,
    "matchup": "SA @ CLE"
   },
   {
@@ -5795,7 +6391,9 @@
     true,
     false
    ],
-   "flags": [],
+   "flags": [
+    "Compañero clave en duda: Evan Mobley"
+   ],
    "h10": 6,
    "n10": 10,
    "r10": 0.6,
@@ -5804,10 +6402,10 @@
    "rS": 0.5652,
    "p_emp": 0.5595,
    "p_model": 0.4494,
-   "prob": 0.4699,
+   "prob": 0.5085,
    "prob_model": 0.4427,
-   "prob_mkt": 0.4861,
-   "desacuerdo": -0.0434,
+   "prob_mkt": 0.5344,
+   "desacuerdo": -0.0917,
    "last10_games": [
     {
      "date": "16/11",
@@ -5888,292 +6486,12 @@
    "key_out": [],
    "starter_share": 1.0,
    "sin_compa": null,
-   "companeros_duda": [],
-   "odds_mkt": 1.91,
+   "companeros_duda": [
+    "Evan Mobley"
+   ],
+   "odds_mkt": 1.75,
    "odds_src": "exacta",
-   "odds_book": 1.91,
-   "matchup": "SA @ CLE"
-  },
-  {
-   "tier": "alto",
-   "game_id": "401910115",
-   "player_id": "3908809",
-   "player": "Donovan Mitchell",
-   "team": "CLE",
-   "team_id": "5",
-   "opp": "SA",
-   "pos": "G",
-   "stat": "PR",
-   "stat_name": "Pts+Reb",
-   "direction": "over",
-   "line": 30,
-   "label": "30+",
-   "avg10": 31.6,
-   "avgS": 30.1,
-   "proj": 30.9,
-   "min10": 34.5,
-   "last10": [
-    38,
-    23,
-    31,
-    34,
-    31,
-    28,
-    28,
-    36,
-    25,
-    42
-   ],
-   "last10_hit": [
-    true,
-    false,
-    true,
-    true,
-    true,
-    false,
-    false,
-    true,
-    false,
-    true
-   ],
-   "flags": [],
-   "h10": 6,
-   "n10": 10,
-   "r10": 0.6,
-   "hS": 13,
-   "nS": 24,
-   "rS": 0.5417,
-   "p_emp": 0.553,
-   "p_model": 0.5304,
-   "prob": 0.4836,
-   "prob_model": 0.5436,
-   "prob_mkt": 0.478,
-   "desacuerdo": 0.0656,
-   "last10_games": [
-    {
-     "date": "18/11",
-     "opp": "MEM",
-     "home": 1,
-     "min": 35,
-     "v": 38
-    },
-    {
-     "date": "20/11",
-     "opp": "IND",
-     "home": 1,
-     "min": 29,
-     "v": 23
-    },
-    {
-     "date": "23/11",
-     "opp": "CHI",
-     "home": 0,
-     "min": 37,
-     "v": 31
-    },
-    {
-     "date": "25/11",
-     "opp": "NY",
-     "home": 0,
-     "min": 34,
-     "v": 34
-    },
-    {
-     "date": "29/11",
-     "opp": "MIA",
-     "home": 1,
-     "min": 35,
-     "v": 31
-    },
-    {
-     "date": "01/12",
-     "opp": "IND",
-     "home": 1,
-     "min": 36,
-     "v": 28
-    },
-    {
-     "date": "03/12",
-     "opp": "CHI",
-     "home": 0,
-     "min": 36,
-     "v": 28
-    },
-    {
-     "date": "06/12",
-     "opp": "ORL",
-     "home": 1,
-     "min": 37,
-     "v": 36
-    },
-    {
-     "date": "10/12",
-     "opp": "MIA",
-     "home": 0,
-     "min": 29,
-     "v": 25
-    },
-    {
-     "date": "12/12",
-     "opp": "GS",
-     "home": 1,
-     "min": 37,
-     "v": 42
-    }
-   ],
-   "avg5": 31.8,
-   "min5": 35.0,
-   "proj_min": 34.8,
-   "opp_factor": 0.982,
-   "b2b": false,
-   "key_out": [],
-   "starter_share": 1.0,
-   "sin_compa": null,
-   "companeros_duda": [],
-   "odds_mkt": 1.94,
-   "odds_src": "exacta",
-   "odds_book": 1.94,
-   "matchup": "SA @ CLE"
-  },
-  {
-   "tier": "alto",
-   "game_id": "401910115",
-   "player_id": "4576087",
-   "player": "Peyton Watson",
-   "team": "CLE",
-   "team_id": "5",
-   "opp": "SA",
-   "pos": "G",
-   "stat": "PR",
-   "stat_name": "Pts+Reb",
-   "direction": "over",
-   "line": 15,
-   "label": "15+",
-   "avg10": 16.1,
-   "avgS": 15.5,
-   "proj": 15.2,
-   "min10": 27.4,
-   "last10": [
-    18,
-    19,
-    18,
-    13,
-    13,
-    19,
-    22,
-    22,
-    6,
-    11
-   ],
-   "last10_hit": [
-    true,
-    true,
-    true,
-    false,
-    false,
-    true,
-    true,
-    true,
-    false,
-    false
-   ],
-   "flags": [],
-   "h10": 6,
-   "n10": 10,
-   "r10": 0.6,
-   "hS": 11,
-   "nS": 21,
-   "rS": 0.5238,
-   "p_emp": 0.5209,
-   "p_model": 0.4826,
-   "prob": 0.47,
-   "prob_model": 0.507,
-   "prob_mkt": 0.4702,
-   "desacuerdo": 0.0368,
-   "last10_games": [
-    {
-     "date": "16/11",
-     "opp": "CHI",
-     "home": 1,
-     "min": 22,
-     "v": 18
-    },
-    {
-     "date": "20/11",
-     "opp": "IND",
-     "home": 1,
-     "min": 29,
-     "v": 19
-    },
-    {
-     "date": "23/11",
-     "opp": "CHI",
-     "home": 0,
-     "min": 29,
-     "v": 18
-    },
-    {
-     "date": "25/11",
-     "opp": "NY",
-     "home": 0,
-     "min": 27,
-     "v": 13
-    },
-    {
-     "date": "29/11",
-     "opp": "MIA",
-     "home": 1,
-     "min": 27,
-     "v": 13
-    },
-    {
-     "date": "01/12",
-     "opp": "IND",
-     "home": 1,
-     "min": 28,
-     "v": 19
-    },
-    {
-     "date": "03/12",
-     "opp": "CHI",
-     "home": 0,
-     "min": 28,
-     "v": 22
-    },
-    {
-     "date": "06/12",
-     "opp": "ORL",
-     "home": 1,
-     "min": 31,
-     "v": 22
-    },
-    {
-     "date": "10/12",
-     "opp": "MIA",
-     "home": 0,
-     "min": 22,
-     "v": 6
-    },
-    {
-     "date": "12/12",
-     "opp": "GS",
-     "home": 1,
-     "min": 31,
-     "v": 11
-    }
-   ],
-   "avg5": 16.0,
-   "min5": 28.0,
-   "proj_min": 27.8,
-   "opp_factor": 0.982,
-   "b2b": false,
-   "key_out": [],
-   "starter_share": 0.9,
-   "sin_compa": null,
-   "companeros_duda": [],
-   "odds_mkt": 1.97,
-   "odds_src": "exacta",
-   "odds_book": 1.97,
+   "odds_book": 1.75,
    "matchup": "SA @ CLE"
   },
   {
@@ -6323,154 +6641,6 @@
   },
   {
    "tier": "alto",
-   "game_id": "401910115",
-   "player_id": "4395630",
-   "player": "Devin Vassell",
-   "team": "SA",
-   "team_id": "24",
-   "opp": "CLE",
-   "pos": "G",
-   "stat": "PRA",
-   "stat_name": "Pts+Reb+Ast",
-   "direction": "over",
-   "line": 20,
-   "label": "20+",
-   "avg10": 20.0,
-   "avgS": 18.9,
-   "proj": 20.6,
-   "min10": 33.5,
-   "last10": [
-    24,
-    22,
-    13,
-    13,
-    30,
-    23,
-    11,
-    24,
-    22,
-    18
-   ],
-   "last10_hit": [
-    true,
-    true,
-    false,
-    false,
-    true,
-    true,
-    false,
-    true,
-    true,
-    false
-   ],
-   "flags": [
-    "Sin De'Aaron Fox",
-    "Compañero clave en duda: Dylan Harper"
-   ],
-   "h10": 6,
-   "n10": 10,
-   "r10": 0.6,
-   "hS": 13,
-   "nS": 25,
-   "rS": 0.52,
-   "p_emp": 0.5343,
-   "p_model": 0.5252,
-   "prob": 0.5128,
-   "prob_model": 0.5405,
-   "prob_mkt": 0.5152,
-   "desacuerdo": 0.0253,
-   "last10_games": [
-    {
-     "date": "23/11",
-     "opp": "SAC",
-     "home": 0,
-     "min": 34,
-     "v": 24
-    },
-    {
-     "date": "25/11",
-     "opp": "POR",
-     "home": 0,
-     "min": 38,
-     "v": 22
-    },
-    {
-     "date": "27/11",
-     "opp": "LAL",
-     "home": 1,
-     "min": 35,
-     "v": 13
-    },
-    {
-     "date": "29/11",
-     "opp": "BOS",
-     "home": 1,
-     "min": 23,
-     "v": 13
-    },
-    {
-     "date": "30/11",
-     "opp": "MIL",
-     "home": 0,
-     "min": 36,
-     "v": 30
-    },
-    {
-     "date": "02/12",
-     "opp": "TOR",
-     "home": 1,
-     "min": 32,
-     "v": 23
-    },
-    {
-     "date": "04/12",
-     "opp": "DAL",
-     "home": 0,
-     "min": 32,
-     "v": 11
-    },
-    {
-     "date": "08/12",
-     "opp": "MEM",
-     "home": 0,
-     "min": 35,
-     "v": 24
-    },
-    {
-     "date": "11/12",
-     "opp": "BOS",
-     "home": 0,
-     "min": 32,
-     "v": 22
-    },
-    {
-     "date": "13/12",
-     "opp": "LAC",
-     "home": 1,
-     "min": 38,
-     "v": 18
-    }
-   ],
-   "avg5": 19.6,
-   "min5": 33.8,
-   "proj_min": 33.7,
-   "opp_factor": 1.021,
-   "b2b": false,
-   "key_out": [
-    "De'Aaron Fox"
-   ],
-   "starter_share": 1.0,
-   "sin_compa": null,
-   "companeros_duda": [
-    "Dylan Harper"
-   ],
-   "odds_mkt": 1.81,
-   "odds_src": "exacta",
-   "odds_book": 1.81,
-   "matchup": "SA @ CLE"
-  },
-  {
-   "tier": "alto",
    "game_id": "401910116",
    "player_id": "4431736",
    "player": "Toumani Camara",
@@ -6522,10 +6692,10 @@
    "rS": 0.52,
    "p_emp": 0.51,
    "p_model": 0.5276,
-   "prob": 0.5304,
+   "prob": 0.5385,
    "prob_model": 0.5516,
-   "prob_mkt": 0.5344,
-   "desacuerdo": 0.0173,
+   "prob_mkt": 0.5445,
+   "desacuerdo": 0.0071,
    "last10_games": [
     {
      "date": "21/11",
@@ -6607,9 +6777,9 @@
    "starter_share": 1.0,
    "sin_compa": null,
    "companeros_duda": [],
-   "odds_mkt": 1.75,
+   "odds_mkt": 1.72,
    "odds_src": "exacta",
-   "odds_book": 1.75,
+   "odds_book": 1.72,
    "matchup": "DEN @ POR"
   },
   {
@@ -6655,7 +6825,8 @@
     true
    ],
    "flags": [
-    "No jugó el último partido"
+    "No jugó el último partido",
+    "Compañero clave en duda: Evan Mobley"
    ],
    "h10": 5,
    "n10": 10,
@@ -6746,7 +6917,9 @@
    "key_out": [],
    "starter_share": 0.6,
    "sin_compa": null,
-   "companeros_duda": [],
+   "companeros_duda": [
+    "Evan Mobley"
+   ],
    "odds_mkt": null,
    "odds_src": null,
    "prob_model": 0.5226,
@@ -6805,10 +6978,10 @@
    "rS": 0.5,
    "p_emp": 0.5025,
    "p_model": 0.4769,
-   "prob": 0.5043,
+   "prob": 0.5118,
    "prob_model": 0.4983,
-   "prob_mkt": 0.5152,
-   "desacuerdo": -0.0169,
+   "prob_mkt": 0.5246,
+   "desacuerdo": -0.0263,
    "last10_games": [
     {
      "date": "20/11",
@@ -6890,10 +7063,300 @@
    "starter_share": 1.0,
    "sin_compa": null,
    "companeros_duda": [],
-   "odds_mkt": 1.81,
+   "odds_mkt": 1.78,
    "odds_src": "exacta",
-   "odds_book": 1.81,
+   "odds_book": 1.78,
    "matchup": "DEN @ POR"
+  },
+  {
+   "tier": "alto",
+   "game_id": "401910115",
+   "player_id": "4066328",
+   "player": "Jarrett Allen",
+   "team": "CLE",
+   "team_id": "5",
+   "opp": "SA",
+   "pos": "C",
+   "stat": "RA",
+   "stat_name": "Reb+Ast",
+   "direction": "over",
+   "line": 10,
+   "label": "10+",
+   "avg10": 9.7,
+   "avgS": 10.0,
+   "proj": 10.2,
+   "min10": 29.9,
+   "last10": [
+    13,
+    12,
+    4,
+    6,
+    13,
+    15,
+    13,
+    13,
+    5,
+    3
+   ],
+   "last10_hit": [
+    true,
+    true,
+    false,
+    false,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   "flags": [
+    "Compañero clave en duda: Evan Mobley"
+   ],
+   "h10": 6,
+   "n10": 10,
+   "r10": 0.6,
+   "hS": 11,
+   "nS": 22,
+   "rS": 0.5,
+   "p_emp": 0.5159,
+   "p_model": 0.4899,
+   "prob": 0.5054,
+   "prob_model": 0.4914,
+   "prob_mkt": 0.5183,
+   "desacuerdo": -0.0269,
+   "last10_games": [
+    {
+     "date": "18/11",
+     "opp": "MEM",
+     "home": 1,
+     "min": 30,
+     "v": 13
+    },
+    {
+     "date": "20/11",
+     "opp": "IND",
+     "home": 1,
+     "min": 31,
+     "v": 12
+    },
+    {
+     "date": "23/11",
+     "opp": "CHI",
+     "home": 0,
+     "min": 29,
+     "v": 4
+    },
+    {
+     "date": "25/11",
+     "opp": "NY",
+     "home": 0,
+     "min": 32,
+     "v": 6
+    },
+    {
+     "date": "29/11",
+     "opp": "MIA",
+     "home": 1,
+     "min": 33,
+     "v": 13
+    },
+    {
+     "date": "01/12",
+     "opp": "IND",
+     "home": 1,
+     "min": 32,
+     "v": 15
+    },
+    {
+     "date": "03/12",
+     "opp": "CHI",
+     "home": 0,
+     "min": 32,
+     "v": 13
+    },
+    {
+     "date": "06/12",
+     "opp": "ORL",
+     "home": 1,
+     "min": 32,
+     "v": 13
+    },
+    {
+     "date": "10/12",
+     "opp": "MIA",
+     "home": 0,
+     "min": 24,
+     "v": 5
+    },
+    {
+     "date": "12/12",
+     "opp": "GS",
+     "home": 1,
+     "min": 24,
+     "v": 3
+    }
+   ],
+   "avg5": 9.8,
+   "min5": 28.8,
+   "proj_min": 29.2,
+   "opp_factor": 0.998,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 1.0,
+   "sin_compa": null,
+   "companeros_duda": [
+    "Evan Mobley"
+   ],
+   "odds_mkt": 1.8,
+   "odds_src": "exacta",
+   "odds_book": 1.8,
+   "matchup": "SA @ CLE"
+  },
+  {
+   "tier": "alto",
+   "game_id": "401910115",
+   "player_id": "4066757",
+   "player": "Sam Merrill",
+   "team": "CLE",
+   "team_id": "5",
+   "opp": "SA",
+   "pos": "G",
+   "stat": "PA",
+   "stat_name": "Pts+Ast",
+   "direction": "over",
+   "line": 10,
+   "label": "10+",
+   "avg10": 10.3,
+   "avgS": 9.9,
+   "proj": 10.0,
+   "min10": 24.1,
+   "last10": [
+    10,
+    7,
+    14,
+    5,
+    5,
+    23,
+    16,
+    10,
+    5,
+    8
+   ],
+   "last10_hit": [
+    true,
+    false,
+    true,
+    false,
+    false,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   "flags": [
+    "Compañero clave en duda: Evan Mobley"
+   ],
+   "h10": 5,
+   "n10": 10,
+   "r10": 0.5,
+   "hS": 10,
+   "nS": 19,
+   "rS": 0.5263,
+   "p_emp": 0.5071,
+   "p_model": 0.4599,
+   "prob": 0.5024,
+   "prob_model": 0.5129,
+   "prob_mkt": 0.5091,
+   "desacuerdo": 0.0039,
+   "last10_games": [
+    {
+     "date": "18/11",
+     "opp": "MEM",
+     "home": 1,
+     "min": 23,
+     "v": 10
+    },
+    {
+     "date": "20/11",
+     "opp": "IND",
+     "home": 1,
+     "min": 25,
+     "v": 7
+    },
+    {
+     "date": "23/11",
+     "opp": "CHI",
+     "home": 0,
+     "min": 25,
+     "v": 14
+    },
+    {
+     "date": "25/11",
+     "opp": "NY",
+     "home": 0,
+     "min": 24,
+     "v": 5
+    },
+    {
+     "date": "29/11",
+     "opp": "MIA",
+     "home": 1,
+     "min": 20,
+     "v": 5
+    },
+    {
+     "date": "01/12",
+     "opp": "IND",
+     "home": 1,
+     "min": 29,
+     "v": 23
+    },
+    {
+     "date": "03/12",
+     "opp": "CHI",
+     "home": 0,
+     "min": 23,
+     "v": 16
+    },
+    {
+     "date": "06/12",
+     "opp": "ORL",
+     "home": 1,
+     "min": 26,
+     "v": 10
+    },
+    {
+     "date": "10/12",
+     "opp": "MIA",
+     "home": 0,
+     "min": 18,
+     "v": 5
+    },
+    {
+     "date": "12/12",
+     "opp": "GS",
+     "home": 1,
+     "min": 28,
+     "v": 8
+    }
+   ],
+   "avg5": 12.4,
+   "min5": 24.8,
+   "proj_min": 24.5,
+   "opp_factor": 0.973,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 0.3,
+   "sin_compa": null,
+   "companeros_duda": [
+    "Evan Mobley"
+   ],
+   "odds_mkt": 1.83,
+   "odds_src": "exacta",
+   "odds_book": 1.83,
+   "matchup": "SA @ CLE"
   },
   {
    "tier": "alto",
@@ -6946,10 +7409,10 @@
    "rS": 0.5455,
    "p_emp": 0.5065,
    "p_model": 0.4231,
-   "prob": 0.4658,
+   "prob": 0.4701,
    "prob_model": 0.4546,
-   "prob_mkt": 0.478,
-   "desacuerdo": -0.0234,
+   "prob_mkt": 0.4834,
+   "desacuerdo": -0.0288,
    "last10_games": [
     {
      "date": "18/11",
@@ -7031,292 +7494,10 @@
    "starter_share": 1.0,
    "sin_compa": null,
    "companeros_duda": [],
-   "odds_mkt": 1.94,
+   "odds_mkt": 1.92,
    "odds_src": "exacta",
-   "odds_book": 1.94,
+   "odds_book": 1.92,
    "matchup": "DEN @ POR"
-  },
-  {
-   "tier": "alto",
-   "game_id": "401910115",
-   "player_id": "4066757",
-   "player": "Sam Merrill",
-   "team": "CLE",
-   "team_id": "5",
-   "opp": "SA",
-   "pos": "G",
-   "stat": "PA",
-   "stat_name": "Pts+Ast",
-   "direction": "over",
-   "line": 10,
-   "label": "10+",
-   "avg10": 10.3,
-   "avgS": 9.9,
-   "proj": 10.0,
-   "min10": 24.1,
-   "last10": [
-    10,
-    7,
-    14,
-    5,
-    5,
-    23,
-    16,
-    10,
-    5,
-    8
-   ],
-   "last10_hit": [
-    true,
-    false,
-    true,
-    false,
-    false,
-    true,
-    true,
-    true,
-    false,
-    false
-   ],
-   "flags": [],
-   "h10": 5,
-   "n10": 10,
-   "r10": 0.5,
-   "hS": 10,
-   "nS": 19,
-   "rS": 0.5263,
-   "p_emp": 0.5071,
-   "p_model": 0.4599,
-   "prob": 0.4651,
-   "prob_model": 0.5129,
-   "prob_mkt": 0.4626,
-   "desacuerdo": 0.0504,
-   "last10_games": [
-    {
-     "date": "18/11",
-     "opp": "MEM",
-     "home": 1,
-     "min": 23,
-     "v": 10
-    },
-    {
-     "date": "20/11",
-     "opp": "IND",
-     "home": 1,
-     "min": 25,
-     "v": 7
-    },
-    {
-     "date": "23/11",
-     "opp": "CHI",
-     "home": 0,
-     "min": 25,
-     "v": 14
-    },
-    {
-     "date": "25/11",
-     "opp": "NY",
-     "home": 0,
-     "min": 24,
-     "v": 5
-    },
-    {
-     "date": "29/11",
-     "opp": "MIA",
-     "home": 1,
-     "min": 20,
-     "v": 5
-    },
-    {
-     "date": "01/12",
-     "opp": "IND",
-     "home": 1,
-     "min": 29,
-     "v": 23
-    },
-    {
-     "date": "03/12",
-     "opp": "CHI",
-     "home": 0,
-     "min": 23,
-     "v": 16
-    },
-    {
-     "date": "06/12",
-     "opp": "ORL",
-     "home": 1,
-     "min": 26,
-     "v": 10
-    },
-    {
-     "date": "10/12",
-     "opp": "MIA",
-     "home": 0,
-     "min": 18,
-     "v": 5
-    },
-    {
-     "date": "12/12",
-     "opp": "GS",
-     "home": 1,
-     "min": 28,
-     "v": 8
-    }
-   ],
-   "avg5": 12.4,
-   "min5": 24.8,
-   "proj_min": 24.5,
-   "opp_factor": 0.973,
-   "b2b": false,
-   "key_out": [],
-   "starter_share": 0.3,
-   "sin_compa": null,
-   "companeros_duda": [],
-   "odds_mkt": 2.0,
-   "odds_src": "exacta",
-   "odds_book": 2.0,
-   "matchup": "SA @ CLE"
-  },
-  {
-   "tier": "alto",
-   "game_id": "401910115",
-   "player_id": "4066328",
-   "player": "Jarrett Allen",
-   "team": "CLE",
-   "team_id": "5",
-   "opp": "SA",
-   "pos": "C",
-   "stat": "RA",
-   "stat_name": "Reb+Ast",
-   "direction": "over",
-   "line": 10,
-   "label": "10+",
-   "avg10": 9.7,
-   "avgS": 10.0,
-   "proj": 10.2,
-   "min10": 29.9,
-   "last10": [
-    13,
-    12,
-    4,
-    6,
-    13,
-    15,
-    13,
-    13,
-    5,
-    3
-   ],
-   "last10_hit": [
-    true,
-    true,
-    false,
-    false,
-    true,
-    true,
-    true,
-    true,
-    false,
-    false
-   ],
-   "flags": [],
-   "h10": 6,
-   "n10": 10,
-   "r10": 0.6,
-   "hS": 11,
-   "nS": 22,
-   "rS": 0.5,
-   "p_emp": 0.5159,
-   "p_model": 0.4899,
-   "prob": 0.4512,
-   "prob_model": 0.4914,
-   "prob_mkt": 0.4505,
-   "desacuerdo": 0.0409,
-   "last10_games": [
-    {
-     "date": "18/11",
-     "opp": "MEM",
-     "home": 1,
-     "min": 30,
-     "v": 13
-    },
-    {
-     "date": "20/11",
-     "opp": "IND",
-     "home": 1,
-     "min": 31,
-     "v": 12
-    },
-    {
-     "date": "23/11",
-     "opp": "CHI",
-     "home": 0,
-     "min": 29,
-     "v": 4
-    },
-    {
-     "date": "25/11",
-     "opp": "NY",
-     "home": 0,
-     "min": 32,
-     "v": 6
-    },
-    {
-     "date": "29/11",
-     "opp": "MIA",
-     "home": 1,
-     "min": 33,
-     "v": 13
-    },
-    {
-     "date": "01/12",
-     "opp": "IND",
-     "home": 1,
-     "min": 32,
-     "v": 15
-    },
-    {
-     "date": "03/12",
-     "opp": "CHI",
-     "home": 0,
-     "min": 32,
-     "v": 13
-    },
-    {
-     "date": "06/12",
-     "opp": "ORL",
-     "home": 1,
-     "min": 32,
-     "v": 13
-    },
-    {
-     "date": "10/12",
-     "opp": "MIA",
-     "home": 0,
-     "min": 24,
-     "v": 5
-    },
-    {
-     "date": "12/12",
-     "opp": "GS",
-     "home": 1,
-     "min": 24,
-     "v": 3
-    }
-   ],
-   "avg5": 9.8,
-   "min5": 28.8,
-   "proj_min": 29.2,
-   "opp_factor": 0.998,
-   "b2b": false,
-   "key_out": [],
-   "starter_share": 1.0,
-   "sin_compa": null,
-   "companeros_duda": [],
-   "odds_mkt": 2.05,
-   "odds_src": "exacta",
-   "odds_book": 2.05,
-   "matchup": "SA @ CLE"
   },
   {
    "tier": "alto",
@@ -7369,10 +7550,10 @@
    "rS": 0.5,
    "p_emp": 0.4987,
    "p_model": 0.399,
-   "prob": 0.4427,
+   "prob": 0.4488,
    "prob_model": 0.3913,
-   "prob_mkt": 0.4651,
-   "desacuerdo": -0.0737,
+   "prob_mkt": 0.4727,
+   "desacuerdo": -0.0814,
    "last10_games": [
     {
      "date": "18/11",
@@ -7454,9 +7635,9 @@
    "starter_share": 1.0,
    "sin_compa": null,
    "companeros_duda": [],
-   "odds_mkt": 1.99,
+   "odds_mkt": 1.96,
    "odds_src": "exacta",
-   "odds_book": 1.99,
+   "odds_book": 1.96,
    "matchup": "DEN @ POR"
   },
   {
@@ -7510,10 +7691,10 @@
    "rS": 0.5,
    "p_emp": 0.4723,
    "p_model": 0.3482,
-   "prob": 0.4376,
+   "prob": 0.4396,
    "prob_model": 0.3953,
-   "prob_mkt": 0.4577,
-   "desacuerdo": -0.0623,
+   "prob_mkt": 0.4601,
+   "desacuerdo": -0.0648,
    "last10_games": [
     {
      "date": "18/11",
@@ -7595,154 +7776,9 @@
    "starter_share": 1.0,
    "sin_compa": null,
    "companeros_duda": [],
-   "odds_mkt": 2.02,
+   "odds_mkt": 2.01,
    "odds_src": "exacta",
-   "odds_book": 2.02,
-   "matchup": "DEN @ POR"
-  },
-  {
-   "tier": "alto",
-   "game_id": "401910116",
-   "player_id": "4683021",
-   "player": "Deni Avdija",
-   "team": "POR",
-   "team_id": "22",
-   "opp": "DEN",
-   "pos": "F",
-   "stat": "AST",
-   "stat_name": "Asistencias",
-   "direction": "over",
-   "line": 7,
-   "label": "7+",
-   "avg10": 6.3,
-   "avgS": 6.2,
-   "proj": 6.9,
-   "min10": 32.9,
-   "last10": [
-    5,
-    7,
-    7,
-    7,
-    0,
-    7,
-    10,
-    5,
-    4,
-    11
-   ],
-   "last10_hit": [
-    false,
-    true,
-    true,
-    true,
-    false,
-    true,
-    true,
-    false,
-    false,
-    true
-   ],
-   "flags": [
-    "Compañero clave en duda: Toumani Camara"
-   ],
-   "h10": 6,
-   "n10": 10,
-   "r10": 0.6,
-   "hS": 11,
-   "nS": 23,
-   "rS": 0.4783,
-   "p_emp": 0.5019,
-   "p_model": 0.4797,
-   "prob": 0.5178,
-   "prob_model": 0.4888,
-   "prob_mkt": 0.5344,
-   "desacuerdo": -0.0456,
-   "last10_games": [
-    {
-     "date": "21/11",
-     "opp": "NY",
-     "home": 0,
-     "min": 36,
-     "v": 5
-    },
-    {
-     "date": "23/11",
-     "opp": "PHI",
-     "home": 0,
-     "min": 30,
-     "v": 7
-    },
-    {
-     "date": "25/11",
-     "opp": "SA",
-     "home": 1,
-     "min": 36,
-     "v": 7
-    },
-    {
-     "date": "27/11",
-     "opp": "GS",
-     "home": 1,
-     "min": 37,
-     "v": 7
-    },
-    {
-     "date": "29/11",
-     "opp": "NO",
-     "home": 1,
-     "min": 15,
-     "v": 0
-    },
-    {
-     "date": "01/12",
-     "opp": "MIN",
-     "home": 1,
-     "min": 35,
-     "v": 7
-    },
-    {
-     "date": "03/12",
-     "opp": "UTAH",
-     "home": 1,
-     "min": 33,
-     "v": 10
-    },
-    {
-     "date": "05/12",
-     "opp": "MEM",
-     "home": 1,
-     "min": 39,
-     "v": 5
-    },
-    {
-     "date": "10/12",
-     "opp": "DAL",
-     "home": 0,
-     "min": 33,
-     "v": 4
-    },
-    {
-     "date": "12/12",
-     "opp": "ATL",
-     "home": 1,
-     "min": 35,
-     "v": 11
-    }
-   ],
-   "avg5": 7.4,
-   "min5": 35.0,
-   "proj_min": 34.2,
-   "opp_factor": 1.057,
-   "b2b": false,
-   "key_out": [],
-   "starter_share": 1.0,
-   "sin_compa": null,
-   "companeros_duda": [
-    "Toumani Camara"
-   ],
-   "odds_mkt": 1.75,
-   "odds_src": "exacta",
-   "odds_book": 1.75,
+   "odds_book": 2.01,
    "matchup": "DEN @ POR"
   },
   {
@@ -7798,10 +7834,7 @@
    "rS": 0.4783,
    "p_emp": 0.5333,
    "p_model": 0.5159,
-   "prob": 0.5169,
-   "prob_model": 0.4978,
-   "prob_mkt": 0.5311,
-   "desacuerdo": -0.0333,
+   "prob": 0.4978,
    "last10_games": [
     {
      "date": "21/11",
@@ -7885,9 +7918,11 @@
    "companeros_duda": [
     "Toumani Camara"
    ],
-   "odds_mkt": 1.76,
-   "odds_src": "exacta",
-   "odds_book": 1.76,
+   "odds_mkt": null,
+   "odds_src": null,
+   "prob_model": 0.4978,
+   "prob_mkt": null,
+   "odds_book": 1.81,
    "matchup": "DEN @ POR"
   },
   {
@@ -7932,7 +7967,9 @@
     false,
     true
    ],
-   "flags": [],
+   "flags": [
+    "Compañero clave en duda: Evan Mobley"
+   ],
    "h10": 6,
    "n10": 10,
    "r10": 0.6,
@@ -7941,10 +7978,10 @@
    "rS": 0.4783,
    "p_emp": 0.5258,
    "p_model": 0.4573,
-   "prob": 0.4332,
+   "prob": 0.4581,
    "prob_model": 0.447,
-   "prob_mkt": 0.439,
-   "desacuerdo": 0.008,
+   "prob_mkt": 0.4702,
+   "desacuerdo": -0.0231,
    "last10_games": [
     {
      "date": "16/11",
@@ -8025,10 +8062,156 @@
    "key_out": [],
    "starter_share": 1.0,
    "sin_compa": null,
-   "companeros_duda": [],
-   "odds_mkt": 2.1,
+   "companeros_duda": [
+    "Evan Mobley"
+   ],
+   "odds_mkt": 1.97,
    "odds_src": "exacta",
-   "odds_book": 2.1,
+   "odds_book": 1.97,
+   "matchup": "SA @ CLE"
+  },
+  {
+   "tier": "alto",
+   "game_id": "401910115",
+   "player_id": "4576087",
+   "player": "Peyton Watson",
+   "team": "CLE",
+   "team_id": "5",
+   "opp": "SA",
+   "pos": "G",
+   "stat": "AST1Q",
+   "stat_name": "Asistencias 1er cuarto",
+   "direction": "over",
+   "line": 1,
+   "label": "1+",
+   "avg10": 0.6,
+   "avgS": 0.7,
+   "proj": 0.6,
+   "min10": 27.4,
+   "last10": [
+    0,
+    1,
+    2,
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "last10_hit": [
+    false,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    false,
+    false,
+    false
+   ],
+   "flags": [
+    "Compañero clave en duda: Evan Mobley"
+   ],
+   "h10": 5,
+   "n10": 10,
+   "r10": 0.5,
+   "hS": 10,
+   "nS": 21,
+   "rS": 0.4762,
+   "p_emp": 0.458,
+   "p_model": 0.4444,
+   "prob": 0.497,
+   "last10_games": [
+    {
+     "date": "16/11",
+     "opp": "CHI",
+     "home": 1,
+     "min": 22,
+     "v": 0
+    },
+    {
+     "date": "20/11",
+     "opp": "IND",
+     "home": 1,
+     "min": 29,
+     "v": 1
+    },
+    {
+     "date": "23/11",
+     "opp": "CHI",
+     "home": 0,
+     "min": 29,
+     "v": 2
+    },
+    {
+     "date": "25/11",
+     "opp": "NY",
+     "home": 0,
+     "min": 27,
+     "v": 1
+    },
+    {
+     "date": "29/11",
+     "opp": "MIA",
+     "home": 1,
+     "min": 27,
+     "v": 1
+    },
+    {
+     "date": "01/12",
+     "opp": "IND",
+     "home": 1,
+     "min": 28,
+     "v": 0
+    },
+    {
+     "date": "03/12",
+     "opp": "CHI",
+     "home": 0,
+     "min": 28,
+     "v": 1
+    },
+    {
+     "date": "06/12",
+     "opp": "ORL",
+     "home": 1,
+     "min": 31,
+     "v": 0
+    },
+    {
+     "date": "10/12",
+     "opp": "MIA",
+     "home": 0,
+     "min": 22,
+     "v": 0
+    },
+    {
+     "date": "12/12",
+     "opp": "GS",
+     "home": 1,
+     "min": 31,
+     "v": 0
+    }
+   ],
+   "avg5": 0.2,
+   "min5": 28.0,
+   "proj_min": 27.8,
+   "opp_factor": 1.012,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 0.9,
+   "sin_compa": null,
+   "companeros_duda": [
+    "Evan Mobley"
+   ],
+   "odds_mkt": null,
+   "odds_src": null,
+   "prob_model": 0.497,
+   "prob_mkt": null,
+   "odds_book": 1.81,
    "matchup": "SA @ CLE"
   },
   {
@@ -8074,7 +8257,8 @@
     true
    ],
    "flags": [
-    "No jugó el último partido"
+    "No jugó el último partido",
+    "Compañero clave en duda: Evan Mobley"
    ],
    "h10": 5,
    "n10": 10,
@@ -8165,7 +8349,9 @@
    "key_out": [],
    "starter_share": 0.6,
    "sin_compa": null,
-   "companeros_duda": [],
+   "companeros_duda": [
+    "Evan Mobley"
+   ],
    "odds_mkt": null,
    "odds_src": null,
    "prob_model": 0.4726,
@@ -8313,6 +8499,149 @@
    "odds_src": "exacta",
    "odds_book": 2.03,
    "matchup": "DEN @ POR"
+  },
+  {
+   "tier": "alto",
+   "game_id": "401910116",
+   "player_id": "4431736",
+   "player": "Toumani Camara",
+   "team": "POR",
+   "team_id": "22",
+   "opp": "DEN",
+   "pos": "F",
+   "stat": "REB",
+   "stat_name": "Rebotes",
+   "direction": "over",
+   "line": 5,
+   "label": "5+",
+   "avg10": 5.3,
+   "avgS": 4.3,
+   "proj": 5.0,
+   "min10": 33.7,
+   "last10": [
+    5,
+    5,
+    4,
+    8,
+    5,
+    4,
+    8,
+    6,
+    4,
+    4
+   ],
+   "last10_hit": [
+    true,
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    true,
+    false,
+    false
+   ],
+   "flags": [
+    "Dudoso: Day-To-Day"
+   ],
+   "h10": 6,
+   "n10": 10,
+   "r10": 0.6,
+   "hS": 11,
+   "nS": 25,
+   "rS": 0.44,
+   "p_emp": 0.4904,
+   "p_model": 0.5332,
+   "prob": 0.5211,
+   "prob_model": 0.4921,
+   "prob_mkt": 0.5377,
+   "desacuerdo": -0.0456,
+   "last10_games": [
+    {
+     "date": "21/11",
+     "opp": "NY",
+     "home": 0,
+     "min": 35,
+     "v": 5
+    },
+    {
+     "date": "23/11",
+     "opp": "PHI",
+     "home": 0,
+     "min": 29,
+     "v": 5
+    },
+    {
+     "date": "25/11",
+     "opp": "SA",
+     "home": 1,
+     "min": 31,
+     "v": 4
+    },
+    {
+     "date": "27/11",
+     "opp": "GS",
+     "home": 1,
+     "min": 31,
+     "v": 8
+    },
+    {
+     "date": "29/11",
+     "opp": "NO",
+     "home": 1,
+     "min": 33,
+     "v": 5
+    },
+    {
+     "date": "01/12",
+     "opp": "MIN",
+     "home": 1,
+     "min": 38,
+     "v": 4
+    },
+    {
+     "date": "03/12",
+     "opp": "UTAH",
+     "home": 1,
+     "min": 34,
+     "v": 8
+    },
+    {
+     "date": "05/12",
+     "opp": "MEM",
+     "home": 1,
+     "min": 37,
+     "v": 6
+    },
+    {
+     "date": "10/12",
+     "opp": "DAL",
+     "home": 0,
+     "min": 32,
+     "v": 4
+    },
+    {
+     "date": "12/12",
+     "opp": "ATL",
+     "home": 1,
+     "min": 37,
+     "v": 4
+    }
+   ],
+   "avg5": 5.2,
+   "min5": 35.6,
+   "proj_min": 34.8,
+   "opp_factor": 1.004,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 1.0,
+   "sin_compa": null,
+   "companeros_duda": [],
+   "odds_mkt": 1.74,
+   "odds_src": "exacta",
+   "odds_book": 1.74,
+   "matchup": "DEN @ POR"
   }
  ],
  "games": [
@@ -8330,11 +8659,11 @@
    "start_local": "16/12 02:00",
    "tier": "seguro",
    "market": "over",
-   "line": 199.5,
-   "prob": 0.9018,
-   "label": "Más de 199.5 puntos",
+   "line": 198.5,
+   "prob": 0.9044,
+   "label": "Más de 198.5 puntos",
    "odds": null,
-   "odds_est": 1.09
+   "odds_est": 1.08
   },
   {
    "game_id": "401910115",
@@ -8343,8 +8672,32 @@
    "tier": "seguro",
    "market": "under",
    "line": 251.5,
-   "prob": 0.902,
+   "prob": 0.9079,
    "label": "Menos de 251.5 puntos",
+   "odds": null,
+   "odds_est": 1.08
+  },
+  {
+   "game_id": "401910115",
+   "matchup": "SA @ CLE",
+   "start_local": "16/12 02:00",
+   "tier": "valor",
+   "market": "ganador",
+   "team_id": "24",
+   "label": "Gana SA",
+   "prob": 0.6931,
+   "odds": 1.45,
+   "odds_book": 1.45
+  },
+  {
+   "game_id": "401910116",
+   "matchup": "DEN @ POR",
+   "start_local": "16/12 05:00",
+   "tier": "seguro",
+   "market": "over",
+   "line": 207.5,
+   "prob": 0.903,
+   "label": "Más de 207.5 puntos",
    "odds": null,
    "odds_est": 1.09
   },
@@ -8353,24 +8706,12 @@
    "matchup": "DEN @ POR",
    "start_local": "16/12 05:00",
    "tier": "seguro",
-   "market": "over",
-   "line": 205.5,
-   "prob": 0.908,
-   "label": "Más de 205.5 puntos",
-   "odds": null,
-   "odds_est": 1.08
-  },
-  {
-   "game_id": "401910116",
-   "matchup": "DEN @ POR",
-   "start_local": "16/12 05:00",
-   "tier": "seguro",
    "market": "under",
-   "line": 258.5,
-   "prob": 0.9042,
-   "label": "Menos de 258.5 puntos",
+   "line": 259.5,
+   "prob": 0.9008,
+   "label": "Menos de 259.5 puntos",
    "odds": null,
-   "odds_est": 1.08
+   "odds_est": 1.09
   },
   {
    "game_id": "401910116",
