@@ -169,6 +169,28 @@
     "line": 10
    }
   ],
-  "nota": "Cambiado por ti: Avdija + Wembanyama en lugar de Braun 10+. Cuota real 2,03 · apuestas 50 € y apartas 10,72 €"
+  "nota": "Cambiado por ti: Avdija + Wembanyama en lugar de Braun 10+. Cuota real 2,03 · apuestas 50 € y apartas 10,72 €",
+  "saldo_tras": 10.72
+ },
+ "2026-12-16": {
+  "cuota": 1.696,
+  "apuesta": 5,
+  "label": "Doble: Dillon Brooks 20+ pts+reb+ast (1,45) + Julius Randle 25+ pts+reb+ast (1,16)",
+  "pick": {
+   "game_id": "401910119",
+   "player_id": "3155526",
+   "player": "Dillon Brooks",
+   "stat": "PRA",
+   "line": 20
+  },
+  "extra": [
+   {
+    "game_id": "401910122",
+    "player_id": "3064514",
+    "stat": "PRA",
+    "line": 25
+   }
+  ],
+  "nota": "Elegida por ti. Cuota real 1,69 · apuestas 5 € y apartas 5,72 € · ganancia potencial 8,48 € (ref. AQ3702143711W)"
  }
 }
