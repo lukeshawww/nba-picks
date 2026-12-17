@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "generated": "2026-12-17T15:40:05.056169-05:00",
+ "generated": "2026-12-17T16:30:26.214336-05:00",
  "props": [
   {
    "tier": "seguro",
@@ -143,151 +143,6 @@
    "odds_src": null,
    "prob_model": 0.9781,
    "prob_mkt": null,
-   "odds_book": 1.02,
-   "matchup": "ATL @ DEN"
-  },
-  {
-   "tier": "seguro",
-   "game_id": "401910132",
-   "player_id": "4278039",
-   "player": "Nickeil Alexander-Walker",
-   "team": "ATL",
-   "team_id": "1",
-   "opp": "DEN",
-   "pos": "G",
-   "stat": "PRA",
-   "stat_name": "Pts+Reb+Ast",
-   "direction": "over",
-   "line": 15,
-   "label": "15+",
-   "avg10": 24.4,
-   "avgS": 26.4,
-   "proj": 26.6,
-   "min10": 31.4,
-   "last10": [
-    24,
-    30,
-    27,
-    23,
-    22,
-    14,
-    26,
-    30,
-    29,
-    19
-   ],
-   "last10_hit": [
-    true,
-    true,
-    true,
-    true,
-    true,
-    false,
-    true,
-    true,
-    true,
-    true
-   ],
-   "flags": [
-    "Sin Jalen Johnson"
-   ],
-   "h10": 9,
-   "n10": 10,
-   "r10": 0.9,
-   "hS": 24,
-   "nS": 25,
-   "rS": 0.96,
-   "p_emp": 0.8851,
-   "p_model": 0.9451,
-   "prob": 0.9742,
-   "prob_model": 0.9632,
-   "prob_mkt": 0.9773,
-   "desacuerdo": -0.0141,
-   "last10_games": [
-    {
-     "date": "20/11",
-     "opp": "CHA",
-     "home": 1,
-     "min": 32,
-     "v": 24
-    },
-    {
-     "date": "22/11",
-     "opp": "DET",
-     "home": 1,
-     "min": 28,
-     "v": 30
-    },
-    {
-     "date": "27/11",
-     "opp": "BOS",
-     "home": 0,
-     "min": 32,
-     "v": 27
-    },
-    {
-     "date": "29/11",
-     "opp": "NY",
-     "home": 0,
-     "min": 27,
-     "v": 23
-    },
-    {
-     "date": "01/12",
-     "opp": "MIA",
-     "home": 0,
-     "min": 31,
-     "v": 22
-    },
-    {
-     "date": "02/12",
-     "opp": "IND",
-     "home": 1,
-     "min": 32,
-     "v": 14
-    },
-    {
-     "date": "04/12",
-     "opp": "PHI",
-     "home": 1,
-     "min": 31,
-     "v": 26
-    },
-    {
-     "date": "08/12",
-     "opp": "BOS",
-     "home": 1,
-     "min": 36,
-     "v": 30
-    },
-    {
-     "date": "12/12",
-     "opp": "POR",
-     "home": 0,
-     "min": 34,
-     "v": 29
-    },
-    {
-     "date": "14/12",
-     "opp": "PHX",
-     "home": 0,
-     "min": 31,
-     "v": 19
-    }
-   ],
-   "avg5": 23.6,
-   "min5": 32.8,
-   "proj_min": 32.2,
-   "opp_factor": 1.017,
-   "b2b": false,
-   "key_out": [
-    "Jalen Johnson"
-   ],
-   "starter_share": 1.0,
-   "sin_compa": null,
-   "companeros_duda": [],
-   "odds_mkt": 1.02,
-   "odds_src": "exacta",
    "odds_book": 1.02,
    "matchup": "ATL @ DEN"
   },
@@ -1185,6 +1040,150 @@
   },
   {
    "tier": "seguro",
+   "game_id": "401910132",
+   "player_id": "4278039",
+   "player": "Nickeil Alexander-Walker",
+   "team": "ATL",
+   "team_id": "1",
+   "opp": "DEN",
+   "pos": "G",
+   "stat": "PRA",
+   "stat_name": "Pts+Reb+Ast",
+   "direction": "over",
+   "line": 15,
+   "label": "15+",
+   "avg10": 24.4,
+   "avgS": 26.4,
+   "proj": 26.6,
+   "min10": 31.4,
+   "last10": [
+    24,
+    30,
+    27,
+    23,
+    22,
+    14,
+    26,
+    30,
+    29,
+    19
+   ],
+   "last10_hit": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    true
+   ],
+   "flags": [
+    "Sin Jalen Johnson"
+   ],
+   "h10": 9,
+   "n10": 10,
+   "r10": 0.9,
+   "hS": 24,
+   "nS": 25,
+   "rS": 0.96,
+   "p_emp": 0.8851,
+   "p_model": 0.9451,
+   "prob": 0.9632,
+   "last10_games": [
+    {
+     "date": "20/11",
+     "opp": "CHA",
+     "home": 1,
+     "min": 32,
+     "v": 24
+    },
+    {
+     "date": "22/11",
+     "opp": "DET",
+     "home": 1,
+     "min": 28,
+     "v": 30
+    },
+    {
+     "date": "27/11",
+     "opp": "BOS",
+     "home": 0,
+     "min": 32,
+     "v": 27
+    },
+    {
+     "date": "29/11",
+     "opp": "NY",
+     "home": 0,
+     "min": 27,
+     "v": 23
+    },
+    {
+     "date": "01/12",
+     "opp": "MIA",
+     "home": 0,
+     "min": 31,
+     "v": 22
+    },
+    {
+     "date": "02/12",
+     "opp": "IND",
+     "home": 1,
+     "min": 32,
+     "v": 14
+    },
+    {
+     "date": "04/12",
+     "opp": "PHI",
+     "home": 1,
+     "min": 31,
+     "v": 26
+    },
+    {
+     "date": "08/12",
+     "opp": "BOS",
+     "home": 1,
+     "min": 36,
+     "v": 30
+    },
+    {
+     "date": "12/12",
+     "opp": "POR",
+     "home": 0,
+     "min": 34,
+     "v": 29
+    },
+    {
+     "date": "14/12",
+     "opp": "PHX",
+     "home": 0,
+     "min": 31,
+     "v": 19
+    }
+   ],
+   "avg5": 23.6,
+   "min5": 32.8,
+   "proj_min": 32.2,
+   "opp_factor": 1.017,
+   "b2b": false,
+   "key_out": [
+    "Jalen Johnson"
+   ],
+   "starter_share": 1.0,
+   "sin_compa": null,
+   "companeros_duda": [],
+   "odds_mkt": null,
+   "odds_src": null,
+   "prob_model": 0.9632,
+   "prob_mkt": null,
+   "odds_book": 1.03,
+   "matchup": "ATL @ DEN"
+  },
+  {
+   "tier": "seguro",
    "game_id": "401910130",
    "player_id": "4683021",
    "player": "Deni Avdija",
@@ -1611,158 +1610,6 @@
    "odds_src": "exacta",
    "odds_book": 1.03,
    "matchup": "POR @ IND"
-  },
-  {
-   "tier": "seguro",
-   "game_id": "401910131",
-   "player_id": "4431678",
-   "player": "Tyrese Maxey",
-   "team": "PHI",
-   "team_id": "20",
-   "opp": "DAL",
-   "pos": "G",
-   "stat": "PRA",
-   "stat_name": "Pts+Reb+Ast",
-   "direction": "over",
-   "line": 20,
-   "label": "20+",
-   "avg10": 29.7,
-   "avgS": 32.9,
-   "proj": 29.5,
-   "min10": 33.6,
-   "last10": [
-    29,
-    40,
-    21,
-    26,
-    35,
-    44,
-    23,
-    27,
-    32,
-    20
-   ],
-   "last10_hit": [
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true
-   ],
-   "flags": [],
-   "h10": 10,
-   "n10": 10,
-   "r10": 1.0,
-   "hS": 26,
-   "nS": 26,
-   "rS": 1.0,
-   "p_emp": 0.9369,
-   "p_model": 0.8872,
-   "prob": 0.9584,
-   "prob_model": 0.9175,
-   "prob_mkt": 0.9663,
-   "desacuerdo": -0.0488,
-   "last10_games": [
-    {
-     "date": "23/11",
-     "opp": "POR",
-     "home": 1,
-     "min": 35,
-     "v": 29
-    },
-    {
-     "date": "25/11",
-     "opp": "MIA",
-     "home": 1,
-     "min": 37,
-     "v": 40
-    },
-    {
-     "date": "27/11",
-     "opp": "IND",
-     "home": 0,
-     "min": 29,
-     "v": 21
-    },
-    {
-     "date": "28/11",
-     "opp": "HOU",
-     "home": 0,
-     "min": 26,
-     "v": 26
-    },
-    {
-     "date": "01/12",
-     "opp": "MEM",
-     "home": 1,
-     "min": 38,
-     "v": 35
-    },
-    {
-     "date": "02/12",
-     "opp": "DEN",
-     "home": 1,
-     "min": 33,
-     "v": 44
-    },
-    {
-     "date": "04/12",
-     "opp": "ATL",
-     "home": 0,
-     "min": 40,
-     "v": 23
-    },
-    {
-     "date": "10/12",
-     "opp": "DET",
-     "home": 1,
-     "min": 33,
-     "v": 27
-    },
-    {
-     "date": "12/12",
-     "opp": "ORL",
-     "home": 1,
-     "min": 34,
-     "v": 32
-    },
-    {
-     "date": "14/12",
-     "opp": "ORL",
-     "home": 0,
-     "min": 31,
-     "v": 20
-    }
-   ],
-   "avg5": 29.2,
-   "min5": 34.2,
-   "proj_min": 33.4,
-   "opp_factor": 1.0,
-   "b2b": false,
-   "key_out": [],
-   "starter_share": 1.0,
-   "sin_compa": {
-    "quien": [
-     "Dean Wade",
-     "Jaylen Brown"
-    ],
-    "n_sin": 9,
-    "media_sin": 28.1,
-    "n_con": 17,
-    "media_con": 35.5,
-    "min_sin": 33.3,
-    "min_con": 36.1
-   },
-   "companeros_duda": [],
-   "odds_mkt": 1.03,
-   "odds_src": "exacta",
-   "odds_book": 1.03,
-   "matchup": "DAL @ PHI"
   },
   {
    "tier": "seguro",
@@ -2348,162 +2195,6 @@
   },
   {
    "tier": "seguro",
-   "game_id": "401910130",
-   "player_id": "4396909",
-   "player": "Aaron Nesmith",
-   "team": "IND",
-   "team_id": "11",
-   "opp": "POR",
-   "pos": "G",
-   "stat": "PRA",
-   "stat_name": "Pts+Reb+Ast",
-   "direction": "over",
-   "line": 10,
-   "label": "10+",
-   "avg10": 20.6,
-   "avgS": 18.1,
-   "proj": 18.5,
-   "min10": 30.6,
-   "last10": [
-    19,
-    13,
-    10,
-    29,
-    12,
-    23,
-    23,
-    20,
-    41,
-    16
-   ],
-   "last10_hit": [
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true
-   ],
-   "flags": [
-    "2º partido seguido (back-to-back)",
-    "Sin Tyrese Haliburton"
-   ],
-   "h10": 10,
-   "n10": 10,
-   "r10": 1.0,
-   "hS": 21,
-   "nS": 23,
-   "rS": 0.913,
-   "p_emp": 0.8653,
-   "p_model": 0.8495,
-   "prob": 0.953,
-   "prob_model": 0.8547,
-   "prob_mkt": 0.9663,
-   "desacuerdo": -0.1116,
-   "last10_games": [
-    {
-     "date": "20/11",
-     "opp": "CLE",
-     "home": 0,
-     "min": 29,
-     "v": 19
-    },
-    {
-     "date": "22/11",
-     "opp": "NY",
-     "home": 0,
-     "min": 32,
-     "v": 13
-    },
-    {
-     "date": "27/11",
-     "opp": "PHI",
-     "home": 1,
-     "min": 24,
-     "v": 10
-    },
-    {
-     "date": "28/11",
-     "opp": "CHI",
-     "home": 0,
-     "min": 35,
-     "v": 29
-    },
-    {
-     "date": "01/12",
-     "opp": "CLE",
-     "home": 0,
-     "min": 34,
-     "v": 12
-    },
-    {
-     "date": "02/12",
-     "opp": "ATL",
-     "home": 0,
-     "min": 32,
-     "v": 23
-    },
-    {
-     "date": "07/12",
-     "opp": "MIA",
-     "home": 1,
-     "min": 30,
-     "v": 23
-    },
-    {
-     "date": "10/12",
-     "opp": "WSH",
-     "home": 0,
-     "min": 33,
-     "v": 20
-    },
-    {
-     "date": "13/12",
-     "opp": "DET",
-     "home": 1,
-     "min": 34,
-     "v": 41
-    },
-    {
-     "date": "16/12",
-     "opp": "GS",
-     "home": 1,
-     "min": 23,
-     "v": 16
-    }
-   ],
-   "avg5": 24.6,
-   "min5": 30.4,
-   "proj_min": 29.6,
-   "opp_factor": 0.985,
-   "b2b": true,
-   "key_out": [
-    "Tyrese Haliburton"
-   ],
-   "starter_share": 1.0,
-   "sin_compa": {
-    "quien": [
-     "Tyrese Haliburton"
-    ],
-    "n_sin": 16,
-    "media_sin": 18.8,
-    "n_con": 7,
-    "media_con": 16.4,
-    "min_sin": 29.7,
-    "min_con": 25.7
-   },
-   "companeros_duda": [],
-   "odds_mkt": 1.03,
-   "odds_src": "exacta",
-   "odds_book": 1.03,
-   "matchup": "POR @ IND"
-  },
-  {
-   "tier": "seguro",
    "game_id": "401910132",
    "player_id": "3112335",
    "player": "Nikola Jokic",
@@ -2645,6 +2336,162 @@
    "prob_mkt": null,
    "odds_book": 1.04,
    "matchup": "ATL @ DEN"
+  },
+  {
+   "tier": "seguro",
+   "game_id": "401910130",
+   "player_id": "3149673",
+   "player": "Pascal Siakam",
+   "team": "IND",
+   "team_id": "11",
+   "opp": "POR",
+   "pos": "F",
+   "stat": "PA",
+   "stat_name": "Pts+Ast",
+   "direction": "over",
+   "line": 15,
+   "label": "15+",
+   "avg10": 23.7,
+   "avgS": 25.6,
+   "proj": 22.9,
+   "min10": 29.5,
+   "last10": [
+    26,
+    25,
+    13,
+    18,
+    42,
+    26,
+    26,
+    23,
+    22,
+    16
+   ],
+   "last10_hit": [
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "flags": [
+    "2º partido seguido (back-to-back)",
+    "Sin Tyrese Haliburton"
+   ],
+   "h10": 9,
+   "n10": 10,
+   "r10": 0.9,
+   "hS": 24,
+   "nS": 25,
+   "rS": 0.96,
+   "p_emp": 0.8932,
+   "p_model": 0.8727,
+   "prob": 0.9464,
+   "prob_model": 0.9028,
+   "prob_mkt": 0.9556,
+   "desacuerdo": -0.0528,
+   "last10_games": [
+    {
+     "date": "22/11",
+     "opp": "NY",
+     "home": 0,
+     "min": 33,
+     "v": 26
+    },
+    {
+     "date": "23/11",
+     "opp": "OKC",
+     "home": 1,
+     "min": 35,
+     "v": 25
+    },
+    {
+     "date": "27/11",
+     "opp": "PHI",
+     "home": 1,
+     "min": 25,
+     "v": 13
+    },
+    {
+     "date": "28/11",
+     "opp": "CHI",
+     "home": 0,
+     "min": 30,
+     "v": 18
+    },
+    {
+     "date": "01/12",
+     "opp": "CLE",
+     "home": 0,
+     "min": 33,
+     "v": 42
+    },
+    {
+     "date": "02/12",
+     "opp": "ATL",
+     "home": 0,
+     "min": 33,
+     "v": 26
+    },
+    {
+     "date": "07/12",
+     "opp": "MIA",
+     "home": 1,
+     "min": 25,
+     "v": 26
+    },
+    {
+     "date": "10/12",
+     "opp": "WSH",
+     "home": 0,
+     "min": 28,
+     "v": 23
+    },
+    {
+     "date": "13/12",
+     "opp": "DET",
+     "home": 1,
+     "min": 30,
+     "v": 22
+    },
+    {
+     "date": "16/12",
+     "opp": "GS",
+     "home": 1,
+     "min": 23,
+     "v": 16
+    }
+   ],
+   "avg5": 22.6,
+   "min5": 27.8,
+   "proj_min": 27.6,
+   "opp_factor": 0.982,
+   "b2b": true,
+   "key_out": [
+    "Tyrese Haliburton"
+   ],
+   "starter_share": 1.0,
+   "sin_compa": {
+    "quien": [
+     "Tyrese Haliburton"
+    ],
+    "n_sin": 17,
+    "media_sin": 24.8,
+    "n_con": 8,
+    "media_con": 27.1,
+    "min_sin": 31.9,
+    "min_con": 29.5
+   },
+   "companeros_duda": [],
+   "odds_mkt": 1.04,
+   "odds_src": "exacta",
+   "odds_book": 1.04,
+   "matchup": "POR @ IND"
   },
   {
    "tier": "seguro",
@@ -2921,162 +2768,6 @@
    "key_out": [],
    "starter_share": 1.0,
    "sin_compa": null,
-   "companeros_duda": [],
-   "odds_mkt": 1.04,
-   "odds_src": "exacta",
-   "odds_book": 1.04,
-   "matchup": "POR @ IND"
-  },
-  {
-   "tier": "seguro",
-   "game_id": "401910130",
-   "player_id": "3133603",
-   "player": "Kelly Oubre Jr.",
-   "team": "IND",
-   "team_id": "11",
-   "opp": "POR",
-   "pos": "G",
-   "stat": "PRA",
-   "stat_name": "Pts+Reb+Ast",
-   "direction": "over",
-   "line": 10,
-   "label": "10+",
-   "avg10": 21.5,
-   "avgS": 18.3,
-   "proj": 19.1,
-   "min10": 29.0,
-   "last10": [
-    20,
-    26,
-    11,
-    23,
-    23,
-    19,
-    22,
-    21,
-    14,
-    36
-   ],
-   "last10_hit": [
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true
-   ],
-   "flags": [
-    "2º partido seguido (back-to-back)",
-    "Sin Tyrese Haliburton"
-   ],
-   "h10": 10,
-   "n10": 10,
-   "r10": 1.0,
-   "hS": 21,
-   "nS": 24,
-   "rS": 0.875,
-   "p_emp": 0.8736,
-   "p_model": 0.9097,
-   "prob": 0.9451,
-   "prob_model": 0.8916,
-   "prob_mkt": 0.9556,
-   "desacuerdo": -0.064,
-   "last10_games": [
-    {
-     "date": "22/11",
-     "opp": "NY",
-     "home": 0,
-     "min": 27,
-     "v": 20
-    },
-    {
-     "date": "23/11",
-     "opp": "OKC",
-     "home": 1,
-     "min": 28,
-     "v": 26
-    },
-    {
-     "date": "27/11",
-     "opp": "PHI",
-     "home": 1,
-     "min": 17,
-     "v": 11
-    },
-    {
-     "date": "28/11",
-     "opp": "CHI",
-     "home": 0,
-     "min": 37,
-     "v": 23
-    },
-    {
-     "date": "01/12",
-     "opp": "CLE",
-     "home": 0,
-     "min": 31,
-     "v": 23
-    },
-    {
-     "date": "02/12",
-     "opp": "ATL",
-     "home": 0,
-     "min": 24,
-     "v": 19
-    },
-    {
-     "date": "07/12",
-     "opp": "MIA",
-     "home": 1,
-     "min": 32,
-     "v": 22
-    },
-    {
-     "date": "10/12",
-     "opp": "WSH",
-     "home": 0,
-     "min": 33,
-     "v": 21
-    },
-    {
-     "date": "13/12",
-     "opp": "DET",
-     "home": 1,
-     "min": 31,
-     "v": 14
-    },
-    {
-     "date": "16/12",
-     "opp": "GS",
-     "home": 1,
-     "min": 30,
-     "v": 36
-    }
-   ],
-   "avg5": 22.4,
-   "min5": 30.0,
-   "proj_min": 28.7,
-   "opp_factor": 0.985,
-   "b2b": true,
-   "key_out": [
-    "Tyrese Haliburton"
-   ],
-   "starter_share": 0.4,
-   "sin_compa": {
-    "quien": [
-     "Tyrese Haliburton"
-    ],
-    "n_sin": 16,
-    "media_sin": 18.1,
-    "n_con": 8,
-    "media_con": 18.6,
-    "min_sin": 25.9,
-    "min_con": 27.1
-   },
    "companeros_duda": [],
    "odds_mkt": 1.04,
    "odds_src": "exacta",
@@ -4558,37 +4249,37 @@
   {
    "tier": "seguro",
    "game_id": "401910130",
-   "player_id": "3149673",
-   "player": "Pascal Siakam",
+   "player_id": "3133603",
+   "player": "Kelly Oubre Jr.",
    "team": "IND",
    "team_id": "11",
    "opp": "POR",
-   "pos": "F",
-   "stat": "PA",
-   "stat_name": "Pts+Ast",
+   "pos": "G",
+   "stat": "PRA",
+   "stat_name": "Pts+Reb+Ast",
    "direction": "over",
-   "line": 15,
-   "label": "15+",
-   "avg10": 23.7,
-   "avgS": 25.6,
-   "proj": 22.9,
-   "min10": 29.5,
+   "line": 10,
+   "label": "10+",
+   "avg10": 21.5,
+   "avgS": 18.3,
+   "proj": 19.1,
+   "min10": 29.0,
    "last10": [
+    20,
     26,
-    25,
-    13,
-    18,
-    42,
-    26,
-    26,
+    11,
     23,
+    23,
+    19,
     22,
-    16
+    21,
+    14,
+    36
    ],
    "last10_hit": [
     true,
     true,
-    false,
+    true,
     true,
     true,
     true,
@@ -4601,109 +4292,109 @@
     "2º partido seguido (back-to-back)",
     "Sin Tyrese Haliburton"
    ],
-   "h10": 9,
+   "h10": 10,
    "n10": 10,
-   "r10": 0.9,
-   "hS": 24,
-   "nS": 25,
-   "rS": 0.96,
-   "p_emp": 0.8932,
-   "p_model": 0.8727,
-   "prob": 0.9366,
-   "prob_model": 0.9028,
+   "r10": 1.0,
+   "hS": 21,
+   "nS": 24,
+   "rS": 0.875,
+   "p_emp": 0.8736,
+   "p_model": 0.9097,
+   "prob": 0.9351,
+   "prob_model": 0.8916,
    "prob_mkt": 0.9451,
-   "desacuerdo": -0.0423,
+   "desacuerdo": -0.0535,
    "last10_games": [
     {
      "date": "22/11",
      "opp": "NY",
      "home": 0,
-     "min": 33,
-     "v": 26
+     "min": 27,
+     "v": 20
     },
     {
      "date": "23/11",
      "opp": "OKC",
      "home": 1,
-     "min": 35,
-     "v": 25
+     "min": 28,
+     "v": 26
     },
     {
      "date": "27/11",
      "opp": "PHI",
      "home": 1,
-     "min": 25,
-     "v": 13
+     "min": 17,
+     "v": 11
     },
     {
      "date": "28/11",
      "opp": "CHI",
      "home": 0,
-     "min": 30,
-     "v": 18
+     "min": 37,
+     "v": 23
     },
     {
      "date": "01/12",
      "opp": "CLE",
      "home": 0,
-     "min": 33,
-     "v": 42
+     "min": 31,
+     "v": 23
     },
     {
      "date": "02/12",
      "opp": "ATL",
      "home": 0,
-     "min": 33,
-     "v": 26
+     "min": 24,
+     "v": 19
     },
     {
      "date": "07/12",
      "opp": "MIA",
      "home": 1,
-     "min": 25,
-     "v": 26
+     "min": 32,
+     "v": 22
     },
     {
      "date": "10/12",
      "opp": "WSH",
      "home": 0,
-     "min": 28,
-     "v": 23
+     "min": 33,
+     "v": 21
     },
     {
      "date": "13/12",
      "opp": "DET",
      "home": 1,
-     "min": 30,
-     "v": 22
+     "min": 31,
+     "v": 14
     },
     {
      "date": "16/12",
      "opp": "GS",
      "home": 1,
-     "min": 23,
-     "v": 16
+     "min": 30,
+     "v": 36
     }
    ],
-   "avg5": 22.6,
-   "min5": 27.8,
-   "proj_min": 27.6,
-   "opp_factor": 0.982,
+   "avg5": 22.4,
+   "min5": 30.0,
+   "proj_min": 28.7,
+   "opp_factor": 0.985,
    "b2b": true,
    "key_out": [
     "Tyrese Haliburton"
    ],
-   "starter_share": 1.0,
+   "starter_share": 0.4,
    "sin_compa": {
     "quien": [
      "Tyrese Haliburton"
     ],
-    "n_sin": 17,
-    "media_sin": 24.8,
+    "n_sin": 16,
+    "media_sin": 18.1,
     "n_con": 8,
-    "media_con": 27.1,
-    "min_sin": 31.9,
-    "min_con": 29.5
+    "media_con": 18.6,
+    "min_sin": 25.9,
+    "min_con": 27.1
    },
    "companeros_duda": [],
    "odds_mkt": 1.05,
@@ -5005,6 +4696,147 @@
   },
   {
    "tier": "seguro",
+   "game_id": "401910130",
+   "player_id": "5105565",
+   "player": "Donovan Clingan",
+   "team": "POR",
+   "team_id": "22",
+   "opp": "IND",
+   "pos": "C",
+   "stat": "REB",
+   "stat_name": "Rebotes",
+   "direction": "over",
+   "line": 7,
+   "label": "7+",
+   "avg10": 11.4,
+   "avgS": 11.1,
+   "proj": 11.7,
+   "min10": 29.6,
+   "last10": [
+    18,
+    8,
+    12,
+    13,
+    13,
+    14,
+    6,
+    10,
+    12,
+    8
+   ],
+   "last10_hit": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true
+   ],
+   "flags": [],
+   "h10": 9,
+   "n10": 10,
+   "r10": 0.9,
+   "hS": 24,
+   "nS": 26,
+   "rS": 0.9231,
+   "p_emp": 0.8602,
+   "p_model": 0.903,
+   "prob": 0.9293,
+   "prob_model": 0.9153,
+   "prob_mkt": 0.9348,
+   "desacuerdo": -0.0196,
+   "last10_games": [
+    {
+     "date": "23/11",
+     "opp": "PHI",
+     "home": 0,
+     "min": 29,
+     "v": 18
+    },
+    {
+     "date": "25/11",
+     "opp": "SA",
+     "home": 1,
+     "min": 21,
+     "v": 8
+    },
+    {
+     "date": "27/11",
+     "opp": "GS",
+     "home": 1,
+     "min": 31,
+     "v": 12
+    },
+    {
+     "date": "29/11",
+     "opp": "NO",
+     "home": 1,
+     "min": 36,
+     "v": 13
+    },
+    {
+     "date": "01/12",
+     "opp": "MIN",
+     "home": 1,
+     "min": 35,
+     "v": 13
+    },
+    {
+     "date": "03/12",
+     "opp": "UTAH",
+     "home": 1,
+     "min": 31,
+     "v": 14
+    },
+    {
+     "date": "05/12",
+     "opp": "MEM",
+     "home": 1,
+     "min": 28,
+     "v": 6
+    },
+    {
+     "date": "10/12",
+     "opp": "DAL",
+     "home": 0,
+     "min": 27,
+     "v": 10
+    },
+    {
+     "date": "12/12",
+     "opp": "ATL",
+     "home": 1,
+     "min": 31,
+     "v": 12
+    },
+    {
+     "date": "15/12",
+     "opp": "DEN",
+     "home": 1,
+     "min": 27,
+     "v": 8
+    }
+   ],
+   "avg5": 10.0,
+   "min5": 28.8,
+   "proj_min": 29.1,
+   "opp_factor": 1.016,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 1.0,
+   "sin_compa": null,
+   "companeros_duda": [],
+   "odds_mkt": 1.06,
+   "odds_src": "exacta",
+   "odds_book": 1.06,
+   "matchup": "POR @ IND"
+  },
+  {
+   "tier": "seguro",
    "game_id": "401910131",
    "player_id": "3059318",
    "player": "Joel Embiid",
@@ -5163,26 +4995,26 @@
    "team_id": "20",
    "opp": "DAL",
    "pos": "F",
-   "stat": "PA",
-   "stat_name": "Pts+Ast",
+   "stat": "PRA",
+   "stat_name": "Pts+Reb+Ast",
    "direction": "over",
-   "line": 15,
-   "label": "15+",
-   "avg10": 26.1,
-   "avgS": 24.0,
-   "proj": 24.3,
+   "line": 20,
+   "label": "20+",
+   "avg10": 31.7,
+   "avgS": 30.4,
+   "proj": 30.1,
    "min10": 32.6,
    "last10": [
-    28,
-    27,
-    26,
-    37,
-    27,
-    27,
+    31,
+    33,
     32,
-    16,
-    21,
-    20
+    47,
+    34,
+    34,
+    36,
+    24,
+    25,
+    21
    ],
    "last10_hit": [
     true,
@@ -5204,87 +5036,87 @@
    "nS": 21,
    "rS": 0.9524,
    "p_emp": 0.8986,
-   "p_model": 0.9211,
-   "prob": 0.9156,
-   "prob_model": 0.9288,
-   "prob_mkt": 0.915,
-   "desacuerdo": 0.0138,
+   "p_model": 0.9121,
+   "prob": 0.9214,
+   "prob_model": 0.9185,
+   "prob_mkt": 0.9248,
+   "desacuerdo": -0.0063,
    "last10_games": [
     {
      "date": "18/11",
      "opp": "ORL",
      "home": 0,
      "min": 31,
-     "v": 28
+     "v": 31
     },
     {
      "date": "21/11",
      "opp": "MIL",
      "home": 1,
      "min": 35,
-     "v": 27
+     "v": 33
     },
     {
      "date": "23/11",
      "opp": "POR",
      "home": 1,
      "min": 30,
-     "v": 26
+     "v": 32
     },
     {
      "date": "25/11",
      "opp": "MIA",
      "home": 1,
      "min": 35,
-     "v": 37
+     "v": 47
     },
     {
      "date": "27/11",
      "opp": "IND",
      "home": 0,
      "min": 27,
-     "v": 27
+     "v": 34
     },
     {
      "date": "01/12",
      "opp": "MEM",
      "home": 1,
      "min": 38,
-     "v": 27
+     "v": 34
     },
     {
      "date": "04/12",
      "opp": "ATL",
      "home": 0,
      "min": 36,
-     "v": 32
+     "v": 36
     },
     {
      "date": "10/12",
      "opp": "DET",
      "home": 1,
      "min": 32,
-     "v": 16
+     "v": 24
     },
     {
      "date": "12/12",
      "opp": "ORL",
      "home": 1,
      "min": 33,
-     "v": 21
+     "v": 25
     },
     {
      "date": "14/12",
      "opp": "ORL",
      "home": 0,
      "min": 29,
-     "v": 20
+     "v": 21
     }
    ],
-   "avg5": 23.2,
+   "avg5": 28.0,
    "min5": 33.6,
    "proj_min": 32.6,
-   "opp_factor": 0.999,
+   "opp_factor": 1.0,
    "b2b": false,
    "key_out": [],
    "starter_share": 1.0,
@@ -5294,16 +5126,167 @@
      "Jaylen Brown"
     ],
     "n_sin": 8,
-    "media_sin": 24.8,
+    "media_sin": 29.8,
     "n_con": 13,
-    "media_con": 23.5,
+    "media_con": 30.8,
     "min_sin": 32.6,
     "min_con": 32.5
    },
    "companeros_duda": [],
-   "odds_mkt": 1.08,
+   "odds_mkt": 1.07,
    "odds_src": "exacta",
-   "odds_book": 1.08,
+   "odds_book": 1.07,
+   "matchup": "DAL @ PHI"
+  },
+  {
+   "tier": "seguro",
+   "game_id": "401910131",
+   "player_id": "4431678",
+   "player": "Tyrese Maxey",
+   "team": "PHI",
+   "team_id": "20",
+   "opp": "DAL",
+   "pos": "G",
+   "stat": "PRA",
+   "stat_name": "Pts+Reb+Ast",
+   "direction": "over",
+   "line": 20,
+   "label": "20+",
+   "avg10": 29.7,
+   "avgS": 32.9,
+   "proj": 29.5,
+   "min10": 33.6,
+   "last10": [
+    29,
+    40,
+    21,
+    26,
+    35,
+    44,
+    23,
+    27,
+    32,
+    20
+   ],
+   "last10_hit": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "flags": [],
+   "h10": 10,
+   "n10": 10,
+   "r10": 1.0,
+   "hS": 26,
+   "nS": 26,
+   "rS": 1.0,
+   "p_emp": 0.9369,
+   "p_model": 0.8872,
+   "prob": 0.9175,
+   "last10_games": [
+    {
+     "date": "23/11",
+     "opp": "POR",
+     "home": 1,
+     "min": 35,
+     "v": 29
+    },
+    {
+     "date": "25/11",
+     "opp": "MIA",
+     "home": 1,
+     "min": 37,
+     "v": 40
+    },
+    {
+     "date": "27/11",
+     "opp": "IND",
+     "home": 0,
+     "min": 29,
+     "v": 21
+    },
+    {
+     "date": "28/11",
+     "opp": "HOU",
+     "home": 0,
+     "min": 26,
+     "v": 26
+    },
+    {
+     "date": "01/12",
+     "opp": "MEM",
+     "home": 1,
+     "min": 38,
+     "v": 35
+    },
+    {
+     "date": "02/12",
+     "opp": "DEN",
+     "home": 1,
+     "min": 33,
+     "v": 44
+    },
+    {
+     "date": "04/12",
+     "opp": "ATL",
+     "home": 0,
+     "min": 40,
+     "v": 23
+    },
+    {
+     "date": "10/12",
+     "opp": "DET",
+     "home": 1,
+     "min": 33,
+     "v": 27
+    },
+    {
+     "date": "12/12",
+     "opp": "ORL",
+     "home": 1,
+     "min": 34,
+     "v": 32
+    },
+    {
+     "date": "14/12",
+     "opp": "ORL",
+     "home": 0,
+     "min": 31,
+     "v": 20
+    }
+   ],
+   "avg5": 29.2,
+   "min5": 34.2,
+   "proj_min": 33.4,
+   "opp_factor": 1.0,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 1.0,
+   "sin_compa": {
+    "quien": [
+     "Dean Wade",
+     "Jaylen Brown"
+    ],
+    "n_sin": 9,
+    "media_sin": 28.1,
+    "n_con": 17,
+    "media_con": 35.5,
+    "min_sin": 33.3,
+    "min_con": 36.1
+   },
+   "companeros_duda": [],
+   "odds_mkt": null,
+   "odds_src": null,
+   "prob_model": 0.9175,
+   "prob_mkt": null,
+   "odds_book": 1.07,
    "matchup": "DAL @ PHI"
   },
   {
@@ -5502,10 +5485,10 @@
    "rS": 0.75,
    "p_emp": 0.7209,
    "p_model": 0.6842,
-   "prob": 0.6976,
+   "prob": 0.6884,
    "prob_model": 0.6993,
-   "prob_mkt": 0.7051,
-   "desacuerdo": -0.0058,
+   "prob_mkt": 0.6937,
+   "desacuerdo": 0.0056,
    "last10_games": [
     {
      "date": "23/11",
@@ -5587,9 +5570,9 @@
    "starter_share": 1.0,
    "sin_compa": null,
    "companeros_duda": [],
-   "odds_mkt": 1.36,
+   "odds_mkt": 1.38,
    "odds_src": "exacta",
-   "odds_book": 1.36,
+   "odds_book": 1.38,
    "matchup": "POR @ IND"
   },
   {
@@ -5645,10 +5628,10 @@
    "rS": 0.7391,
    "p_emp": 0.7359,
    "p_model": 0.7388,
-   "prob": 0.6832,
+   "prob": 0.692,
    "prob_model": 0.7165,
-   "prob_mkt": 0.6827,
-   "desacuerdo": 0.0337,
+   "prob_mkt": 0.6937,
+   "desacuerdo": 0.0227,
    "last10_games": [
     {
      "date": "20/11",
@@ -5732,9 +5715,9 @@
    "companeros_duda": [
     "Aaron Gordon"
    ],
-   "odds_mkt": 1.4,
+   "odds_mkt": 1.38,
    "odds_src": "exacta",
-   "odds_book": 1.4,
+   "odds_book": 1.38,
    "matchup": "ATL @ DEN"
   },
   {
@@ -6079,10 +6062,10 @@
    "rS": 0.7083,
    "p_emp": 0.7002,
    "p_model": 0.674,
-   "prob": 0.6416,
+   "prob": 0.6339,
    "prob_model": 0.655,
-   "prob_mkt": 0.6468,
-   "desacuerdo": 0.0082,
+   "prob_mkt": 0.6372,
+   "desacuerdo": 0.0178,
    "last10_games": [
     {
      "date": "23/11",
@@ -6164,9 +6147,9 @@
    "starter_share": 1.0,
    "sin_compa": null,
    "companeros_duda": [],
-   "odds_mkt": 1.47,
+   "odds_mkt": 1.49,
    "odds_src": "exacta",
-   "odds_book": 1.47,
+   "odds_book": 1.49,
    "matchup": "POR @ IND"
   },
   {
@@ -6505,10 +6488,10 @@
    "rS": 0.7,
    "p_emp": 0.684,
    "p_model": 0.6605,
-   "prob": 0.671,
+   "prob": 0.6667,
    "prob_model": 0.6785,
-   "prob_mkt": 0.6773,
-   "desacuerdo": 0.0011,
+   "prob_mkt": 0.6721,
+   "desacuerdo": 0.0064,
    "last10_games": [
     {
      "date": "12/11",
@@ -6601,9 +6584,9 @@
     "min_con": 31.5
    },
    "companeros_duda": [],
-   "odds_mkt": 1.41,
+   "odds_mkt": 1.42,
    "odds_src": "exacta",
-   "odds_book": 1.41,
+   "odds_book": 1.42,
    "matchup": "DAL @ PHI"
   },
   {
@@ -6659,10 +6642,10 @@
    "rS": 0.7083,
    "p_emp": 0.7064,
    "p_model": 0.6112,
-   "prob": 0.6364,
+   "prob": 0.6285,
    "prob_model": 0.6091,
-   "prob_mkt": 0.6517,
-   "desacuerdo": -0.0426,
+   "prob_mkt": 0.642,
+   "desacuerdo": -0.0329,
    "last10_games": [
     {
      "date": "22/11",
@@ -6746,9 +6729,9 @@
    "companeros_duda": [
     "Aaron Gordon"
    ],
-   "odds_mkt": 1.46,
+   "odds_mkt": 1.48,
    "odds_src": "exacta",
-   "odds_book": 1.46,
+   "odds_book": 1.48,
    "matchup": "ATL @ DEN"
   },
   {
@@ -7088,10 +7071,10 @@
    "rS": 0.68,
    "p_emp": 0.7033,
    "p_model": 0.7246,
-   "prob": 0.695,
+   "prob": 0.6997,
    "prob_model": 0.6858,
-   "prob_mkt": 0.7051,
-   "desacuerdo": -0.0193,
+   "prob_mkt": 0.7109,
+   "desacuerdo": -0.0251,
    "last10_games": [
     {
      "date": "20/11",
@@ -7175,9 +7158,9 @@
    "starter_share": 1.0,
    "sin_compa": null,
    "companeros_duda": [],
-   "odds_mkt": 1.36,
+   "odds_mkt": 1.35,
    "odds_src": "exacta",
-   "odds_book": 1.36,
+   "odds_book": 1.35,
    "matchup": "ATL @ DEN"
   },
   {
@@ -8649,26 +8632,26 @@
    "team_id": "7",
    "opp": "ATL",
    "pos": "G",
-   "stat": "AST",
-   "stat_name": "Asistencias",
+   "stat": "PA",
+   "stat_name": "Pts+Ast",
    "direction": "over",
-   "line": 3,
-   "label": "3+",
-   "avg10": 2.8,
-   "avgS": 2.6,
-   "proj": 2.6,
+   "line": 15,
+   "label": "15+",
+   "avg10": 16.6,
+   "avgS": 15.8,
+   "proj": 15.4,
    "min10": 32.0,
    "last10": [
-    3,
-    3,
-    4,
-    3,
-    4,
-    2,
-    2,
-    4,
-    2,
-    1
+    22,
+    24,
+    19,
+    23,
+    15,
+    9,
+    9,
+    14,
+    21,
+    10
    ],
    "last10_hit": [
     true,
@@ -8678,8 +8661,8 @@
     true,
     false,
     false,
-    true,
     false,
+    true,
     false
    ],
    "flags": [
@@ -8691,88 +8674,88 @@
    "hS": 13,
    "nS": 23,
    "rS": 0.5652,
-   "p_emp": 0.5532,
-   "p_model": 0.4556,
-   "prob": 0.4689,
-   "prob_model": 0.4803,
-   "prob_mkt": 0.4753,
-   "desacuerdo": 0.0049,
+   "p_emp": 0.5421,
+   "p_model": 0.4975,
+   "prob": 0.5417,
+   "prob_model": 0.54,
+   "prob_mkt": 0.5515,
+   "desacuerdo": -0.0115,
    "last10_games": [
     {
      "date": "20/11",
      "opp": "HOU",
      "home": 1,
      "min": 31,
-     "v": 3
+     "v": 22
     },
     {
      "date": "22/11",
      "opp": "CHI",
      "home": 0,
      "min": 38,
-     "v": 3
+     "v": 24
     },
     {
      "date": "24/11",
      "opp": "DAL",
      "home": 1,
      "min": 29,
-     "v": 4
+     "v": 19
     },
     {
      "date": "27/11",
      "opp": "UTAH",
      "home": 0,
      "min": 32,
-     "v": 3
+     "v": 23
     },
     {
      "date": "29/11",
      "opp": "TOR",
      "home": 0,
      "min": 31,
-     "v": 4
+     "v": 15
     },
     {
      "date": "02/12",
      "opp": "PHI",
      "home": 0,
      "min": 34,
-     "v": 2
+     "v": 9
     },
     {
      "date": "06/12",
      "opp": "SAC",
      "home": 1,
      "min": 34,
-     "v": 2
+     "v": 9
     },
     {
      "date": "10/12",
      "opp": "GS",
      "home": 0,
      "min": 30,
-     "v": 4
+     "v": 14
     },
     {
      "date": "12/12",
      "opp": "UTAH",
      "home": 0,
      "min": 29,
-     "v": 2
+     "v": 21
     },
     {
      "date": "15/12",
      "opp": "POR",
      "home": 0,
      "min": 32,
-     "v": 1
+     "v": 10
     }
    ],
-   "avg5": 2.2,
+   "avg5": 12.6,
    "min5": 31.8,
    "proj_min": 31.9,
-   "opp_factor": 1.014,
+   "opp_factor": 1.001,
    "b2b": false,
    "key_out": [],
    "starter_share": 1.0,
@@ -8780,9 +8763,9 @@
    "companeros_duda": [
     "Aaron Gordon"
    ],
-   "odds_mkt": 1.95,
+   "odds_mkt": 1.7,
    "odds_src": "exacta",
-   "odds_book": 1.95,
+   "odds_book": 1.7,
    "matchup": "ATL @ DEN"
   },
   {
@@ -8986,10 +8969,10 @@
    "rS": 0.5417,
    "p_emp": 0.615,
    "p_model": 0.5189,
-   "prob": 0.5061,
+   "prob": 0.5035,
    "prob_model": 0.444,
-   "prob_mkt": 0.5311,
-   "desacuerdo": -0.0871,
+   "prob_mkt": 0.5278,
+   "desacuerdo": -0.0839,
    "last10_games": [
     {
      "date": "21/11",
@@ -9074,9 +9057,9 @@
    "starter_share": 1.0,
    "sin_compa": null,
    "companeros_duda": [],
-   "odds_mkt": 1.76,
+   "odds_mkt": 1.77,
    "odds_src": "exacta",
-   "odds_book": 1.76,
+   "odds_book": 1.77,
    "matchup": "DAL @ PHI"
   },
   {
@@ -9676,6 +9659,162 @@
   {
    "tier": "alto",
    "game_id": "401910130",
+   "player_id": "4395712",
+   "player": "Andrew Nembhard",
+   "team": "IND",
+   "team_id": "11",
+   "opp": "POR",
+   "pos": "G",
+   "stat": "3PM",
+   "stat_name": "Triples",
+   "direction": "over",
+   "line": 2,
+   "label": "2+",
+   "avg10": 1.3,
+   "avgS": 1.9,
+   "proj": 1.8,
+   "min10": 31.8,
+   "last10": [
+    2,
+    2,
+    2,
+    0,
+    1,
+    2,
+    1,
+    0,
+    3,
+    0
+   ],
+   "last10_hit": [
+    true,
+    true,
+    true,
+    false,
+    false,
+    true,
+    false,
+    false,
+    true,
+    false
+   ],
+   "flags": [
+    "2º partido seguido (back-to-back)",
+    "Sin Tyrese Haliburton"
+   ],
+   "h10": 5,
+   "n10": 10,
+   "r10": 0.5,
+   "hS": 12,
+   "nS": 22,
+   "rS": 0.5455,
+   "p_emp": 0.5171,
+   "p_model": 0.5061,
+   "prob": 0.5361,
+   "prob_model": 0.5398,
+   "prob_mkt": 0.5445,
+   "desacuerdo": -0.0047,
+   "last10_games": [
+    {
+     "date": "22/11",
+     "opp": "NY",
+     "home": 0,
+     "min": 32,
+     "v": 2
+    },
+    {
+     "date": "23/11",
+     "opp": "OKC",
+     "home": 1,
+     "min": 38,
+     "v": 2
+    },
+    {
+     "date": "27/11",
+     "opp": "PHI",
+     "home": 1,
+     "min": 26,
+     "v": 2
+    },
+    {
+     "date": "28/11",
+     "opp": "CHI",
+     "home": 0,
+     "min": 38,
+     "v": 0
+    },
+    {
+     "date": "01/12",
+     "opp": "CLE",
+     "home": 0,
+     "min": 27,
+     "v": 1
+    },
+    {
+     "date": "02/12",
+     "opp": "ATL",
+     "home": 0,
+     "min": 35,
+     "v": 2
+    },
+    {
+     "date": "07/12",
+     "opp": "MIA",
+     "home": 1,
+     "min": 27,
+     "v": 1
+    },
+    {
+     "date": "10/12",
+     "opp": "WSH",
+     "home": 0,
+     "min": 28,
+     "v": 0
+    },
+    {
+     "date": "13/12",
+     "opp": "DET",
+     "home": 1,
+     "min": 38,
+     "v": 3
+    },
+    {
+     "date": "16/12",
+     "opp": "GS",
+     "home": 1,
+     "min": 29,
+     "v": 0
+    }
+   ],
+   "avg5": 1.2,
+   "min5": 31.4,
+   "proj_min": 30.6,
+   "opp_factor": 0.953,
+   "b2b": true,
+   "key_out": [
+    "Tyrese Haliburton"
+   ],
+   "starter_share": 1.0,
+   "sin_compa": {
+    "quien": [
+     "Tyrese Haliburton"
+    ],
+    "n_sin": 15,
+    "media_sin": 2.3,
+    "n_con": 7,
+    "media_con": 1.0,
+    "min_sin": 33.6,
+    "min_con": 29.6
+   },
+   "companeros_duda": [],
+   "odds_mkt": 1.72,
+   "odds_src": "exacta",
+   "odds_book": 1.72,
+   "matchup": "POR @ IND"
+  },
+  {
+   "tier": "alto",
+   "game_id": "401910130",
    "player_id": "4279888",
    "player": "Ja Morant",
    "team": "POR",
@@ -9865,10 +10004,10 @@
    "rS": 0.5385,
    "p_emp": 0.4909,
    "p_model": 0.5298,
-   "prob": 0.5261,
+   "prob": 0.5313,
    "prob_model": 0.5693,
-   "prob_mkt": 0.5246,
-   "desacuerdo": 0.0447,
+   "prob_mkt": 0.5311,
+   "desacuerdo": 0.0382,
    "last10_games": [
     {
      "date": "23/11",
@@ -9950,150 +10089,9 @@
    "starter_share": 1.0,
    "sin_compa": null,
    "companeros_duda": [],
-   "odds_mkt": 1.78,
+   "odds_mkt": 1.76,
    "odds_src": "exacta",
-   "odds_book": 1.78,
-   "matchup": "POR @ IND"
-  },
-  {
-   "tier": "alto",
-   "game_id": "401910130",
-   "player_id": "4683021",
-   "player": "Deni Avdija",
-   "team": "POR",
-   "team_id": "22",
-   "opp": "IND",
-   "pos": "F",
-   "stat": "PTS",
-   "stat_name": "Puntos",
-   "direction": "over",
-   "line": 25,
-   "label": "25+",
-   "avg10": 24.4,
-   "avgS": 24.1,
-   "proj": 25.3,
-   "min10": 33.0,
-   "last10": [
-    31,
-    33,
-    26,
-    7,
-    20,
-    27,
-    23,
-    27,
-    25,
-    25
-   ],
-   "last10_hit": [
-    true,
-    true,
-    true,
-    false,
-    false,
-    true,
-    false,
-    true,
-    true,
-    true
-   ],
-   "flags": [],
-   "h10": 7,
-   "n10": 10,
-   "r10": 0.7,
-   "hS": 12,
-   "nS": 24,
-   "rS": 0.5,
-   "p_emp": 0.5635,
-   "p_model": 0.5054,
-   "prob": 0.515,
-   "prob_model": 0.4747,
-   "prob_mkt": 0.5344,
-   "desacuerdo": -0.0597,
-   "last10_games": [
-    {
-     "date": "23/11",
-     "opp": "PHI",
-     "home": 0,
-     "min": 30,
-     "v": 31
-    },
-    {
-     "date": "25/11",
-     "opp": "SA",
-     "home": 1,
-     "min": 36,
-     "v": 33
-    },
-    {
-     "date": "27/11",
-     "opp": "GS",
-     "home": 1,
-     "min": 37,
-     "v": 26
-    },
-    {
-     "date": "29/11",
-     "opp": "NO",
-     "home": 1,
-     "min": 15,
-     "v": 7
-    },
-    {
-     "date": "01/12",
-     "opp": "MIN",
-     "home": 1,
-     "min": 35,
-     "v": 20
-    },
-    {
-     "date": "03/12",
-     "opp": "UTAH",
-     "home": 1,
-     "min": 33,
-     "v": 27
-    },
-    {
-     "date": "05/12",
-     "opp": "MEM",
-     "home": 1,
-     "min": 39,
-     "v": 23
-    },
-    {
-     "date": "10/12",
-     "opp": "DAL",
-     "home": 0,
-     "min": 33,
-     "v": 27
-    },
-    {
-     "date": "12/12",
-     "opp": "ATL",
-     "home": 1,
-     "min": 35,
-     "v": 25
-    },
-    {
-     "date": "15/12",
-     "opp": "DEN",
-     "home": 1,
-     "min": 37,
-     "v": 25
-    }
-   ],
-   "avg5": 25.4,
-   "min5": 35.4,
-   "proj_min": 34.4,
-   "opp_factor": 1.005,
-   "b2b": false,
-   "key_out": [],
-   "starter_share": 1.0,
-   "sin_compa": null,
-   "companeros_duda": [],
-   "odds_mkt": 1.75,
-   "odds_src": "exacta",
-   "odds_book": 1.75,
+   "odds_book": 1.76,
    "matchup": "POR @ IND"
   },
   {
@@ -10722,10 +10720,10 @@
    "rS": 0.5,
    "p_emp": 0.4866,
    "p_model": 0.3263,
-   "prob": 0.4108,
+   "prob": 0.4008,
    "prob_model": 0.3545,
-   "prob_mkt": 0.4345,
-   "desacuerdo": -0.0801,
+   "prob_mkt": 0.4218,
+   "desacuerdo": -0.0673,
    "last10_games": [
     {
      "date": "22/11",
@@ -10809,9 +10807,9 @@
    "companeros_duda": [
     "Aaron Gordon"
    ],
-   "odds_mkt": 2.12,
+   "odds_mkt": 2.18,
    "odds_src": "exacta",
-   "odds_book": 2.12,
+   "odds_book": 2.18,
    "matchup": "ATL @ DEN"
   },
   {
@@ -11012,10 +11010,10 @@
    "rS": 0.48,
    "p_emp": 0.5406,
    "p_model": 0.438,
-   "prob": 0.4809,
+   "prob": 0.4882,
    "prob_model": 0.4186,
-   "prob_mkt": 0.5061,
-   "desacuerdo": -0.0875,
+   "prob_mkt": 0.5152,
+   "desacuerdo": -0.0966,
    "last10_games": [
     {
      "date": "20/11",
@@ -11099,9 +11097,9 @@
    "starter_share": 1.0,
    "sin_compa": null,
    "companeros_duda": [],
-   "odds_mkt": 1.84,
+   "odds_mkt": 1.81,
    "odds_src": "exacta",
-   "odds_book": 1.84,
+   "odds_book": 1.81,
    "matchup": "ATL @ DEN"
   },
   {
@@ -11565,6 +11563,147 @@
   },
   {
    "tier": "alto",
+   "game_id": "401910130",
+   "player_id": "4683021",
+   "player": "Deni Avdija",
+   "team": "POR",
+   "team_id": "22",
+   "opp": "IND",
+   "pos": "F",
+   "stat": "AST",
+   "stat_name": "Asistencias",
+   "direction": "over",
+   "line": 7,
+   "label": "7+",
+   "avg10": 6.4,
+   "avgS": 6.2,
+   "proj": 6.4,
+   "min10": 33.0,
+   "last10": [
+    7,
+    7,
+    7,
+    0,
+    7,
+    10,
+    5,
+    4,
+    11,
+    6
+   ],
+   "last10_hit": [
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    false,
+    false,
+    true,
+    false
+   ],
+   "flags": [],
+   "h10": 6,
+   "n10": 10,
+   "r10": 0.6,
+   "hS": 11,
+   "nS": 24,
+   "rS": 0.4583,
+   "p_emp": 0.4692,
+   "p_model": 0.4305,
+   "prob": 0.5047,
+   "prob_model": 0.4498,
+   "prob_mkt": 0.5278,
+   "desacuerdo": -0.078,
+   "last10_games": [
+    {
+     "date": "23/11",
+     "opp": "PHI",
+     "home": 0,
+     "min": 30,
+     "v": 7
+    },
+    {
+     "date": "25/11",
+     "opp": "SA",
+     "home": 1,
+     "min": 36,
+     "v": 7
+    },
+    {
+     "date": "27/11",
+     "opp": "GS",
+     "home": 1,
+     "min": 37,
+     "v": 7
+    },
+    {
+     "date": "29/11",
+     "opp": "NO",
+     "home": 1,
+     "min": 15,
+     "v": 0
+    },
+    {
+     "date": "01/12",
+     "opp": "MIN",
+     "home": 1,
+     "min": 35,
+     "v": 7
+    },
+    {
+     "date": "03/12",
+     "opp": "UTAH",
+     "home": 1,
+     "min": 33,
+     "v": 10
+    },
+    {
+     "date": "05/12",
+     "opp": "MEM",
+     "home": 1,
+     "min": 39,
+     "v": 5
+    },
+    {
+     "date": "10/12",
+     "opp": "DAL",
+     "home": 0,
+     "min": 33,
+     "v": 4
+    },
+    {
+     "date": "12/12",
+     "opp": "ATL",
+     "home": 1,
+     "min": 35,
+     "v": 11
+    },
+    {
+     "date": "15/12",
+     "opp": "DEN",
+     "home": 1,
+     "min": 37,
+     "v": 6
+    }
+   ],
+   "avg5": 7.2,
+   "min5": 35.4,
+   "proj_min": 34.4,
+   "opp_factor": 0.996,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 1.0,
+   "sin_compa": null,
+   "companeros_duda": [],
+   "odds_mkt": 1.77,
+   "odds_src": "exacta",
+   "odds_book": 1.77,
+   "matchup": "POR @ IND"
+  },
+  {
+   "tier": "alto",
    "game_id": "401910132",
    "player_id": "3978",
    "player": "DeMar DeRozan",
@@ -11709,161 +11848,6 @@
   },
   {
    "tier": "alto",
-   "game_id": "401910130",
-   "player_id": "4395712",
-   "player": "Andrew Nembhard",
-   "team": "IND",
-   "team_id": "11",
-   "opp": "POR",
-   "pos": "G",
-   "stat": "REB1Q",
-   "stat_name": "Rebotes 1er cuarto",
-   "direction": "over",
-   "line": 1,
-   "label": "1+",
-   "avg10": 0.5,
-   "avgS": 0.5,
-   "proj": 0.6,
-   "min10": 31.8,
-   "last10": [
-    1,
-    0,
-    1,
-    0,
-    1,
-    0,
-    1,
-    0,
-    1,
-    0
-   ],
-   "last10_hit": [
-    true,
-    false,
-    true,
-    false,
-    true,
-    false,
-    true,
-    false,
-    true,
-    false
-   ],
-   "flags": [
-    "2º partido seguido (back-to-back)",
-    "Sin Tyrese Haliburton"
-   ],
-   "h10": 5,
-   "n10": 10,
-   "r10": 0.5,
-   "hS": 10,
-   "nS": 22,
-   "rS": 0.4545,
-   "p_emp": 0.4657,
-   "p_model": 0.4094,
-   "prob": 0.4178,
-   "last10_games": [
-    {
-     "date": "22/11",
-     "opp": "NY",
-     "home": 0,
-     "min": 32,
-     "v": 1
-    },
-    {
-     "date": "23/11",
-     "opp": "OKC",
-     "home": 1,
-     "min": 38,
-     "v": 0
-    },
-    {
-     "date": "27/11",
-     "opp": "PHI",
-     "home": 1,
-     "min": 26,
-     "v": 1
-    },
-    {
-     "date": "28/11",
-     "opp": "CHI",
-     "home": 0,
-     "min": 38,
-     "v": 0
-    },
-    {
-     "date": "01/12",
-     "opp": "CLE",
-     "home": 0,
-     "min": 27,
-     "v": 1
-    },
-    {
-     "date": "02/12",
-     "opp": "ATL",
-     "home": 0,
-     "min": 35,
-     "v": 0
-    },
-    {
-     "date": "07/12",
-     "opp": "MIA",
-     "home": 1,
-     "min": 27,
-     "v": 1
-    },
-    {
-     "date": "10/12",
-     "opp": "WSH",
-     "home": 0,
-     "min": 28,
-     "v": 0
-    },
-    {
-     "date": "13/12",
-     "opp": "DET",
-     "home": 1,
-     "min": 38,
-     "v": 1
-    },
-    {
-     "date": "16/12",
-     "opp": "GS",
-     "home": 1,
-     "min": 29,
-     "v": 0
-    }
-   ],
-   "avg5": 0.4,
-   "min5": 31.4,
-   "proj_min": 30.6,
-   "opp_factor": 0.997,
-   "b2b": true,
-   "key_out": [
-    "Tyrese Haliburton"
-   ],
-   "starter_share": 1.0,
-   "sin_compa": {
-    "quien": [
-     "Tyrese Haliburton"
-    ],
-    "n_sin": 15,
-    "media_sin": 0.6,
-    "n_con": 7,
-    "media_con": 0.4,
-    "min_sin": 33.6,
-    "min_con": 29.6
-   },
-   "companeros_duda": [],
-   "odds_mkt": null,
-   "odds_src": null,
-   "prob_model": 0.4178,
-   "prob_mkt": null,
-   "odds_book": 2.11,
-   "matchup": "POR @ IND"
-  },
-  {
-   "tier": "alto",
    "game_id": "401910131",
    "player_id": "3059318",
    "player": "Joel Embiid",
@@ -11913,10 +11897,10 @@
    "rS": 0.45,
    "p_emp": 0.4535,
    "p_model": 0.414,
-   "prob": 0.4613,
+   "prob": 0.4592,
    "prob_model": 0.4427,
-   "prob_mkt": 0.4753,
-   "desacuerdo": -0.0326,
+   "prob_mkt": 0.4727,
+   "desacuerdo": -0.03,
    "last10_games": [
     {
      "date": "12/11",
@@ -12009,9 +11993,9 @@
     "min_con": 31.5
    },
    "companeros_duda": [],
-   "odds_mkt": 1.95,
+   "odds_mkt": 1.96,
    "odds_src": "exacta",
-   "odds_book": 1.95,
+   "odds_book": 1.96,
    "matchup": "DAL @ PHI"
   },
   {
@@ -12213,10 +12197,10 @@
    "rS": 0.4348,
    "p_emp": 0.4364,
    "p_model": 0.324,
-   "prob": 0.3759,
+   "prob": 0.3717,
    "prob_model": 0.351,
-   "prob_mkt": 0.3911,
-   "desacuerdo": -0.0402,
+   "prob_mkt": 0.3858,
+   "desacuerdo": -0.0349,
    "last10_games": [
     {
      "date": "20/11",
@@ -12300,9 +12284,9 @@
    "companeros_duda": [
     "Aaron Gordon"
    ],
-   "odds_mkt": 2.34,
+   "odds_mkt": 2.37,
    "odds_src": "exacta",
-   "odds_book": 2.34,
+   "odds_book": 2.37,
    "matchup": "ATL @ DEN"
   },
   {
@@ -12502,10 +12486,10 @@
    "rS": 0.4286,
    "p_emp": 0.4598,
    "p_model": 0.4104,
-   "prob": 0.42,
+   "prob": 0.4182,
    "prob_model": 0.4156,
-   "prob_mkt": 0.4302,
-   "desacuerdo": -0.0146,
+   "prob_mkt": 0.4281,
+   "desacuerdo": -0.0124,
    "last10_games": [
     {
      "date": "22/11",
@@ -12589,9 +12573,9 @@
    "companeros_duda": [
     "Aaron Gordon"
    ],
-   "odds_mkt": 2.14,
+   "odds_mkt": 2.15,
    "odds_src": "exacta",
-   "odds_book": 2.14,
+   "odds_book": 2.15,
    "matchup": "ATL @ DEN"
   },
   {
@@ -12790,9 +12774,9 @@
    "market": "ganador",
    "team_id": "11",
    "label": "Gana IND",
-   "prob": 0.4623,
-   "odds": 2.13,
-   "odds_book": 2.13
+   "prob": 0.4685,
+   "odds": 2.09,
+   "odds_book": 2.09
   },
   {
    "game_id": "401910131",
