@@ -191,6 +191,28 @@
     "line": 25
    }
   ],
-  "nota": "Elegida por ti. Cuota real 1,69 · apuestas 5 € y apartas 5,72 € · ganancia potencial 8,48 € (ref. AQ3702143711W)"
+  "nota": "Elegida por ti. Cuota real 1,69 · apuestas 5 € y apartas 5,72 € · ganancia potencial 8,48 € (ref. AQ3702143711W)",
+  "saldo_tras": 14.21
+ },
+ "2026-12-17": {
+  "cuota": 1.65,
+  "apuesta": 8.48,
+  "label": "Doble: Cooper Flagg 7+ asistencias (1,44) + Deni Avdija 25+ pts+reb (1,14)",
+  "pick": {
+   "game_id": "401910131",
+   "player_id": "5041939",
+   "player": "Cooper Flagg",
+   "stat": "AST",
+   "line": 7
+  },
+  "extra": [
+   {
+    "game_id": "401910130",
+    "player_id": "4683021",
+    "stat": "PR",
+    "line": 25
+   }
+  ],
+  "nota": "Elegida por ti. Cuota real 1,65 · apuestas 8,48 € (lo ganado ayer) y dejas 5,73 € en el banco · ganancia potencial 13,99 €"
  }
 }
