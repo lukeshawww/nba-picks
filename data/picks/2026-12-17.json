@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "generated": "2026-12-17T15:39:21.128626-05:00",
+ "generated": "2026-12-17T15:40:05.056169-05:00",
  "props": [
   {
    "tier": "seguro",
@@ -13663,7 +13663,8 @@
   "cuota_justa": 7.249203931851912,
   "cuota_casa": 5.398511976,
   "alcanza_objetivo": false,
-  "objetivo": 6.0
+  "objetivo": 6.0,
+  "bloqueada": true
  },
  "reto": {
   "tipo": "jugador",
