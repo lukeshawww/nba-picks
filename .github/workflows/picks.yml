@@ -2,6 +2,9 @@ name: Picks NBA diarios
 
 on:
   schedule:
+    # RESPALDO: estas son las ejecuciones programadas de GitHub, que pueden llegar con horas de retraso.
+    # Las de verdad las lanza cron-job.org a la hora exacta (ver README). Si una ya se hizo, estas no
+    # cambian lo que está fijado (combinada y reto), y antes de las 17:00 nunca fijan nada.
     # Horas en UTC (Madrid = UTC+1 en invierno). Tres momentos al día, cada uno con un respaldo:
     # si GitHub retrasa o se salta la principal, el respaldo la hace; si no, el respaldo no hace nada.
     #
@@ -18,12 +21,14 @@ on:
     #  - Noche, 00:37 Madrid (respaldo 01:22): cuotas y lesiones para los partidos de madrugada.
     - cron: "37 23 * * *"
     - cron: "22 0 * * *"
-  workflow_dispatch:        # botón "Run workflow" para lanzarlo a mano
+  # Lanzamiento a mano ("Run workflow") o desde fuera, a la hora exacta, con cron-job.org
+  # (GitHub retrasa mucho sus ejecuciones programadas; ver README, "Horarios fiables").
+  workflow_dispatch:
     inputs:
       modo:
-        description: "normal = publica/actualiza la jornada · revision = solo corrige y liquida la banca"
+        description: "revision = corrige y liquida · tarde = publica y fija la combinada · noche = actualiza · normal = publica ya"
         type: choice
-        options: [normal, revision]
+        options: [normal, revision, tarde, noche]
         default: normal
 
 permissions:

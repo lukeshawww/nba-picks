@@ -38,6 +38,35 @@ Los picks de los partidos ya empezados no cambian, y la combinada no cambia una 
 
 > Si el repositorio pasa 60 días sin actividad, GitHub pausa las tareas programadas. Como el bot guarda datos cada día, eso no debería pasar.
 
+## Horarios fiables con cron-job.org (gratis)
+
+GitHub ejecuta las tareas programadas cuando puede, y a veces con horas de retraso. Para que el bot se lance a la hora exacta, un servicio externo gratuito le da la orden a GitHub.
+
+**1. Crea un token en GitHub** (solo puede lanzar este workflow):
+- Ve a GitHub → tu foto → **Settings** → **Developer settings** → **Personal access tokens** → **Fine-grained tokens** → **Generate new token**.
+- **Name:** `cron nba-picks`. **Expiration:** 1 año.
+- **Repository access:** *Only select repositories* → `lukeshawww/nba-picks`.
+- **Permissions** → *Repository permissions* → **Actions: Read and write**.
+- Pulsa *Generate token* y copia el token. No se lo pases a nadie, solo va en cron-job.org.
+
+**2. En [cron-job.org](https://cron-job.org)** crea una cuenta gratis y añade 4 cronjobs (*Create cronjob*) con estos datos comunes:
+- **URL:** `https://api.github.com/repos/lukeshawww/nba-picks/actions/workflows/picks.yml/dispatches`
+- **Advanced → Request method:** `POST`
+- **Advanced → Headers:**
+  - `Authorization`: `Bearer TU_TOKEN`
+  - `Accept`: `application/vnd.github+json`
+  - `X-GitHub-Api-Version`: `2022-11-28`
+- **Time zone:** `Europe/Madrid`
+
+| Cronjob | Horario | Request body |
+|---|---|---|
+| NBA revisión | Todos los días, 09:37 | `{"ref":"main","inputs":{"modo":"revision"}}` |
+| NBA tarde (L-V) | Lunes a viernes, 20:37 | `{"ref":"main","inputs":{"modo":"tarde"}}` |
+| NBA tarde (S-D) | Sábado y domingo, 17:37 | `{"ref":"main","inputs":{"modo":"tarde"}}` |
+| NBA noche | Todos los días, 00:37 | `{"ref":"main","inputs":{"modo":"noche"}}` |
+
+Con *Test run* debe responder **204** (correcto). Las ejecuciones programadas de GitHub siguen activas como respaldo.
+
 ## Cómo leer la web
 
 | Columna | Significado |
