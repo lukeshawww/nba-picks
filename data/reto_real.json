@@ -213,6 +213,28 @@
     "line": 25
    }
   ],
-  "nota": "Elegida por ti. Cuota real 1,65 · apuestas 8,48 € (lo ganado ayer) y dejas 5,73 € en el banco · ganancia potencial 13,99 €"
+  "nota": "Elegida por ti. Cuota real 1,65 · apuestas 8,48 € (lo ganado ayer) y dejas 5,73 € en el banco · ganancia potencial 13,99 €",
+  "saldo_tras": 19.73
+ },
+ "2026-12-18": {
+  "cuota": 1.64,
+  "apuesta": 13.99,
+  "label": "Doble: Julius Randle 25+ pts+reb (1,45) + Aday Mara 15+ pts+reb+ast (1,13)",
+  "pick": {
+   "game_id": "401910137",
+   "player_id": "3064514",
+   "player": "Julius Randle",
+   "stat": "PR",
+   "line": 25
+  },
+  "extra": [
+   {
+    "game_id": "401910133",
+    "player_id": "5174983",
+    "stat": "PRA",
+    "line": 15
+   }
+  ],
+  "nota": "Elegida por ti. Cuota real 1,64 · apuestas 13,99 € (lo ganado ayer) y dejas 5,74 € en el banco"
  }
 }
