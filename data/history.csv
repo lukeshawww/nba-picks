@@ -3528,3 +3528,99 @@ date,game_id,partido,tipo,nivel,mercado,seleccion,prob,resultado,real
 2026-12-16,401910128,MIL @ HOU,partido,partido,Total (menos de),Menos de 256.5 puntos,0.9038,1,233
 2026-12-16,401910129,LAL @ MIN,partido,partido,Total (más de),Más de 198.5 puntos,0.9037,1,239
 2026-12-16,401910129,LAL @ MIN,partido,partido,Total (menos de),Menos de 250.5 puntos,0.9013,1,239
+2026-12-17,401910132,ATL @ DEN,jugador,seguro,Pts+Reb+Ast,Aaron Wiggins 10+ pts+reb+ast,0.9781,0,3
+2026-12-17,401910130,POR @ IND,jugador,seguro,Pts+Reb,Pascal Siakam 15+ pts+reb,0.9706,1,19
+2026-12-17,401910132,ATL @ DEN,jugador,seguro,Pts+Reb,Jamal Murray 15+ pts+reb,0.9704,1,38
+2026-12-17,401910132,ATL @ DEN,jugador,seguro,Pts+Reb,Dyson Daniels 10+ pts+reb,0.9702,1,23
+2026-12-17,401910130,POR @ IND,jugador,seguro,Reb+Ast,Andrew Nembhard 5+ reb+ast,0.9699,1,14
+2026-12-17,401910132,ATL @ DEN,jugador,seguro,Pts+Reb+Ast,Jamal Murray 20+ pts+reb+ast,0.9675,1,48
+2026-12-17,401910132,ATL @ DEN,jugador,seguro,Pts+Reb,Aaron Wiggins 10+ pts+reb,0.966,0,2
+2026-12-17,401910132,ATL @ DEN,jugador,seguro,Pts+Reb+Ast,Nickeil Alexander-Walker 15+ pts+reb+ast,0.9632,1,40
+2026-12-17,401910130,POR @ IND,jugador,seguro,Pts+Reb+Ast,Deni Avdija 25+ pts+reb+ast,0.9615,1,39
+2026-12-17,401910131,DAL @ PHI,jugador,seguro,Pts+Reb,Cooper Flagg 20+ pts+reb,0.96,1,32
+2026-12-17,401910130,POR @ IND,jugador,seguro,Pts+Ast,Deni Avdija 20+ pts+ast,0.9598,1,29
+2026-12-17,401910132,ATL @ DEN,jugador,seguro,Asistencias,Nikola Jokic 5+ asistencias,0.9579,1,9
+2026-12-17,401910131,DAL @ PHI,jugador,seguro,Pts+Ast,Tyrese Maxey 15+ pts+ast,0.9574,1,35
+2026-12-17,401910132,ATL @ DEN,jugador,seguro,Pts+Reb+Ast,Nikola Jokic 30+ pts+reb+ast,0.9561,1,49
+2026-12-17,401910130,POR @ IND,jugador,seguro,Pts+Reb,Deni Avdija 20+ pts+reb,0.9539,1,32
+2026-12-17,401910132,ATL @ DEN,jugador,seguro,Reb+Ast,Nikola Jokic 10+ reb+ast,0.9514,1,20
+2026-12-17,401910130,POR @ IND,jugador,seguro,Pts+Ast,Pascal Siakam 15+ pts+ast,0.9464,1,21
+2026-12-17,401910130,POR @ IND,jugador,seguro,Puntos,Ja Morant 10+ puntos,0.9462,1,21
+2026-12-17,401910130,POR @ IND,jugador,seguro,Pts+Reb,Toumani Camara 10+ pts+reb,0.946,1,24
+2026-12-17,401910130,POR @ IND,jugador,seguro,Pts+Reb+Ast,Ja Morant 15+ pts+reb+ast,0.9448,1,39
+2026-12-17,401910131,DAL @ PHI,jugador,seguro,Pts+Ast,Joel Embiid 15+ pts+ast,0.9438,1,31
+2026-12-17,401910132,ATL @ DEN,jugador,seguro,Pts+Reb+Ast,Cameron Johnson 10+ pts+reb+ast,0.9436,1,12
+2026-12-17,401910131,DAL @ PHI,jugador,seguro,Pts+Ast,VJ Edgecombe 10+ pts+ast,0.9425,1,20
+2026-12-17,401910131,DAL @ PHI,jugador,seguro,Pts+Ast,Cooper Flagg 20+ pts+ast,0.9415,1,32
+2026-12-17,401910131,DAL @ PHI,jugador,seguro,Pts+Reb+Ast,Cooper Flagg 25+ pts+reb+ast,0.941,1,45
+2026-12-17,401910131,DAL @ PHI,jugador,seguro,Rebotes,Joel Embiid 5+ rebotes,0.9393,0,3
+2026-12-17,401910131,DAL @ PHI,jugador,seguro,Pts+Reb,Tyrese Maxey 15+ pts+reb,0.9384,1,33
+2026-12-17,401910132,ATL @ DEN,jugador,seguro,Asistencias,Dyson Daniels 3+ asistencias,0.9369,1,8
+2026-12-17,401910132,ATL @ DEN,jugador,seguro,Pts+Ast,Aaron Wiggins 10+ pts+ast,0.9366,0,3
+2026-12-17,401910130,POR @ IND,jugador,seguro,Pts+Reb+Ast,Kelly Oubre Jr. 10+ pts+reb+ast,0.9351,1,12
+2026-12-17,401910130,POR @ IND,jugador,seguro,Pts+Reb+Ast,Toumani Camara 10+ pts+reb+ast,0.9335,1,24
+2026-12-17,401910131,DAL @ PHI,jugador,seguro,Pts+Reb,VJ Edgecombe 10+ pts+reb,0.9332,1,21
+2026-12-17,401910130,POR @ IND,jugador,seguro,Rebotes,Donovan Clingan 7+ rebotes,0.9293,1,9
+2026-12-17,401910131,DAL @ PHI,jugador,seguro,Pts+Reb+Ast,Joel Embiid 20+ pts+reb+ast,0.9252,1,34
+2026-12-17,401910131,DAL @ PHI,jugador,seguro,Pts+Reb+Ast,LeBron James 20+ pts+reb+ast,0.9214,1,34
+2026-12-17,401910131,DAL @ PHI,jugador,seguro,Pts+Reb+Ast,Tyrese Maxey 20+ pts+reb+ast,0.9175,1,37
+2026-12-17,401910132,ATL @ DEN,jugador,valor,Robos,Dyson Daniels 2+ robos,0.6688,1,5
+2026-12-17,401910130,POR @ IND,jugador,valor,Pts+Reb+Ast,Deni Avdija 35+ pts+reb+ast,0.6884,1,39
+2026-12-17,401910132,ATL @ DEN,jugador,valor,Robos,Jamal Murray 1+ robos,0.692,1,2
+2026-12-17,401910131,DAL @ PHI,jugador,valor,Pts+Ast,VJ Edgecombe 15+ pts+ast,0.6799,1,20
+2026-12-17,401910130,POR @ IND,jugador,valor,Reb+Ast,Sidy Cissoko 5+ reb+ast,0.6595,0,4
+2026-12-17,401910130,POR @ IND,jugador,valor,Robos,Deni Avdija 1+ robos,0.6339,0,0
+2026-12-17,401910130,POR @ IND,jugador,valor,Rebotes,Donovan Clingan 10+ rebotes,0.6989,0,9
+2026-12-17,401910132,ATL @ DEN,jugador,valor,Pts+Ast,DeMar DeRozan 10+ pts+ast,0.6885,1,16
+2026-12-17,401910131,DAL @ PHI,jugador,valor,Puntos 1er cuarto,Joel Embiid 5+ puntos 1er cuarto,0.6667,0,4
+2026-12-17,401910132,ATL @ DEN,jugador,valor,Asistencias 1er cuarto,Nikola Jokic 3+ asistencias 1er cuarto,0.6285,0,2
+2026-12-17,401910132,ATL @ DEN,jugador,valor,Rebotes 1er cuarto,Christian Braun 1+ rebotes 1er cuarto,0.6683,0,0
+2026-12-17,401910130,POR @ IND,jugador,valor,Rebotes 1er cuarto,Sidy Cissoko 1+ rebotes 1er cuarto,0.6698,1,1
+2026-12-17,401910132,ATL @ DEN,jugador,valor,Rebotes,Dyson Daniels 7+ rebotes,0.6997,1,11
+2026-12-17,401910132,ATL @ DEN,jugador,valor,Robos,Aaron Wiggins 1+ robos,0.6501,1,1
+2026-12-17,401910131,DAL @ PHI,jugador,valor,Triples,Caleb Martin 1+ triples,0.7022,0,0
+2026-12-17,401910131,DAL @ PHI,jugador,valor,Pts+Reb,Cooper Flagg 30+ pts+reb,0.6962,1,32
+2026-12-17,401910131,DAL @ PHI,jugador,valor,Robos,Caleb Martin 1+ robos,0.6731,1,1
+2026-12-17,401910130,POR @ IND,jugador,valor,Pts+Reb,Kelly Oubre Jr. 15+ pts+reb,0.6193,0,12
+2026-12-17,401910130,POR @ IND,jugador,valor,Puntos,Donovan Clingan 10+ puntos,0.6363,0,9
+2026-12-17,401910130,POR @ IND,jugador,valor,Rebotes 1er cuarto,Toumani Camara 1+ rebotes 1er cuarto,0.6296,1,3
+2026-12-17,401910131,DAL @ PHI,jugador,valor,Pts+Reb+Ast,Joel Embiid 30+ pts+reb+ast,0.6695,1,34
+2026-12-17,401910130,POR @ IND,jugador,alto,Puntos 1er cuarto,Deni Avdija 7+ puntos 1er cuarto,0.5253,0,4
+2026-12-17,401910132,ATL @ DEN,jugador,alto,Triples,Aaron Wiggins 3+ triples,0.5412,0,0
+2026-12-17,401910132,ATL @ DEN,jugador,alto,Pts+Ast,Christian Braun 15+ pts+ast,0.5417,0,9
+2026-12-17,401910131,DAL @ PHI,jugador,alto,Reb+Ast,Cooper Flagg 15+ reb+ast,0.5178,1,26
+2026-12-17,401910131,DAL @ PHI,jugador,alto,Rebotes,Cooper Flagg 7+ rebotes,0.5035,1,13
+2026-12-17,401910130,POR @ IND,jugador,alto,Puntos 1er cuarto,Donovan Clingan 3+ puntos 1er cuarto,0.5507,1,4
+2026-12-17,401910130,POR @ IND,jugador,alto,Asistencias 1er cuarto,Pascal Siakam 1+ asistencias 1er cuarto,0.5209,0,0
+2026-12-17,401910131,DAL @ PHI,jugador,alto,Pts+Ast,Zaccharie Risacher 10+ pts+ast,0.4534,1,13
+2026-12-17,401910131,DAL @ PHI,jugador,alto,Triples,Anfernee Simons 2+ triples,0.4864,0,0
+2026-12-17,401910130,POR @ IND,jugador,alto,Triples,Andrew Nembhard 2+ triples,0.5361,1,2
+2026-12-17,401910130,POR @ IND,jugador,alto,Triples,Ja Morant 2+ triples,0.5319,0,1
+2026-12-17,401910130,POR @ IND,jugador,alto,Tapones,Donovan Clingan 2+ tapones,0.5313,1,5
+2026-12-17,401910130,POR @ IND,jugador,alto,Pts+Ast,Toumani Camara 15+ pts+ast,0.4934,1,18
+2026-12-17,401910132,ATL @ DEN,jugador,alto,Rebotes,Aaron Gordon 5+ rebotes,0.4709,nula,
+2026-12-17,401910130,POR @ IND,jugador,alto,Robos,Scoot Henderson 1+ robos,0.4706,1,2
+2026-12-17,401910131,DAL @ PHI,jugador,alto,Puntos,Joel Embiid 20+ puntos,0.466,1,30
+2026-12-17,401910132,ATL @ DEN,jugador,alto,Asistencias,Nikola Jokic 10+ asistencias,0.4008,0,9
+2026-12-17,401910132,ATL @ DEN,jugador,alto,Puntos 1er cuarto,Dyson Daniels 3+ puntos 1er cuarto,0.5126,0,2
+2026-12-17,401910132,ATL @ DEN,jugador,alto,Puntos,Onyeka Okongwu 15+ puntos,0.4882,1,17
+2026-12-17,401910130,POR @ IND,jugador,alto,Pts+Ast,Ivica Zubac 15+ pts+ast,0.4187,1,18
+2026-12-17,401910131,DAL @ PHI,jugador,alto,Puntos 1er cuarto,Tyrese Maxey 7+ puntos 1er cuarto,0.4673,0,0
+2026-12-17,401910131,DAL @ PHI,jugador,alto,Robos,VJ Edgecombe 2+ robos,0.4017,1,4
+2026-12-17,401910130,POR @ IND,jugador,alto,Asistencias,Deni Avdija 7+ asistencias,0.5047,1,7
+2026-12-17,401910132,ATL @ DEN,jugador,alto,Pts+Reb+Ast,DeMar DeRozan 15+ pts+reb+ast,0.4674,1,20
+2026-12-17,401910131,DAL @ PHI,jugador,alto,Pts+Reb,Joel Embiid 30+ pts+reb,0.4592,1,33
+2026-12-17,401910131,DAL @ PHI,jugador,alto,Asistencias 1er cuarto,Caleb Martin 1+ asistencias 1er cuarto,0.5045,1,1
+2026-12-17,401910132,ATL @ DEN,jugador,alto,Puntos,Christian Braun 15+ puntos,0.3717,0,6
+2026-12-17,401910132,ATL @ DEN,jugador,alto,Rebotes 1er cuarto,Kingston Flemings 1+ rebotes 1er cuarto,0.4857,0,0
+2026-12-17,401910132,ATL @ DEN,jugador,alto,Asistencias,Cameron Johnson 3+ asistencias,0.4182,0,1
+2026-12-17,401910131,DAL @ PHI,jugador,alto,Pts+Reb+Ast,VJ Edgecombe 25+ pts+reb+ast,0.3656,1,25
+2026-12-17,,5 partidos,combinada,combinada,Combinada,Combinada de 5 (cuota justa 7.25),0.1379,0,3/5
+2026-12-17,401910130,POR @ IND,partido,partido,Total (más de),Más de 200.5 puntos,0.9055,1,208
+2026-12-17,401910130,POR @ IND,partido,partido,Total (menos de),Menos de 252.5 puntos,0.9029,1,208
+2026-12-17,401910130,POR @ IND,partido,partido_alto,Ganador,Gana IND,0.4685,0,108-100
+2026-12-17,401910131,DAL @ PHI,partido,partido,Total (más de),Más de 198.5 puntos,0.9031,1,219
+2026-12-17,401910131,DAL @ PHI,partido,partido,Total (menos de),Menos de 250.5 puntos,0.9053,1,219
+2026-12-17,401910132,ATL @ DEN,partido,partido,Total (más de),Más de 207.5 puntos,0.9035,1,237
+2026-12-17,401910132,ATL @ DEN,partido,partido,Total (menos de),Menos de 259.5 puntos,0.905,1,237
+2026-12-17,401910132,ATL @ DEN,partido,partido_alto,Ganador,Gana ATL,0.4214,1,122-115
