@@ -237,5 +237,36 @@
   ],
   "nota": "Elegida por ti. Cuota real 1,64 · apuestas 13,99 € (lo ganado ayer) y dejas 5,74 € en el banco · perdida por Mara (11 PRA con Hartenstein de vuelta); Randle cumplió",
   "saldo_tras": 5.74
+ },
+ "2026-12-19": {
+  "cuota": 1.78,
+  "apuesta": 5.73,
+  "label": "Combinada: Gana el Barça + Raphinha 1+ remate a puerta + Deni Avdija 30+ pts+reb+ast + Cooper Flagg 30+ pts+reb",
+  "pick": {
+   "game_id": "401910145",
+   "player_id": "4683021",
+   "player": "Deni Avdija",
+   "stat": "PRA",
+   "line": 30
+  },
+  "extra": [
+   {
+    "game_id": "401910147",
+    "player_id": "5041939",
+    "stat": "PR",
+    "line": 30
+   }
+  ],
+  "manual": [
+   {
+    "label": "Gana el Barça",
+    "resultado": null
+   },
+   {
+    "label": "Raphinha 1+ remate a puerta",
+    "resultado": null
+   }
+  ],
+  "nota": "Elegida por ti. Cuota real 1,78 · apuestas 5,73 € · si sale: 10,20 €. Barça y Raphinha pendientes de que confirmes el resultado"
  }
 }
