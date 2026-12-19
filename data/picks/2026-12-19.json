@@ -1,7 +1,166 @@
 {
  "date": "2026-12-19",
- "generated": "2026-12-19T12:26:59.068450-05:00",
+ "generated": "2026-12-19T12:47:16.936054-05:00",
  "props": [
+  {
+   "tier": "seguro",
+   "game_id": "401910146",
+   "player_id": "4869342",
+   "player": "Dyson Daniels",
+   "team": "ATL",
+   "team_id": "1",
+   "opp": "ORL",
+   "pos": "G",
+   "stat": "AST",
+   "stat_name": "Asistencias",
+   "direction": "over",
+   "line": 3,
+   "label": "3+",
+   "avg10": 5.9,
+   "avgS": 5.8,
+   "proj": 6.1,
+   "min10": 34.2,
+   "last10": [
+    8,
+    5,
+    6,
+    5,
+    6,
+    3,
+    4,
+    3,
+    11,
+    8
+   ],
+   "last10_hit": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "flags": [
+    "Sin Jalen Johnson, Aaron Wiggins",
+    "Vuelve Luguentz Dort: sus últimos partidos fueron sin él"
+   ],
+   "h10": 10,
+   "n10": 10,
+   "r10": 1.0,
+   "hS": 26,
+   "nS": 26,
+   "rS": 1.0,
+   "p_emp": 0.9369,
+   "p_model": 0.9065,
+   "prob": 0.9709,
+   "prob_model": 0.9329,
+   "prob_mkt": 0.9773,
+   "desacuerdo": -0.0444,
+   "last10_games": [
+    {
+     "date": "22/11",
+     "opp": "DET",
+     "home": 1,
+     "min": 39,
+     "v": 8
+    },
+    {
+     "date": "27/11",
+     "opp": "BOS",
+     "home": 0,
+     "min": 37,
+     "v": 5
+    },
+    {
+     "date": "29/11",
+     "opp": "NY",
+     "home": 0,
+     "min": 29,
+     "v": 6
+    },
+    {
+     "date": "01/12",
+     "opp": "MIA",
+     "home": 0,
+     "min": 35,
+     "v": 5
+    },
+    {
+     "date": "02/12",
+     "opp": "IND",
+     "home": 1,
+     "min": 36,
+     "v": 6
+    },
+    {
+     "date": "04/12",
+     "opp": "PHI",
+     "home": 1,
+     "min": 38,
+     "v": 3
+    },
+    {
+     "date": "08/12",
+     "opp": "BOS",
+     "home": 1,
+     "min": 36,
+     "v": 4
+    },
+    {
+     "date": "12/12",
+     "opp": "POR",
+     "home": 0,
+     "min": 27,
+     "v": 3
+    },
+    {
+     "date": "14/12",
+     "opp": "PHX",
+     "home": 0,
+     "min": 30,
+     "v": 11
+    },
+    {
+     "date": "17/12",
+     "opp": "DEN",
+     "home": 0,
+     "min": 35,
+     "v": 8
+    }
+   ],
+   "avg5": 5.8,
+   "min5": 33.2,
+   "proj_min": 33.6,
+   "opp_factor": 0.993,
+   "b2b": false,
+   "key_out": [
+    "Jalen Johnson",
+    "Aaron Wiggins"
+   ],
+   "starter_share": 1.0,
+   "sin_compa": null,
+   "companeros_duda": [],
+   "vuelve": {
+    "quien": [
+     "Luguentz Dort"
+    ],
+    "n_con": 24,
+    "media_con": 6.0,
+    "n_sin": 2,
+    "media_sin": 3.5,
+    "min_con": 32.4,
+    "min_sin": 31.5,
+    "cumple_con": 1.0
+   },
+   "odds_mkt": 1.02,
+   "odds_src": "exacta",
+   "odds_book": 1.02,
+   "matchup": "ORL @ ATL"
+  },
   {
    "tier": "seguro",
    "game_id": "401910146",
@@ -46,7 +205,8 @@
    ],
    "flags": [
     "2º partido seguido (back-to-back)",
-    "Compañero clave en duda: Wendell Carter Jr."
+    "Compañero clave en duda: Wendell Carter Jr.",
+    "Vuelve Wendell Carter Jr.: sus últimos partidos fueron sin él"
    ],
    "h10": 10,
    "n10": 10,
@@ -143,6 +303,18 @@
    "companeros_duda": [
     "Wendell Carter Jr."
    ],
+   "vuelve": {
+    "quien": [
+     "Wendell Carter Jr."
+    ],
+    "n_con": 24,
+    "media_con": 25.5,
+    "n_sin": 1,
+    "media_sin": 21.0,
+    "min_con": 34.1,
+    "min_sin": 37.0,
+    "cumple_con": 0.958
+   },
    "odds_mkt": 1.02,
    "odds_src": "exacta",
    "odds_book": 1.02,
@@ -192,7 +364,8 @@
    ],
    "flags": [
     "2º partido seguido (back-to-back)",
-    "Compañero clave en duda: Brandon Miller"
+    "Compañero clave en duda: Brandon Miller",
+    "Vuelve Coby White: sus últimos partidos fueron sin él"
    ],
    "h10": 9,
    "n10": 10,
@@ -289,156 +462,22 @@
    "companeros_duda": [
     "Brandon Miller"
    ],
+   "vuelve": {
+    "quien": [
+     "Coby White"
+    ],
+    "n_con": 18,
+    "media_con": 27.8,
+    "n_sin": 8,
+    "media_sin": 26.5,
+    "min_con": 33.8,
+    "min_sin": 30.0,
+    "cumple_con": 0.944
+   },
    "odds_mkt": 1.02,
    "odds_src": "exacta",
    "odds_book": 1.02,
    "matchup": "POR @ CHA"
-  },
-  {
-   "tier": "seguro",
-   "game_id": "401910146",
-   "player_id": "4278039",
-   "player": "Nickeil Alexander-Walker",
-   "team": "ATL",
-   "team_id": "1",
-   "opp": "ORL",
-   "pos": "G",
-   "stat": "PA",
-   "stat_name": "Pts+Ast",
-   "direction": "over",
-   "line": 15,
-   "label": "15+",
-   "avg10": 23.1,
-   "avgS": 23.6,
-   "proj": 23.6,
-   "min10": 31.5,
-   "last10": [
-    28,
-    23,
-    21,
-    20,
-    12,
-    23,
-    24,
-    26,
-    18,
-    36
-   ],
-   "last10_hit": [
-    true,
-    true,
-    true,
-    true,
-    false,
-    true,
-    true,
-    true,
-    true,
-    true
-   ],
-   "flags": [
-    "Sin Jalen Johnson, Aaron Wiggins"
-   ],
-   "h10": 9,
-   "n10": 10,
-   "r10": 0.9,
-   "hS": 24,
-   "nS": 26,
-   "rS": 0.9231,
-   "p_emp": 0.8686,
-   "p_model": 0.8995,
-   "prob": 0.9695,
-   "prob_model": 0.9172,
-   "prob_mkt": 0.9773,
-   "desacuerdo": -0.0601,
-   "last10_games": [
-    {
-     "date": "22/11",
-     "opp": "DET",
-     "home": 1,
-     "min": 28,
-     "v": 28
-    },
-    {
-     "date": "27/11",
-     "opp": "BOS",
-     "home": 0,
-     "min": 32,
-     "v": 23
-    },
-    {
-     "date": "29/11",
-     "opp": "NY",
-     "home": 0,
-     "min": 27,
-     "v": 21
-    },
-    {
-     "date": "01/12",
-     "opp": "MIA",
-     "home": 0,
-     "min": 31,
-     "v": 20
-    },
-    {
-     "date": "02/12",
-     "opp": "IND",
-     "home": 1,
-     "min": 32,
-     "v": 12
-    },
-    {
-     "date": "04/12",
-     "opp": "PHI",
-     "home": 1,
-     "min": 31,
-     "v": 23
-    },
-    {
-     "date": "08/12",
-     "opp": "BOS",
-     "home": 1,
-     "min": 36,
-     "v": 24
-    },
-    {
-     "date": "12/12",
-     "opp": "POR",
-     "home": 0,
-     "min": 34,
-     "v": 26
-    },
-    {
-     "date": "14/12",
-     "opp": "PHX",
-     "home": 0,
-     "min": 31,
-     "v": 18
-    },
-    {
-     "date": "17/12",
-     "opp": "DEN",
-     "home": 0,
-     "min": 33,
-     "v": 36
-    }
-   ],
-   "avg5": 25.4,
-   "min5": 33.0,
-   "proj_min": 32.4,
-   "opp_factor": 0.986,
-   "b2b": false,
-   "key_out": [
-    "Jalen Johnson",
-    "Aaron Wiggins"
-   ],
-   "starter_share": 1.0,
-   "sin_compa": null,
-   "companeros_duda": [],
-   "odds_mkt": 1.02,
-   "odds_src": "exacta",
-   "odds_book": 1.02,
-   "matchup": "ORL @ ATL"
   },
   {
    "tier": "seguro",
@@ -483,7 +522,8 @@
     true
    ],
    "flags": [
-    "Compañero clave en duda: Aaron Gordon"
+    "Compañero clave en duda: Aaron Gordon",
+    "Vuelve Aaron Gordon: sus últimos partidos fueron sin él"
    ],
    "h10": 9,
    "n10": 10,
@@ -580,6 +620,18 @@
    "companeros_duda": [
     "Aaron Gordon"
    ],
+   "vuelve": {
+    "quien": [
+     "Aaron Gordon"
+    ],
+    "n_con": 23,
+    "media_con": 43.0,
+    "n_sin": 2,
+    "media_sin": 50.0,
+    "min_con": 36.3,
+    "min_sin": 37.5,
+    "cumple_con": 0.913
+   },
    "odds_mkt": 1.02,
    "odds_src": "exacta",
    "odds_book": 1.02,
@@ -720,6 +772,7 @@
    "starter_share": 1.0,
    "sin_compa": null,
    "companeros_duda": [],
+   "vuelve": null,
    "odds_mkt": null,
    "odds_src": null,
    "prob_model": 0.9617,
@@ -770,7 +823,8 @@
     true
    ],
    "flags": [
-    "Compañero clave en duda: Aaron Gordon"
+    "Compañero clave en duda: Aaron Gordon",
+    "Vuelve Aaron Gordon: sus últimos partidos fueron sin él"
    ],
    "h10": 10,
    "n10": 10,
@@ -867,6 +921,18 @@
    "companeros_duda": [
     "Aaron Gordon"
    ],
+   "vuelve": {
+    "quien": [
+     "Aaron Gordon"
+    ],
+    "n_con": 23,
+    "media_con": 20.3,
+    "n_sin": 1,
+    "media_sin": 12.0,
+    "min_con": 33.0,
+    "min_sin": 33.0,
+    "cumple_con": 1.0
+   },
    "odds_mkt": 1.03,
    "odds_src": "exacta",
    "odds_book": 1.03,
@@ -1008,10 +1074,170 @@
    "starter_share": 1.0,
    "sin_compa": null,
    "companeros_duda": [],
+   "vuelve": null,
    "odds_mkt": 1.03,
    "odds_src": "exacta",
    "odds_book": 1.03,
    "matchup": "POR @ CHA"
+  },
+  {
+   "tier": "seguro",
+   "game_id": "401910146",
+   "player_id": "4278039",
+   "player": "Nickeil Alexander-Walker",
+   "team": "ATL",
+   "team_id": "1",
+   "opp": "ORL",
+   "pos": "G",
+   "stat": "PA",
+   "stat_name": "Pts+Ast",
+   "direction": "over",
+   "line": 15,
+   "label": "15+",
+   "avg10": 23.1,
+   "avgS": 23.6,
+   "proj": 23.6,
+   "min10": 31.5,
+   "last10": [
+    28,
+    23,
+    21,
+    20,
+    12,
+    23,
+    24,
+    26,
+    18,
+    36
+   ],
+   "last10_hit": [
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "flags": [
+    "Sin Jalen Johnson, Aaron Wiggins",
+    "Vuelve Luguentz Dort: sus últimos partidos fueron sin él"
+   ],
+   "h10": 9,
+   "n10": 10,
+   "r10": 0.9,
+   "hS": 24,
+   "nS": 26,
+   "rS": 0.9231,
+   "p_emp": 0.8686,
+   "p_model": 0.8995,
+   "prob": 0.9584,
+   "prob_model": 0.9172,
+   "prob_mkt": 0.9663,
+   "desacuerdo": -0.0491,
+   "last10_games": [
+    {
+     "date": "22/11",
+     "opp": "DET",
+     "home": 1,
+     "min": 28,
+     "v": 28
+    },
+    {
+     "date": "27/11",
+     "opp": "BOS",
+     "home": 0,
+     "min": 32,
+     "v": 23
+    },
+    {
+     "date": "29/11",
+     "opp": "NY",
+     "home": 0,
+     "min": 27,
+     "v": 21
+    },
+    {
+     "date": "01/12",
+     "opp": "MIA",
+     "home": 0,
+     "min": 31,
+     "v": 20
+    },
+    {
+     "date": "02/12",
+     "opp": "IND",
+     "home": 1,
+     "min": 32,
+     "v": 12
+    },
+    {
+     "date": "04/12",
+     "opp": "PHI",
+     "home": 1,
+     "min": 31,
+     "v": 23
+    },
+    {
+     "date": "08/12",
+     "opp": "BOS",
+     "home": 1,
+     "min": 36,
+     "v": 24
+    },
+    {
+     "date": "12/12",
+     "opp": "POR",
+     "home": 0,
+     "min": 34,
+     "v": 26
+    },
+    {
+     "date": "14/12",
+     "opp": "PHX",
+     "home": 0,
+     "min": 31,
+     "v": 18
+    },
+    {
+     "date": "17/12",
+     "opp": "DEN",
+     "home": 0,
+     "min": 33,
+     "v": 36
+    }
+   ],
+   "avg5": 25.4,
+   "min5": 33.0,
+   "proj_min": 32.4,
+   "opp_factor": 0.986,
+   "b2b": false,
+   "key_out": [
+    "Jalen Johnson",
+    "Aaron Wiggins"
+   ],
+   "starter_share": 1.0,
+   "sin_compa": null,
+   "companeros_duda": [],
+   "vuelve": {
+    "quien": [
+     "Luguentz Dort"
+    ],
+    "n_con": 24,
+    "media_con": 23.5,
+    "n_sin": 2,
+    "media_sin": 25.0,
+    "min_con": 31.4,
+    "min_sin": 35.0,
+    "cumple_con": 0.917
+   },
+   "odds_mkt": 1.03,
+   "odds_src": "exacta",
+   "odds_book": 1.03,
+   "matchup": "ORL @ ATL"
   },
   {
    "tier": "seguro",
@@ -1154,6 +1380,7 @@
    "starter_share": 1.0,
    "sin_compa": null,
    "companeros_duda": [],
+   "vuelve": null,
    "odds_mkt": 1.03,
    "odds_src": "exacta",
    "odds_book": 1.03,
@@ -1202,7 +1429,8 @@
     true
    ],
    "flags": [
-    "Compañero clave en duda: Aaron Gordon"
+    "Compañero clave en duda: Aaron Gordon",
+    "Vuelve Aaron Gordon: sus últimos partidos fueron sin él"
    ],
    "h10": 9,
    "n10": 10,
@@ -1299,6 +1527,18 @@
    "companeros_duda": [
     "Aaron Gordon"
    ],
+   "vuelve": {
+    "quien": [
+     "Aaron Gordon"
+    ],
+    "n_con": 23,
+    "media_con": 9.0,
+    "n_sin": 2,
+    "media_sin": 7.0,
+    "min_con": 36.3,
+    "min_sin": 37.5,
+    "cumple_con": 0.957
+   },
    "odds_mkt": 1.03,
    "odds_src": "exacta",
    "odds_book": 1.03,
@@ -1347,7 +1587,8 @@
     true
    ],
    "flags": [
-    "Sin Jalen Johnson, Aaron Wiggins"
+    "Sin Jalen Johnson, Aaron Wiggins",
+    "Vuelve Luguentz Dort: sus últimos partidos fueron sin él"
    ],
    "h10": 9,
    "n10": 10,
@@ -1442,6 +1683,18 @@
    "starter_share": 1.0,
    "sin_compa": null,
    "companeros_duda": [],
+   "vuelve": {
+    "quien": [
+     "Luguentz Dort"
+    ],
+    "n_con": 24,
+    "media_con": 26.8,
+    "n_sin": 2,
+    "media_sin": 29.5,
+    "min_con": 31.4,
+    "min_sin": 35.0,
+    "cumple_con": 0.958
+   },
    "odds_mkt": null,
    "odds_src": null,
    "prob_model": 0.9571,
@@ -1492,7 +1745,8 @@
     true
    ],
    "flags": [
-    "Sin Jalen Johnson, Aaron Wiggins"
+    "Sin Jalen Johnson, Aaron Wiggins",
+    "Vuelve Luguentz Dort: sus últimos partidos fueron sin él"
    ],
    "h10": 9,
    "n10": 10,
@@ -1590,6 +1844,18 @@
    "starter_share": 1.0,
    "sin_compa": null,
    "companeros_duda": [],
+   "vuelve": {
+    "quien": [
+     "Luguentz Dort"
+    ],
+    "n_con": 24,
+    "media_con": 23.9,
+    "n_sin": 2,
+    "media_sin": 26.5,
+    "min_con": 31.4,
+    "min_sin": 35.0,
+    "cumple_con": 0.875
+   },
    "odds_mkt": 1.03,
    "odds_src": "exacta",
    "odds_book": 1.03,
@@ -1733,6 +1999,7 @@
    "starter_share": 1.0,
    "sin_compa": null,
    "companeros_duda": [],
+   "vuelve": null,
    "odds_mkt": null,
    "odds_src": null,
    "prob_model": 0.9555,
@@ -1873,6 +2140,7 @@
    "starter_share": 1.0,
    "sin_compa": null,
    "companeros_duda": [],
+   "vuelve": null,
    "odds_mkt": null,
    "odds_src": null,
    "prob_model": 0.9553,
@@ -1923,7 +2191,8 @@
     true
    ],
    "flags": [
-    "2º partido seguido (back-to-back)"
+    "2º partido seguido (back-to-back)",
+    "Vuelve Luka Doncic: sus últimos partidos fueron sin él"
    ],
    "h10": 9,
    "n10": 10,
@@ -2018,6 +2287,18 @@
    "starter_share": 1.0,
    "sin_compa": null,
    "companeros_duda": [],
+   "vuelve": {
+    "quien": [
+     "Luka Doncic"
+    ],
+    "n_con": 17,
+    "media_con": 4.9,
+    "n_sin": 4,
+    "media_sin": 5.5,
+    "min_con": 36.6,
+    "min_sin": 34.8,
+    "cumple_con": 0.882
+   },
    "odds_mkt": 1.03,
    "odds_src": "exacta",
    "odds_book": 1.03,
@@ -2161,6 +2442,7 @@
    "starter_share": 1.0,
    "sin_compa": null,
    "companeros_duda": [],
+   "vuelve": null,
    "odds_mkt": null,
    "odds_src": null,
    "prob_model": 0.9543,
@@ -2306,6 +2588,7 @@
    "starter_share": 1.0,
    "sin_compa": null,
    "companeros_duda": [],
+   "vuelve": null,
    "odds_mkt": 1.04,
    "odds_src": "exacta",
    "odds_book": 1.04,
@@ -2354,7 +2637,8 @@
     true
    ],
    "flags": [
-    "Compañero clave en duda: Aaron Gordon"
+    "Compañero clave en duda: Aaron Gordon",
+    "Vuelve Aaron Gordon: sus últimos partidos fueron sin él"
    ],
    "h10": 10,
    "n10": 10,
@@ -2448,6 +2732,18 @@
    "companeros_duda": [
     "Aaron Gordon"
    ],
+   "vuelve": {
+    "quien": [
+     "Aaron Gordon"
+    ],
+    "n_con": 23,
+    "media_con": 19.0,
+    "n_sin": 2,
+    "media_sin": 21.5,
+    "min_con": 36.3,
+    "min_sin": 37.5,
+    "cumple_con": 1.0
+   },
    "odds_mkt": null,
    "odds_src": null,
    "prob_model": 0.9521,
@@ -2591,148 +2887,9 @@
    "starter_share": 1.0,
    "sin_compa": null,
    "companeros_duda": [],
+   "vuelve": null,
    "odds_mkt": 1.04,
    "odds_src": "exacta",
-   "odds_book": 1.04,
-   "matchup": "POR @ CHA"
-  },
-  {
-   "tier": "seguro",
-   "game_id": "401910145",
-   "player_id": "4683021",
-   "player": "Deni Avdija",
-   "team": "POR",
-   "team_id": "22",
-   "opp": "CHA",
-   "pos": "F",
-   "stat": "PR",
-   "stat_name": "Pts+Reb",
-   "direction": "over",
-   "line": 20,
-   "label": "20+",
-   "avg10": 32.3,
-   "avgS": 31.2,
-   "proj": 32.2,
-   "min10": 33.6,
-   "last10": [
-    45,
-    33,
-    14,
-    35,
-    35,
-    32,
-    36,
-    33,
-    28,
-    32
-   ],
-   "last10_hit": [
-    true,
-    true,
-    false,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true
-   ],
-   "flags": [],
-   "h10": 9,
-   "n10": 10,
-   "r10": 0.9,
-   "hS": 23,
-   "nS": 25,
-   "rS": 0.92,
-   "p_emp": 0.8678,
-   "p_model": 0.9411,
-   "prob": 0.9512,
-   "last10_games": [
-    {
-     "date": "25/11",
-     "opp": "SA",
-     "home": 1,
-     "min": 36,
-     "v": 45
-    },
-    {
-     "date": "27/11",
-     "opp": "GS",
-     "home": 1,
-     "min": 37,
-     "v": 33
-    },
-    {
-     "date": "29/11",
-     "opp": "NO",
-     "home": 1,
-     "min": 15,
-     "v": 14
-    },
-    {
-     "date": "01/12",
-     "opp": "MIN",
-     "home": 1,
-     "min": 35,
-     "v": 35
-    },
-    {
-     "date": "03/12",
-     "opp": "UTAH",
-     "home": 1,
-     "min": 33,
-     "v": 35
-    },
-    {
-     "date": "05/12",
-     "opp": "MEM",
-     "home": 1,
-     "min": 39,
-     "v": 32
-    },
-    {
-     "date": "10/12",
-     "opp": "DAL",
-     "home": 0,
-     "min": 33,
-     "v": 36
-    },
-    {
-     "date": "12/12",
-     "opp": "ATL",
-     "home": 1,
-     "min": 35,
-     "v": 33
-    },
-    {
-     "date": "15/12",
-     "opp": "DEN",
-     "home": 1,
-     "min": 37,
-     "v": 28
-    },
-    {
-     "date": "17/12",
-     "opp": "IND",
-     "home": 0,
-     "min": 36,
-     "v": 32
-    }
-   ],
-   "avg5": 32.2,
-   "min5": 36.0,
-   "proj_min": 35.0,
-   "opp_factor": 0.972,
-   "b2b": false,
-   "key_out": [],
-   "starter_share": 1.0,
-   "sin_compa": null,
-   "companeros_duda": [],
-   "odds_mkt": null,
-   "odds_src": null,
-   "prob_model": 0.9512,
-   "prob_mkt": null,
    "odds_book": 1.04,
    "matchup": "POR @ CHA"
   },
@@ -2881,6 +3038,7 @@
     "min_con": 18.7
    },
    "companeros_duda": [],
+   "vuelve": null,
    "odds_mkt": null,
    "odds_src": null,
    "prob_model": 0.9498,
@@ -2931,7 +3089,8 @@
     true
    ],
    "flags": [
-    "2º partido seguido (back-to-back)"
+    "2º partido seguido (back-to-back)",
+    "Vuelve Luka Doncic: sus últimos partidos fueron sin él"
    ],
    "h10": 10,
    "n10": 10,
@@ -3023,6 +3182,18 @@
    "starter_share": 1.0,
    "sin_compa": null,
    "companeros_duda": [],
+   "vuelve": {
+    "quien": [
+     "Luka Doncic"
+    ],
+    "n_con": 17,
+    "media_con": 24.6,
+    "n_sin": 4,
+    "media_sin": 31.0,
+    "min_con": 36.6,
+    "min_sin": 34.8,
+    "cumple_con": 1.0
+   },
    "odds_mkt": null,
    "odds_src": null,
    "prob_model": 0.9498,
@@ -3073,7 +3244,8 @@
     true
    ],
    "flags": [
-    "2º partido seguido (back-to-back)"
+    "2º partido seguido (back-to-back)",
+    "Vuelve Luka Doncic: sus últimos partidos fueron sin él"
    ],
    "h10": 10,
    "n10": 10,
@@ -3165,6 +3337,18 @@
    "starter_share": 1.0,
    "sin_compa": null,
    "companeros_duda": [],
+   "vuelve": {
+    "quien": [
+     "Luka Doncic"
+    ],
+    "n_con": 22,
+    "media_con": 25.7,
+    "n_sin": 4,
+    "media_sin": 25.8,
+    "min_con": 32.0,
+    "min_sin": 31.0,
+    "cumple_con": 0.955
+   },
    "odds_mkt": null,
    "odds_src": null,
    "prob_model": 0.9486,
@@ -3215,7 +3399,8 @@
     true
    ],
    "flags": [
-    "2º partido seguido (back-to-back)"
+    "2º partido seguido (back-to-back)",
+    "Vuelve Luka Doncic: sus últimos partidos fueron sin él"
    ],
    "h10": 9,
    "n10": 10,
@@ -3307,6 +3492,18 @@
    "starter_share": 1.0,
    "sin_compa": null,
    "companeros_duda": [],
+   "vuelve": {
+    "quien": [
+     "Luka Doncic"
+    ],
+    "n_con": 17,
+    "media_con": 9.1,
+    "n_sin": 4,
+    "media_sin": 9.8,
+    "min_con": 36.6,
+    "min_sin": 34.8,
+    "cumple_con": 0.941
+   },
    "odds_mkt": null,
    "odds_src": null,
    "prob_model": 0.9477,
@@ -3447,12 +3644,314 @@
    "starter_share": 1.0,
    "sin_compa": null,
    "companeros_duda": [],
+   "vuelve": null,
    "odds_mkt": null,
    "odds_src": null,
    "prob_model": 0.9468,
    "prob_mkt": null,
    "odds_book": 1.04,
    "matchup": "POR @ CHA"
+  },
+  {
+   "tier": "seguro",
+   "game_id": "401910145",
+   "player_id": "4683021",
+   "player": "Deni Avdija",
+   "team": "POR",
+   "team_id": "22",
+   "opp": "CHA",
+   "pos": "F",
+   "stat": "PR",
+   "stat_name": "Pts+Reb",
+   "direction": "over",
+   "line": 20,
+   "label": "20+",
+   "avg10": 32.3,
+   "avgS": 31.2,
+   "proj": 32.2,
+   "min10": 33.6,
+   "last10": [
+    45,
+    33,
+    14,
+    35,
+    35,
+    32,
+    36,
+    33,
+    28,
+    32
+   ],
+   "last10_hit": [
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "flags": [],
+   "h10": 9,
+   "n10": 10,
+   "r10": 0.9,
+   "hS": 23,
+   "nS": 25,
+   "rS": 0.92,
+   "p_emp": 0.8678,
+   "p_model": 0.9411,
+   "prob": 0.9448,
+   "prob_model": 0.9512,
+   "prob_mkt": 0.9451,
+   "desacuerdo": 0.0061,
+   "last10_games": [
+    {
+     "date": "25/11",
+     "opp": "SA",
+     "home": 1,
+     "min": 36,
+     "v": 45
+    },
+    {
+     "date": "27/11",
+     "opp": "GS",
+     "home": 1,
+     "min": 37,
+     "v": 33
+    },
+    {
+     "date": "29/11",
+     "opp": "NO",
+     "home": 1,
+     "min": 15,
+     "v": 14
+    },
+    {
+     "date": "01/12",
+     "opp": "MIN",
+     "home": 1,
+     "min": 35,
+     "v": 35
+    },
+    {
+     "date": "03/12",
+     "opp": "UTAH",
+     "home": 1,
+     "min": 33,
+     "v": 35
+    },
+    {
+     "date": "05/12",
+     "opp": "MEM",
+     "home": 1,
+     "min": 39,
+     "v": 32
+    },
+    {
+     "date": "10/12",
+     "opp": "DAL",
+     "home": 0,
+     "min": 33,
+     "v": 36
+    },
+    {
+     "date": "12/12",
+     "opp": "ATL",
+     "home": 1,
+     "min": 35,
+     "v": 33
+    },
+    {
+     "date": "15/12",
+     "opp": "DEN",
+     "home": 1,
+     "min": 37,
+     "v": 28
+    },
+    {
+     "date": "17/12",
+     "opp": "IND",
+     "home": 0,
+     "min": 36,
+     "v": 32
+    }
+   ],
+   "avg5": 32.2,
+   "min5": 36.0,
+   "proj_min": 35.0,
+   "opp_factor": 0.972,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 1.0,
+   "sin_compa": null,
+   "companeros_duda": [],
+   "vuelve": null,
+   "odds_mkt": 1.05,
+   "odds_src": "exacta",
+   "odds_book": 1.05,
+   "matchup": "POR @ CHA"
+  },
+  {
+   "tier": "seguro",
+   "game_id": "401910146",
+   "player_id": "4066320",
+   "player": "Desmond Bane",
+   "team": "ORL",
+   "team_id": "19",
+   "opp": "ATL",
+   "pos": "G",
+   "stat": "PTS",
+   "stat_name": "Puntos",
+   "direction": "over",
+   "line": 10,
+   "label": "10+",
+   "avg10": 18.8,
+   "avgS": 18.6,
+   "proj": 17.7,
+   "min10": 33.4,
+   "last10": [
+    21,
+    7,
+    27,
+    22,
+    20,
+    19,
+    20,
+    18,
+    22,
+    12
+   ],
+   "last10_hit": [
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "flags": [
+    "2º partido seguido (back-to-back)",
+    "Compañero clave en duda: Wendell Carter Jr.",
+    "Vuelve Wendell Carter Jr.: sus últimos partidos fueron sin él"
+   ],
+   "h10": 9,
+   "n10": 10,
+   "r10": 0.9,
+   "hS": 23,
+   "nS": 25,
+   "rS": 0.92,
+   "p_emp": 0.8786,
+   "p_model": 0.9281,
+   "prob": 0.9416,
+   "prob_model": 0.9354,
+   "prob_mkt": 0.9451,
+   "desacuerdo": -0.0097,
+   "last10_games": [
+    {
+     "date": "24/11",
+     "opp": "DET",
+     "home": 1,
+     "min": 34,
+     "v": 21
+    },
+    {
+     "date": "28/11",
+     "opp": "WSH",
+     "home": 0,
+     "min": 29,
+     "v": 7
+    },
+    {
+     "date": "29/11",
+     "opp": "DET",
+     "home": 0,
+     "min": 34,
+     "v": 27
+    },
+    {
+     "date": "02/12",
+     "opp": "DAL",
+     "home": 0,
+     "min": 36,
+     "v": 22
+    },
+    {
+     "date": "06/12",
+     "opp": "CLE",
+     "home": 0,
+     "min": 35,
+     "v": 20
+    },
+    {
+     "date": "10/12",
+     "opp": "CHI",
+     "home": 1,
+     "min": 34,
+     "v": 19
+    },
+    {
+     "date": "12/12",
+     "opp": "PHI",
+     "home": 0,
+     "min": 36,
+     "v": 20
+    },
+    {
+     "date": "14/12",
+     "opp": "PHI",
+     "home": 1,
+     "min": 28,
+     "v": 18
+    },
+    {
+     "date": "16/12",
+     "opp": "CLE",
+     "home": 1,
+     "min": 31,
+     "v": 22
+    },
+    {
+     "date": "18/12",
+     "opp": "BKN",
+     "home": 0,
+     "min": 37,
+     "v": 12
+    }
+   ],
+   "avg5": 18.2,
+   "min5": 33.2,
+   "proj_min": 32.3,
+   "opp_factor": 0.998,
+   "b2b": true,
+   "key_out": [],
+   "starter_share": 1.0,
+   "sin_compa": null,
+   "companeros_duda": [
+    "Wendell Carter Jr."
+   ],
+   "vuelve": {
+    "quien": [
+     "Wendell Carter Jr."
+    ],
+    "n_con": 24,
+    "media_con": 18.9,
+    "n_sin": 1,
+    "media_sin": 12.0,
+    "min_con": 34.1,
+    "min_sin": 37.0,
+    "cumple_con": 0.917
+   },
+   "odds_mkt": 1.05,
+   "odds_src": "exacta",
+   "odds_book": 1.05,
+   "matchup": "ORL @ ATL"
   },
   {
    "tier": "seguro",
@@ -3497,7 +3996,8 @@
     true
    ],
    "flags": [
-    "Sin Jalen Johnson, Aaron Wiggins"
+    "Sin Jalen Johnson, Aaron Wiggins",
+    "Vuelve Luguentz Dort: sus últimos partidos fueron sin él"
    ],
    "h10": 10,
    "n10": 10,
@@ -3595,308 +4095,22 @@
    "starter_share": 1.0,
    "sin_compa": null,
    "companeros_duda": [],
-   "odds_mkt": 1.05,
-   "odds_src": "exacta",
-   "odds_book": 1.05,
-   "matchup": "ORL @ ATL"
-  },
-  {
-   "tier": "seguro",
-   "game_id": "401910146",
-   "player_id": "4066320",
-   "player": "Desmond Bane",
-   "team": "ORL",
-   "team_id": "19",
-   "opp": "ATL",
-   "pos": "G",
-   "stat": "PTS",
-   "stat_name": "Puntos",
-   "direction": "over",
-   "line": 10,
-   "label": "10+",
-   "avg10": 18.8,
-   "avgS": 18.6,
-   "proj": 17.7,
-   "min10": 33.4,
-   "last10": [
-    21,
-    7,
-    27,
-    22,
-    20,
-    19,
-    20,
-    18,
-    22,
-    12
-   ],
-   "last10_hit": [
-    true,
-    false,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true
-   ],
-   "flags": [
-    "2º partido seguido (back-to-back)",
-    "Compañero clave en duda: Wendell Carter Jr."
-   ],
-   "h10": 9,
-   "n10": 10,
-   "r10": 0.9,
-   "hS": 23,
-   "nS": 25,
-   "rS": 0.92,
-   "p_emp": 0.8786,
-   "p_model": 0.9281,
-   "prob": 0.9354,
-   "last10_games": [
-    {
-     "date": "24/11",
-     "opp": "DET",
-     "home": 1,
-     "min": 34,
-     "v": 21
-    },
-    {
-     "date": "28/11",
-     "opp": "WSH",
-     "home": 0,
-     "min": 29,
-     "v": 7
-    },
-    {
-     "date": "29/11",
-     "opp": "DET",
-     "home": 0,
-     "min": 34,
-     "v": 27
-    },
-    {
-     "date": "02/12",
-     "opp": "DAL",
-     "home": 0,
-     "min": 36,
-     "v": 22
-    },
-    {
-     "date": "06/12",
-     "opp": "CLE",
-     "home": 0,
-     "min": 35,
-     "v": 20
-    },
-    {
-     "date": "10/12",
-     "opp": "CHI",
-     "home": 1,
-     "min": 34,
-     "v": 19
-    },
-    {
-     "date": "12/12",
-     "opp": "PHI",
-     "home": 0,
-     "min": 36,
-     "v": 20
-    },
-    {
-     "date": "14/12",
-     "opp": "PHI",
-     "home": 1,
-     "min": 28,
-     "v": 18
-    },
-    {
-     "date": "16/12",
-     "opp": "CLE",
-     "home": 1,
-     "min": 31,
-     "v": 22
-    },
-    {
-     "date": "18/12",
-     "opp": "BKN",
-     "home": 0,
-     "min": 37,
-     "v": 12
-    }
-   ],
-   "avg5": 18.2,
-   "min5": 33.2,
-   "proj_min": 32.3,
-   "opp_factor": 0.998,
-   "b2b": true,
-   "key_out": [],
-   "starter_share": 1.0,
-   "sin_compa": null,
-   "companeros_duda": [
-    "Wendell Carter Jr."
-   ],
-   "odds_mkt": null,
-   "odds_src": null,
-   "prob_model": 0.9354,
-   "prob_mkt": null,
-   "odds_book": 1.06,
-   "matchup": "ORL @ ATL"
-  },
-  {
-   "tier": "seguro",
-   "game_id": "401910147",
-   "player_id": "4397189",
-   "player": "Jalen Smith",
-   "team": "CHI",
-   "team_id": "4",
-   "opp": "DAL",
-   "pos": "F",
-   "stat": "RA",
-   "stat_name": "Reb+Ast",
-   "direction": "over",
-   "line": 5,
-   "label": "5+",
-   "avg10": 10.1,
-   "avgS": 9.9,
-   "proj": 9.7,
-   "min10": 25.9,
-   "last10": [
-    10,
-    15,
-    5,
-    14,
-    6,
-    10,
-    14,
-    10,
-    12,
-    5
-   ],
-   "last10_hit": [
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true
-   ],
-   "flags": [
-    "2º partido seguido (back-to-back)"
-   ],
-   "h10": 10,
-   "n10": 10,
-   "r10": 1.0,
-   "hS": 22,
-   "nS": 24,
-   "rS": 0.9167,
-   "p_emp": 0.8897,
-   "p_model": 0.9032,
-   "prob": 0.9352,
-   "prob_model": 0.8925,
-   "prob_mkt": 0.9451,
-   "desacuerdo": -0.0526,
-   "last10_games": [
-    {
-     "date": "23/11",
-     "opp": "CLE",
-     "home": 1,
-     "min": 25,
-     "v": 10
-    },
-    {
-     "date": "28/11",
-     "opp": "IND",
-     "home": 1,
-     "min": 30,
-     "v": 15
-    },
-    {
-     "date": "01/12",
-     "opp": "NY",
-     "home": 1,
-     "min": 31,
-     "v": 5
-    },
-    {
-     "date": "03/12",
-     "opp": "CLE",
-     "home": 1,
-     "min": 26,
-     "v": 14
-    },
-    {
-     "date": "07/12",
-     "opp": "BKN",
-     "home": 1,
-     "min": 18,
-     "v": 6
-    },
-    {
-     "date": "10/12",
-     "opp": "ORL",
-     "home": 0,
-     "min": 24,
-     "v": 10
-    },
-    {
-     "date": "13/12",
-     "opp": "HOU",
-     "home": 1,
-     "min": 24,
-     "v": 14
-    },
-    {
-     "date": "14/12",
-     "opp": "MIA",
-     "home": 1,
-     "min": 29,
-     "v": 10
-    },
-    {
-     "date": "16/12",
-     "opp": "UTAH",
-     "home": 1,
-     "min": 24,
-     "v": 12
-    },
-    {
-     "date": "18/12",
-     "opp": "SA",
-     "home": 0,
-     "min": 28,
-     "v": 5
-    }
-   ],
-   "avg5": 10.2,
-   "min5": 25.8,
-   "proj_min": 25.0,
-   "opp_factor": 1.001,
-   "b2b": true,
-   "key_out": [],
-   "starter_share": 1.0,
-   "sin_compa": {
+   "vuelve": {
     "quien": [
-     "Caleb Wilson"
+     "Luguentz Dort"
     ],
-    "n_sin": 14,
-    "media_sin": 10.3,
-    "n_con": 10,
-    "media_con": 9.3,
-    "min_sin": 26.7,
-    "min_con": 23.9
+    "n_con": 24,
+    "media_con": 24.0,
+    "n_sin": 2,
+    "media_sin": 35.5,
+    "min_con": 30.6,
+    "min_sin": 31.0,
+    "cumple_con": 1.0
    },
-   "companeros_duda": [],
    "odds_mkt": 1.05,
    "odds_src": "exacta",
    "odds_book": 1.05,
-   "matchup": "CHI @ DAL"
+   "matchup": "ORL @ ATL"
   },
   {
    "tier": "seguro",
@@ -4031,157 +4245,13 @@
    "starter_share": 1.0,
    "sin_compa": null,
    "companeros_duda": [],
+   "vuelve": null,
    "odds_mkt": null,
    "odds_src": null,
    "prob_model": 0.9351,
    "prob_mkt": null,
    "odds_book": 1.06,
    "matchup": "POR @ CHA"
-  },
-  {
-   "tier": "seguro",
-   "game_id": "401910146",
-   "player_id": "4869342",
-   "player": "Dyson Daniels",
-   "team": "ATL",
-   "team_id": "1",
-   "opp": "ORL",
-   "pos": "G",
-   "stat": "AST",
-   "stat_name": "Asistencias",
-   "direction": "over",
-   "line": 3,
-   "label": "3+",
-   "avg10": 5.9,
-   "avgS": 5.8,
-   "proj": 6.1,
-   "min10": 34.2,
-   "last10": [
-    8,
-    5,
-    6,
-    5,
-    6,
-    3,
-    4,
-    3,
-    11,
-    8
-   ],
-   "last10_hit": [
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true
-   ],
-   "flags": [
-    "Sin Jalen Johnson, Aaron Wiggins"
-   ],
-   "h10": 10,
-   "n10": 10,
-   "r10": 1.0,
-   "hS": 26,
-   "nS": 26,
-   "rS": 1.0,
-   "p_emp": 0.9369,
-   "p_model": 0.9065,
-   "prob": 0.9329,
-   "last10_games": [
-    {
-     "date": "22/11",
-     "opp": "DET",
-     "home": 1,
-     "min": 39,
-     "v": 8
-    },
-    {
-     "date": "27/11",
-     "opp": "BOS",
-     "home": 0,
-     "min": 37,
-     "v": 5
-    },
-    {
-     "date": "29/11",
-     "opp": "NY",
-     "home": 0,
-     "min": 29,
-     "v": 6
-    },
-    {
-     "date": "01/12",
-     "opp": "MIA",
-     "home": 0,
-     "min": 35,
-     "v": 5
-    },
-    {
-     "date": "02/12",
-     "opp": "IND",
-     "home": 1,
-     "min": 36,
-     "v": 6
-    },
-    {
-     "date": "04/12",
-     "opp": "PHI",
-     "home": 1,
-     "min": 38,
-     "v": 3
-    },
-    {
-     "date": "08/12",
-     "opp": "BOS",
-     "home": 1,
-     "min": 36,
-     "v": 4
-    },
-    {
-     "date": "12/12",
-     "opp": "POR",
-     "home": 0,
-     "min": 27,
-     "v": 3
-    },
-    {
-     "date": "14/12",
-     "opp": "PHX",
-     "home": 0,
-     "min": 30,
-     "v": 11
-    },
-    {
-     "date": "17/12",
-     "opp": "DEN",
-     "home": 0,
-     "min": 35,
-     "v": 8
-    }
-   ],
-   "avg5": 5.8,
-   "min5": 33.2,
-   "proj_min": 33.6,
-   "opp_factor": 0.993,
-   "b2b": false,
-   "key_out": [
-    "Jalen Johnson",
-    "Aaron Wiggins"
-   ],
-   "starter_share": 1.0,
-   "sin_compa": null,
-   "companeros_duda": [],
-   "odds_mkt": null,
-   "odds_src": null,
-   "prob_model": 0.9329,
-   "prob_mkt": null,
-   "odds_book": 1.06,
-   "matchup": "ORL @ ATL"
   },
   {
    "tier": "seguro",
@@ -4331,6 +4401,7 @@
     "min_con": 27.7
    },
    "companeros_duda": [],
+   "vuelve": null,
    "odds_mkt": 1.05,
    "odds_src": "exacta",
    "odds_book": 1.05,
@@ -4484,6 +4555,7 @@
     "min_con": 28.9
    },
    "companeros_duda": [],
+   "vuelve": null,
    "odds_mkt": 1.06,
    "odds_src": "exacta",
    "odds_book": 1.06,
@@ -4625,6 +4697,7 @@
    "starter_share": 1.0,
    "sin_compa": null,
    "companeros_duda": [],
+   "vuelve": null,
    "odds_mkt": 1.07,
    "odds_src": "exacta",
    "odds_book": 1.07,
@@ -4633,32 +4706,32 @@
   {
    "tier": "seguro",
    "game_id": "401910145",
-   "player_id": "5105565",
-   "player": "Donovan Clingan",
+   "player_id": "4431736",
+   "player": "Toumani Camara",
    "team": "POR",
    "team_id": "22",
    "opp": "CHA",
-   "pos": "C",
-   "stat": "PRA",
-   "stat_name": "Pts+Reb+Ast",
+   "pos": "F",
+   "stat": "PR",
+   "stat_name": "Pts+Reb",
    "direction": "over",
-   "line": 15,
-   "label": "15+",
-   "avg10": 23.5,
-   "avgS": 24.5,
-   "proj": 24.5,
-   "min10": 29.7,
+   "line": 10,
+   "label": "10+",
+   "avg10": 20.4,
+   "avgS": 17.3,
+   "proj": 18.8,
+   "min10": 34.5,
    "last10": [
-    15,
-    24,
-    26,
-    33,
+    12,
     28,
-    20,
-    19,
-    25,
+    11,
+    30,
+    26,
+    11,
+    21,
     24,
-    21
+    17,
+    24
    ],
    "last10_hit": [
     true,
@@ -4679,97 +4752,252 @@
    "hS": 25,
    "nS": 27,
    "rS": 0.9259,
-   "p_emp": 0.8983,
-   "p_model": 0.9049,
-   "prob": 0.9267,
-   "prob_model": 0.8988,
+   "p_emp": 0.8881,
+   "p_model": 0.9009,
+   "prob": 0.9272,
+   "prob_model": 0.902,
    "prob_mkt": 0.9348,
-   "desacuerdo": -0.0361,
+   "desacuerdo": -0.0329,
    "last10_games": [
     {
      "date": "25/11",
      "opp": "SA",
      "home": 1,
-     "min": 21,
-     "v": 15
+     "min": 31,
+     "v": 12
     },
     {
      "date": "27/11",
      "opp": "GS",
      "home": 1,
      "min": 31,
-     "v": 24
+     "v": 28
     },
     {
      "date": "29/11",
      "opp": "NO",
      "home": 1,
-     "min": 36,
-     "v": 26
+     "min": 33,
+     "v": 11
     },
     {
      "date": "01/12",
      "opp": "MIN",
      "home": 1,
-     "min": 35,
-     "v": 33
+     "min": 38,
+     "v": 30
     },
     {
      "date": "03/12",
      "opp": "UTAH",
      "home": 1,
-     "min": 31,
-     "v": 28
+     "min": 34,
+     "v": 26
     },
     {
      "date": "05/12",
      "opp": "MEM",
      "home": 1,
-     "min": 28,
-     "v": 20
+     "min": 37,
+     "v": 11
     },
     {
      "date": "10/12",
      "opp": "DAL",
      "home": 0,
-     "min": 27,
-     "v": 19
+     "min": 32,
+     "v": 21
     },
     {
      "date": "12/12",
      "opp": "ATL",
      "home": 1,
-     "min": 31,
-     "v": 25
+     "min": 37,
+     "v": 24
     },
     {
      "date": "15/12",
      "opp": "DEN",
      "home": 1,
-     "min": 27,
-     "v": 24
+     "min": 35,
+     "v": 17
     },
     {
      "date": "17/12",
      "opp": "IND",
      "home": 0,
-     "min": 30,
-     "v": 21
+     "min": 37,
+     "v": 24
     }
    ],
-   "avg5": 21.8,
-   "min5": 28.6,
-   "proj_min": 29.0,
+   "avg5": 19.4,
+   "min5": 35.6,
+   "proj_min": 35.2,
    "opp_factor": 0.972,
    "b2b": false,
    "key_out": [],
    "starter_share": 1.0,
    "sin_compa": null,
    "companeros_duda": [],
+   "vuelve": null,
    "odds_mkt": 1.06,
    "odds_src": "exacta",
    "odds_book": 1.06,
    "matchup": "POR @ CHA"
+  },
+  {
+   "tier": "seguro",
+   "game_id": "401910147",
+   "player_id": "4397189",
+   "player": "Jalen Smith",
+   "team": "CHI",
+   "team_id": "4",
+   "opp": "DAL",
+   "pos": "F",
+   "stat": "RA",
+   "stat_name": "Reb+Ast",
+   "direction": "over",
+   "line": 5,
+   "label": "5+",
+   "avg10": 10.1,
+   "avgS": 9.9,
+   "proj": 9.7,
+   "min10": 25.9,
+   "last10": [
+    10,
+    15,
+    5,
+    14,
+    6,
+    10,
+    14,
+    10,
+    12,
+    5
+   ],
+   "last10_hit": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "flags": [
+    "2º partido seguido (back-to-back)"
+   ],
+   "h10": 10,
+   "n10": 10,
+   "r10": 1.0,
+   "hS": 22,
+   "nS": 24,
+   "rS": 0.9167,
+   "p_emp": 0.8897,
+   "p_model": 0.9032,
+   "prob": 0.9258,
+   "prob_model": 0.8925,
+   "prob_mkt": 0.9348,
+   "desacuerdo": -0.0423,
+   "last10_games": [
+    {
+     "date": "23/11",
+     "opp": "CLE",
+     "home": 1,
+     "min": 25,
+     "v": 10
+    },
+    {
+     "date": "28/11",
+     "opp": "IND",
+     "home": 1,
+     "min": 30,
+     "v": 15
+    },
+    {
+     "date": "01/12",
+     "opp": "NY",
+     "home": 1,
+     "min": 31,
+     "v": 5
+    },
+    {
+     "date": "03/12",
+     "opp": "CLE",
+     "home": 1,
+     "min": 26,
+     "v": 14
+    },
+    {
+     "date": "07/12",
+     "opp": "BKN",
+     "home": 1,
+     "min": 18,
+     "v": 6
+    },
+    {
+     "date": "10/12",
+     "opp": "ORL",
+     "home": 0,
+     "min": 24,
+     "v": 10
+    },
+    {
+     "date": "13/12",
+     "opp": "HOU",
+     "home": 1,
+     "min": 24,
+     "v": 14
+    },
+    {
+     "date": "14/12",
+     "opp": "MIA",
+     "home": 1,
+     "min": 29,
+     "v": 10
+    },
+    {
+     "date": "16/12",
+     "opp": "UTAH",
+     "home": 1,
+     "min": 24,
+     "v": 12
+    },
+    {
+     "date": "18/12",
+     "opp": "SA",
+     "home": 0,
+     "min": 28,
+     "v": 5
+    }
+   ],
+   "avg5": 10.2,
+   "min5": 25.8,
+   "proj_min": 25.0,
+   "opp_factor": 1.001,
+   "b2b": true,
+   "key_out": [],
+   "starter_share": 1.0,
+   "sin_compa": {
+    "quien": [
+     "Caleb Wilson"
+    ],
+    "n_sin": 14,
+    "media_sin": 10.3,
+    "n_con": 10,
+    "media_con": 9.3,
+    "min_sin": 26.7,
+    "min_con": 23.9
+   },
+   "companeros_duda": [],
+   "vuelve": null,
+   "odds_mkt": 1.06,
+   "odds_src": "exacta",
+   "odds_book": 1.06,
+   "matchup": "CHI @ DAL"
   },
   {
    "tier": "seguro",
@@ -4814,7 +5042,8 @@
     true
    ],
    "flags": [
-    "Sin Jalen Johnson, Aaron Wiggins"
+    "Sin Jalen Johnson, Aaron Wiggins",
+    "Vuelve Luguentz Dort: sus últimos partidos fueron sin él"
    ],
    "h10": 9,
    "n10": 10,
@@ -4909,6 +5138,18 @@
    "starter_share": 1.0,
    "sin_compa": null,
    "companeros_duda": [],
+   "vuelve": {
+    "quien": [
+     "Luguentz Dort"
+    ],
+    "n_con": 24,
+    "media_con": 18.2,
+    "n_sin": 2,
+    "media_sin": 13.5,
+    "min_con": 32.4,
+    "min_sin": 31.5,
+    "cumple_con": 0.958
+   },
    "odds_mkt": null,
    "odds_src": null,
    "prob_model": 0.9214,
@@ -4959,7 +5200,8 @@
     true
    ],
    "flags": [
-    "2º partido seguido (back-to-back)"
+    "2º partido seguido (back-to-back)",
+    "Vuelve Luka Doncic: sus últimos partidos fueron sin él"
    ],
    "h10": 10,
    "n10": 10,
@@ -5054,6 +5296,18 @@
    "starter_share": 1.0,
    "sin_compa": null,
    "companeros_duda": [],
+   "vuelve": {
+    "quien": [
+     "Luka Doncic"
+    ],
+    "n_con": 22,
+    "media_con": 10.9,
+    "n_sin": 4,
+    "media_sin": 11.8,
+    "min_con": 32.0,
+    "min_sin": 31.0,
+    "cumple_con": 1.0
+   },
    "odds_mkt": 1.07,
    "odds_src": "exacta",
    "odds_book": 1.07,
@@ -5062,32 +5316,32 @@
   {
    "tier": "seguro",
    "game_id": "401910145",
-   "player_id": "3135045",
-   "player": "Grayson Allen",
-   "team": "CHA",
-   "team_id": "30",
-   "opp": "POR",
-   "pos": "G",
-   "stat": "PA",
-   "stat_name": "Pts+Ast",
+   "player_id": "5105565",
+   "player": "Donovan Clingan",
+   "team": "POR",
+   "team_id": "22",
+   "opp": "CHA",
+   "pos": "C",
+   "stat": "PRA",
+   "stat_name": "Pts+Reb+Ast",
    "direction": "over",
-   "line": 10,
-   "label": "10+",
-   "avg10": 16.8,
-   "avgS": 17.7,
-   "proj": 17.7,
-   "min10": 29.3,
+   "line": 15,
+   "label": "15+",
+   "avg10": 23.5,
+   "avgS": 24.5,
+   "proj": 24.5,
+   "min10": 29.7,
    "last10": [
-    16,
-    18,
-    14,
-    13,
-    16,
-    18,
-    11,
-    18,
-    12,
-    32
+    15,
+    24,
+    26,
+    33,
+    28,
+    20,
+    19,
+    25,
+    24,
+    21
    ],
    "last10_hit": [
     true,
@@ -5101,108 +5355,104 @@
     true,
     true
    ],
-   "flags": [
-    "2º partido seguido (back-to-back)",
-    "Compañero clave en duda: Brandon Miller"
-   ],
+   "flags": [],
    "h10": 10,
    "n10": 10,
    "r10": 1.0,
-   "hS": 20,
-   "nS": 22,
-   "rS": 0.9091,
-   "p_emp": 0.872,
-   "p_model": 0.8382,
-   "prob": 0.9186,
-   "prob_model": 0.8339,
-   "prob_mkt": 0.9348,
-   "desacuerdo": -0.1009,
+   "hS": 25,
+   "nS": 27,
+   "rS": 0.9259,
+   "p_emp": 0.8983,
+   "p_model": 0.9049,
+   "prob": 0.9179,
+   "prob_model": 0.8988,
+   "prob_mkt": 0.9248,
+   "desacuerdo": -0.026,
    "last10_games": [
     {
-     "date": "15/11",
-     "opp": "LAC",
-     "home": 0,
-     "min": 25,
-     "v": 16
-    },
-    {
-     "date": "28/11",
-     "opp": "BKN",
+     "date": "25/11",
+     "opp": "SA",
      "home": 1,
-     "min": 26,
-     "v": 18
+     "min": 21,
+     "v": 15
     },
     {
-     "date": "30/11",
-     "opp": "WSH",
+     "date": "27/11",
+     "opp": "GS",
      "home": 1,
-     "min": 26,
-     "v": 14
+     "min": 31,
+     "v": 24
     },
     {
-     "date": "02/12",
-     "opp": "BOS",
-     "home": 0,
-     "min": 27,
-     "v": 13
+     "date": "29/11",
+     "opp": "NO",
+     "home": 1,
+     "min": 36,
+     "v": 26
     },
     {
-     "date": "07/12",
-     "opp": "TOR",
-     "home": 0,
+     "date": "01/12",
+     "opp": "MIN",
+     "home": 1,
      "min": 35,
-     "v": 16
+     "v": 33
+    },
+    {
+     "date": "03/12",
+     "opp": "UTAH",
+     "home": 1,
+     "min": 31,
+     "v": 28
+    },
+    {
+     "date": "05/12",
+     "opp": "MEM",
+     "home": 1,
+     "min": 28,
+     "v": 20
     },
     {
      "date": "10/12",
-     "opp": "NY",
-     "home": 1,
-     "min": 34,
-     "v": 18
+     "opp": "DAL",
+     "home": 0,
+     "min": 27,
+     "v": 19
     },
     {
      "date": "12/12",
-     "opp": "WSH",
-     "home": 0,
+     "opp": "ATL",
+     "home": 1,
+     "min": 31,
+     "v": 25
+    },
+    {
+     "date": "15/12",
+     "opp": "DEN",
+     "home": 1,
      "min": 27,
-     "v": 11
+     "v": 24
     },
     {
-     "date": "14/12",
-     "opp": "TOR",
-     "home": 1,
-     "min": 29,
-     "v": 18
-    },
-    {
-     "date": "16/12",
-     "opp": "LAC",
-     "home": 1,
-     "min": 28,
-     "v": 12
-    },
-    {
-     "date": "18/12",
-     "opp": "OKC",
-     "home": 1,
-     "min": 36,
-     "v": 32
+     "date": "17/12",
+     "opp": "IND",
+     "home": 0,
+     "min": 30,
+     "v": 21
     }
    ],
-   "avg5": 18.2,
-   "min5": 30.8,
-   "proj_min": 29.3,
-   "opp_factor": 0.981,
-   "b2b": true,
+   "avg5": 21.8,
+   "min5": 28.6,
+   "proj_min": 29.0,
+   "opp_factor": 0.972,
+   "b2b": false,
    "key_out": [],
-   "starter_share": 0.8,
+   "starter_share": 1.0,
    "sin_compa": null,
-   "companeros_duda": [
-    "Brandon Miller"
-   ],
-   "odds_mkt": 1.06,
+   "companeros_duda": [],
+   "vuelve": null,
+   "odds_mkt": 1.07,
    "odds_src": "exacta",
-   "odds_book": 1.06,
+   "odds_book": 1.07,
    "matchup": "POR @ CHA"
   },
   {
@@ -5248,7 +5498,8 @@
     true
    ],
    "flags": [
-    "Compañero clave en duda: Aaron Gordon"
+    "Compañero clave en duda: Aaron Gordon",
+    "Vuelve Aaron Gordon: sus últimos partidos fueron sin él"
    ],
    "h10": 9,
    "n10": 10,
@@ -5342,6 +5593,18 @@
    "companeros_duda": [
     "Aaron Gordon"
    ],
+   "vuelve": {
+    "quien": [
+     "Aaron Gordon"
+    ],
+    "n_con": 23,
+    "media_con": 9.5,
+    "n_sin": 1,
+    "media_sin": 15.0,
+    "min_con": 36.0,
+    "min_sin": 39.0,
+    "cumple_con": 0.913
+   },
    "odds_mkt": null,
    "odds_src": null,
    "prob_model": 0.9144,
@@ -5393,7 +5656,8 @@
    ],
    "flags": [
     "2º partido seguido (back-to-back)",
-    "Compañero clave en duda: Brandon Miller"
+    "Compañero clave en duda: Brandon Miller",
+    "Vuelve Coby White: sus últimos partidos fueron sin él"
    ],
    "h10": 10,
    "n10": 10,
@@ -5490,6 +5754,18 @@
    "companeros_duda": [
     "Brandon Miller"
    ],
+   "vuelve": {
+    "quien": [
+     "Coby White"
+    ],
+    "n_con": 14,
+    "media_con": 16.4,
+    "n_sin": 8,
+    "media_sin": 19.9,
+    "min_con": 28.1,
+    "min_sin": 28.5,
+    "cumple_con": 0.929
+   },
    "odds_mkt": 1.07,
    "odds_src": "exacta",
    "odds_book": 1.07,
@@ -5548,7 +5824,10 @@
    "rS": 0.963,
    "p_emp": 0.9182,
    "p_model": 0.9039,
-   "prob": 0.9111,
+   "prob": 0.9118,
+   "prob_model": 0.9111,
+   "prob_mkt": 0.915,
+   "desacuerdo": -0.0038,
    "last10_games": [
     {
      "date": "25/11",
@@ -5640,10 +5919,9 @@
     "min_con": 26.3
    },
    "companeros_duda": [],
-   "odds_mkt": null,
-   "odds_src": null,
-   "prob_model": 0.9111,
-   "prob_mkt": null,
+   "vuelve": null,
+   "odds_mkt": 1.08,
+   "odds_src": "exacta",
    "odds_book": 1.08,
    "matchup": "CHI @ DAL"
   },
@@ -5792,12 +6070,172 @@
     "min_con": 27.7
    },
    "companeros_duda": [],
+   "vuelve": null,
    "odds_mkt": null,
    "odds_src": null,
    "prob_model": 0.9104,
    "prob_mkt": null,
    "odds_book": 1.08,
    "matchup": "CHI @ DAL"
+  },
+  {
+   "tier": "seguro",
+   "game_id": "401910145",
+   "player_id": "3135045",
+   "player": "Grayson Allen",
+   "team": "CHA",
+   "team_id": "30",
+   "opp": "POR",
+   "pos": "G",
+   "stat": "PA",
+   "stat_name": "Pts+Ast",
+   "direction": "over",
+   "line": 10,
+   "label": "10+",
+   "avg10": 16.8,
+   "avgS": 17.7,
+   "proj": 17.7,
+   "min10": 29.3,
+   "last10": [
+    16,
+    18,
+    14,
+    13,
+    16,
+    18,
+    11,
+    18,
+    12,
+    32
+   ],
+   "last10_hit": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "flags": [
+    "2º partido seguido (back-to-back)",
+    "Compañero clave en duda: Brandon Miller",
+    "Vuelve Coby White: sus últimos partidos fueron sin él"
+   ],
+   "h10": 10,
+   "n10": 10,
+   "r10": 1.0,
+   "hS": 20,
+   "nS": 22,
+   "rS": 0.9091,
+   "p_emp": 0.872,
+   "p_model": 0.8382,
+   "prob": 0.9089,
+   "prob_model": 0.8339,
+   "prob_mkt": 0.9248,
+   "desacuerdo": -0.0908,
+   "last10_games": [
+    {
+     "date": "15/11",
+     "opp": "LAC",
+     "home": 0,
+     "min": 25,
+     "v": 16
+    },
+    {
+     "date": "28/11",
+     "opp": "BKN",
+     "home": 1,
+     "min": 26,
+     "v": 18
+    },
+    {
+     "date": "30/11",
+     "opp": "WSH",
+     "home": 1,
+     "min": 26,
+     "v": 14
+    },
+    {
+     "date": "02/12",
+     "opp": "BOS",
+     "home": 0,
+     "min": 27,
+     "v": 13
+    },
+    {
+     "date": "07/12",
+     "opp": "TOR",
+     "home": 0,
+     "min": 35,
+     "v": 16
+    },
+    {
+     "date": "10/12",
+     "opp": "NY",
+     "home": 1,
+     "min": 34,
+     "v": 18
+    },
+    {
+     "date": "12/12",
+     "opp": "WSH",
+     "home": 0,
+     "min": 27,
+     "v": 11
+    },
+    {
+     "date": "14/12",
+     "opp": "TOR",
+     "home": 1,
+     "min": 29,
+     "v": 18
+    },
+    {
+     "date": "16/12",
+     "opp": "LAC",
+     "home": 1,
+     "min": 28,
+     "v": 12
+    },
+    {
+     "date": "18/12",
+     "opp": "OKC",
+     "home": 1,
+     "min": 36,
+     "v": 32
+    }
+   ],
+   "avg5": 18.2,
+   "min5": 30.8,
+   "proj_min": 29.3,
+   "opp_factor": 0.981,
+   "b2b": true,
+   "key_out": [],
+   "starter_share": 0.8,
+   "sin_compa": null,
+   "companeros_duda": [
+    "Brandon Miller"
+   ],
+   "vuelve": {
+    "quien": [
+     "Coby White"
+    ],
+    "n_con": 14,
+    "media_con": 16.4,
+    "n_sin": 8,
+    "media_sin": 20.0,
+    "min_con": 28.1,
+    "min_sin": 28.5,
+    "cumple_con": 0.929
+   },
+   "odds_mkt": 1.07,
+   "odds_src": "exacta",
+   "odds_book": 1.07,
+   "matchup": "POR @ CHA"
   },
   {
    "tier": "seguro",
@@ -5944,158 +6382,13 @@
     "min_con": 27.7
    },
    "companeros_duda": [],
+   "vuelve": null,
    "odds_mkt": null,
    "odds_src": null,
    "prob_model": 0.9062,
    "prob_mkt": null,
    "odds_book": 1.08,
    "matchup": "CHI @ DAL"
-  },
-  {
-   "tier": "seguro",
-   "game_id": "401910146",
-   "player_id": "4066320",
-   "player": "Desmond Bane",
-   "team": "ORL",
-   "team_id": "19",
-   "opp": "ATL",
-   "pos": "G",
-   "stat": "PA",
-   "stat_name": "Pts+Ast",
-   "direction": "over",
-   "line": 15,
-   "label": "15+",
-   "avg10": 22.2,
-   "avgS": 21.7,
-   "proj": 20.9,
-   "min10": 33.4,
-   "last10": [
-    26,
-    12,
-    29,
-    24,
-    23,
-    21,
-    24,
-    22,
-    25,
-    16
-   ],
-   "last10_hit": [
-    true,
-    false,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true
-   ],
-   "flags": [
-    "2º partido seguido (back-to-back)",
-    "Compañero clave en duda: Wendell Carter Jr."
-   ],
-   "h10": 9,
-   "n10": 10,
-   "r10": 0.9,
-   "hS": 23,
-   "nS": 25,
-   "rS": 0.92,
-   "p_emp": 0.8786,
-   "p_model": 0.8619,
-   "prob": 0.9049,
-   "prob_model": 0.8709,
-   "prob_mkt": 0.915,
-   "desacuerdo": -0.0441,
-   "last10_games": [
-    {
-     "date": "24/11",
-     "opp": "DET",
-     "home": 1,
-     "min": 34,
-     "v": 26
-    },
-    {
-     "date": "28/11",
-     "opp": "WSH",
-     "home": 0,
-     "min": 29,
-     "v": 12
-    },
-    {
-     "date": "29/11",
-     "opp": "DET",
-     "home": 0,
-     "min": 34,
-     "v": 29
-    },
-    {
-     "date": "02/12",
-     "opp": "DAL",
-     "home": 0,
-     "min": 36,
-     "v": 24
-    },
-    {
-     "date": "06/12",
-     "opp": "CLE",
-     "home": 0,
-     "min": 35,
-     "v": 23
-    },
-    {
-     "date": "10/12",
-     "opp": "CHI",
-     "home": 1,
-     "min": 34,
-     "v": 21
-    },
-    {
-     "date": "12/12",
-     "opp": "PHI",
-     "home": 0,
-     "min": 36,
-     "v": 24
-    },
-    {
-     "date": "14/12",
-     "opp": "PHI",
-     "home": 1,
-     "min": 28,
-     "v": 22
-    },
-    {
-     "date": "16/12",
-     "opp": "CLE",
-     "home": 1,
-     "min": 31,
-     "v": 25
-    },
-    {
-     "date": "18/12",
-     "opp": "BKN",
-     "home": 0,
-     "min": 37,
-     "v": 16
-    }
-   ],
-   "avg5": 21.6,
-   "min5": 33.2,
-   "proj_min": 32.3,
-   "opp_factor": 1.002,
-   "b2b": true,
-   "key_out": [],
-   "starter_share": 1.0,
-   "sin_compa": null,
-   "companeros_duda": [
-    "Wendell Carter Jr."
-   ],
-   "odds_mkt": 1.08,
-   "odds_src": "exacta",
-   "odds_book": 1.08,
-   "matchup": "ORL @ ATL"
   },
   {
    "tier": "seguro",
@@ -6140,7 +6433,8 @@
     true
    ],
    "flags": [
-    "Sin Jalen Johnson, Aaron Wiggins"
+    "Sin Jalen Johnson, Aaron Wiggins",
+    "Vuelve Luguentz Dort: sus últimos partidos fueron sin él"
    ],
    "h10": 9,
    "n10": 10,
@@ -6235,6 +6529,18 @@
    "starter_share": 1.0,
    "sin_compa": null,
    "companeros_duda": [],
+   "vuelve": {
+    "quien": [
+     "Luguentz Dort"
+    ],
+    "n_con": 24,
+    "media_con": 24.2,
+    "n_sin": 2,
+    "media_sin": 17.0,
+    "min_con": 32.4,
+    "min_sin": 31.5,
+    "cumple_con": 0.958
+   },
    "odds_mkt": null,
    "odds_src": null,
    "prob_model": 0.9025,
@@ -6377,6 +6683,7 @@
    "starter_share": 0.1,
    "sin_compa": null,
    "companeros_duda": [],
+   "vuelve": null,
    "odds_mkt": null,
    "odds_src": null,
    "prob_model": 0.9021,
@@ -6386,37 +6693,37 @@
   },
   {
    "tier": "seguro",
-   "game_id": "401910145",
-   "player_id": "4431736",
-   "player": "Toumani Camara",
-   "team": "POR",
-   "team_id": "22",
-   "opp": "CHA",
-   "pos": "F",
-   "stat": "PR",
-   "stat_name": "Pts+Reb",
+   "game_id": "401910146",
+   "player_id": "4066320",
+   "player": "Desmond Bane",
+   "team": "ORL",
+   "team_id": "19",
+   "opp": "ATL",
+   "pos": "G",
+   "stat": "PA",
+   "stat_name": "Pts+Ast",
    "direction": "over",
-   "line": 10,
-   "label": "10+",
-   "avg10": 20.4,
-   "avgS": 17.3,
-   "proj": 18.8,
-   "min10": 34.5,
+   "line": 15,
+   "label": "15+",
+   "avg10": 22.2,
+   "avgS": 21.7,
+   "proj": 20.9,
+   "min10": 33.4,
    "last10": [
-    12,
-    28,
-    11,
-    30,
     26,
-    11,
+    12,
+    29,
+    24,
+    23,
     21,
     24,
-    17,
-    24
+    22,
+    25,
+    16
    ],
    "last10_hit": [
     true,
-    true,
+    false,
     true,
     true,
     true,
@@ -6426,103 +6733,122 @@
     true,
     true
    ],
-   "flags": [],
-   "h10": 10,
+   "flags": [
+    "2º partido seguido (back-to-back)",
+    "Compañero clave en duda: Wendell Carter Jr.",
+    "Vuelve Wendell Carter Jr.: sus últimos partidos fueron sin él"
+   ],
+   "h10": 9,
    "n10": 10,
-   "r10": 1.0,
-   "hS": 25,
-   "nS": 27,
-   "rS": 0.9259,
-   "p_emp": 0.8881,
-   "p_model": 0.9009,
-   "prob": 0.902,
+   "r10": 0.9,
+   "hS": 23,
+   "nS": 25,
+   "rS": 0.92,
+   "p_emp": 0.8786,
+   "p_model": 0.8619,
+   "prob": 0.8883,
+   "prob_model": 0.8709,
+   "prob_mkt": 0.8959,
+   "desacuerdo": -0.025,
    "last10_games": [
     {
-     "date": "25/11",
-     "opp": "SA",
-     "home": 1,
-     "min": 31,
-     "v": 12
-    },
-    {
-     "date": "27/11",
-     "opp": "GS",
-     "home": 1,
-     "min": 31,
-     "v": 28
-    },
-    {
-     "date": "29/11",
-     "opp": "NO",
-     "home": 1,
-     "min": 33,
-     "v": 11
-    },
-    {
-     "date": "01/12",
-     "opp": "MIN",
-     "home": 1,
-     "min": 38,
-     "v": 30
-    },
-    {
-     "date": "03/12",
-     "opp": "UTAH",
+     "date": "24/11",
+     "opp": "DET",
      "home": 1,
      "min": 34,
      "v": 26
     },
     {
-     "date": "05/12",
-     "opp": "MEM",
-     "home": 1,
-     "min": 37,
-     "v": 11
+     "date": "28/11",
+     "opp": "WSH",
+     "home": 0,
+     "min": 29,
+     "v": 12
+    },
+    {
+     "date": "29/11",
+     "opp": "DET",
+     "home": 0,
+     "min": 34,
+     "v": 29
+    },
+    {
+     "date": "02/12",
+     "opp": "DAL",
+     "home": 0,
+     "min": 36,
+     "v": 24
+    },
+    {
+     "date": "06/12",
+     "opp": "CLE",
+     "home": 0,
+     "min": 35,
+     "v": 23
     },
     {
      "date": "10/12",
-     "opp": "DAL",
-     "home": 0,
-     "min": 32,
+     "opp": "CHI",
+     "home": 1,
+     "min": 34,
      "v": 21
     },
     {
      "date": "12/12",
-     "opp": "ATL",
-     "home": 1,
-     "min": 37,
+     "opp": "PHI",
+     "home": 0,
+     "min": 36,
      "v": 24
     },
     {
-     "date": "15/12",
-     "opp": "DEN",
+     "date": "14/12",
+     "opp": "PHI",
      "home": 1,
-     "min": 35,
-     "v": 17
+     "min": 28,
+     "v": 22
     },
     {
-     "date": "17/12",
-     "opp": "IND",
+     "date": "16/12",
+     "opp": "CLE",
+     "home": 1,
+     "min": 31,
+     "v": 25
+    },
+    {
+     "date": "18/12",
+     "opp": "BKN",
      "home": 0,
      "min": 37,
-     "v": 24
+     "v": 16
     }
    ],
-   "avg5": 19.4,
-   "min5": 35.6,
-   "proj_min": 35.2,
-   "opp_factor": 0.972,
-   "b2b": false,
+   "avg5": 21.6,
+   "min5": 33.2,
+   "proj_min": 32.3,
+   "opp_factor": 1.002,
+   "b2b": true,
    "key_out": [],
    "starter_share": 1.0,
    "sin_compa": null,
-   "companeros_duda": [],
-   "odds_mkt": null,
-   "odds_src": null,
-   "prob_model": 0.902,
-   "prob_mkt": null,
-   "odds_book": 1.09,
-   "matchup": "POR @ CHA"
+   "companeros_duda": [
+    "Wendell Carter Jr."
+   ],
+   "vuelve": {
+    "quien": [
+     "Wendell Carter Jr."
+    ],
+    "n_con": 24,
+    "media_con": 22.0,
+    "n_sin": 1,
+    "media_sin": 16.0,
+    "min_con": 34.1,
+    "min_sin": 37.0,
+    "cumple_con": 0.917
+   },
+   "odds_mkt": 1.1,
+   "odds_src": "exacta",
+   "odds_book": 1.1,
+   "matchup": "ORL @ ATL"
   },
   {
    "tier": "valor",
@@ -6577,10 +6903,10 @@
    "rS": 0.7917,
    "p_emp": 0.7559,
    "p_model": 0.7309,
-   "prob": 0.6948,
+   "prob": 0.7039,
    "prob_model": 0.7296,
-   "prob_mkt": 0.6937,
-   "desacuerdo": 0.0359,
+   "prob_mkt": 0.7051,
+   "desacuerdo": 0.0245,
    "last10_games": [
     {
      "date": "18/11",
@@ -6665,9 +6991,10 @@
    "starter_share": 0.2,
    "sin_compa": null,
    "companeros_duda": [],
-   "odds_mkt": 1.38,
+   "vuelve": null,
+   "odds_mkt": 1.36,
    "odds_src": "exacta",
-   "odds_book": 1.38,
+   "odds_book": 1.36,
    "matchup": "ORL @ ATL"
   },
   {
@@ -6713,7 +7040,8 @@
     true
    ],
    "flags": [
-    "Sin Jalen Johnson, Aaron Wiggins"
+    "Sin Jalen Johnson, Aaron Wiggins",
+    "Vuelve Luguentz Dort: sus últimos partidos fueron sin él"
    ],
    "h10": 8,
    "n10": 10,
@@ -6723,10 +7051,10 @@
    "rS": 0.7692,
    "p_emp": 0.7493,
    "p_model": 0.7767,
-   "prob": 0.7127,
+   "prob": 0.7082,
    "prob_model": 0.7697,
-   "prob_mkt": 0.7051,
-   "desacuerdo": 0.0646,
+   "prob_mkt": 0.6994,
+   "desacuerdo": 0.0703,
    "last10_games": [
     {
      "date": "22/11",
@@ -6811,9 +7139,21 @@
    "starter_share": 1.0,
    "sin_compa": null,
    "companeros_duda": [],
-   "odds_mkt": 1.36,
+   "vuelve": {
+    "quien": [
+     "Luguentz Dort"
+    ],
+    "n_con": 24,
+    "media_con": 2.8,
+    "n_sin": 2,
+    "media_sin": 3.5,
+    "min_con": 32.4,
+    "min_sin": 31.5,
+    "cumple_con": 0.75
+   },
+   "odds_mkt": 1.37,
    "odds_src": "exacta",
-   "odds_book": 1.36,
+   "odds_book": 1.37,
    "matchup": "ORL @ ATL"
   },
   {
@@ -6949,6 +7289,7 @@
    "starter_share": 0.7,
    "sin_compa": null,
    "companeros_duda": [],
+   "vuelve": null,
    "odds_mkt": null,
    "odds_src": null,
    "prob_model": 0.6342,
@@ -7089,164 +7430,13 @@
    "starter_share": 0.7,
    "sin_compa": null,
    "companeros_duda": [],
+   "vuelve": null,
    "odds_mkt": null,
    "odds_src": null,
    "prob_model": 0.6172,
    "prob_mkt": null,
    "odds_book": 1.5,
    "matchup": "POR @ CHA"
-  },
-  {
-   "tier": "valor",
-   "game_id": "401910147",
-   "player_id": "4711294",
-   "player": "Matas Buzelis",
-   "team": "CHI",
-   "team_id": "4",
-   "opp": "DAL",
-   "pos": "F",
-   "stat": "PA",
-   "stat_name": "Pts+Ast",
-   "direction": "over",
-   "line": 15,
-   "label": "15+",
-   "avg10": 18.8,
-   "avgS": 17.7,
-   "proj": 17.6,
-   "min10": 29.0,
-   "last10": [
-    24,
-    22,
-    29,
-    19,
-    11,
-    15,
-    20,
-    12,
-    23,
-    13
-   ],
-   "last10_hit": [
-    true,
-    true,
-    true,
-    true,
-    false,
-    true,
-    true,
-    false,
-    true,
-    false
-   ],
-   "flags": [
-    "2º partido seguido (back-to-back)"
-   ],
-   "h10": 7,
-   "n10": 10,
-   "r10": 0.7,
-   "hS": 19,
-   "nS": 27,
-   "rS": 0.7037,
-   "p_emp": 0.6669,
-   "p_model": 0.6574,
-   "prob": 0.6949,
-   "last10_games": [
-    {
-     "date": "25/11",
-     "opp": "CHA",
-     "home": 0,
-     "min": 34,
-     "v": 24
-    },
-    {
-     "date": "28/11",
-     "opp": "IND",
-     "home": 1,
-     "min": 35,
-     "v": 22
-    },
-    {
-     "date": "01/12",
-     "opp": "NY",
-     "home": 1,
-     "min": 32,
-     "v": 29
-    },
-    {
-     "date": "03/12",
-     "opp": "CLE",
-     "home": 1,
-     "min": 30,
-     "v": 19
-    },
-    {
-     "date": "07/12",
-     "opp": "BKN",
-     "home": 1,
-     "min": 21,
-     "v": 11
-    },
-    {
-     "date": "10/12",
-     "opp": "ORL",
-     "home": 0,
-     "min": 26,
-     "v": 15
-    },
-    {
-     "date": "13/12",
-     "opp": "HOU",
-     "home": 1,
-     "min": 37,
-     "v": 20
-    },
-    {
-     "date": "14/12",
-     "opp": "MIA",
-     "home": 1,
-     "min": 22,
-     "v": 12
-    },
-    {
-     "date": "16/12",
-     "opp": "UTAH",
-     "home": 1,
-     "min": 28,
-     "v": 23
-    },
-    {
-     "date": "18/12",
-     "opp": "SA",
-     "home": 0,
-     "min": 25,
-     "v": 13
-    }
-   ],
-   "avg5": 16.6,
-   "min5": 27.6,
-   "proj_min": 27.2,
-   "opp_factor": 0.998,
-   "b2b": true,
-   "key_out": [],
-   "starter_share": 1.0,
-   "sin_compa": {
-    "quien": [
-     "Caleb Wilson"
-    ],
-    "n_sin": 17,
-    "media_sin": 18.9,
-    "n_con": 10,
-    "media_con": 15.5,
-    "min_sin": 29.4,
-    "min_con": 26.3
-   },
-   "companeros_duda": [],
-   "odds_mkt": null,
-   "odds_src": null,
-   "prob_model": 0.6949,
-   "prob_mkt": null,
-   "odds_book": 1.35,
-   "matchup": "CHI @ DAL"
   },
   {
    "tier": "valor",
@@ -7291,7 +7481,8 @@
     true
    ],
    "flags": [
-    "Compañero clave en duda: Aaron Gordon"
+    "Compañero clave en duda: Aaron Gordon",
+    "Vuelve Aaron Gordon: sus últimos partidos fueron sin él"
    ],
    "h10": 7,
    "n10": 10,
@@ -7385,12 +7576,178 @@
    "companeros_duda": [
     "Aaron Gordon"
    ],
+   "vuelve": {
+    "quien": [
+     "Aaron Gordon"
+    ],
+    "n_con": 23,
+    "media_con": 1.3,
+    "n_sin": 1,
+    "media_sin": 2.0,
+    "min_con": 36.0,
+    "min_sin": 39.0,
+    "cumple_con": 0.696
+   },
    "odds_mkt": null,
    "odds_src": null,
    "prob_model": 0.6922,
    "prob_mkt": null,
    "odds_book": 1.36,
    "matchup": "LAL @ DEN"
+  },
+  {
+   "tier": "valor",
+   "game_id": "401910147",
+   "player_id": "4711294",
+   "player": "Matas Buzelis",
+   "team": "CHI",
+   "team_id": "4",
+   "opp": "DAL",
+   "pos": "F",
+   "stat": "PA",
+   "stat_name": "Pts+Ast",
+   "direction": "over",
+   "line": 15,
+   "label": "15+",
+   "avg10": 18.8,
+   "avgS": 17.7,
+   "proj": 17.6,
+   "min10": 29.0,
+   "last10": [
+    24,
+    22,
+    29,
+    19,
+    11,
+    15,
+    20,
+    12,
+    23,
+    13
+   ],
+   "last10_hit": [
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false
+   ],
+   "flags": [
+    "2º partido seguido (back-to-back)"
+   ],
+   "h10": 7,
+   "n10": 10,
+   "r10": 0.7,
+   "hS": 19,
+   "nS": 27,
+   "rS": 0.7037,
+   "p_emp": 0.6669,
+   "p_model": 0.6574,
+   "prob": 0.6743,
+   "prob_model": 0.6949,
+   "prob_mkt": 0.6773,
+   "desacuerdo": 0.0176,
+   "last10_games": [
+    {
+     "date": "25/11",
+     "opp": "CHA",
+     "home": 0,
+     "min": 34,
+     "v": 24
+    },
+    {
+     "date": "28/11",
+     "opp": "IND",
+     "home": 1,
+     "min": 35,
+     "v": 22
+    },
+    {
+     "date": "01/12",
+     "opp": "NY",
+     "home": 1,
+     "min": 32,
+     "v": 29
+    },
+    {
+     "date": "03/12",
+     "opp": "CLE",
+     "home": 1,
+     "min": 30,
+     "v": 19
+    },
+    {
+     "date": "07/12",
+     "opp": "BKN",
+     "home": 1,
+     "min": 21,
+     "v": 11
+    },
+    {
+     "date": "10/12",
+     "opp": "ORL",
+     "home": 0,
+     "min": 26,
+     "v": 15
+    },
+    {
+     "date": "13/12",
+     "opp": "HOU",
+     "home": 1,
+     "min": 37,
+     "v": 20
+    },
+    {
+     "date": "14/12",
+     "opp": "MIA",
+     "home": 1,
+     "min": 22,
+     "v": 12
+    },
+    {
+     "date": "16/12",
+     "opp": "UTAH",
+     "home": 1,
+     "min": 28,
+     "v": 23
+    },
+    {
+     "date": "18/12",
+     "opp": "SA",
+     "home": 0,
+     "min": 25,
+     "v": 13
+    }
+   ],
+   "avg5": 16.6,
+   "min5": 27.6,
+   "proj_min": 27.2,
+   "opp_factor": 0.998,
+   "b2b": true,
+   "key_out": [],
+   "starter_share": 1.0,
+   "sin_compa": {
+    "quien": [
+     "Caleb Wilson"
+    ],
+    "n_sin": 17,
+    "media_sin": 18.9,
+    "n_con": 10,
+    "media_con": 15.5,
+    "min_sin": 29.4,
+    "min_con": 26.3
+   },
+   "companeros_duda": [],
+   "vuelve": null,
+   "odds_mkt": 1.41,
+   "odds_src": "exacta",
+   "odds_book": 1.41,
+   "matchup": "CHI @ DAL"
   },
   {
    "tier": "valor",
@@ -7436,7 +7793,8 @@
    ],
    "flags": [
     "Dudoso: Day-To-Day",
-    "2º partido seguido (back-to-back)"
+    "2º partido seguido (back-to-back)",
+    "Vuelve Coby White: sus últimos partidos fueron sin él"
    ],
    "h10": 7,
    "n10": 10,
@@ -7528,6 +7886,18 @@
    "starter_share": 1.0,
    "sin_compa": null,
    "companeros_duda": [],
+   "vuelve": {
+    "quien": [
+     "Coby White"
+    ],
+    "n_con": 16,
+    "media_con": 2.4,
+    "n_sin": 8,
+    "media_sin": 3.0,
+    "min_con": 30.7,
+    "min_sin": 32.0,
+    "cumple_con": 0.688
+   },
    "odds_mkt": null,
    "odds_src": null,
    "prob_model": 0.6554,
@@ -7579,7 +7949,8 @@
    ],
    "flags": [
     "Dudoso: Day-To-Day",
-    "2º partido seguido (back-to-back)"
+    "2º partido seguido (back-to-back)",
+    "Vuelve Coby White: sus últimos partidos fueron sin él"
    ],
    "h10": 7,
    "n10": 10,
@@ -7671,6 +8042,18 @@
    "starter_share": 1.0,
    "sin_compa": null,
    "companeros_duda": [],
+   "vuelve": {
+    "quien": [
+     "Coby White"
+    ],
+    "n_con": 16,
+    "media_con": 3.6,
+    "n_sin": 8,
+    "media_sin": 6.4,
+    "min_con": 30.7,
+    "min_sin": 32.0,
+    "cumple_con": 0.625
+   },
    "odds_mkt": null,
    "odds_src": null,
    "prob_model": 0.6527,
@@ -7815,6 +8198,7 @@
    "starter_share": 1.0,
    "sin_compa": null,
    "companeros_duda": [],
+   "vuelve": null,
    "odds_mkt": null,
    "odds_src": null,
    "prob_model": 0.6281,
@@ -7960,6 +8344,7 @@
    "starter_share": 1.0,
    "sin_compa": null,
    "companeros_duda": [],
+   "vuelve": null,
    "odds_mkt": 1.44,
    "odds_src": "exacta",
    "odds_book": 1.44,
@@ -8008,7 +8393,8 @@
     true
    ],
    "flags": [
-    "2º partido seguido (back-to-back)"
+    "2º partido seguido (back-to-back)",
+    "Vuelve Luka Doncic: sus últimos partidos fueron sin él"
    ],
    "h10": 8,
    "n10": 10,
@@ -8100,6 +8486,18 @@
    "starter_share": 1.0,
    "sin_compa": null,
    "companeros_duda": [],
+   "vuelve": {
+    "quien": [
+     "Luka Doncic"
+    ],
+    "n_con": 22,
+    "media_con": 6.9,
+    "n_sin": 4,
+    "media_sin": 6.0,
+    "min_con": 25.6,
+    "min_sin": 29.2,
+    "cumple_con": 0.727
+   },
    "odds_mkt": null,
    "odds_src": null,
    "prob_model": 0.6887,
@@ -8150,7 +8548,8 @@
     true
    ],
    "flags": [
-    "Sin Jalen Johnson, Aaron Wiggins"
+    "Sin Jalen Johnson, Aaron Wiggins",
+    "Vuelve Luguentz Dort: sus últimos partidos fueron sin él"
    ],
    "h10": 7,
    "n10": 10,
@@ -8160,10 +8559,10 @@
    "rS": 0.6923,
    "p_emp": 0.6998,
    "p_model": 0.6822,
-   "prob": 0.6597,
+   "prob": 0.6638,
    "prob_model": 0.6848,
-   "prob_mkt": 0.6617,
-   "desacuerdo": 0.0231,
+   "prob_mkt": 0.6668,
+   "desacuerdo": 0.018,
    "last10_games": [
     {
      "date": "22/11",
@@ -8248,9 +8647,21 @@
    "starter_share": 1.0,
    "sin_compa": null,
    "companeros_duda": [],
-   "odds_mkt": 1.44,
+   "vuelve": {
+    "quien": [
+     "Luguentz Dort"
+    ],
+    "n_con": 24,
+    "media_con": 4.0,
+    "n_sin": 2,
+    "media_sin": 3.0,
+    "min_con": 30.6,
+    "min_sin": 31.0,
+    "cumple_con": 0.708
+   },
+   "odds_mkt": 1.43,
    "odds_src": "exacta",
-   "odds_book": 1.44,
+   "odds_book": 1.43,
    "matchup": "ORL @ ATL"
   },
   {
@@ -8296,7 +8707,8 @@
     false
    ],
    "flags": [
-    "2º partido seguido (back-to-back)"
+    "2º partido seguido (back-to-back)",
+    "Vuelve Luka Doncic: sus últimos partidos fueron sin él"
    ],
    "h10": 8,
    "n10": 10,
@@ -8388,158 +8800,24 @@
    "starter_share": 1.0,
    "sin_compa": null,
    "companeros_duda": [],
+   "vuelve": {
+    "quien": [
+     "Luka Doncic"
+    ],
+    "n_con": 22,
+    "media_con": 1.0,
+    "n_sin": 4,
+    "media_sin": 1.5,
+    "min_con": 25.6,
+    "min_sin": 29.2,
+    "cumple_con": 0.682
+   },
    "odds_mkt": null,
    "odds_src": null,
    "prob_model": 0.631,
    "prob_mkt": null,
    "odds_book": 1.47,
    "matchup": "LAL @ DEN"
-  },
-  {
-   "tier": "valor",
-   "game_id": "401910145",
-   "player_id": "3135045",
-   "player": "Grayson Allen",
-   "team": "CHA",
-   "team_id": "30",
-   "opp": "POR",
-   "pos": "G",
-   "stat": "PR",
-   "stat_name": "Pts+Reb",
-   "direction": "over",
-   "line": 15,
-   "label": "15+",
-   "avg10": 17.1,
-   "avgS": 17.6,
-   "proj": 17.7,
-   "min10": 29.3,
-   "last10": [
-    17,
-    17,
-    14,
-    19,
-    17,
-    17,
-    15,
-    16,
-    10,
-    29
-   ],
-   "last10_hit": [
-    true,
-    true,
-    false,
-    true,
-    true,
-    true,
-    true,
-    true,
-    false,
-    true
-   ],
-   "flags": [
-    "2º partido seguido (back-to-back)",
-    "Compañero clave en duda: Brandon Miller"
-   ],
-   "h10": 8,
-   "n10": 10,
-   "r10": 0.8,
-   "hS": 15,
-   "nS": 22,
-   "rS": 0.6818,
-   "p_emp": 0.6866,
-   "p_model": 0.6219,
-   "prob": 0.6665,
-   "prob_model": 0.6098,
-   "prob_mkt": 0.6882,
-   "desacuerdo": -0.0784,
-   "last10_games": [
-    {
-     "date": "15/11",
-     "opp": "LAC",
-     "home": 0,
-     "min": 25,
-     "v": 17
-    },
-    {
-     "date": "28/11",
-     "opp": "BKN",
-     "home": 1,
-     "min": 26,
-     "v": 17
-    },
-    {
-     "date": "30/11",
-     "opp": "WSH",
-     "home": 1,
-     "min": 26,
-     "v": 14
-    },
-    {
-     "date": "02/12",
-     "opp": "BOS",
-     "home": 0,
-     "min": 27,
-     "v": 19
-    },
-    {
-     "date": "07/12",
-     "opp": "TOR",
-     "home": 0,
-     "min": 35,
-     "v": 17
-    },
-    {
-     "date": "10/12",
-     "opp": "NY",
-     "home": 1,
-     "min": 34,
-     "v": 17
-    },
-    {
-     "date": "12/12",
-     "opp": "WSH",
-     "home": 0,
-     "min": 27,
-     "v": 15
-    },
-    {
-     "date": "14/12",
-     "opp": "TOR",
-     "home": 1,
-     "min": 29,
-     "v": 16
-    },
-    {
-     "date": "16/12",
-     "opp": "LAC",
-     "home": 1,
-     "min": 28,
-     "v": 10
-    },
-    {
-     "date": "18/12",
-     "opp": "OKC",
-     "home": 1,
-     "min": 36,
-     "v": 29
-    }
-   ],
-   "avg5": 17.4,
-   "min5": 30.8,
-   "proj_min": 29.3,
-   "opp_factor": 0.991,
-   "b2b": true,
-   "key_out": [],
-   "starter_share": 0.8,
-   "sin_compa": null,
-   "companeros_duda": [
-    "Brandon Miller"
-   ],
-   "odds_mkt": 1.39,
-   "odds_src": "exacta",
-   "odds_book": 1.39,
-   "matchup": "POR @ CHA"
   },
   {
    "tier": "valor",
@@ -8686,6 +8964,7 @@
     "min_con": 13.0
    },
    "companeros_duda": [],
+   "vuelve": null,
    "odds_mkt": null,
    "odds_src": null,
    "prob_model": 0.6802,
@@ -8829,6 +9108,7 @@
    "starter_share": 1.0,
    "sin_compa": null,
    "companeros_duda": [],
+   "vuelve": null,
    "odds_mkt": 1.43,
    "odds_src": "exacta",
    "odds_book": 1.43,
@@ -8967,6 +9247,7 @@
    "starter_share": 1.0,
    "sin_compa": null,
    "companeros_duda": [],
+   "vuelve": null,
    "odds_mkt": null,
    "odds_src": null,
    "prob_model": 0.6452,
@@ -9017,7 +9298,8 @@
     true
    ],
    "flags": [
-    "2º partido seguido (back-to-back)"
+    "2º partido seguido (back-to-back)",
+    "Vuelve Luka Doncic: sus últimos partidos fueron sin él"
    ],
    "h10": 7,
    "n10": 10,
@@ -9112,6 +9394,18 @@
    "starter_share": 1.0,
    "sin_compa": null,
    "companeros_duda": [],
+   "vuelve": {
+    "quien": [
+     "Luka Doncic"
+    ],
+    "n_con": 17,
+    "media_con": 4.5,
+    "n_sin": 4,
+    "media_sin": 9.0,
+    "min_con": 36.6,
+    "min_sin": 34.8,
+    "cumple_con": 0.588
+   },
    "odds_mkt": 1.45,
    "odds_src": "exacta",
    "odds_book": 1.45,
@@ -9160,7 +9454,8 @@
     false
    ],
    "flags": [
-    "Compañero clave en duda: Aaron Gordon"
+    "Compañero clave en duda: Aaron Gordon",
+    "Vuelve Aaron Gordon: sus últimos partidos fueron sin él"
    ],
    "h10": 7,
    "n10": 10,
@@ -9254,6 +9549,18 @@
    "companeros_duda": [
     "Aaron Gordon"
    ],
+   "vuelve": {
+    "quien": [
+     "Aaron Gordon"
+    ],
+    "n_con": 23,
+    "media_con": 1.1,
+    "n_sin": 1,
+    "media_sin": 0.0,
+    "min_con": 33.0,
+    "min_sin": 33.0,
+    "cumple_con": 0.696
+   },
    "odds_mkt": null,
    "odds_src": null,
    "prob_model": 0.6332,
@@ -9304,7 +9611,8 @@
     true
    ],
    "flags": [
-    "Compañero clave en duda: Aaron Gordon"
+    "Compañero clave en duda: Aaron Gordon",
+    "Vuelve Aaron Gordon: sus últimos partidos fueron sin él"
    ],
    "h10": 7,
    "n10": 10,
@@ -9398,6 +9706,18 @@
    "companeros_duda": [
     "Aaron Gordon"
    ],
+   "vuelve": {
+    "quien": [
+     "Aaron Gordon"
+    ],
+    "n_con": 22,
+    "media_con": 12.5,
+    "n_sin": 1,
+    "media_sin": 16.0,
+    "min_con": 21.9,
+    "min_sin": 21.0,
+    "cumple_con": 0.636
+   },
    "odds_mkt": null,
    "odds_src": null,
    "prob_model": 0.6952,
@@ -9449,7 +9769,8 @@
    ],
    "flags": [
     "2º partido seguido (back-to-back)",
-    "Compañero clave en duda: Brandon Miller"
+    "Compañero clave en duda: Brandon Miller",
+    "Vuelve Coby White: sus últimos partidos fueron sin él"
    ],
    "h10": 8,
    "n10": 10,
@@ -9459,10 +9780,10 @@
    "rS": 0.6522,
    "p_emp": 0.6336,
    "p_model": 0.6314,
-   "prob": 0.6522,
+   "prob": 0.6481,
    "prob_model": 0.6269,
-   "prob_mkt": 0.6668,
-   "desacuerdo": -0.04,
+   "prob_mkt": 0.6617,
+   "desacuerdo": -0.0349,
    "last10_games": [
     {
      "date": "23/11",
@@ -9546,9 +9867,21 @@
    "companeros_duda": [
     "Brandon Miller"
    ],
-   "odds_mkt": 1.43,
+   "vuelve": {
+    "quien": [
+     "Coby White"
+    ],
+    "n_con": 15,
+    "media_con": 1.0,
+    "n_sin": 8,
+    "media_sin": 1.5,
+    "min_con": 30.7,
+    "min_sin": 27.8,
+    "cumple_con": 0.6
+   },
+   "odds_mkt": 1.44,
    "odds_src": "exacta",
-   "odds_book": 1.43,
+   "odds_book": 1.44,
    "matchup": "POR @ CHA"
   },
   {
@@ -9687,6 +10020,7 @@
    "starter_share": 1.0,
    "sin_compa": null,
    "companeros_duda": [],
+   "vuelve": null,
    "odds_mkt": null,
    "odds_src": null,
    "prob_model": 0.5329,
@@ -9839,6 +10173,7 @@
     "min_con": 13.0
    },
    "companeros_duda": [],
+   "vuelve": null,
    "odds_mkt": null,
    "odds_src": null,
    "prob_model": 0.5229,
@@ -9897,10 +10232,10 @@
    "rS": 0.6,
    "p_emp": 0.5961,
    "p_model": 0.4709,
-   "prob": 0.5129,
+   "prob": 0.5155,
    "prob_model": 0.4906,
-   "prob_mkt": 0.5278,
-   "desacuerdo": -0.0372,
+   "prob_mkt": 0.5311,
+   "desacuerdo": -0.0404,
    "last10_games": [
     {
      "date": "25/11",
@@ -9982,155 +10317,153 @@
    "starter_share": 1.0,
    "sin_compa": null,
    "companeros_duda": [],
-   "odds_mkt": 1.77,
+   "vuelve": null,
+   "odds_mkt": 1.76,
    "odds_src": "exacta",
-   "odds_book": 1.77,
+   "odds_book": 1.76,
    "matchup": "POR @ CHA"
   },
   {
    "tier": "alto",
-   "game_id": "401910146",
-   "player_id": "4702382",
-   "player": "Tristan da Silva",
-   "team": "ORL",
-   "team_id": "19",
-   "opp": "ATL",
-   "pos": "F",
-   "stat": "PA",
-   "stat_name": "Pts+Ast",
+   "game_id": "401910145",
+   "player_id": "4279888",
+   "player": "Ja Morant",
+   "team": "POR",
+   "team_id": "22",
+   "opp": "CHA",
+   "pos": "G",
+   "stat": "PTS1Q",
+   "stat_name": "Puntos 1er cuarto",
    "direction": "over",
-   "line": 15,
-   "label": "15+",
-   "avg10": 15.5,
-   "avgS": 15.6,
-   "proj": 15.0,
-   "min10": 30.1,
+   "line": 5,
+   "label": "5+",
+   "avg10": 5.1,
+   "avgS": 5.0,
+   "proj": 4.9,
+   "min10": 31.1,
    "last10": [
-    17,
-    24,
-    11,
-    24,
-    15,
+    10,
+    8,
+    2,
+    4,
+    0,
     5,
-    17,
-    22,
-    7,
-    13
+    8,
+    6,
+    2,
+    6
    ],
    "last10_hit": [
     true,
     true,
     false,
-    true,
-    true,
+    false,
     false,
     true,
     true,
+    true,
     false,
-    false
+    true
    ],
-   "flags": [
-    "2º partido seguido (back-to-back)",
-    "Compañero clave en duda: Wendell Carter Jr."
-   ],
+   "flags": [],
    "h10": 6,
    "n10": 10,
    "r10": 0.6,
-   "hS": 14,
-   "nS": 24,
+   "hS": 7,
+   "nS": 12,
    "rS": 0.5833,
-   "p_emp": 0.5529,
-   "p_model": 0.4696,
-   "prob": 0.514,
+   "p_emp": 0.5757,
+   "p_model": 0.4817,
+   "prob": 0.5345,
+   "prob_model": 0.5037,
+   "prob_mkt": 0.5515,
+   "desacuerdo": -0.0478,
    "last10_games": [
     {
-     "date": "24/11",
-     "opp": "DET",
-     "home": 1,
-     "min": 33,
-     "v": 17
+     "date": "27/10",
+     "opp": "LAL",
+     "home": 0,
+     "min": 31,
+     "v": 10
     },
     {
-     "date": "28/11",
-     "opp": "WSH",
-     "home": 0,
-     "min": 27,
-     "v": 24
+     "date": "29/10",
+     "opp": "MEM",
+     "home": 1,
+     "min": 23,
+     "v": 8
     },
     {
      "date": "29/11",
-     "opp": "DET",
-     "home": 0,
-     "min": 29,
-     "v": 11
-    },
-    {
-     "date": "02/12",
-     "opp": "DAL",
-     "home": 0,
-     "min": 31,
-     "v": 24
-    },
-    {
-     "date": "06/12",
-     "opp": "CLE",
-     "home": 0,
-     "min": 30,
-     "v": 15
-    },
-    {
-     "date": "10/12",
-     "opp": "CHI",
+     "opp": "NO",
      "home": 1,
      "min": 28,
+     "v": 2
+    },
+    {
+     "date": "01/12",
+     "opp": "MIN",
+     "home": 1,
+     "min": 29,
+     "v": 4
+    },
+    {
+     "date": "03/12",
+     "opp": "UTAH",
+     "home": 1,
+     "min": 26,
+     "v": 0
+    },
+    {
+     "date": "05/12",
+     "opp": "MEM",
+     "home": 1,
+     "min": 33,
      "v": 5
     },
     {
-     "date": "12/12",
-     "opp": "PHI",
+     "date": "10/12",
+     "opp": "DAL",
      "home": 0,
      "min": 32,
-     "v": 17
+     "v": 8
     },
     {
-     "date": "14/12",
-     "opp": "PHI",
+     "date": "12/12",
+     "opp": "ATL",
      "home": 1,
-     "min": 33,
-     "v": 22
+     "min": 39,
+     "v": 6
     },
     {
-     "date": "16/12",
-     "opp": "CLE",
+     "date": "15/12",
+     "opp": "DEN",
      "home": 1,
-     "min": 25,
-     "v": 7
+     "min": 34,
+     "v": 2
     },
     {
-     "date": "18/12",
-     "opp": "BKN",
+     "date": "17/12",
+     "opp": "IND",
      "home": 0,
-     "min": 33,
-     "v": 13
+     "min": 36,
+     "v": 6
     }
    ],
-   "avg5": 12.8,
-   "min5": 30.2,
-   "proj_min": 29.3,
-   "opp_factor": 1.002,
-   "b2b": true,
+   "avg5": 5.4,
+   "min5": 34.8,
+   "proj_min": 33.3,
+   "opp_factor": 0.985,
+   "b2b": false,
    "key_out": [],
-   "starter_share": 0.3,
+   "starter_share": 1.0,
    "sin_compa": null,
-   "companeros_duda": [
-    "Wendell Carter Jr."
-   ],
-   "odds_mkt": null,
-   "odds_src": null,
-   "prob_model": 0.514,
-   "prob_mkt": null,
-   "odds_book": 1.76,
-   "matchup": "ORL @ ATL"
+   "companeros_duda": [],
+   "vuelve": null,
+   "odds_mkt": 1.7,
+   "odds_src": "exacta",
+   "odds_book": 1.7,
+   "matchup": "POR @ CHA"
   },
   {
    "tier": "alto",
@@ -10280,6 +10613,7 @@
     "min_con": 27.7
    },
    "companeros_duda": [],
+   "vuelve": null,
    "odds_mkt": 1.77,
    "odds_src": "exacta",
    "odds_book": 1.77,
@@ -10422,306 +10756,13 @@
    "starter_share": 1.0,
    "sin_compa": null,
    "companeros_duda": [],
+   "vuelve": null,
    "odds_mkt": null,
    "odds_src": null,
    "prob_model": 0.4832,
    "prob_mkt": null,
    "odds_book": 1.86,
    "matchup": "ORL @ ATL"
-  },
-  {
-   "tier": "alto",
-   "game_id": "401910147",
-   "player_id": "4711294",
-   "player": "Matas Buzelis",
-   "team": "CHI",
-   "team_id": "4",
-   "opp": "DAL",
-   "pos": "F",
-   "stat": "PTS",
-   "stat_name": "Puntos",
-   "direction": "over",
-   "line": 15,
-   "label": "15+",
-   "avg10": 16.7,
-   "avgS": 15.7,
-   "proj": 15.7,
-   "min10": 29.0,
-   "last10": [
-    24,
-    22,
-    26,
-    16,
-    8,
-    10,
-    18,
-    12,
-    19,
-    12
-   ],
-   "last10_hit": [
-    true,
-    true,
-    true,
-    true,
-    false,
-    false,
-    true,
-    false,
-    true,
-    false
-   ],
-   "flags": [
-    "2º partido seguido (back-to-back)"
-   ],
-   "h10": 6,
-   "n10": 10,
-   "r10": 0.6,
-   "hS": 15,
-   "nS": 27,
-   "rS": 0.5556,
-   "p_emp": 0.555,
-   "p_model": 0.5249,
-   "prob": 0.5323,
-   "prob_model": 0.5482,
-   "prob_mkt": 0.5377,
-   "desacuerdo": 0.0105,
-   "last10_games": [
-    {
-     "date": "25/11",
-     "opp": "CHA",
-     "home": 0,
-     "min": 34,
-     "v": 24
-    },
-    {
-     "date": "28/11",
-     "opp": "IND",
-     "home": 1,
-     "min": 35,
-     "v": 22
-    },
-    {
-     "date": "01/12",
-     "opp": "NY",
-     "home": 1,
-     "min": 32,
-     "v": 26
-    },
-    {
-     "date": "03/12",
-     "opp": "CLE",
-     "home": 1,
-     "min": 30,
-     "v": 16
-    },
-    {
-     "date": "07/12",
-     "opp": "BKN",
-     "home": 1,
-     "min": 21,
-     "v": 8
-    },
-    {
-     "date": "10/12",
-     "opp": "ORL",
-     "home": 0,
-     "min": 26,
-     "v": 10
-    },
-    {
-     "date": "13/12",
-     "opp": "HOU",
-     "home": 1,
-     "min": 37,
-     "v": 18
-    },
-    {
-     "date": "14/12",
-     "opp": "MIA",
-     "home": 1,
-     "min": 22,
-     "v": 12
-    },
-    {
-     "date": "16/12",
-     "opp": "UTAH",
-     "home": 1,
-     "min": 28,
-     "v": 19
-    },
-    {
-     "date": "18/12",
-     "opp": "SA",
-     "home": 0,
-     "min": 25,
-     "v": 12
-    }
-   ],
-   "avg5": 14.2,
-   "min5": 27.6,
-   "proj_min": 27.2,
-   "opp_factor": 0.996,
-   "b2b": true,
-   "key_out": [],
-   "starter_share": 1.0,
-   "sin_compa": {
-    "quien": [
-     "Caleb Wilson"
-    ],
-    "n_sin": 17,
-    "media_sin": 17.0,
-    "n_con": 10,
-    "media_con": 13.5,
-    "min_sin": 29.4,
-    "min_con": 26.3
-   },
-   "companeros_duda": [],
-   "odds_mkt": 1.74,
-   "odds_src": "exacta",
-   "odds_book": 1.74,
-   "matchup": "CHI @ DAL"
-  },
-  {
-   "tier": "alto",
-   "game_id": "401910145",
-   "player_id": "4431736",
-   "player": "Toumani Camara",
-   "team": "POR",
-   "team_id": "22",
-   "opp": "CHA",
-   "pos": "F",
-   "stat": "3PM",
-   "stat_name": "Triples",
-   "direction": "over",
-   "line": 3,
-   "label": "3+",
-   "avg10": 3.3,
-   "avgS": 2.8,
-   "proj": 3.1,
-   "min10": 34.5,
-   "last10": [
-    1,
-    4,
-    0,
-    6,
-    4,
-    1,
-    4,
-    4,
-    3,
-    6
-   ],
-   "last10_hit": [
-    false,
-    true,
-    false,
-    true,
-    true,
-    false,
-    true,
-    true,
-    true,
-    true
-   ],
-   "flags": [],
-   "h10": 7,
-   "n10": 10,
-   "r10": 0.7,
-   "hS": 15,
-   "nS": 27,
-   "rS": 0.5556,
-   "p_emp": 0.5691,
-   "p_model": 0.5647,
-   "prob": 0.5311,
-   "prob_model": 0.5551,
-   "prob_mkt": 0.5344,
-   "desacuerdo": 0.0208,
-   "last10_games": [
-    {
-     "date": "25/11",
-     "opp": "SA",
-     "home": 1,
-     "min": 31,
-     "v": 1
-    },
-    {
-     "date": "27/11",
-     "opp": "GS",
-     "home": 1,
-     "min": 31,
-     "v": 4
-    },
-    {
-     "date": "29/11",
-     "opp": "NO",
-     "home": 1,
-     "min": 33,
-     "v": 0
-    },
-    {
-     "date": "01/12",
-     "opp": "MIN",
-     "home": 1,
-     "min": 38,
-     "v": 6
-    },
-    {
-     "date": "03/12",
-     "opp": "UTAH",
-     "home": 1,
-     "min": 34,
-     "v": 4
-    },
-    {
-     "date": "05/12",
-     "opp": "MEM",
-     "home": 1,
-     "min": 37,
-     "v": 1
-    },
-    {
-     "date": "10/12",
-     "opp": "DAL",
-     "home": 0,
-     "min": 32,
-     "v": 4
-    },
-    {
-     "date": "12/12",
-     "opp": "ATL",
-     "home": 1,
-     "min": 37,
-     "v": 4
-    },
-    {
-     "date": "15/12",
-     "opp": "DEN",
-     "home": 1,
-     "min": 35,
-     "v": 3
-    },
-    {
-     "date": "17/12",
-     "opp": "IND",
-     "home": 0,
-     "min": 37,
-     "v": 6
-    }
-   ],
-   "avg5": 3.6,
-   "min5": 35.6,
-   "proj_min": 35.2,
-   "opp_factor": 1.007,
-   "b2b": false,
-   "key_out": [],
-   "starter_share": 1.0,
-   "sin_compa": null,
-   "companeros_duda": [],
-   "odds_mkt": 1.75,
-   "odds_src": "exacta",
-   "odds_book": 1.75,
-   "matchup": "POR @ CHA"
   },
   {
    "tier": "alto",
@@ -10776,7 +10817,10 @@
    "rS": 0.5556,
    "p_emp": 0.555,
    "p_model": 0.4906,
-   "prob": 0.5077,
+   "prob": 0.5325,
+   "prob_model": 0.5077,
+   "prob_mkt": 0.548,
+   "desacuerdo": -0.0403,
    "last10_games": [
     {
      "date": "25/11",
@@ -10868,12 +10912,169 @@
     "min_con": 26.3
    },
    "companeros_duda": [],
+   "vuelve": null,
+   "odds_mkt": 1.71,
+   "odds_src": "exacta",
+   "odds_book": 1.71,
+   "matchup": "CHI @ DAL"
+  },
+  {
+   "tier": "alto",
+   "game_id": "401910146",
+   "player_id": "4432165",
+   "player": "Jalen Suggs",
+   "team": "ORL",
+   "team_id": "19",
+   "opp": "ATL",
+   "pos": "G",
+   "stat": "PTS",
+   "stat_name": "Puntos",
+   "direction": "over",
+   "line": 10,
+   "label": "10+",
+   "avg10": 15.0,
+   "avgS": 12.4,
+   "proj": 13.7,
+   "min10": 28.5,
+   "last10": [
+    4,
+    11,
+    11,
+    4,
+    13,
+    3,
+    22,
+    26,
+    11,
+    45
+   ],
+   "last10_hit": [
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    true,
+    true,
+    true,
+    true
+   ],
+   "flags": [
+    "2º partido seguido (back-to-back)",
+    "Compañero clave en duda: Wendell Carter Jr.",
+    "Vuelve Wendell Carter Jr.: sus últimos partidos fueron sin él"
+   ],
+   "h10": 7,
+   "n10": 10,
+   "r10": 0.7,
+   "hS": 10,
+   "nS": 18,
+   "rS": 0.5556,
+   "p_emp": 0.5985,
+   "p_model": 0.5355,
+   "prob": 0.5146,
+   "last10_games": [
+    {
+     "date": "24/11",
+     "opp": "DET",
+     "home": 1,
+     "min": 33,
+     "v": 4
+    },
+    {
+     "date": "28/11",
+     "opp": "WSH",
+     "home": 0,
+     "min": 28,
+     "v": 11
+    },
+    {
+     "date": "29/11",
+     "opp": "DET",
+     "home": 0,
+     "min": 33,
+     "v": 11
+    },
+    {
+     "date": "02/12",
+     "opp": "DAL",
+     "home": 0,
+     "min": 23,
+     "v": 4
+    },
+    {
+     "date": "06/12",
+     "opp": "CLE",
+     "home": 0,
+     "min": 27,
+     "v": 13
+    },
+    {
+     "date": "10/12",
+     "opp": "CHI",
+     "home": 1,
+     "min": 21,
+     "v": 3
+    },
+    {
+     "date": "12/12",
+     "opp": "PHI",
+     "home": 0,
+     "min": 27,
+     "v": 22
+    },
+    {
+     "date": "14/12",
+     "opp": "PHI",
+     "home": 1,
+     "min": 31,
+     "v": 26
+    },
+    {
+     "date": "16/12",
+     "opp": "CLE",
+     "home": 1,
+     "min": 26,
+     "v": 11
+    },
+    {
+     "date": "18/12",
+     "opp": "BKN",
+     "home": 0,
+     "min": 36,
+     "v": 45
+    }
+   ],
+   "avg5": 21.4,
+   "min5": 28.2,
+   "proj_min": 27.5,
+   "opp_factor": 0.998,
+   "b2b": true,
+   "key_out": [],
+   "starter_share": 1.0,
+   "sin_compa": null,
+   "companeros_duda": [
+    "Wendell Carter Jr."
+   ],
+   "vuelve": {
+    "quien": [
+     "Wendell Carter Jr."
+    ],
+    "n_con": 17,
+    "media_con": 10.5,
+    "n_sin": 1,
+    "media_sin": 45.0,
+    "min_con": 28.1,
+    "min_sin": 36.0,
+    "cumple_con": 0.529
+   },
    "odds_mkt": null,
    "odds_src": null,
-   "prob_model": 0.5077,
+   "prob_model": 0.5146,
    "prob_mkt": null,
-   "odds_book": 1.78,
-   "matchup": "CHI @ DAL"
+   "odds_book": 1.75,
+   "matchup": "ORL @ ATL"
   },
   {
    "tier": "alto",
@@ -11013,157 +11214,13 @@
    "starter_share": 0.7,
    "sin_compa": null,
    "companeros_duda": [],
+   "vuelve": null,
    "odds_mkt": null,
    "odds_src": null,
    "prob_model": 0.5076,
    "prob_mkt": null,
    "odds_book": 1.78,
    "matchup": "CHI @ DAL"
-  },
-  {
-   "tier": "alto",
-   "game_id": "401910146",
-   "player_id": "4869342",
-   "player": "Dyson Daniels",
-   "team": "ATL",
-   "team_id": "1",
-   "opp": "ORL",
-   "pos": "G",
-   "stat": "PA",
-   "stat_name": "Pts+Ast",
-   "direction": "over",
-   "line": 15,
-   "label": "15+",
-   "avg10": 15.1,
-   "avgS": 15.3,
-   "proj": 15.4,
-   "min10": 34.2,
-   "last10": [
-    13,
-    10,
-    23,
-    5,
-    22,
-    20,
-    15,
-    5,
-    18,
-    20
-   ],
-   "last10_hit": [
-    false,
-    false,
-    true,
-    false,
-    true,
-    true,
-    true,
-    false,
-    true,
-    true
-   ],
-   "flags": [
-    "Sin Jalen Johnson, Aaron Wiggins"
-   ],
-   "h10": 6,
-   "n10": 10,
-   "r10": 0.6,
-   "hS": 14,
-   "nS": 26,
-   "rS": 0.5385,
-   "p_emp": 0.5644,
-   "p_model": 0.5008,
-   "prob": 0.5051,
-   "last10_games": [
-    {
-     "date": "22/11",
-     "opp": "DET",
-     "home": 1,
-     "min": 39,
-     "v": 13
-    },
-    {
-     "date": "27/11",
-     "opp": "BOS",
-     "home": 0,
-     "min": 37,
-     "v": 10
-    },
-    {
-     "date": "29/11",
-     "opp": "NY",
-     "home": 0,
-     "min": 29,
-     "v": 23
-    },
-    {
-     "date": "01/12",
-     "opp": "MIA",
-     "home": 0,
-     "min": 35,
-     "v": 5
-    },
-    {
-     "date": "02/12",
-     "opp": "IND",
-     "home": 1,
-     "min": 36,
-     "v": 22
-    },
-    {
-     "date": "04/12",
-     "opp": "PHI",
-     "home": 1,
-     "min": 38,
-     "v": 20
-    },
-    {
-     "date": "08/12",
-     "opp": "BOS",
-     "home": 1,
-     "min": 36,
-     "v": 15
-    },
-    {
-     "date": "12/12",
-     "opp": "POR",
-     "home": 0,
-     "min": 27,
-     "v": 5
-    },
-    {
-     "date": "14/12",
-     "opp": "PHX",
-     "home": 0,
-     "min": 30,
-     "v": 18
-    },
-    {
-     "date": "17/12",
-     "opp": "DEN",
-     "home": 0,
-     "min": 35,
-     "v": 20
-    }
-   ],
-   "avg5": 15.6,
-   "min5": 33.2,
-   "proj_min": 33.6,
-   "opp_factor": 0.986,
-   "b2b": false,
-   "key_out": [
-    "Jalen Johnson",
-    "Aaron Wiggins"
-   ],
-   "starter_share": 1.0,
-   "sin_compa": null,
-   "companeros_duda": [],
-   "odds_mkt": null,
-   "odds_src": null,
-   "prob_model": 0.5051,
-   "prob_mkt": null,
-   "odds_book": 1.78,
-   "matchup": "ORL @ ATL"
   },
   {
    "tier": "alto",
@@ -11208,7 +11265,8 @@
     true
    ],
    "flags": [
-    "Sin Jalen Johnson, Aaron Wiggins"
+    "Sin Jalen Johnson, Aaron Wiggins",
+    "Vuelve Luguentz Dort: sus últimos partidos fueron sin él"
    ],
    "h10": 6,
    "n10": 10,
@@ -11303,6 +11361,18 @@
    "starter_share": 1.0,
    "sin_compa": null,
    "companeros_duda": [],
+   "vuelve": {
+    "quien": [
+     "Luguentz Dort"
+    ],
+    "n_con": 24,
+    "media_con": 0.7,
+    "n_sin": 2,
+    "media_sin": 1.5,
+    "min_con": 30.6,
+    "min_sin": 31.0,
+    "cumple_con": 0.5
+   },
    "odds_mkt": null,
    "odds_src": null,
    "prob_model": 0.4978,
@@ -11354,7 +11424,8 @@
    ],
    "flags": [
     "2º partido seguido (back-to-back)",
-    "Compañero clave en duda: Brandon Miller"
+    "Compañero clave en duda: Brandon Miller",
+    "Vuelve Coby White: sus últimos partidos fueron sin él"
    ],
    "h10": 6,
    "n10": 10,
@@ -11364,10 +11435,10 @@
    "rS": 0.5217,
    "p_emp": 0.5577,
    "p_model": 0.4457,
-   "prob": 0.4788,
+   "prob": 0.4741,
    "prob_model": 0.4082,
-   "prob_mkt": 0.5061,
-   "desacuerdo": -0.0979,
+   "prob_mkt": 0.5002,
+   "desacuerdo": -0.092,
    "last10_games": [
     {
      "date": "23/11",
@@ -11451,9 +11522,21 @@
    "companeros_duda": [
     "Brandon Miller"
    ],
-   "odds_mkt": 1.84,
+   "vuelve": {
+    "quien": [
+     "Coby White"
+    ],
+    "n_con": 15,
+    "media_con": 11.1,
+    "n_sin": 8,
+    "media_sin": 8.9,
+    "min_con": 30.7,
+    "min_sin": 27.8,
+    "cumple_con": 0.667
+   },
+   "odds_mkt": 1.86,
    "odds_src": "exacta",
-   "odds_book": 1.84,
+   "odds_book": 1.86,
    "matchup": "POR @ CHA"
   },
   {
@@ -11499,7 +11582,8 @@
     false
    ],
    "flags": [
-    "2º partido seguido (back-to-back)"
+    "2º partido seguido (back-to-back)",
+    "Vuelve Luka Doncic: sus últimos partidos fueron sin él"
    ],
    "h10": 6,
    "n10": 10,
@@ -11591,6 +11675,18 @@
    "starter_share": 0.3,
    "sin_compa": null,
    "companeros_duda": [],
+   "vuelve": {
+    "quien": [
+     "Luka Doncic"
+    ],
+    "n_con": 21,
+    "media_con": 14.0,
+    "n_sin": 4,
+    "media_sin": 23.8,
+    "min_con": 27.8,
+    "min_sin": 37.2,
+    "cumple_con": 0.429
+   },
    "odds_mkt": null,
    "odds_src": null,
    "prob_model": 0.4994,
@@ -11746,6 +11842,7 @@
     "min_con": 19.1
    },
    "companeros_duda": [],
+   "vuelve": null,
    "odds_mkt": 1.73,
    "odds_src": "exacta",
    "odds_book": 1.73,
@@ -11802,10 +11899,10 @@
    "rS": 0.5556,
    "p_emp": 0.5226,
    "p_model": 0.5491,
-   "prob": 0.5404,
+   "prob": 0.5432,
    "prob_model": 0.5749,
-   "prob_mkt": 0.5411,
-   "desacuerdo": 0.0338,
+   "prob_mkt": 0.5445,
+   "desacuerdo": 0.0303,
    "last10_games": [
     {
      "date": "25/11",
@@ -11887,9 +11984,10 @@
    "starter_share": 1.0,
    "sin_compa": null,
    "companeros_duda": [],
-   "odds_mkt": 1.73,
+   "vuelve": null,
+   "odds_mkt": 1.72,
    "odds_src": "exacta",
-   "odds_book": 1.73,
+   "odds_book": 1.72,
    "matchup": "POR @ CHA"
   },
   {
@@ -11945,10 +12043,10 @@
    "rS": 0.5294,
    "p_emp": 0.5383,
    "p_model": 0.5586,
-   "prob": 0.5351,
+   "prob": 0.5325,
    "prob_model": 0.5878,
-   "prob_mkt": 0.5311,
-   "desacuerdo": 0.0568,
+   "prob_mkt": 0.5278,
+   "desacuerdo": 0.06,
    "last10_games": [
     {
      "date": "04/11",
@@ -12040,9 +12138,10 @@
     "min_con": 28.9
    },
    "companeros_duda": [],
-   "odds_mkt": 1.76,
+   "vuelve": null,
+   "odds_mkt": 1.77,
    "odds_src": "exacta",
-   "odds_book": 1.76,
+   "odds_book": 1.77,
    "matchup": "CHI @ DAL"
   },
   {
@@ -12089,7 +12188,8 @@
    ],
    "flags": [
     "2º partido seguido (back-to-back)",
-    "Compañero clave en duda: Brandon Miller"
+    "Compañero clave en duda: Brandon Miller",
+    "Vuelve Coby White: sus últimos partidos fueron sin él"
    ],
    "h10": 5,
    "n10": 10,
@@ -12183,6 +12283,18 @@
    "companeros_duda": [
     "Brandon Miller"
    ],
+   "vuelve": {
+    "quien": [
+     "Coby White"
+    ],
+    "n_con": 12,
+    "media_con": 10.1,
+    "n_sin": 1,
+    "media_sin": 15.0,
+    "min_con": 20.7,
+    "min_sin": 29.0,
+    "cumple_con": 0.583
+   },
    "odds_mkt": null,
    "odds_src": null,
    "prob_model": 0.5239,
@@ -12233,7 +12345,8 @@
     true
    ],
    "flags": [
-    "Compañero clave en duda: Aaron Gordon"
+    "Compañero clave en duda: Aaron Gordon",
+    "Vuelve Aaron Gordon: sus últimos partidos fueron sin él"
    ],
    "h10": 5,
    "n10": 10,
@@ -12330,10 +12443,164 @@
    "companeros_duda": [
     "Aaron Gordon"
    ],
+   "vuelve": {
+    "quien": [
+     "Aaron Gordon"
+    ],
+    "n_con": 23,
+    "media_con": 3.1,
+    "n_sin": 1,
+    "media_sin": 4.0,
+    "min_con": 36.0,
+    "min_sin": 39.0,
+    "cumple_con": 0.478
+   },
    "odds_mkt": 1.77,
    "odds_src": "exacta",
    "odds_book": 1.77,
    "matchup": "LAL @ DEN"
+  },
+  {
+   "tier": "alto",
+   "game_id": "401910145",
+   "player_id": "4279888",
+   "player": "Ja Morant",
+   "team": "POR",
+   "team_id": "22",
+   "opp": "CHA",
+   "pos": "G",
+   "stat": "PA",
+   "stat_name": "Pts+Ast",
+   "direction": "over",
+   "line": 25,
+   "label": "25+",
+   "avg10": 23.6,
+   "avgS": 23.1,
+   "proj": 24.8,
+   "min10": 31.1,
+   "last10": [
+    27,
+    17,
+    34,
+    15,
+    18,
+    27,
+    12,
+    27,
+    25,
+    34
+   ],
+   "last10_hit": [
+    true,
+    false,
+    true,
+    false,
+    false,
+    true,
+    false,
+    true,
+    true,
+    true
+   ],
+   "flags": [],
+   "h10": 6,
+   "n10": 10,
+   "r10": 0.6,
+   "hS": 6,
+   "nS": 12,
+   "rS": 0.5,
+   "p_emp": 0.54,
+   "p_model": 0.4639,
+   "prob": 0.5173,
+   "prob_model": 0.4593,
+   "prob_mkt": 0.5411,
+   "desacuerdo": -0.0818,
+   "last10_games": [
+    {
+     "date": "27/10",
+     "opp": "LAL",
+     "home": 0,
+     "min": 31,
+     "v": 27
+    },
+    {
+     "date": "29/10",
+     "opp": "MEM",
+     "home": 1,
+     "min": 23,
+     "v": 17
+    },
+    {
+     "date": "29/11",
+     "opp": "NO",
+     "home": 1,
+     "min": 28,
+     "v": 34
+    },
+    {
+     "date": "01/12",
+     "opp": "MIN",
+     "home": 1,
+     "min": 29,
+     "v": 15
+    },
+    {
+     "date": "03/12",
+     "opp": "UTAH",
+     "home": 1,
+     "min": 26,
+     "v": 18
+    },
+    {
+     "date": "05/12",
+     "opp": "MEM",
+     "home": 1,
+     "min": 33,
+     "v": 27
+    },
+    {
+     "date": "10/12",
+     "opp": "DAL",
+     "home": 0,
+     "min": 32,
+     "v": 12
+    },
+    {
+     "date": "12/12",
+     "opp": "ATL",
+     "home": 1,
+     "min": 39,
+     "v": 27
+    },
+    {
+     "date": "15/12",
+     "opp": "DEN",
+     "home": 1,
+     "min": 34,
+     "v": 25
+    },
+    {
+     "date": "17/12",
+     "opp": "IND",
+     "home": 0,
+     "min": 36,
+     "v": 34
+    }
+   ],
+   "avg5": 25.0,
+   "min5": 34.8,
+   "proj_min": 33.3,
+   "opp_factor": 0.979,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 1.0,
+   "sin_compa": null,
+   "companeros_duda": [],
+   "vuelve": null,
+   "odds_mkt": 1.73,
+   "odds_src": "exacta",
+   "odds_book": 1.73,
+   "matchup": "POR @ CHA"
   },
   {
    "tier": "alto",
@@ -12378,7 +12645,8 @@
     true
    ],
    "flags": [
-    "Compañero clave en duda: Aaron Gordon"
+    "Compañero clave en duda: Aaron Gordon",
+    "Vuelve Aaron Gordon: sus últimos partidos fueron sin él"
    ],
    "h10": 5,
    "n10": 10,
@@ -12472,6 +12740,18 @@
    "companeros_duda": [
     "Aaron Gordon"
    ],
+   "vuelve": {
+    "quien": [
+     "Aaron Gordon"
+    ],
+    "n_con": 23,
+    "media_con": 30.7,
+    "n_sin": 1,
+    "media_sin": 43.0,
+    "min_con": 36.0,
+    "min_sin": 39.0,
+    "cumple_con": 0.478
+   },
    "odds_mkt": null,
    "odds_src": null,
    "prob_model": 0.5137,
@@ -12534,10 +12814,10 @@
    "rS": 0.56,
    "p_emp": 0.5088,
    "p_model": 0.4376,
-   "prob": 0.5073,
+   "prob": 0.4976,
    "prob_model": 0.501,
-   "prob_mkt": 0.5183,
-   "desacuerdo": -0.0173,
+   "prob_mkt": 0.5061,
+   "desacuerdo": -0.0051,
    "last10_games": [
     {
      "date": "22/11",
@@ -12619,151 +12899,11 @@
    "starter_share": 1.0,
    "sin_compa": null,
    "companeros_duda": [],
-   "odds_mkt": 1.8,
+   "vuelve": null,
+   "odds_mkt": 1.84,
    "odds_src": "exacta",
-   "odds_book": 1.8,
+   "odds_book": 1.84,
    "matchup": "ORL @ ATL"
-  },
-  {
-   "tier": "alto",
-   "game_id": "401910145",
-   "player_id": "4279888",
-   "player": "Ja Morant",
-   "team": "POR",
-   "team_id": "22",
-   "opp": "CHA",
-   "pos": "G",
-   "stat": "3PM",
-   "stat_name": "Triples",
-   "direction": "over",
-   "line": 2,
-   "label": "2+",
-   "avg10": 1.6,
-   "avgS": 1.6,
-   "proj": 1.7,
-   "min10": 31.1,
-   "last10": [
-    1,
-    2,
-    2,
-    1,
-    2,
-    4,
-    0,
-    2,
-    1,
-    1
-   ],
-   "last10_hit": [
-    false,
-    true,
-    true,
-    false,
-    true,
-    true,
-    false,
-    true,
-    false,
-    false
-   ],
-   "flags": [],
-   "h10": 5,
-   "n10": 10,
-   "r10": 0.5,
-   "hS": 6,
-   "nS": 12,
-   "rS": 0.5,
-   "p_emp": 0.4823,
-   "p_model": 0.4836,
-   "prob": 0.4977,
-   "prob_model": 0.5136,
-   "prob_mkt": 0.5031,
-   "desacuerdo": 0.0105,
-   "last10_games": [
-    {
-     "date": "27/10",
-     "opp": "LAL",
-     "home": 0,
-     "min": 31,
-     "v": 1
-    },
-    {
-     "date": "29/10",
-     "opp": "MEM",
-     "home": 1,
-     "min": 23,
-     "v": 2
-    },
-    {
-     "date": "29/11",
-     "opp": "NO",
-     "home": 1,
-     "min": 28,
-     "v": 2
-    },
-    {
-     "date": "01/12",
-     "opp": "MIN",
-     "home": 1,
-     "min": 29,
-     "v": 1
-    },
-    {
-     "date": "03/12",
-     "opp": "UTAH",
-     "home": 1,
-     "min": 26,
-     "v": 2
-    },
-    {
-     "date": "05/12",
-     "opp": "MEM",
-     "home": 1,
-     "min": 33,
-     "v": 4
-    },
-    {
-     "date": "10/12",
-     "opp": "DAL",
-     "home": 0,
-     "min": 32,
-     "v": 0
-    },
-    {
-     "date": "12/12",
-     "opp": "ATL",
-     "home": 1,
-     "min": 39,
-     "v": 2
-    },
-    {
-     "date": "15/12",
-     "opp": "DEN",
-     "home": 1,
-     "min": 34,
-     "v": 1
-    },
-    {
-     "date": "17/12",
-     "opp": "IND",
-     "home": 0,
-     "min": 36,
-     "v": 1
-    }
-   ],
-   "avg5": 1.6,
-   "min5": 34.8,
-   "proj_min": 33.3,
-   "opp_factor": 1.007,
-   "b2b": false,
-   "key_out": [],
-   "starter_share": 1.0,
-   "sin_compa": null,
-   "companeros_duda": [],
-   "odds_mkt": 1.85,
-   "odds_src": "exacta",
-   "odds_book": 1.85,
-   "matchup": "POR @ CHA"
   },
   {
    "tier": "alto",
@@ -12809,7 +12949,8 @@
    ],
    "flags": [
     "2º partido seguido (back-to-back)",
-    "Compañero clave en duda: Wendell Carter Jr."
+    "Compañero clave en duda: Wendell Carter Jr.",
+    "Vuelve Wendell Carter Jr.: sus últimos partidos fueron sin él"
    ],
    "h10": 6,
    "n10": 10,
@@ -12903,6 +13044,18 @@
    "companeros_duda": [
     "Wendell Carter Jr."
    ],
+   "vuelve": {
+    "quien": [
+     "Wendell Carter Jr."
+    ],
+    "n_con": 23,
+    "media_con": 5.2,
+    "n_sin": 1,
+    "media_sin": 5.0,
+    "min_con": 29.7,
+    "min_sin": 33.0,
+    "cumple_con": 0.478
+   },
    "odds_mkt": null,
    "odds_src": null,
    "prob_model": 0.4965,
@@ -12953,7 +13106,8 @@
     false
    ],
    "flags": [
-    "Compañero clave en duda: Aaron Gordon"
+    "Compañero clave en duda: Aaron Gordon",
+    "Vuelve Aaron Gordon: sus últimos partidos fueron sin él"
    ],
    "h10": 5,
    "n10": 10,
@@ -13050,10 +13204,181 @@
    "companeros_duda": [
     "Aaron Gordon"
    ],
+   "vuelve": {
+    "quien": [
+     "Aaron Gordon"
+    ],
+    "n_con": 23,
+    "media_con": 15.8,
+    "n_sin": 1,
+    "media_sin": 9.0,
+    "min_con": 33.0,
+    "min_sin": 33.0,
+    "cumple_con": 0.565
+   },
    "odds_mkt": 1.88,
    "odds_src": "exacta",
    "odds_book": 1.88,
    "matchup": "LAL @ DEN"
+  },
+  {
+   "tier": "alto",
+   "game_id": "401910146",
+   "player_id": "4702382",
+   "player": "Tristan da Silva",
+   "team": "ORL",
+   "team_id": "19",
+   "opp": "ATL",
+   "pos": "F",
+   "stat": "PRA",
+   "stat_name": "Pts+Reb+Ast",
+   "direction": "over",
+   "line": 20,
+   "label": "20+",
+   "avg10": 19.1,
+   "avgS": 19.2,
+   "proj": 18.6,
+   "min10": 30.1,
+   "last10": [
+    20,
+    28,
+    15,
+    32,
+    18,
+    6,
+    20,
+    27,
+    8,
+    17
+   ],
+   "last10_hit": [
+    true,
+    true,
+    false,
+    true,
+    false,
+    false,
+    true,
+    true,
+    false,
+    false
+   ],
+   "flags": [
+    "2º partido seguido (back-to-back)",
+    "Compañero clave en duda: Wendell Carter Jr.",
+    "Vuelve Wendell Carter Jr.: sus últimos partidos fueron sin él"
+   ],
+   "h10": 5,
+   "n10": 10,
+   "r10": 0.5,
+   "hS": 13,
+   "nS": 24,
+   "rS": 0.5417,
+   "p_emp": 0.5159,
+   "p_model": 0.387,
+   "prob": 0.4898,
+   "prob_model": 0.4261,
+   "prob_mkt": 0.5152,
+   "desacuerdo": -0.0891,
+   "last10_games": [
+    {
+     "date": "24/11",
+     "opp": "DET",
+     "home": 1,
+     "min": 33,
+     "v": 20
+    },
+    {
+     "date": "28/11",
+     "opp": "WSH",
+     "home": 0,
+     "min": 27,
+     "v": 28
+    },
+    {
+     "date": "29/11",
+     "opp": "DET",
+     "home": 0,
+     "min": 29,
+     "v": 15
+    },
+    {
+     "date": "02/12",
+     "opp": "DAL",
+     "home": 0,
+     "min": 31,
+     "v": 32
+    },
+    {
+     "date": "06/12",
+     "opp": "CLE",
+     "home": 0,
+     "min": 30,
+     "v": 18
+    },
+    {
+     "date": "10/12",
+     "opp": "CHI",
+     "home": 1,
+     "min": 28,
+     "v": 6
+    },
+    {
+     "date": "12/12",
+     "opp": "PHI",
+     "home": 0,
+     "min": 32,
+     "v": 20
+    },
+    {
+     "date": "14/12",
+     "opp": "PHI",
+     "home": 1,
+     "min": 33,
+     "v": 27
+    },
+    {
+     "date": "16/12",
+     "opp": "CLE",
+     "home": 1,
+     "min": 25,
+     "v": 8
+    },
+    {
+     "date": "18/12",
+     "opp": "BKN",
+     "home": 0,
+     "min": 33,
+     "v": 17
+    }
+   ],
+   "avg5": 15.6,
+   "min5": 30.2,
+   "proj_min": 29.3,
+   "opp_factor": 1.004,
+   "b2b": true,
+   "key_out": [],
+   "starter_share": 0.3,
+   "sin_compa": null,
+   "companeros_duda": [
+    "Wendell Carter Jr."
+   ],
+   "vuelve": {
+    "quien": [
+     "Wendell Carter Jr."
+    ],
+    "n_con": 23,
+    "media_con": 19.3,
+    "n_sin": 1,
+    "media_sin": 17.0,
+    "min_con": 29.7,
+    "min_sin": 33.0,
+    "cumple_con": 0.565
+   },
+   "odds_mkt": 1.81,
+   "odds_src": "exacta",
+   "odds_book": 1.81,
+   "matchup": "ORL @ ATL"
   },
   {
    "tier": "alto",
@@ -13099,7 +13424,8 @@
    ],
    "flags": [
     "Dudoso: Day-To-Day",
-    "2º partido seguido (back-to-back)"
+    "2º partido seguido (back-to-back)",
+    "Vuelve Coby White: sus últimos partidos fueron sin él"
    ],
    "h10": 5,
    "n10": 10,
@@ -13191,6 +13517,18 @@
    "starter_share": 1.0,
    "sin_compa": null,
    "companeros_duda": [],
+   "vuelve": {
+    "quien": [
+     "Coby White"
+    ],
+    "n_con": 16,
+    "media_con": 25.0,
+    "n_sin": 8,
+    "media_sin": 30.8,
+    "min_con": 30.7,
+    "min_sin": 32.0,
+    "cumple_con": 0.5
+   },
    "odds_mkt": null,
    "odds_src": null,
    "prob_model": 0.485,
@@ -13242,7 +13580,8 @@
    ],
    "flags": [
     "2º partido seguido (back-to-back)",
-    "Compañero clave en duda: Wendell Carter Jr."
+    "Compañero clave en duda: Wendell Carter Jr.",
+    "Vuelve Wendell Carter Jr.: sus últimos partidos fueron sin él"
    ],
    "h10": 5,
    "n10": 10,
@@ -13252,10 +13591,10 @@
    "rS": 0.5455,
    "p_emp": 0.5249,
    "p_model": 0.4733,
-   "prob": 0.481,
+   "prob": 0.4833,
    "prob_model": 0.4872,
-   "prob_mkt": 0.4888,
-   "desacuerdo": -0.0016,
+   "prob_mkt": 0.4916,
+   "desacuerdo": -0.0044,
    "last10_games": [
     {
      "date": "22/11",
@@ -13339,151 +13678,22 @@
    "companeros_duda": [
     "Wendell Carter Jr."
    ],
-   "odds_mkt": 1.9,
+   "vuelve": {
+    "quien": [
+     "Wendell Carter Jr."
+    ],
+    "n_con": 21,
+    "media_con": 5.0,
+    "n_sin": 1,
+    "media_sin": 5.0,
+    "min_con": 31.3,
+    "min_sin": 33.0,
+    "cumple_con": 0.524
+   },
+   "odds_mkt": 1.89,
    "odds_src": "exacta",
-   "odds_book": 1.9,
+   "odds_book": 1.89,
    "matchup": "ORL @ ATL"
-  },
-  {
-   "tier": "alto",
-   "game_id": "401910145",
-   "player_id": "4279888",
-   "player": "Ja Morant",
-   "team": "POR",
-   "team_id": "22",
-   "opp": "CHA",
-   "pos": "G",
-   "stat": "PTS",
-   "stat_name": "Puntos",
-   "direction": "over",
-   "line": 20,
-   "label": "20+",
-   "avg10": 18.7,
-   "avgS": 17.8,
-   "proj": 19.2,
-   "min10": 31.1,
-   "last10": [
-    23,
-    14,
-    24,
-    12,
-    14,
-    26,
-    12,
-    20,
-    21,
-    21
-   ],
-   "last10_hit": [
-    true,
-    false,
-    true,
-    false,
-    false,
-    true,
-    false,
-    true,
-    true,
-    true
-   ],
-   "flags": [],
-   "h10": 6,
-   "n10": 10,
-   "r10": 0.6,
-   "hS": 6,
-   "nS": 12,
-   "rS": 0.5,
-   "p_emp": 0.54,
-   "p_model": 0.4282,
-   "prob": 0.4808,
-   "prob_model": 0.418,
-   "prob_mkt": 0.5061,
-   "desacuerdo": -0.0881,
-   "last10_games": [
-    {
-     "date": "27/10",
-     "opp": "LAL",
-     "home": 0,
-     "min": 31,
-     "v": 23
-    },
-    {
-     "date": "29/10",
-     "opp": "MEM",
-     "home": 1,
-     "min": 23,
-     "v": 14
-    },
-    {
-     "date": "29/11",
-     "opp": "NO",
-     "home": 1,
-     "min": 28,
-     "v": 24
-    },
-    {
-     "date": "01/12",
-     "opp": "MIN",
-     "home": 1,
-     "min": 29,
-     "v": 12
-    },
-    {
-     "date": "03/12",
-     "opp": "UTAH",
-     "home": 1,
-     "min": 26,
-     "v": 14
-    },
-    {
-     "date": "05/12",
-     "opp": "MEM",
-     "home": 1,
-     "min": 33,
-     "v": 26
-    },
-    {
-     "date": "10/12",
-     "opp": "DAL",
-     "home": 0,
-     "min": 32,
-     "v": 12
-    },
-    {
-     "date": "12/12",
-     "opp": "ATL",
-     "home": 1,
-     "min": 39,
-     "v": 20
-    },
-    {
-     "date": "15/12",
-     "opp": "DEN",
-     "home": 1,
-     "min": 34,
-     "v": 21
-    },
-    {
-     "date": "17/12",
-     "opp": "IND",
-     "home": 0,
-     "min": 36,
-     "v": 21
-    }
-   ],
-   "avg5": 20.0,
-   "min5": 34.8,
-   "proj_min": 33.3,
-   "opp_factor": 0.981,
-   "b2b": false,
-   "key_out": [],
-   "starter_share": 1.0,
-   "sin_compa": null,
-   "companeros_duda": [],
-   "odds_mkt": 1.84,
-   "odds_src": "exacta",
-   "odds_book": 1.84,
-   "matchup": "POR @ CHA"
   },
   {
    "tier": "alto",
@@ -13528,7 +13738,8 @@
     false
    ],
    "flags": [
-    "Compañero clave en duda: Aaron Gordon"
+    "Compañero clave en duda: Aaron Gordon",
+    "Vuelve Aaron Gordon: sus últimos partidos fueron sin él"
    ],
    "h10": 5,
    "n10": 10,
@@ -13625,6 +13836,18 @@
    "companeros_duda": [
     "Aaron Gordon"
    ],
+   "vuelve": {
+    "quien": [
+     "Aaron Gordon"
+    ],
+    "n_con": 23,
+    "media_con": 4.5,
+    "n_sin": 1,
+    "media_sin": 3.0,
+    "min_con": 33.0,
+    "min_sin": 33.0,
+    "cumple_con": 0.522
+   },
    "odds_mkt": 1.9,
    "odds_src": "exacta",
    "odds_book": 1.9,
@@ -13674,7 +13897,8 @@
    ],
    "flags": [
     "Dudoso: Day-To-Day",
-    "2º partido seguido (back-to-back)"
+    "2º partido seguido (back-to-back)",
+    "Vuelve Coby White: sus últimos partidos fueron sin él"
    ],
    "h10": 5,
    "n10": 10,
@@ -13766,6 +13990,18 @@
    "starter_share": 1.0,
    "sin_compa": null,
    "companeros_duda": [],
+   "vuelve": {
+    "quien": [
+     "Coby White"
+    ],
+    "n_con": 16,
+    "media_con": 0.6,
+    "n_sin": 8,
+    "media_sin": 0.9,
+    "min_con": 30.7,
+    "min_sin": 32.0,
+    "cumple_con": 0.438
+   },
    "odds_mkt": null,
    "odds_src": null,
    "prob_model": 0.4617,
@@ -13816,7 +14052,8 @@
     true
    ],
    "flags": [
-    "2º partido seguido (back-to-back)"
+    "2º partido seguido (back-to-back)",
+    "Vuelve Luka Doncic: sus últimos partidos fueron sin él"
    ],
    "h10": 6,
    "n10": 10,
@@ -13908,6 +14145,18 @@
    "starter_share": 1.0,
    "sin_compa": null,
    "companeros_duda": [],
+   "vuelve": {
+    "quien": [
+     "Luka Doncic"
+    ],
+    "n_con": 22,
+    "media_con": 0.6,
+    "n_sin": 4,
+    "media_sin": 0.8,
+    "min_con": 25.6,
+    "min_sin": 29.2,
+    "cumple_con": 0.455
+   },
    "odds_mkt": null,
    "odds_src": null,
    "prob_model": 0.4551,
@@ -14048,6 +14297,7 @@
    "starter_share": 1.0,
    "sin_compa": null,
    "companeros_duda": [],
+   "vuelve": null,
    "odds_mkt": null,
    "odds_src": null,
    "prob_model": 0.4998,
@@ -14099,7 +14349,8 @@
    ],
    "flags": [
     "Dudoso: Day-To-Day",
-    "2º partido seguido (back-to-back)"
+    "2º partido seguido (back-to-back)",
+    "Vuelve Luka Doncic: sus últimos partidos fueron sin él"
    ],
    "h10": 5,
    "n10": 10,
@@ -14191,6 +14442,18 @@
    "starter_share": 1.0,
    "sin_compa": null,
    "companeros_duda": [],
+   "vuelve": {
+    "quien": [
+     "Luka Doncic"
+    ],
+    "n_con": 23,
+    "media_con": 0.6,
+    "n_sin": 4,
+    "media_sin": 0.2,
+    "min_con": 22.8,
+    "min_sin": 27.2,
+    "cumple_con": 0.522
+   },
    "odds_mkt": null,
    "odds_src": null,
    "prob_model": 0.4023,
@@ -14343,12 +14606,155 @@
     "min_con": 13.0
    },
    "companeros_duda": [],
+   "vuelve": null,
    "odds_mkt": null,
    "odds_src": null,
    "prob_model": 0.4977,
    "prob_mkt": null,
    "odds_book": 1.81,
    "matchup": "CHI @ DAL"
+  },
+  {
+   "tier": "alto",
+   "game_id": "401910145",
+   "player_id": "4683021",
+   "player": "Deni Avdija",
+   "team": "POR",
+   "team_id": "22",
+   "opp": "CHA",
+   "pos": "F",
+   "stat": "PTS",
+   "stat_name": "Puntos",
+   "direction": "over",
+   "line": 25,
+   "label": "25+",
+   "avg10": 23.5,
+   "avgS": 24.0,
+   "proj": 24.8,
+   "min10": 33.6,
+   "last10": [
+    33,
+    26,
+    7,
+    20,
+    27,
+    23,
+    27,
+    25,
+    25,
+    22
+   ],
+   "last10_hit": [
+    true,
+    true,
+    false,
+    false,
+    true,
+    false,
+    true,
+    true,
+    true,
+    false
+   ],
+   "flags": [],
+   "h10": 6,
+   "n10": 10,
+   "r10": 0.6,
+   "hS": 12,
+   "nS": 25,
+   "rS": 0.48,
+   "p_emp": 0.5269,
+   "p_model": 0.4755,
+   "prob": 0.4929,
+   "prob_model": 0.4655,
+   "prob_mkt": 0.5091,
+   "desacuerdo": -0.0436,
+   "last10_games": [
+    {
+     "date": "25/11",
+     "opp": "SA",
+     "home": 1,
+     "min": 36,
+     "v": 33
+    },
+    {
+     "date": "27/11",
+     "opp": "GS",
+     "home": 1,
+     "min": 37,
+     "v": 26
+    },
+    {
+     "date": "29/11",
+     "opp": "NO",
+     "home": 1,
+     "min": 15,
+     "v": 7
+    },
+    {
+     "date": "01/12",
+     "opp": "MIN",
+     "home": 1,
+     "min": 35,
+     "v": 20
+    },
+    {
+     "date": "03/12",
+     "opp": "UTAH",
+     "home": 1,
+     "min": 33,
+     "v": 27
+    },
+    {
+     "date": "05/12",
+     "opp": "MEM",
+     "home": 1,
+     "min": 39,
+     "v": 23
+    },
+    {
+     "date": "10/12",
+     "opp": "DAL",
+     "home": 0,
+     "min": 33,
+     "v": 27
+    },
+    {
+     "date": "12/12",
+     "opp": "ATL",
+     "home": 1,
+     "min": 35,
+     "v": 25
+    },
+    {
+     "date": "15/12",
+     "opp": "DEN",
+     "home": 1,
+     "min": 37,
+     "v": 25
+    },
+    {
+     "date": "17/12",
+     "opp": "IND",
+     "home": 0,
+     "min": 36,
+     "v": 22
+    }
+   ],
+   "avg5": 24.4,
+   "min5": 36.0,
+   "proj_min": 35.0,
+   "opp_factor": 0.981,
+   "b2b": false,
+   "key_out": [],
+   "starter_share": 1.0,
+   "sin_compa": null,
+   "companeros_duda": [],
+   "vuelve": null,
+   "odds_mkt": 1.83,
+   "odds_src": "exacta",
+   "odds_book": 1.83,
+   "matchup": "POR @ CHA"
   },
   {
    "tier": "alto",
@@ -14393,7 +14799,8 @@
     true
    ],
    "flags": [
-    "2º partido seguido (back-to-back)"
+    "2º partido seguido (back-to-back)",
+    "Vuelve Luka Doncic: sus últimos partidos fueron sin él"
    ],
    "h10": 6,
    "n10": 10,
@@ -14488,6 +14895,18 @@
    "starter_share": 1.0,
    "sin_compa": null,
    "companeros_duda": [],
+   "vuelve": {
+    "quien": [
+     "Luka Doncic"
+    ],
+    "n_con": 17,
+    "media_con": 28.8,
+    "n_sin": 4,
+    "media_sin": 35.2,
+    "min_con": 36.6,
+    "min_sin": 34.8,
+    "cumple_con": 0.412
+   },
    "odds_mkt": 1.71,
    "odds_src": "exacta",
    "odds_book": 1.71,
@@ -14536,7 +14955,8 @@
     true
    ],
    "flags": [
-    "2º partido seguido (back-to-back)"
+    "2º partido seguido (back-to-back)",
+    "Vuelve Luka Doncic: sus últimos partidos fueron sin él"
    ],
    "h10": 5,
    "n10": 10,
@@ -14631,6 +15051,18 @@
    "starter_share": 1.0,
    "sin_compa": null,
    "companeros_duda": [],
+   "vuelve": {
+    "quien": [
+     "Luka Doncic"
+    ],
+    "n_con": 17,
+    "media_con": 2.8,
+    "n_sin": 4,
+    "media_sin": 1.5,
+    "min_con": 36.6,
+    "min_sin": 34.8,
+    "cumple_con": 0.529
+   },
    "odds_mkt": 1.89,
    "odds_src": "exacta",
    "odds_book": 1.89,
@@ -14774,6 +15206,7 @@
    "starter_share": 1.0,
    "sin_compa": null,
    "companeros_duda": [],
+   "vuelve": null,
    "odds_mkt": null,
    "odds_src": null,
    "prob_model": 0.5065,
@@ -14834,10 +15267,10 @@
    "rS": 0.4706,
    "p_emp": 0.4784,
    "p_model": 0.5153,
-   "prob": 0.5407,
+   "prob": 0.5435,
    "prob_model": 0.5488,
-   "prob_mkt": 0.548,
-   "desacuerdo": 0.0008,
+   "prob_mkt": 0.5515,
+   "desacuerdo": -0.0027,
    "last10_games": [
     {
      "date": "04/11",
@@ -14929,9 +15362,153 @@
     "min_con": 28.9
    },
    "companeros_duda": [],
-   "odds_mkt": 1.71,
+   "vuelve": null,
+   "odds_mkt": 1.7,
    "odds_src": "exacta",
-   "odds_book": 1.71,
+   "odds_book": 1.7,
+   "matchup": "CHI @ DAL"
+  },
+  {
+   "tier": "alto",
+   "game_id": "401910147",
+   "player_id": "4278067",
+   "player": "Nic Claxton",
+   "team": "CHI",
+   "team_id": "4",
+   "opp": "DAL",
+   "pos": "C",
+   "stat": "STL",
+   "stat_name": "Robos",
+   "direction": "over",
+   "line": 1,
+   "label": "1+",
+   "avg10": 0.5,
+   "avgS": 0.5,
+   "proj": 0.5,
+   "min10": 21.0,
+   "last10": [
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1
+   ],
+   "last10_hit": [
+    true,
+    false,
+    true,
+    false,
+    false,
+    false,
+    true,
+    true,
+    false,
+    true
+   ],
+   "flags": [
+    "2º partido seguido (back-to-back)"
+   ],
+   "h10": 5,
+   "n10": 10,
+   "r10": 0.5,
+   "hS": 8,
+   "nS": 17,
+   "rS": 0.4706,
+   "p_emp": 0.4966,
+   "p_model": 0.3981,
+   "prob": 0.3831,
+   "last10_games": [
+    {
+     "date": "25/11",
+     "opp": "CHA",
+     "home": 0,
+     "min": 29,
+     "v": 1
+    },
+    {
+     "date": "28/11",
+     "opp": "IND",
+     "home": 1,
+     "min": 18,
+     "v": 0
+    },
+    {
+     "date": "01/12",
+     "opp": "NY",
+     "home": 1,
+     "min": 17,
+     "v": 1
+    },
+    {
+     "date": "03/12",
+     "opp": "CLE",
+     "home": 1,
+     "min": 17,
+     "v": 0
+    },
+    {
+     "date": "07/12",
+     "opp": "BKN",
+     "home": 1,
+     "min": 18,
+     "v": 0
+    },
+    {
+     "date": "10/12",
+     "opp": "ORL",
+     "home": 0,
+     "min": 24,
+     "v": 0
+    },
+    {
+     "date": "13/12",
+     "opp": "HOU",
+     "home": 1,
+     "min": 24,
+     "v": 1
+    },
+    {
+     "date": "14/12",
+     "opp": "MIA",
+     "home": 1,
+     "min": 25,
+     "v": 1
+    },
+    {
+     "date": "16/12",
+     "opp": "UTAH",
+     "home": 1,
+     "min": 18,
+     "v": 0
+    },
+    {
+     "date": "18/12",
+     "opp": "SA",
+     "home": 0,
+     "min": 20,
+     "v": 1
+    }
+   ],
+   "avg5": 0.6,
+   "min5": 22.2,
+   "proj_min": 21.0,
+   "opp_factor": 0.991,
+   "b2b": true,
+   "key_out": [],
+   "starter_share": 0.1,
+   "sin_compa": null,
+   "companeros_duda": [],
+   "vuelve": null,
+   "odds_mkt": null,
+   "odds_src": null,
+   "prob_model": 0.3831,
+   "prob_mkt": null,
+   "odds_book": 2.29,
    "matchup": "CHI @ DAL"
   },
   {
@@ -14977,7 +15554,8 @@
     false
    ],
    "flags": [
-    "Sin Jalen Johnson, Aaron Wiggins"
+    "Sin Jalen Johnson, Aaron Wiggins",
+    "Vuelve Luguentz Dort: sus últimos partidos fueron sin él"
    ],
    "h10": 5,
    "n10": 10,
@@ -15075,154 +15653,21 @@
    "starter_share": 1.0,
    "sin_compa": null,
    "companeros_duda": [],
+   "vuelve": {
+    "quien": [
+     "Luguentz Dort"
+    ],
+    "n_con": 24,
+    "media_con": 2.5,
+    "n_sin": 2,
+    "media_sin": 3.0,
+    "min_con": 32.4,
+    "min_sin": 31.5,
+    "cumple_con": 0.458
+   },
    "odds_mkt": 1.91,
    "odds_src": "exacta",
    "odds_book": 1.91,
-   "matchup": "ORL @ ATL"
-  },
-  {
-   "tier": "alto",
-   "game_id": "401910146",
-   "player_id": "5149077",
-   "player": "Kingston Flemings",
-   "team": "ATL",
-   "team_id": "1",
-   "opp": "ORL",
-   "pos": "G",
-   "stat": "PTS",
-   "stat_name": "Puntos",
-   "direction": "over",
-   "line": 10,
-   "label": "10+",
-   "avg10": 9.1,
-   "avgS": 8.4,
-   "proj": 10.5,
-   "min10": 29.2,
-   "last10": [
-    10,
-    2,
-    4,
-    2,
-    11,
-    4,
-    5,
-    16,
-    18,
-    19
-   ],
-   "last10_hit": [
-    true,
-    false,
-    false,
-    false,
-    true,
-    false,
-    false,
-    true,
-    true,
-    true
-   ],
-   "flags": [
-    "Sin Jalen Johnson, Aaron Wiggins"
-   ],
-   "h10": 5,
-   "n10": 10,
-   "r10": 0.5,
-   "hS": 10,
-   "nS": 22,
-   "rS": 0.4545,
-   "p_emp": 0.4988,
-   "p_model": 0.4618,
-   "prob": 0.4621,
-   "last10_games": [
-    {
-     "date": "22/11",
-     "opp": "DET",
-     "home": 1,
-     "min": 27,
-     "v": 10
-    },
-    {
-     "date": "27/11",
-     "opp": "BOS",
-     "home": 0,
-     "min": 25,
-     "v": 2
-    },
-    {
-     "date": "29/11",
-     "opp": "NY",
-     "home": 0,
-     "min": 30,
-     "v": 4
-    },
-    {
-     "date": "01/12",
-     "opp": "MIA",
-     "home": 0,
-     "min": 21,
-     "v": 2
-    },
-    {
-     "date": "02/12",
-     "opp": "IND",
-     "home": 1,
-     "min": 25,
-     "v": 11
-    },
-    {
-     "date": "04/12",
-     "opp": "PHI",
-     "home": 1,
-     "min": 31,
-     "v": 4
-    },
-    {
-     "date": "08/12",
-     "opp": "BOS",
-     "home": 1,
-     "min": 25,
-     "v": 5
-    },
-    {
-     "date": "12/12",
-     "opp": "POR",
-     "home": 0,
-     "min": 39,
-     "v": 16
-    },
-    {
-     "date": "14/12",
-     "opp": "PHX",
-     "home": 0,
-     "min": 34,
-     "v": 18
-    },
-    {
-     "date": "17/12",
-     "opp": "DEN",
-     "home": 0,
-     "min": 35,
-     "v": 19
-    }
-   ],
-   "avg5": 12.4,
-   "min5": 32.8,
-   "proj_min": 31.4,
-   "opp_factor": 0.984,
-   "b2b": false,
-   "key_out": [
-    "Jalen Johnson",
-    "Aaron Wiggins"
-   ],
-   "starter_share": 1.0,
-   "sin_compa": null,
-   "companeros_duda": [],
-   "odds_mkt": null,
-   "odds_src": null,
-   "prob_model": 0.4621,
-   "prob_mkt": null,
-   "odds_book": 1.93,
    "matchup": "ORL @ ATL"
   },
   {
@@ -15269,7 +15714,8 @@
    ],
    "flags": [
     "2º partido seguido (back-to-back)",
-    "Compañero clave en duda: Wendell Carter Jr."
+    "Compañero clave en duda: Wendell Carter Jr.",
+    "Vuelve Wendell Carter Jr.: sus últimos partidos fueron sin él"
    ],
    "h10": 5,
    "n10": 10,
@@ -15366,6 +15812,177 @@
    "companeros_duda": [
     "Wendell Carter Jr."
    ],
+   "vuelve": {
+    "quien": [
+     "Wendell Carter Jr."
+    ],
+    "n_con": 17,
+    "media_con": 1.4,
+    "n_sin": 1,
+    "media_sin": 2.0,
+    "min_con": 28.1,
+    "min_sin": 36.0,
+    "cumple_con": 0.412
+   },
+   "odds_mkt": 2.02,
+   "odds_src": "exacta",
+   "odds_book": 2.02,
+   "matchup": "ORL @ ATL"
+  },
+  {
+   "tier": "alto",
+   "game_id": "401910146",
+   "player_id": "4869342",
+   "player": "Dyson Daniels",
+   "team": "ATL",
+   "team_id": "1",
+   "opp": "ORL",
+   "pos": "G",
+   "stat": "REB1Q",
+   "stat_name": "Rebotes 1er cuarto",
+   "direction": "over",
+   "line": 3,
+   "label": "3+",
+   "avg10": 3.3,
+   "avgS": 2.4,
+   "proj": 2.6,
+   "min10": 34.2,
+   "last10": [
+    4,
+    3,
+    8,
+    4,
+    1,
+    1,
+    2,
+    1,
+    6,
+    3
+   ],
+   "last10_hit": [
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    true,
+    true
+   ],
+   "flags": [
+    "Sin Jalen Johnson, Aaron Wiggins",
+    "Vuelve Luguentz Dort: sus últimos partidos fueron sin él"
+   ],
+   "h10": 6,
+   "n10": 10,
+   "r10": 0.6,
+   "hS": 11,
+   "nS": 26,
+   "rS": 0.4231,
+   "p_emp": 0.4741,
+   "p_model": 0.4318,
+   "prob": 0.4401,
+   "prob_model": 0.4072,
+   "prob_mkt": 0.4577,
+   "desacuerdo": -0.0504,
+   "last10_games": [
+    {
+     "date": "22/11",
+     "opp": "DET",
+     "home": 1,
+     "min": 39,
+     "v": 4
+    },
+    {
+     "date": "27/11",
+     "opp": "BOS",
+     "home": 0,
+     "min": 37,
+     "v": 3
+    },
+    {
+     "date": "29/11",
+     "opp": "NY",
+     "home": 0,
+     "min": 29,
+     "v": 8
+    },
+    {
+     "date": "01/12",
+     "opp": "MIA",
+     "home": 0,
+     "min": 35,
+     "v": 4
+    },
+    {
+     "date": "02/12",
+     "opp": "IND",
+     "home": 1,
+     "min": 36,
+     "v": 1
+    },
+    {
+     "date": "04/12",
+     "opp": "PHI",
+     "home": 1,
+     "min": 38,
+     "v": 1
+    },
+    {
+     "date": "08/12",
+     "opp": "BOS",
+     "home": 1,
+     "min": 36,
+     "v": 2
+    },
+    {
+     "date": "12/12",
+     "opp": "POR",
+     "home": 0,
+     "min": 27,
+     "v": 1
+    },
+    {
+     "date": "14/12",
+     "opp": "PHX",
+     "home": 0,
+     "min": 30,
+     "v": 6
+    },
+    {
+     "date": "17/12",
+     "opp": "DEN",
+     "home": 0,
+     "min": 35,
+     "v": 3
+    }
+   ],
+   "avg5": 2.6,
+   "min5": 33.2,
+   "proj_min": 33.6,
+   "opp_factor": 0.987,
+   "b2b": false,
+   "key_out": [
+    "Jalen Johnson",
+    "Aaron Wiggins"
+   ],
+   "starter_share": 1.0,
+   "sin_compa": null,
+   "companeros_duda": [],
+   "vuelve": {
+    "quien": [
+     "Luguentz Dort"
+    ],
+    "n_con": 24,
+    "media_con": 2.5,
+    "n_sin": 2,
+    "media_sin": 1.5,
+    "min_con": 32.4,
+    "min_sin": 31.5,
+    "cumple_con": 0.458
+   },
    "odds_mkt": 2.02,
    "odds_src": "exacta",
    "odds_book": 2.02,
@@ -15393,11 +16010,11 @@
    "start_local": "20/12 00:00",
    "tier": "seguro",
    "market": "over",
-   "line": 186.5,
-   "prob": 0.9037,
-   "label": "Más de 186.5 puntos",
+   "line": 185.5,
+   "prob": 0.9062,
+   "label": "Más de 185.5 puntos",
    "odds": null,
-   "odds_est": 1.09
+   "odds_est": 1.08
   },
   {
    "game_id": "401910145",
@@ -15405,9 +16022,9 @@
    "start_local": "20/12 00:00",
    "tier": "seguro",
    "market": "under",
-   "line": 238.5,
-   "prob": 0.9031,
-   "label": "Menos de 238.5 puntos",
+   "line": 237.5,
+   "prob": 0.9005,
+   "label": "Menos de 237.5 puntos",
    "odds": null,
    "odds_est": 1.09
   },
@@ -16131,7 +16748,8 @@
   "cuota_justa": 5.72218127279,
   "cuota_casa": 4.3817759999999994,
   "alcanza_objetivo": false,
-  "objetivo": 6.0
+  "objetivo": 6.0,
+  "bloqueada": true
  },
  "reto": {
   "tipo": "jugador",
