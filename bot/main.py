@@ -147,7 +147,7 @@ def run(day: date | None = None, modo: str = "normal", respaldo: int | None = No
                 next_day = d2.isoformat()
                 break
         print(f"   Hoy no hay partidos. Próxima jornada: {next_day}")
-        player_picks, ctx, game_info = [], {}, {}
+        player_picks, ctx, game_info, lineas, mkt = [], {}, {}, [], {}
     else:
         print(f"   {len(slate)} partidos, {len(injuries)} jugadores en el parte de lesiones")
         print("4) Analizando props de jugadores...")
@@ -158,7 +158,9 @@ def run(day: date | None = None, modo: str = "normal", respaldo: int | None = No
         print(f"   {len(mkt)} mercados jugador/estadística con cuota")
         if mkt and modo != "revision":
             market.save_snapshot(today, mkt)
-        player_picks, ctx = props.analyze(players, games, slate, injuries, cfg, today, played_yesterday, market=mkt)
+        lineas = []  # todas las líneas evaluadas (para buscar la sencilla o doble del reto)
+        player_picks, ctx = props.analyze(players, games, slate, injuries, cfg, today, played_yesterday, market=mkt,
+                                          collect=lineas)
         b2b = {tid: v for c in ctx.values() for tid, v in c["b2b"].items()}
         print("5) Analizando ganador y totales...")
         game_info = games_mod.analyze(games, slate, b2b, cfg, today)
@@ -220,7 +222,8 @@ def run(day: date | None = None, modo: str = "normal", respaldo: int | None = No
                                    "label": f"Gana {g[side]}", "prob": round(ps, 4), "odds": o,
                                    "odds_book": odds_mod.bet365(o, cfg)})
 
-    reto_pick = reto.pick(player_picks, game_picks, slate, cfg) if (slate and not revision) else None
+    reto_pick = (reto.pick(player_picks, game_picks, slate, cfg, lines=lineas, players=players, injuries=injuries,
+                           ctx=ctx, mkt=mkt) if (slate and not revision) else None)
 
     # guardado partido a partido: lo ya empezado no cambia, lo pendiente se actualiza
     started = {g["game_id"] for g in slate if g["status"] != "STATUS_SCHEDULED"}

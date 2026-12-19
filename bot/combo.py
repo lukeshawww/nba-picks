@@ -125,6 +125,10 @@ def explain(p: dict, g: dict, info: dict | None, rc: float = 0.0) -> list[str]:
     # 6. descanso y bajas
     if p.get("b2b"):
         r.append("Juega el segundo de dos días seguidos: el modelo le resta un 3% de minutos.")
+    vu = p.get("vuelve")
+    if vu:
+        r.append(f"Vuelve {', '.join(vu['quien'])}: con él promedia {vu['media_con']} {stat} ({vu['min_con']:.0f} min, "
+                 f"{vu['n_con']} partidos) y cumple la línea el {_pct(vu['cumple_con'])}; sin él, {vu['media_sin']}.")
     si = p.get("sin_compa")
     if si:
         r.append(f"Sin {', '.join(si['quien'])} esta noche: en los {si['n_sin']} partidos sin ellos promedia "
@@ -158,7 +162,8 @@ def build(player_picks: list[dict], slate: list[dict], cfg: dict, game_info: dic
 
     cands = [p for p in player_picks if p.get("tier") == "valor" and p["game_id"] in abiertos
              and not any(f.startswith(AVISOS_GRAVES) for f in p.get("flags", []))
-             and not p.get("companeros_duda")]
+             and not p.get("companeros_duda")
+             and not (p.get("vuelve") and p["vuelve"].get("cumple_con", 0) < cc.get("cumple_minimo_con_vuelta", 0.8))]
     cands.sort(key=lambda p: _score(p, by_id[p["game_id"]], game_info.get(p["game_id"])), reverse=True)
 
     legs, players_used = [], set()

@@ -42,6 +42,11 @@ minutos_minimos_l10 = 20
 # Ajustar cada estadística según lo que hace el jugador en los partidos SIN los compañeros
 # importantes que esa noche no juegan (p. ej. Ausar Thompson sin Cade Cunningham)
 ajuste_sin_companeros = true
+# Compañeros importantes que vuelven tras perderse partidos: se avisa y se separa lo que hace
+# con ellos y sin ellos. peso_vuelta corrige la media con lo que hace con ellos (0 = no se toca:
+# validado con la temporada, corregirla empeoraba el modelo; el aviso y el filtro sí se usan).
+ajuste_vuelta_companeros = true
+peso_vuelta = 0.0
 # Excluir jugadores "Day-To-Day" / dudosos (si false, salen pero marcados con aviso)
 excluir_dudosos = false
 
@@ -145,16 +150,27 @@ cuota_objetivo = 6.0
 cuota_minima = 4.0
 min_selecciones = 3
 max_selecciones = 8
+# Si vuelve un compañero importante, la línea tiene que haberse cumplido al menos este % con él
+cumple_minimo_con_vuelta = 0.8
 
 [reto]
-# Reto de 5 € a 1.000 €: un pick al día de cuota ~1,5 reinvirtiendo lo ganado.
+# Reto de 5 € a 1.000 €: una apuesta al día de cuota ~1,70 (sencilla o doble de dos partidos
+# distintos) reinvirtiendo lo ganado. Se busca entre TODAS las líneas con cuota exacta de DraftKings.
 activo = true
 inicio = "2026-12-04"
 capital_inicial = 5
 objetivo = 1000
-cuota_objetivo = 1.50
-cuota_min = 1.40
-cuota_max = 1.60
+cuota_objetivo = 1.70
+cuota_min = 1.62
+cuota_max = 1.80
+# Mercados que no entran en el reto (mucha varianza)
+excluir_estadisticas = ["STL", "BLK", "3PM", "PTS1Q", "REB1Q", "AST1Q"]
+# Cada selección: probabilidad mínima, minutos medios en los últimos 5 y desacuerdo máximo modelo/mercado
+prob_minima_seleccion = 0.62
+minutos_minimos = 27
+max_desacuerdo = 0.10
+# Si vuelve un compañero importante, la línea tiene que haberse cumplido al menos este % con él
+cumple_minimo_con_vuelta = 0.8
 # Sin picks del reto en partidos con hándicap mayor que este (posible paliza = menos minutos)
 max_handicap = 9.5
 # Se apuesta todo el saldo hasta llegar a esta cantidad; a partir de ahí solo este porcentaje

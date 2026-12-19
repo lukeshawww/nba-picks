@@ -271,6 +271,7 @@ td.r, th.r { text-align: right }
     <div class="detail">
       <span class="strip" title="Últimos 10 partidos, del más antiguo al más reciente">{% for v in p.last10 %}{% set gx = p.last10_games[loop.index0] if p.last10_games and p.last10_games | length == p.last10 | length else none %}<span class="{{ 'h' if p.last10_hit[loop.index0] else 'm' }}"{% if gx %} title="{{ gx.date }} · {{ 'vs' if gx.home else '@' }} {{ gx.opp }} · {{ gx.min }} min"{% endif %}>{{ v }}</span>{% endfor %}</span>
       <span>L10 <b>{{ p.h10 }}/{{ p.n10 }}</b> · Temp. {{ p.hS }}/{{ p.nS }} · media {{ p.avgS }} · {{ p.min10 | round | int }} min{% if p.prob_mkt %} · modelo {{ p.prob_model | pct }} · mercado {{ p.prob_mkt | pct }}{% endif %}</span>
+      {% if p.vuelve %}<span class="flag" title="Vuelve {{ p.vuelve.quien | join(', ') }}">Vuelve {{ p.vuelve.quien | join(', ') }}: con él {{ p.vuelve.media_con }} de media y cumple el {{ p.vuelve.cumple_con | pct }} · sin él {{ p.vuelve.media_sin }}</span>{% endif %}
       {% if p.sin_compa %}<span class="flag info" title="Partidos sin {{ p.sin_compa.quien | join(', ') }}: {{ p.sin_compa.n_sin }}; con ellos: {{ p.sin_compa.n_con }}">Sin {{ p.sin_compa.quien | join(', ') }}: {{ p.sin_compa.media_sin }} de media ({{ p.sin_compa.n_sin }} part.) · con: {{ p.sin_compa.media_con }}</span>{% endif %}
       {% for f in p.flags %}<span class="flag{% if f.startswith('Sin ') %} info{% endif %}">{{ f }}</span>{% endfor %}
     </div>
@@ -530,7 +531,7 @@ td.r, th.r { text-align: right }
 <section class="view" id="reto" data-view>
   {% if reto %}
   <header class="top"><div class="meta">
-    <span class="eyebrow">Reto · un pick al día a cuota ~{{ "%.2f" | format(reto.cuota_objetivo) }}</span>
+    <span class="eyebrow">Reto · una apuesta al día a cuota ~{{ "%.2f" | format(reto.cuota_objetivo) }}</span>
     <h1>De {{ "%.0f" | format(reto.capital_inicial) }} € a {{ "%.0f" | format(reto.objetivo) }} €</h1>
     <span class="muted small">Intento nº {{ reto.intento }} · se mete todo hasta {{ "%.0f" | format(reto.todo_hasta) }} €; después, el {{ "%.0f" | format(100 * reto.pct) }}% del saldo</span>
   </div>
@@ -552,13 +553,22 @@ td.r, th.r { text-align: right }
     <span class="eyebrow">Pick del reto · {{ rp.start_local }}</span>
     <span class="big">Mete {{ "%.2f" | format(rp.apuesta) }} € a {{ rp.label }}</span>
     <span>Cuota bet365 ≈ <b>{{ "%.2f" | format(rp.cuota) }}</b>{% if rp.cuota_dk %} (DraftKings {{ "%.2f" | format(rp.cuota_dk) }}){% endif %} · probabilidad {{ rp.prob | pct }}{% if rp.prob_model %} (modelo {{ rp.prob_model | pct }} · mercado {{ rp.prob_mkt | pct }}){% endif %}{% if rp.h10 is defined %} · últimos 10: {{ rp.h10 }}/{{ rp.n10 }} · temporada {{ rp.hS }}/{{ rp.nS }}{% endif %}</span>
+    {% if rp.legs and rp.legs | length > 1 %}
+    <ul style="margin:0; padding-left:18px; display:grid; gap:4px">
+      {% for x in rp.legs %}
+      <li><b>{{ x.label }}</b> · {{ "%.2f" | format(x.cuota) }} · {{ x.matchup }} {{ x.start_local[-5:] }}<br>
+        <span class="muted small">Últimos 5: {{ x.last5 | join(', ') }} · últimos 10: {{ x.h10 }}/{{ x.n10 }} · temporada {{ x.hS }}/{{ x.nS }} · probabilidad {{ x.prob | pct }}{% if x.vuelve %} · vuelve {{ x.vuelve | join(', ') }} (con él la cumple el {{ x.cumple_con | pct }}){% endif %}</span></li>
+      {% endfor %}
+    </ul>
+    <span class="muted small">Revisado: sin lesiones ni dudas en su equipo, sin partidos con pinta de paliza, sin robos, tapones, triples ni 1er cuarto, y con compañeros que vuelven solo si con ellos también la cumple.</span>
+    {% endif %}
     <span>Si sale: <b>{{ "%.2f" | format(rp.si_gana) }} €</b>{% if rp.apuesta < rp.saldo %} (apartas {{ "%.2f" | format(rp.saldo - rp.apuesta) }} € que no se arriesgan){% endif %}</span>
     <span class="muted small">La cuota de bet365 es una estimación a partir de DraftKings. Si en bet365 la ves por debajo de {{ "%.2f" | format(rp.cuota - 0.05) }}, mejor no entrar hoy.</span>
   </section>
   {% elif reto.descanso %}
   <section class="reto-hoy"><span class="eyebrow">Hoy no se apuesta</span><span class="big">{{ reto.descanso.nota }}</span></section>
   {% else %}
-  <p class="hint">El pick del reto se publica por la tarde junto a la combinada (20:37 entre semana, 17:37 sábados y domingos). Si ningún pick de cuota ~1,5 es fiable, ese día no se apuesta.</p>
+  <p class="hint">El pick del reto se publica por la tarde junto a la combinada (20:37 entre semana, 17:37 sábados y domingos). Si ninguna sencilla o doble de cuota ~1,70 es fiable, ese día no se apuesta.</p>
   {% endif %}
 
   <div style="display:grid; gap:8px">
@@ -583,7 +593,7 @@ td.r, th.r { text-align: right }
   </div>
   {% endif %}
 
-  <p class="hint">Las cuentas claras: a cuota 1,5, metiéndolo todo siempre harían falta 14 aciertos seguidos; con la regla de apartar a partir de {{ "%.0f" | format(reto.todo_hasta) }} € son {{ reto.pasos_restantes }}, pero ya no se pierde todo de un golpe. Cada pick sale ~2 de cada 3 veces, así que llegar a 100 € (9 aciertos seguidos) pasa ~1 de cada 40 intentos. Lo normal es perder el reto varias veces y empezar de nuevo; por eso la web lleva lo puesto en total.</p>
+  <p class="hint">Las cuentas claras: a cuota {{ "%.2f" | format(reto.cuota_objetivo) }}, con la regla de apartar a partir de {{ "%.0f" | format(reto.todo_hasta) }} € faltan {{ reto.pasos_restantes }} aciertos. Cada apuesta sale algo más de 1 de cada 2 veces, así que lo normal es perder el reto varias veces y empezar de nuevo; por eso la web lleva lo puesto en total.</p>
   {% endif %}
 </section>
 

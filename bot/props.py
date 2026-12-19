@@ -157,6 +157,12 @@ def analyze(players: pd.DataFrame, games: pd.DataFrame, slate: list[dict], injur
             dudas_clave = {p: latest.loc[p, "player"] for p in roster
                            if p in injuries and not injuries[p]["out"] and avg_min.get(p, 0) >= 25}
             gctx.setdefault("dudosos_clave", {})[tid] = list(dudas_clave.values())
+            # compañeros importantes que VUELVEN esta noche tras perderse partidos recientes
+            # (p. ej. Hartenstein): los números recientes de los demás están inflados por su ausencia
+            last3_team = {x[1] for x in tgames[-3:]}
+            played_by = {m: set(pl_team.loc[pl_team["player_id"] == m, "game_id"]) for m in roster}
+            vuelven = [m for m in roster if not injuries.get(m, {}).get("out") and avg_min_season.get(m, 0) >= 20
+                       and len(played_by[m]) >= 5 and (last3_team - played_by[m])]
 
             for pid in roster:
                 hist = played[played["player_id"] == pid]
@@ -211,6 +217,15 @@ def analyze(players: pd.DataFrame, games: pd.DataFrame, slate: list[dict], injur
                 usar_sin = (fj.get("ajuste_sin_companeros", True) and bool(out_mates)
                             and len(wo_ids) >= n_min_sin and len(pgames - wo_ids) >= n_min_sin)
                 sin_nombres = [latest.loc[m, "player"] for m in out_mates]
+                # partidos de este jugador CON los compañeros que vuelven (lo que se espera esta noche)
+                vuelven_p = [m for m in vuelven if m != pid]
+                con_ids = {gid for gid in pgames if all(gid in played_by[m] for m in vuelven_p)}
+                ult3_jugador = set(hist["game_id"].tail(3))
+                usar_vuelta = (fj.get("ajuste_vuelta_companeros", True) and bool(vuelven_p)
+                               and len(con_ids) >= 5 and bool(ult3_jugador - con_ids))
+                vuelta_nombres = [latest.loc[m, "player"] for m in vuelven_p]
+                if usar_vuelta:
+                    flags.append("Vuelve " + ", ".join(vuelta_nombres[:2]) + ": sus últimos partidos fueron sin él")
 
                 starter_share = float(hist["starter"].tail(10).mean())
                 for stat in stats:
@@ -245,6 +260,23 @@ def analyze(players: pd.DataFrame, games: pd.DataFrame, slate: list[dict], injur
                             sin_info = {"quien": sin_nombres[:3], "n_sin": len(hw), "media_sin": round(float(hw[stat].mean()), 1),
                                         "n_con": len(hc), "media_con": round(float(hc[stat].mean()), 1),
                                         "min_sin": round(float(hw["min"].mean()), 1), "min_con": round(float(hc["min"].mean()), 1)}
+                    vuelta_info, hcon = None, None
+                    if usar_vuelta:
+                        hcon = hs[hs["game_id"].isin(con_ids)]
+                        hsin = hs[~hs["game_id"].isin(con_ids)]
+                        if len(hcon) >= 5 and len(hsin) >= 1:
+                            if stat in Q1_STATS:
+                                mu_con = float(hcon[stat].mean()) * opp_f.get(opp_id, {}).get(stat, 1.0)
+                            else:
+                                rate_con = float(hcon[stat].sum() / max(hcon["min"].sum(), 1e-6))
+                                mu_con = rate_con * float(hcon["min"].mean()) * ctx_mult * opp_f.get(opp_id, {}).get(stat, 1.0)
+                            # validado con la temporada: corregir la media con tan pocos partidos empeora el modelo,
+                            # así que por defecto no se toca (peso 0); se usa para avisar y filtrar reto/combinada
+                            pv = fj.get("peso_vuelta", 0.0)
+                            mu = (1 - pv) * mu + pv * mu_con
+                            vuelta_info = {"quien": vuelta_nombres[:2], "n_con": len(hcon), "media_con": round(float(hcon[stat].mean()), 1),
+                                           "n_sin": len(hsin), "media_sin": round(float(hsin[stat].mean()), 1),
+                                           "min_con": round(float(hcon["min"].mean()), 1), "min_sin": round(float(hsin["min"].mean()), 1)}
                     disp = var_w / mean_w if mean_w > 0 else 1.0
                     var = max(disp * mu, mu * 1.05)
                     avg_s = float(s.mean())
@@ -293,6 +325,8 @@ def analyze(players: pd.DataFrame, games: pd.DataFrame, slate: list[dict], injur
                     if collect is not None:
                         for k in over_lines.get(stat, []):
                             collect.append({"game_id": g["game_id"], "player_id": pid, "stat": stat, "line": k,
+                                            "vuelve": vuelta_nombres if vuelta_info else [],
+                                            "cumple_con": (float((hcon[stat] >= k).mean()) if vuelta_info else None),
                                             "avg": avg_s, **ev_over(k)})
 
                     # --- nivel SEGURO (~90%): la línea más exigente que pasa los umbrales ---
@@ -380,6 +414,8 @@ def analyze(players: pd.DataFrame, games: pd.DataFrame, slate: list[dict], injur
                             "opp_factor": round(float(opp_f.get(opp_id, {}).get(stat, 1.0)), 3),
                             "b2b": bool(b2b), "key_out": list(key_out), "starter_share": round(starter_share, 2),
                             "sin_compa": sin_info, "companeros_duda": companeros_duda,
+                            "vuelve": ({**vuelta_info, "cumple_con": round(float((hcon[stat] >= line).mean()), 3)}
+                                       if vuelta_info else None),
                             # cuota real de mercado (DraftKings) o estimada
                             "odds_mkt": mp[0] if mp else None, "odds_src": mp[1] if mp else None,
                             "prob_model": round(r.get("prob_model", r["prob"]), 4),

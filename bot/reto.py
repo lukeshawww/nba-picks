@@ -23,9 +23,137 @@ from .tracker import PICKS_DIR
 AVISOS_GRAVES = ("Dudoso", "No jugó")
 
 
-def pick(player_picks: list[dict], game_picks: list[dict], slate: list[dict], cfg: dict) -> dict | None:
+def _legs(lines: list[dict], players: pd.DataFrame, slate: list[dict], injuries: dict, ctx: dict,
+          cfg: dict) -> list[dict]:
+    """Selecciones candidatas para el reto con cuota EXACTA de DraftKings, ya revisadas una a una.
+
+    Fuera: robos, tapones, triples y 1er cuarto (mucha varianza), partidos con pinta de paliza,
+    jugadores en el parte de lesiones, equipos con un titular en duda, compañeros importantes que
+    vuelven y con los que no cumple, desacuerdo grande modelo/mercado, pocos minutos y mala forma.
+    """
+    from . import market as market_mod
+    from .odds import bet365
+    from .props import NOMBRES
+    rc = cfg.get("reto", {})
+    excl = set(rc.get("excluir_estadisticas", ["STL", "BLK", "3PM", "PTS1Q", "REB1Q", "AST1Q"]))
+    max_hcp = rc.get("max_handicap", 9.5)
+    by_id = {g["game_id"]: g for g in slate}
+    ok_games = {g["game_id"] for g in slate if g.get("status", "STATUS_SCHEDULED") == "STATUS_SCHEDULED"
+                and abs(g.get("market_spread") or 0) <= max_hcp}
+    pl = players[players["dnp"] == 0].sort_values("date").copy()
+    for c, parts in COMBOS.items():
+        pl[c] = pl[parts].sum(axis=1)
+    hist = {pid: h for pid, h in pl.groupby("player_id")}
+    names = players.drop_duplicates("player_id", keep="last").set_index("player_id")
+    dudas, b2b = {}, {}  # equipo -> titulares en duda / juega el 2º de dos días seguidos
+    for c in ctx.values():
+        for tid, nn in c.get("dudosos_clave", {}).items():
+            dudas[tid] = nn
+        b2b.update(c.get("b2b", {}))
+    out = []
+    for c in lines:
+        if c["stat"] in excl or c["game_id"] not in ok_games or c["player_id"] in injuries:
+            continue
+        if not c.get("prob_mkt"):
+            continue  # sin cuota de mercado no se apuesta en el reto
+        pr = market_mod.price(mkt_cache.get("mkt", {}), c["player_id"], c["stat"], c["line"])
+        if not pr or pr[1] != "exacta":
+            continue
+        h = hist.get(c["player_id"])
+        if h is None or len(h) < 8:
+            continue
+        min5 = float(h["min"].tail(5).mean())
+        if min5 < rc.get("minutos_minimos", 27):
+            continue
+        l5 = [float(v) for v in h[c["stat"]].tail(5)]
+        f5 = sum(v >= c["line"] for v in l5)
+        peor = min(l5) - c["line"]
+        if f5 < 4 or peor < -0.25 * c["line"] - 2:
+            continue  # que venga cumpliéndolo y sin fallos por mucho
+        if c.get("vuelve") and (c.get("cumple_con") or 0) < rc.get("cumple_minimo_con_vuelta", 0.8):
+            continue  # vuelve un compañero importante y con él no cumple lo bastante (caso Mara/Hartenstein)
+        if abs(c.get("desacuerdo", 0)) > rc.get("max_desacuerdo", 0.10):
+            continue
+        team_id = names.loc[c["player_id"], "team_id"] if c["player_id"] in names.index else None
+        player = names.loc[c["player_id"], "player"] if c["player_id"] in names.index else c["player_id"]
+        if [n for n in dudas.get(team_id, []) if n != player]:
+            continue  # un titular de su equipo en duda: cambian minutos y papel
+        g = by_id[c["game_id"]]
+        out.append({"game_id": c["game_id"], "player_id": c["player_id"], "player": player,
+                    "team": names.loc[c["player_id"], "team"] if c["player_id"] in names.index else "",
+                    "stat": c["stat"], "line": float(c["line"]),
+                    "label": f"{player} {c['line']:g}+ {NOMBRES[c['stat']].lower()}",
+                    "cuota_dk": float(pr[0]), "cuota": float(bet365(pr[0], cfg)), "prob": float(c["prob"]),
+                    "prob_model": float(c.get("prob_model") or c["prob"]), "prob_mkt": float(c["prob_mkt"]),
+                    "h10": int(c["h10"]), "n10": int(c["n10"]), "hS": int(c["hS"]), "nS": int(c["nS"]),
+                    "last5": [int(v) for v in l5], "f5": f5, "min5": round(min5, 1),
+                    "matchup": g.get("matchup", ""), "start_local": g.get("start_local", ""),
+                    "vuelve": c.get("vuelve") or [], "cumple_con": (float(c["cumple_con"]) if c.get("cumple_con") is not None else None),
+                    "b2b": bool(b2b.get(team_id))})
+    return out
+
+
+mkt_cache: dict = {}
+
+
+def _c(x: float) -> str:
+    return f"{x:.2f}".replace(".", ",")
+
+
+def _double(lo: float, hi: float, target: float, legs: list[dict], rc: dict) -> tuple[float, dict] | None:
+    """La mejor doble (dos partidos distintos) con cuota total entre lo y hi."""
+    pmin = rc.get("prob_minima_seleccion", 0.62)
+    legs = sorted([x for x in legs if x["prob"] >= pmin and 1.08 <= x["cuota"] <= hi / 1.08],
+                  key=lambda x: -x["prob"])[:60]
+    best = None
+    for i, a in enumerate(legs):
+        for b in legs[i + 1:]:
+            if a["game_id"] == b["game_id"] or a["player_id"] == b["player_id"]:
+                continue
+            q = a["cuota"] * b["cuota"]
+            if not (lo <= q <= hi):
+                continue
+            pj = a["prob"] * b["prob"]
+            # back-to-back: más riesgo de descanso o de minutos controlados
+            score = (pj + 0.01 * (a["f5"] + b["f5"]) - 0.5 * abs(q - target)
+                     - 0.04 * (a["b2b"] + b["b2b"]))
+            if best is None or score > best[0]:
+                best = (score, a, b, q, pj)
+    if not best:
+        return None
+    _, a, b, q, pj = best
+    a, b = sorted((a, b), key=lambda x: -x["cuota"])
+    return best[0], {"tipo": "jugador", "game_id": a["game_id"], "player_id": a["player_id"], "player": a["player"],
+                     "team": a["team"], "stat": a["stat"], "line": a["line"],
+                     "label": f"Doble: {a['label']} ({_c(a['cuota'])}) + {b['label']} ({_c(b['cuota'])})",
+                     "cuota": round(q, 2), "cuota_dk": round(a["cuota_dk"] * b["cuota_dk"], 2), "prob": round(pj, 4),
+                     "matchup": f"{a['matchup']} · {b['matchup']}", "start_local": min(a["start_local"], b["start_local"]),
+                     "extra": [{k: b[k] for k in ("game_id", "player_id", "stat", "line")}],
+                     "legs": [a, b]}
+
+
+def pick(player_picks: list[dict], game_picks: list[dict], slate: list[dict], cfg: dict,
+         lines: list[dict] | None = None, players: pd.DataFrame | None = None, injuries: dict | None = None,
+         ctx: dict | None = None, mkt: dict | None = None) -> dict | None:
     rc = cfg.get("reto", {})
     if not rc.get("activo", True):
+        return None
+    if lines is not None and players is not None:
+        # todas las líneas con cuota real: sencilla o doble a ~cuota_objetivo, la más probable
+        mkt_cache["mkt"] = mkt or {}
+        legs = _legs(lines, players, slate, injuries or {}, ctx or {}, cfg)
+        lo, hi, target = rc.get("cuota_min", 1.60), rc.get("cuota_max", 1.80), rc.get("cuota_objetivo", 1.70)
+        cands = []
+        for x in legs:
+            if lo <= x["cuota"] <= hi:
+                cands.append((x["prob"] + 0.01 * 2 * x["f5"] - 0.5 * abs(x["cuota"] - target) - 0.04 * x["b2b"],
+                              {"tipo": "jugador", **{k: v for k, v in x.items() if k not in ("f5", "min5", "b2b")},
+                               "legs": [x]}))
+        d = _double(lo, hi, target, legs, rc)
+        if d:
+            cands.append(d)
+        if cands:
+            return max(cands, key=lambda t: t[0])[1]
         return None
     lo, hi, target = rc.get("cuota_min", 1.40), rc.get("cuota_max", 1.60), rc.get("cuota_objetivo", 1.50)
     max_hcp = rc.get("max_handicap", 9.5)
@@ -43,6 +171,8 @@ def pick(player_picks: list[dict], game_picks: list[dict], slate: list[dict], cf
             continue
         if p.get("companeros_duda"):
             continue  # un compañero clave en duda cambia minutos y papel: demasiada incertidumbre
+        if p.get("vuelve") and p["vuelve"].get("cumple_con", 0) < rc.get("cumple_minimo_con_vuelta", 0.8):
+            continue  # vuelve un compañero importante y con él no cumple lo bastante (caso Mara/Hartenstein)
         dis = abs(p.get("prob_model", p["prob"]) - (p.get("prob_mkt") or p["prob"]))
         l5 = [v >= p["line"] for v in p.get("last10", [])[-5:]]
         forma = sum(l5) / len(l5) if l5 else 0.5  # forma reciente: que venga cumpliéndolo
@@ -142,7 +272,8 @@ def ledger(players: pd.DataFrame, games: pd.DataFrame, today: str, cfg: dict) ->
             stake = min(float(real["apuesta"]), saldo)
         res = _resultado(rp, pidx, gidx) if day < today else None
         # selecciones extra que añadiste tú (p. ej. una doble): hay que acertarlas todas
-        for extra in real.get("extra", []):
+        extras = real.get("extra", []) if (real.get("pick") or "extra" in real) else rp.get("extra", [])
+        for extra in extras:
             if res is None:
                 break
             rx = _resultado({"tipo": "jugador", **extra}, pidx, gidx)
