@@ -3997,3 +3997,118 @@ date,game_id,partido,tipo,nivel,mercado,seleccion,prob,resultado,real
 2026-12-18,401910143,SAC @ NO,partido,partido,Total (menos de),Menos de 256.5 puntos,0.9009,1,235
 2026-12-18,401910144,CHI @ SA,partido,partido,Total (más de),Más de 198.5 puntos,0.9065,1,218
 2026-12-18,401910144,CHI @ SA,partido,partido,Total (menos de),Menos de 250.5 puntos,0.903,1,218
+2026-12-19,401910146,ORL @ ATL,jugador,seguro,Asistencias,Dyson Daniels 3+ asistencias,0.9709,1,7
+2026-12-19,401910146,ORL @ ATL,jugador,seguro,Pts+Reb+Ast,Desmond Bane 15+ pts+reb+ast,0.9708,1,28
+2026-12-19,401910148,LAL @ DEN,jugador,seguro,Pts+Reb+Ast,Jamal Murray 20+ pts+reb+ast,0.9684,1,46
+2026-12-19,401910146,ORL @ ATL,jugador,seguro,Pts+Ast,Nickeil Alexander-Walker 15+ pts+ast,0.9584,1,30
+2026-12-19,401910147,CHI @ DAL,jugador,seguro,Reb+Ast,Cooper Flagg 10+ reb+ast,0.9578,1,15
+2026-12-19,401910146,ORL @ ATL,jugador,seguro,Pts+Reb+Ast,Nickeil Alexander-Walker 15+ pts+reb+ast,0.9571,1,37
+2026-12-19,401910146,ORL @ ATL,jugador,seguro,Pts+Reb,Nickeil Alexander-Walker 15+ pts+reb,0.9565,1,31
+2026-12-19,401910148,LAL @ DEN,jugador,seguro,Pts+Reb+Ast,Nikola Jokic 30+ pts+reb+ast,0.9562,0,29
+2026-12-19,401910147,CHI @ DAL,jugador,seguro,Pts+Ast,Cooper Flagg 20+ pts+ast,0.9555,1,56
+2026-12-19,401910145,POR @ CHA,jugador,seguro,Puntos,Ja Morant 10+ puntos,0.9553,1,31
+2026-12-19,401910147,CHI @ DAL,jugador,seguro,Pts+Reb+Ast,Cooper Flagg 25+ pts+reb+ast,0.9543,1,63
+2026-12-19,401910148,LAL @ DEN,jugador,seguro,Pts+Reb,Luka Doncic 25+ pts+reb,0.9539,nula,
+2026-12-19,401910148,LAL @ DEN,jugador,seguro,Pts+Reb+Ast,Walker Kessler 15+ pts+reb+ast,0.9529,1,25
+2026-12-19,401910148,LAL @ DEN,jugador,seguro,Reb+Ast,Nikola Jokic 10+ reb+ast,0.9521,1,11
+2026-12-19,401910145,POR @ CHA,jugador,seguro,Pts+Reb+Ast,Deni Avdija 25+ pts+reb+ast,0.9515,1,37
+2026-12-19,401910147,CHI @ DAL,jugador,seguro,Pts+Reb+Ast,Tre Jones 10+ pts+reb+ast,0.9498,1,29
+2026-12-19,401910145,POR @ CHA,jugador,seguro,Pts+Reb+Ast,Naz Reid 15+ pts+reb+ast,0.9483,1,39
+2026-12-19,401910148,LAL @ DEN,jugador,seguro,Reb+Ast,Austin Reaves 5+ reb+ast,0.9477,1,12
+2026-12-19,401910148,LAL @ DEN,jugador,seguro,Asistencias,Nikola Jokic 5+ asistencias,0.9475,1,7
+2026-12-19,401910147,CHI @ DAL,jugador,seguro,Pts+Ast,Matas Buzelis 10+ pts+ast,0.9474,1,19
+2026-12-19,401910148,LAL @ DEN,jugador,seguro,Puntos,Luka Doncic 20+ puntos,0.9474,nula,
+2026-12-19,401910145,POR @ CHA,jugador,seguro,Pts+Reb+Ast,Ja Morant 15+ pts+reb+ast,0.9468,1,41
+2026-12-19,401910145,POR @ CHA,jugador,seguro,Pts+Reb,Deni Avdija 20+ pts+reb,0.9448,1,28
+2026-12-19,401910148,LAL @ DEN,jugador,seguro,Asistencias,Austin Reaves 3+ asistencias,0.9436,1,8
+2026-12-19,401910148,LAL @ DEN,jugador,seguro,Pts+Reb+Ast,Christian Braun 10+ pts+reb+ast,0.9423,1,18
+2026-12-19,401910147,CHI @ DAL,jugador,seguro,Asistencias,Josh Giddey 5+ asistencias,0.9423,1,6
+2026-12-19,401910145,POR @ CHA,jugador,seguro,Pts+Ast,Deni Avdija 20+ pts+ast,0.9404,1,25
+2026-12-19,401910147,CHI @ DAL,jugador,seguro,Pts+Reb+Ast,Norman Powell 15+ pts+reb+ast,0.9381,1,20
+2026-12-19,401910148,LAL @ DEN,jugador,seguro,Pts+Ast,Austin Reaves 20+ pts+ast,0.9376,1,35
+2026-12-19,401910146,ORL @ ATL,jugador,seguro,Pts+Reb+Ast,Onyeka Okongwu 15+ pts+reb+ast,0.9364,1,20
+2026-12-19,401910146,ORL @ ATL,jugador,seguro,Puntos,Desmond Bane 10+ puntos,0.9354,1,22
+2026-12-19,401910145,POR @ CHA,jugador,seguro,Pts+Reb+Ast,Toumani Camara 10+ pts+reb+ast,0.9351,1,28
+2026-12-19,401910146,ORL @ ATL,jugador,seguro,Pts+Reb,Dyson Daniels 10+ pts+reb,0.9214,1,17
+2026-12-19,401910148,LAL @ DEN,jugador,seguro,Rebotes,Walker Kessler 7+ rebotes,0.9199,1,13
+2026-12-19,401910147,CHI @ DAL,jugador,seguro,Pts+Reb+Ast,Matas Buzelis 15+ pts+reb+ast,0.919,1,22
+2026-12-19,401910145,POR @ CHA,jugador,seguro,Pts+Reb+Ast,Donovan Clingan 15+ pts+reb+ast,0.9179,1,15
+2026-12-19,401910145,POR @ CHA,jugador,seguro,Pts+Ast,Ja Morant 15+ pts+ast,0.9171,1,38
+2026-12-19,401910147,CHI @ DAL,jugador,seguro,Pts+Reb+Ast,Josh Giddey 15+ pts+reb+ast,0.9104,0,12
+2026-12-19,401910147,CHI @ DAL,jugador,seguro,Pts+Ast,Josh Giddey 10+ pts+ast,0.9062,0,8
+2026-12-19,401910146,ORL @ ATL,jugador,seguro,Pts+Reb+Ast,Dyson Daniels 15+ pts+reb+ast,0.9025,1,24
+2026-12-19,401910147,CHI @ DAL,jugador,seguro,Pts+Ast,Nic Claxton 5+ pts+ast,0.9021,1,7
+2026-12-19,401910145,POR @ CHA,jugador,seguro,Pts+Reb,Toumani Camara 10+ pts+reb,0.902,1,26
+2026-12-19,401910146,ORL @ ATL,jugador,seguro,Pts+Ast,Desmond Bane 15+ pts+ast,0.8964,1,26
+2026-12-19,401910147,CHI @ DAL,jugador,seguro,Reb+Ast,Jalen Smith 5+ reb+ast,0.8925,nula,
+2026-12-19,401910145,POR @ CHA,jugador,seguro,Rebotes,Donovan Clingan 7+ rebotes,0.889,1,10
+2026-12-19,401910146,ORL @ ATL,jugador,valor,Robos,Luguentz Dort 1+ robos,0.6993,1,2
+2026-12-19,401910146,ORL @ ATL,jugador,valor,Robos,Dyson Daniels 2+ robos,0.7082,1,4
+2026-12-19,401910148,LAL @ DEN,jugador,valor,Robos,Jamal Murray 1+ robos,0.7003,1,3
+2026-12-19,401910145,POR @ CHA,jugador,valor,Rebotes 1er cuarto,Sidy Cissoko 1+ rebotes 1er cuarto,0.6342,0,0
+2026-12-19,401910145,POR @ CHA,jugador,valor,Reb+Ast,Sidy Cissoko 5+ reb+ast,0.6172,0,3
+2026-12-19,401910148,LAL @ DEN,jugador,valor,Rebotes 1er cuarto,Jamal Murray 1+ rebotes 1er cuarto,0.6922,1,2
+2026-12-19,401910145,POR @ CHA,jugador,valor,Pts+Reb,Naz Reid 20+ pts+reb,0.6863,1,36
+2026-12-19,401910147,CHI @ DAL,jugador,valor,Triples,Matas Buzelis 2+ triples,0.6368,1,3
+2026-12-19,401910146,ORL @ ATL,jugador,valor,Pts+Ast,Wendell Carter Jr. 10+ pts+ast,0.6281,0,9
+2026-12-19,401910148,LAL @ DEN,jugador,valor,Puntos 1er cuarto,Luka Doncic 11+ puntos 1er cuarto,0.6541,nula,
+2026-12-19,401910148,LAL @ DEN,jugador,valor,Puntos,Jake LaRavia 5+ puntos,0.6887,1,13
+2026-12-19,401910146,ORL @ ATL,jugador,valor,Puntos 1er cuarto,Onyeka Okongwu 3+ puntos 1er cuarto,0.668,0,0
+2026-12-19,401910148,LAL @ DEN,jugador,valor,Rebotes 1er cuarto,Jake LaRavia 1+ rebotes 1er cuarto,0.631,0,0
+2026-12-19,401910147,CHI @ DAL,jugador,valor,Pts+Reb,Buddy Hield 10+ pts+reb,0.6802,0,7
+2026-12-19,401910145,POR @ CHA,jugador,valor,Robos,Deni Avdija 1+ robos,0.6627,0,0
+2026-12-19,401910145,POR @ CHA,jugador,valor,Rebotes 1er cuarto,Toumani Camara 1+ rebotes 1er cuarto,0.6452,1,1
+2026-12-19,401910148,LAL @ DEN,jugador,valor,Rebotes 1er cuarto,Christian Braun 1+ rebotes 1er cuarto,0.6332,1,2
+2026-12-19,401910148,LAL @ DEN,jugador,valor,Puntos 1er cuarto,Austin Reaves 5+ puntos 1er cuarto,0.6284,1,5
+2026-12-19,401910148,LAL @ DEN,jugador,valor,Pts+Reb,DeMar DeRozan 10+ pts+reb,0.6952,0,8
+2026-12-19,401910145,POR @ CHA,jugador,valor,Robos,Moussa Diabate 1+ robos,0.6399,0,0
+2026-12-19,401910148,LAL @ DEN,jugador,alto,Pts+Reb+Ast,Aaron Gordon 15+ pts+reb+ast,0.5329,nula,
+2026-12-19,401910147,CHI @ DAL,jugador,alto,Robos,Buddy Hield 1+ robos,0.5229,1,1
+2026-12-19,401910145,POR @ CHA,jugador,alto,Puntos 1er cuarto,Deni Avdija 7+ puntos 1er cuarto,0.5155,0,4
+2026-12-19,401910147,CHI @ DAL,jugador,alto,Rebotes,Jalen Smith 7+ rebotes,0.5255,nula,
+2026-12-19,401910145,POR @ CHA,jugador,alto,Puntos 1er cuarto,Ja Morant 5+ puntos 1er cuarto,0.5234,1,9
+2026-12-19,401910146,ORL @ ATL,jugador,alto,Tapones,Wendell Carter Jr. 1+ tapones,0.4832,0,0
+2026-12-19,401910145,POR @ CHA,jugador,alto,Triples,Toumani Camara 3+ triples,0.5448,1,7
+2026-12-19,401910145,POR @ CHA,jugador,alto,Pts+Reb,Sidy Cissoko 10+ pts+reb,0.5388,0,4
+2026-12-19,401910147,CHI @ DAL,jugador,alto,Tapones,Jalen Smith 1+ tapones,0.4679,nula,
+2026-12-19,401910146,ORL @ ATL,jugador,alto,Asistencias 1er cuarto,Onyeka Okongwu 1+ asistencias 1er cuarto,0.4978,1,2
+2026-12-19,401910145,POR @ CHA,jugador,alto,Rebotes,Moussa Diabate 10+ rebotes,0.4422,0,9
+2026-12-19,401910148,LAL @ DEN,jugador,alto,Pts+Ast,Quentin Grimes 15+ pts+ast,0.4994,1,32
+2026-12-19,401910147,CHI @ DAL,jugador,alto,Puntos 1er cuarto,Norman Powell 5+ puntos 1er cuarto,0.5458,0,0
+2026-12-19,401910145,POR @ CHA,jugador,alto,Puntos,Naz Reid 15+ puntos,0.5394,1,28
+2026-12-19,401910146,ORL @ ATL,jugador,alto,Pts+Ast,Jalen Suggs 15+ pts+ast,0.5303,1,24
+2026-12-19,401910145,POR @ CHA,jugador,alto,Pts+Reb,Grant Williams 10+ pts+reb,0.5275,0,6
+2026-12-19,401910148,LAL @ DEN,jugador,alto,Pts+Ast,Jamal Murray 30+ pts+ast,0.5137,1,39
+2026-12-19,401910145,POR @ CHA,jugador,alto,Pts+Reb+Ast,Grayson Allen 20+ pts+reb+ast,0.5114,0,14
+2026-12-19,401910146,ORL @ ATL,jugador,alto,Pts+Reb+Ast,Wendell Carter Jr. 20+ pts+reb+ast,0.5073,0,19
+2026-12-19,401910146,ORL @ ATL,jugador,alto,Pts+Reb+Ast,Tristan da Silva 20+ pts+reb+ast,0.4973,1,23
+2026-12-19,401910146,ORL @ ATL,jugador,alto,Reb+Ast,Tristan da Silva 5+ reb+ast,0.4965,1,6
+2026-12-19,401910145,POR @ CHA,jugador,alto,Triples,Ja Morant 2+ triples,0.4954,1,4
+2026-12-19,401910148,LAL @ DEN,jugador,alto,Triples,Jamal Murray 3+ triples,0.4936,1,3
+2026-12-19,401910146,ORL @ ATL,jugador,alto,Rebotes,Anthony Black 5+ rebotes,0.4641,1,5
+2026-12-19,401910145,POR @ CHA,jugador,alto,Tapones,Brandon Miller 1+ tapones,0.4617,0,0
+2026-12-19,401910148,LAL @ DEN,jugador,alto,Pts+Reb+Ast,Christian Braun 20+ pts+reb+ast,0.4611,0,18
+2026-12-19,401910148,LAL @ DEN,jugador,alto,Asistencias 1er cuarto,Jake LaRavia 1+ asistencias 1er cuarto,0.4551,0,0
+2026-12-19,401910148,LAL @ DEN,jugador,alto,Pts+Ast,Christian Braun 15+ pts+ast,0.4531,0,13
+2026-12-19,401910148,LAL @ DEN,jugador,alto,Rebotes 1er cuarto,Matisse Thybulle 1+ rebotes 1er cuarto,0.4023,nula,
+2026-12-19,401910147,CHI @ DAL,jugador,alto,Triples,Buddy Hield 3+ triples,0.4977,0,1
+2026-12-19,401910148,LAL @ DEN,jugador,alto,Puntos,DeMar DeRozan 10+ puntos,0.5504,0,4
+2026-12-19,401910148,LAL @ DEN,jugador,alto,Pts+Reb,Austin Reaves 30+ pts+reb,0.5262,1,31
+2026-12-19,401910147,CHI @ DAL,jugador,alto,Asistencias 1er cuarto,Caleb Martin 1+ asistencias 1er cuarto,0.5065,1,3
+2026-12-19,401910147,CHI @ DAL,jugador,alto,Asistencias 1er cuarto,Norman Powell 1+ asistencias 1er cuarto,0.4759,0,0
+2026-12-19,401910147,CHI @ DAL,jugador,alto,Robos,Nic Claxton 1+ robos,0.3831,0,0
+2026-12-19,401910146,ORL @ ATL,jugador,alto,Puntos 1er cuarto,Dyson Daniels 3+ puntos 1er cuarto,0.4672,0,2
+2026-12-19,401910147,CHI @ DAL,jugador,alto,Puntos,Isaac Okoro 10+ puntos,0.464,0,2
+2026-12-19,401910146,ORL @ ATL,jugador,alto,Robos,Jalen Suggs 2+ robos,0.4436,0,0
+2026-12-19,401910147,CHI @ DAL,jugador,alto,Reb+Ast,Josh Giddey 15+ reb+ast,0.5234,0,10
+2026-12-19,401910146,ORL @ ATL,jugador,alto,Rebotes 1er cuarto,Dyson Daniels 3+ rebotes 1er cuarto,0.4381,0,2
+2026-12-19,,4 partidos,combinada,combinada,Combinada,Combinada de 4 (cuota justa 5.72),0.1748,0,0/4
+2026-12-19,401910145,POR @ CHA,partido,partido,Total (más de),Más de 187.5 puntos,0.9011,1,227
+2026-12-19,401910145,POR @ CHA,partido,partido,Total (menos de),Menos de 239.5 puntos,0.9057,1,227
+2026-12-19,401910146,ORL @ ATL,partido,partido,Total (más de),Más de 191.5 puntos,0.9004,0,190
+2026-12-19,401910146,ORL @ ATL,partido,partido,Total (menos de),Menos de 243.5 puntos,0.9063,1,190
+2026-12-19,401910147,CHI @ DAL,partido,partido,Total (más de),Más de 201.5 puntos,0.9037,1,235
+2026-12-19,401910147,CHI @ DAL,partido,partido,Total (menos de),Menos de 253.5 puntos,0.9031,1,235
+2026-12-19,401910147,CHI @ DAL,partido,partido_valor,Ganador,Gana DAL,0.6725,1,107-128
+2026-12-19,401910148,LAL @ DEN,partido,partido,Total (más de),Más de 206.5 puntos,0.9047,1,220
+2026-12-19,401910148,LAL @ DEN,partido,partido,Total (menos de),Menos de 258.5 puntos,0.9021,1,220
