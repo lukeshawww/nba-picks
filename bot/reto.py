@@ -24,12 +24,13 @@ AVISOS_GRAVES = ("Dudoso", "No jugó")
 
 
 def _legs(lines: list[dict], players: pd.DataFrame, slate: list[dict], injuries: dict, ctx: dict,
-          cfg: dict) -> list[dict]:
+          cfg: dict) -> tuple[list[dict], list[dict], dict]:
     """Selecciones candidatas para el reto con cuota EXACTA de DraftKings, ya revisadas una a una.
 
     Fuera: robos, tapones, triples y 1er cuarto (mucha varianza), partidos con pinta de paliza,
     jugadores en el parte de lesiones, equipos con un titular en duda, compañeros importantes que
     vuelven y con los que no cumple, desacuerdo grande modelo/mercado, pocos minutos y mala forma.
+    Devuelve (candidatas, descartes destacados con su motivo, contexto para el razonamiento).
     """
     from . import market as market_mod
     from .odds import bet365
@@ -38,8 +39,6 @@ def _legs(lines: list[dict], players: pd.DataFrame, slate: list[dict], injuries:
     excl = set(rc.get("excluir_estadisticas", ["STL", "BLK", "3PM", "PTS1Q", "REB1Q", "AST1Q"]))
     max_hcp = rc.get("max_handicap", 9.5)
     by_id = {g["game_id"]: g for g in slate}
-    ok_games = {g["game_id"] for g in slate if g.get("status", "STATUS_SCHEDULED") == "STATUS_SCHEDULED"
-                and abs(g.get("market_spread") or 0) <= max_hcp}
     pl = players[players["dnp"] == 0].sort_values("date").copy()
     for c, parts in COMBOS.items():
         pl[c] = pl[parts].sum(axis=1)
@@ -50,47 +49,136 @@ def _legs(lines: list[dict], players: pd.DataFrame, slate: list[dict], injuries:
         for tid, nn in c.get("dudosos_clave", {}).items():
             dudas[tid] = nn
         b2b.update(c.get("b2b", {}))
-    out = []
+    out, descartes = [], []
     for c in lines:
-        if c["stat"] in excl or c["game_id"] not in ok_games or c["player_id"] in injuries:
-            continue
-        if not c.get("prob_mkt"):
-            continue  # sin cuota de mercado no se apuesta en el reto
+        if c["stat"] in excl or not c.get("prob_mkt"):
+            continue  # mercados fuera del reto o sin cuota de mercado
         pr = market_mod.price(mkt_cache.get("mkt", {}), c["player_id"], c["stat"], c["line"])
         if not pr or pr[1] != "exacta":
             continue
+        g = by_id[c["game_id"]]
+        player = names.loc[c["player_id"], "player"] if c["player_id"] in names.index else c["player_id"]
+        team_id = names.loc[c["player_id"], "team_id"] if c["player_id"] in names.index else None
+        label = f"{player} {c['line']:g}+ {NOMBRES[c['stat']].lower()}"
+        q = float(bet365(pr[0], cfg))
         h = hist.get(c["player_id"])
-        if h is None or len(h) < 8:
+        motivo = None
+        if g.get("status", "STATUS_SCHEDULED") != "STATUS_SCHEDULED":
+            continue
+        if abs(g.get("market_spread") or 0) > max_hcp:
+            motivo = f"partido con pinta de paliza (hándicap {_n(abs(g['market_spread']))})"
+        elif c["player_id"] in injuries:
+            motivo = f"está en el parte de lesiones ({injuries[c['player_id']].get('status', 'duda')})"
+        elif h is None or len(h) < 8:
+            continue
+        elif float(h["min"].tail(5).mean()) < rc.get("minutos_minimos", 27):
+            motivo = f"pocos minutos ({h['min'].tail(5).mean():.0f} de media en los últimos 5)"
+        else:
+            l5 = [float(v) for v in h[c["stat"]].tail(5)]
+            f5 = sum(v >= c["line"] for v in l5)
+            if f5 < 4 or min(l5) - c["line"] < -0.25 * c["line"] - 2:
+                motivo = f"no viene cumpliéndola (últimos 5: {', '.join(f'{v:g}' for v in l5)})"
+            elif c.get("vuelve") and (c.get("cumple_con") or 0) < rc.get("cumple_minimo_con_vuelta", 0.8):
+                motivo = (f"vuelve {', '.join(c['vuelve'])} y con él solo la cumple el "
+                          f"{100 * (c.get('cumple_con') or 0):.0f}%")
+            elif abs(c.get("desacuerdo", 0)) > rc.get("max_desacuerdo", 0.10):
+                motivo = (f"el modelo ({100 * c['prob_model']:.0f}%) y el mercado ({100 * c['prob_mkt']:.0f}%) "
+                          "no se ponen de acuerdo")
+            elif [n for n in dudas.get(team_id, []) if n != player]:
+                motivo = f"{', '.join(n for n in dudas[team_id] if n != player)} en duda en su equipo"
+        if motivo:
+            if c["prob"] >= 0.60 and 1.22 <= q <= 1.80:
+                descartes.append({"player": player, "label": label, "cuota": q, "prob": float(c["prob"]),
+                                  "motivo": motivo})
             continue
         min5 = float(h["min"].tail(5).mean())
-        if min5 < rc.get("minutos_minimos", 27):
-            continue
-        l5 = [float(v) for v in h[c["stat"]].tail(5)]
-        f5 = sum(v >= c["line"] for v in l5)
-        peor = min(l5) - c["line"]
-        if f5 < 4 or peor < -0.25 * c["line"] - 2:
-            continue  # que venga cumpliéndolo y sin fallos por mucho
-        if c.get("vuelve") and (c.get("cumple_con") or 0) < rc.get("cumple_minimo_con_vuelta", 0.8):
-            continue  # vuelve un compañero importante y con él no cumple lo bastante (caso Mara/Hartenstein)
-        if abs(c.get("desacuerdo", 0)) > rc.get("max_desacuerdo", 0.10):
-            continue
-        team_id = names.loc[c["player_id"], "team_id"] if c["player_id"] in names.index else None
-        player = names.loc[c["player_id"], "player"] if c["player_id"] in names.index else c["player_id"]
-        if [n for n in dudas.get(team_id, []) if n != player]:
-            continue  # un titular de su equipo en duda: cambian minutos y papel
-        g = by_id[c["game_id"]]
         out.append({"game_id": c["game_id"], "player_id": c["player_id"], "player": player,
                     "team": names.loc[c["player_id"], "team"] if c["player_id"] in names.index else "",
-                    "stat": c["stat"], "line": float(c["line"]),
-                    "label": f"{player} {c['line']:g}+ {NOMBRES[c['stat']].lower()}",
-                    "cuota_dk": float(pr[0]), "cuota": float(bet365(pr[0], cfg)), "prob": float(c["prob"]),
+                    "team_id": team_id, "stat": c["stat"], "line": float(c["line"]), "label": label,
+                    "cuota_dk": float(pr[0]), "cuota": q, "prob": float(c["prob"]),
                     "prob_model": float(c.get("prob_model") or c["prob"]), "prob_mkt": float(c["prob_mkt"]),
                     "h10": int(c["h10"]), "n10": int(c["n10"]), "hS": int(c["hS"]), "nS": int(c["nS"]),
                     "last5": [int(v) for v in l5], "f5": f5, "min5": round(min5, 1),
                     "matchup": g.get("matchup", ""), "start_local": g.get("start_local", ""),
-                    "vuelve": c.get("vuelve") or [], "cumple_con": (float(c["cumple_con"]) if c.get("cumple_con") is not None else None),
+                    "vuelve": c.get("vuelve") or [],
+                    "cumple_con": (float(c["cumple_con"]) if c.get("cumple_con") is not None else None),
                     "b2b": bool(b2b.get(team_id))})
-    return out
+    # un descarte por jugador, los más probables primero
+    vistos, desc = set(), []
+    for d in sorted(descartes, key=lambda d: -d["prob"]):
+        if d["player"] not in vistos:
+            vistos.add(d["player"])
+            desc.append(d)
+    return out, desc[:5], {"hist": hist, "names": names, "by_id": by_id, "b2b": b2b, "pl": pl}
+
+
+def _n(x: float) -> str:
+    """Número con coma decimal (6,5) y sin decimales si es entero (8)."""
+    return f"{x:g}".replace(".", ",") if float(x).is_integer() else f"{x:.1f}".replace(".", ",")
+
+
+def _pct(x: float) -> str:
+    return f"{100 * x:.0f}%"
+
+
+def _razones(x: dict, injuries: dict, cx: dict) -> list[str]:
+    """Razonamiento en lenguaje natural de una selección del reto."""
+    from .props import NOMBRES
+    h = cx["hist"][x["player_id"]]
+    stat, line = x["stat"], x["line"]
+    nom = NOMBRES[stat].lower()
+    vals = h[stat].tolist()
+    r = [f"La ha cumplido en {x['h10']} de sus últimos {x['n10']} partidos y en {x['hS']} de {x['nS']} esta "
+         f"temporada. Últimos 5: {', '.join(str(v) for v in x['last5'])}."]
+    m5, m10 = sum(vals[-5:]) / len(vals[-5:]), sum(vals[-10:]) / len(vals[-10:])
+    peor = min(x["last5"])
+    r.append(f"Media de {nom}: {_n(m5)} en los últimos 5 y {_n(m10)} en los últimos 10, con la línea en {_n(line)}. "
+             f"El peor de sus últimos 5 fue {peor}" + (" (y aun así la cumplió)." if peor >= line else "."))
+    r.append(f"Minutos: {x['min5']:.0f} de media en los últimos 5.")
+    # bajas de su equipo esta noche
+    pl, names = cx["pl"], cx["names"]
+    avg_min = pl.groupby("player_id")["min"].mean()
+    fuera = [pid for pid, v in injuries.items() if v.get("out") and pid in names.index
+             and names.loc[pid, "team_id"] == x["team_id"] and avg_min.get(pid, 0) >= 20 and pid != x["player_id"]]
+    if fuera:
+        quien = [names.loc[pid, "player"] for pid in fuera]
+        jugados = set(h["game_id"])
+        sin = [gid for gid in jugados if all(gid not in set(pl.loc[pl.player_id == pid, "game_id"]) for pid in fuera)]
+        hs = h[h["game_id"].isin(sin)]
+        txt = f"Esta noche no juegan {', '.join(quien)}."
+        if len(hs) >= 2:
+            txt += (f" En los {len(hs)} partidos sin ellos promedia {_n(hs[stat].mean())} y la cumplió "
+                    f"{int((hs[stat] >= line).sum())} veces.")
+        else:
+            txt += " Debería tener más balón y más minutos."
+        r.append(txt)
+    if x.get("vuelve"):
+        r.append(f"Vuelve {', '.join(x['vuelve'])}: con él la cumple el {_pct(x['cumple_con'] or 0)}, "
+                 "así que su vuelta no le quita la línea.")
+    # partido
+    g = cx["by_id"][x["game_id"]]
+    sp = g.get("market_spread")
+    if sp is not None:
+        es_local = g.get("home_id") == x["team_id"]
+        tm = -sp if es_local else sp
+        rival = g["away"] if es_local else g["home"]
+        rival_id = g["away_id"] if es_local else g["home_id"]
+        if abs(tm) <= 4.5:
+            t = f"Partido igualado ({x['team']} {'favorito' if tm > 0 else 'no favorito'} por {_n(abs(tm))}): no se espera que los titulares descansen al final."
+        elif tm > 0:
+            t = f"{x['team']} es favorito por {_n(tm)} puntos, sin llegar a pinta de paliza."
+            if tm >= 7:
+                t += " Si el partido se rompe pronto podría jugar algo menos en el último cuarto."
+        else:
+            t = f"{x['team']} parte como no favorito por {_n(-tm)} puntos."
+        if cx["b2b"].get(rival_id):
+            t += f" {rival} juega el segundo de dos días seguidos."
+        r.append(t)
+    if x.get("b2b"):
+        r.append("Ojo: juega el segundo de dos días seguidos (más riesgo de minutos controlados).")
+    r.append(f"Probabilidad: modelo {_pct(x['prob_model'])}, mercado (DraftKings) {_pct(x['prob_mkt'])}, "
+             f"estimación final {_pct(x['prob'])}.")
+    return r
 
 
 mkt_cache: dict = {}
@@ -141,7 +229,7 @@ def pick(player_picks: list[dict], game_picks: list[dict], slate: list[dict], cf
     if lines is not None and players is not None:
         # todas las líneas con cuota real: sencilla o doble a ~cuota_objetivo, la más probable
         mkt_cache["mkt"] = mkt or {}
-        legs = _legs(lines, players, slate, injuries or {}, ctx or {}, cfg)
+        legs, descartes, cx = _legs(lines, players, slate, injuries or {}, ctx or {}, cfg)
         lo, hi, target = rc.get("cuota_min", 1.60), rc.get("cuota_max", 1.80), rc.get("cuota_objetivo", 1.70)
         cands = []
         for x in legs:
@@ -152,9 +240,21 @@ def pick(player_picks: list[dict], game_picks: list[dict], slate: list[dict], cf
         d = _double(lo, hi, target, legs, rc)
         if d:
             cands.append(d)
-        if cands:
-            return max(cands, key=lambda t: t[0])[1]
-        return None
+        if not cands:
+            return None
+        best = max(cands, key=lambda t: t[0])[1]
+        for x in best["legs"]:
+            x["razones"] = _razones(x, injuries or {}, cx)
+            x.pop("team_id", None)
+        best["descartes"] = descartes
+        n_ok = len({x["player_id"] for x in legs})
+        pj = best["prob"]
+        best["resumen"] = (f"De todas las líneas con cuota real de hoy pasan el filtro {len(legs)} selecciones "
+                           f"de {n_ok} jugadores. Esta es la combinación a ~{_c(target)} con más probabilidad: "
+                           f"{_pct(pj)} de que salga" + (" (las dos selecciones son de partidos distintos, así que "
+                           "no dependen la una de la otra)." if len(best["legs"]) > 1 else ".") +
+                           f" Su cuota justa sería {_c(1 / pj)} y bet365 paga ≈ {_c(best['cuota'])}.")
+        return best
     lo, hi, target = rc.get("cuota_min", 1.40), rc.get("cuota_max", 1.60), rc.get("cuota_objetivo", 1.50)
     max_hcp = rc.get("max_handicap", 9.5)
     # sin partidos con pinta de paliza: el favorito descansa a sus titulares en el último cuarto

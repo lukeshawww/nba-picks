@@ -113,6 +113,9 @@ header.top .meta { display: grid; gap: 6px }
 .prog { height: 14px; border-radius: 7px; background: var(--line); overflow: hidden }
 .prog i { display: block; height: 100%; background: var(--accent) }
 .reto-hoy { background: var(--accent-soft); border: 1px solid var(--accent); border-radius: 14px; padding: 16px 18px; display: grid; gap: 8px }
+.reto-hoy .reto-leg { display: grid; gap: 4px; padding-top: 6px; border-top: 1px solid var(--accent) }
+.reto-hoy .why { margin: 0; padding-left: 18px; display: grid; gap: 3px; font-size: .92rem }
+.reto-hoy .why-not summary { cursor: pointer; font-weight: 600 }
 .reto-hoy .big { font-family: var(--display); font-weight: 700; font-size: 1.5rem; line-height: 1.15 }
 .steps { display: flex; flex-wrap: wrap; gap: 6px }
 .steps span { font-size: .78rem; padding: 3px 8px; border-radius: 6px; background: var(--panel); border: 1px solid var(--line); font-variant-numeric: tabular-nums }
@@ -553,13 +556,23 @@ td.r, th.r { text-align: right }
     <span class="eyebrow">Pick del reto · {{ rp.start_local }}</span>
     <span class="big">Mete {{ "%.2f" | format(rp.apuesta) }} € a {{ rp.label }}</span>
     <span>Cuota bet365 ≈ <b>{{ "%.2f" | format(rp.cuota) }}</b>{% if rp.cuota_dk %} (DraftKings {{ "%.2f" | format(rp.cuota_dk) }}){% endif %} · probabilidad {{ rp.prob | pct }}{% if rp.prob_model %} (modelo {{ rp.prob_model | pct }} · mercado {{ rp.prob_mkt | pct }}){% endif %}{% if rp.h10 is defined %} · últimos 10: {{ rp.h10 }}/{{ rp.n10 }} · temporada {{ rp.hS }}/{{ rp.nS }}{% endif %}</span>
-    {% if rp.legs and rp.legs | length > 1 %}
-    <ul style="margin:0; padding-left:18px; display:grid; gap:4px">
-      {% for x in rp.legs %}
-      <li><b>{{ x.label }}</b> · {{ "%.2f" | format(x.cuota) }} · {{ x.matchup }} {{ x.start_local[-5:] }}<br>
-        <span class="muted small">Últimos 5: {{ x.last5 | join(', ') }} · últimos 10: {{ x.h10 }}/{{ x.n10 }} · temporada {{ x.hS }}/{{ x.nS }} · probabilidad {{ x.prob | pct }}{% if x.vuelve %} · vuelve {{ x.vuelve | join(', ') }} (con él la cumple el {{ x.cumple_con | pct }}){% endif %}</span></li>
-      {% endfor %}
-    </ul>
+    {% if rp.legs %}
+    {% if rp.resumen %}<span>{{ rp.resumen }}</span>{% endif %}
+    {% for x in rp.legs %}
+    <div class="reto-leg">
+      <b>{{ x.label }}</b> <span class="muted small">· {{ "%.2f" | format(x.cuota) }} · {{ x.matchup }} {{ x.start_local[-5:] }}</span>
+      {% if x.razones %}
+      <ul class="why">{% for t in x.razones %}<li>{{ t }}</li>{% endfor %}</ul>
+      {% else %}
+      <span class="muted small">Últimos 5: {{ x.last5 | join(', ') }} · últimos 10: {{ x.h10 }}/{{ x.n10 }} · temporada {{ x.hS }}/{{ x.nS }} · probabilidad {{ x.prob | pct }}</span>
+      {% endif %}
+    </div>
+    {% endfor %}
+    {% if rp.descartes %}
+    <details class="why-not"><summary>Por qué no otras opciones del día</summary>
+      <ul class="why">{% for d in rp.descartes %}<li><b>{{ d.label }}</b> ({{ "%.2f" | format(d.cuota) }}, {{ d.prob | pct }}): {{ d.motivo }}.</li>{% endfor %}</ul>
+    </details>
+    {% endif %}
     <span class="muted small">Revisado: sin lesiones ni dudas en su equipo, sin partidos con pinta de paliza, sin robos, tapones, triples ni 1er cuarto, y con compañeros que vuelven solo si con ellos también la cumple.</span>
     {% endif %}
     <span>Si sale: <b>{{ "%.2f" | format(rp.si_gana) }} €</b>{% if rp.apuesta < rp.saldo %} (apartas {{ "%.2f" | format(rp.saldo - rp.apuesta) }} € que no se arriesgan){% endif %}</span>

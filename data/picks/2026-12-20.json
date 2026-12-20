@@ -42051,14 +42051,15 @@
   "player_id": "2991230",
   "player": "Fred VanVleet",
   "team": "HOU",
+  "team_id": "10",
   "stat": "AST",
   "line": 5.0,
   "label": "Fred VanVleet 5+ asistencias",
-  "cuota_dk": 1.64,
-  "cuota": 1.64,
-  "prob": 0.5738057394733643,
+  "cuota_dk": 1.63,
+  "cuota": 1.63,
+  "prob": 0.5768838792687826,
   "prob_model": 0.6110742101966178,
-  "prob_mkt": 0.5735346182909022,
+  "prob_mkt": 0.5773820158185275,
   "h10": 8,
   "n10": 10,
   "hS": 17,
@@ -42083,11 +42084,11 @@
     "stat": "AST",
     "line": 5.0,
     "label": "Fred VanVleet 5+ asistencias",
-    "cuota_dk": 1.64,
-    "cuota": 1.64,
-    "prob": 0.5738057394733643,
+    "cuota_dk": 1.63,
+    "cuota": 1.63,
+    "prob": 0.5768838792687826,
     "prob_model": 0.6110742101966178,
-    "prob_mkt": 0.5735346182909022,
+    "prob_mkt": 0.5773820158185275,
     "h10": 8,
     "n10": 10,
     "hS": 17,
@@ -42105,8 +42106,53 @@
     "start_local": "20/12 21:30",
     "vuelve": [],
     "cumple_con": null,
-    "b2b": false
+    "b2b": false,
+    "razones": [
+     "La ha cumplido en 8 de sus últimos 10 partidos y en 17 de 23 esta temporada. Últimos 5: 8, 6, 7, 5, 7.",
+     "Media de asistencias: 6,6 en los últimos 5 y 6,5 en los últimos 10, con la línea en 5. El peor de sus últimos 5 fue 5 (y aun así la cumplió).",
+     "Minutos: 28 de media en los últimos 5.",
+     "HOU es favorito por 8,5 puntos, sin llegar a pinta de paliza. Si el partido se rompe pronto podría jugar algo menos en el último cuarto.",
+     "Probabilidad: modelo 61%, mercado (DraftKings) 58%, estimación final 58%."
+    ]
    }
-  ]
+  ],
+  "descartes": [
+   {
+    "player": "Davion Mitchell",
+    "label": "Davion Mitchell 10+ puntos",
+    "cuota": 1.24,
+    "prob": 0.8023811141385472,
+    "motivo": "partido con pinta de paliza (hándicap 13,5)"
+   },
+   {
+    "player": "Kyshawn George",
+    "label": "Kyshawn George 15+ pts+reb",
+    "cuota": 1.22,
+    "prob": 0.79622631613395,
+    "motivo": "no viene cumpliéndola (últimos 5: 25, 19, 14, 11, 24)"
+   },
+   {
+    "player": "Ace Bailey",
+    "label": "Ace Bailey 5+ reb+ast",
+    "cuota": 1.22,
+    "prob": 0.7908419447135244,
+    "motivo": "no viene cumpliéndola (últimos 5: 3, 3, 5, 2, 8)"
+   },
+   {
+    "player": "Michael Porter Jr.",
+    "label": "Michael Porter Jr. 20+ pts+reb+ast",
+    "cuota": 1.23,
+    "prob": 0.7906838698716987,
+    "motivo": "partido con pinta de paliza (hándicap 10,5)"
+   },
+   {
+    "player": "Zach LaVine",
+    "label": "Zach LaVine 15+ pts+ast",
+    "cuota": 1.24,
+    "prob": 0.7876002067364012,
+    "motivo": "partido con pinta de paliza (hándicap 13,5)"
+   }
+  ],
+  "resumen": "De todas las líneas con cuota real de hoy pasan el filtro 182 selecciones de 39 jugadores. Esta es la combinación a ~1,70 con más probabilidad: 58% de que salga. Su cuota justa sería 1,73 y bet365 paga ≈ 1,63."
  }
 }
