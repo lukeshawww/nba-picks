@@ -260,13 +260,14 @@
   "manual": [
    {
     "label": "Gana el Barça",
-    "resultado": null
+    "resultado": "gana"
    },
    {
     "label": "Raphinha 1+ remate a puerta",
-    "resultado": null
+    "resultado": "gana"
    }
   ],
-  "nota": "Elegida por ti. Cuota real 1,78 · apuestas 5,73 € · si sale: 10,20 €. Barça y Raphinha pendientes de que confirmes el resultado"
+  "nota": "Elegida por ti. Cuota real 1,78 · apuestas 5,73 € · todo dentro: Barça ✓, Raphinha ✓, Avdija 37 PRA ✓, Flagg 55 PR ✓",
+  "saldo_tras": 10.21
  }
 }
