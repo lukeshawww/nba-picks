@@ -271,9 +271,7 @@
   "saldo_tras": 10.24
  },
  "2026-12-20": {
-  "cuota": 1.83,
-  "apuesta": 10.24,
-  "label": "Fred VanVleet 5+ asistencias",
-  "nota": "Cuota real bet365 1,83 (DraftKings 1,64) · apuestas todo: 10,24 € · si sale: 18,77 €"
+  "sin_apuesta": true,
+  "nota": "No se apostó (olvido). El pick, VanVleet 5+ asistencias a 1,83, falló: 3 asistencias en 34 min. El saldo sigue en 10,24 €"
  }
 }
