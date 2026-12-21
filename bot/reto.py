@@ -145,16 +145,18 @@ def _razones(x: dict, injuries: dict, cx: dict) -> list[str]:
         jugados = set(h["game_id"])
         sin = [gid for gid in jugados if all(gid not in set(pl.loc[pl.player_id == pid, "game_id"]) for pid in fuera)]
         hs = h[h["game_id"].isin(sin)]
-        txt = f"Esta noche no juegan {', '.join(quien)}."
+        varios = len(quien) > 1
+        txt = f"Esta noche no {'juegan' if varios else 'juega'} {' ni '.join(quien)}."
         if len(hs) >= 2:
-            txt += (f" En los {len(hs)} partidos sin ellos promedia {_n(hs[stat].mean())} y la cumplió "
+            txt += (f" En los {len(hs)} partidos sin {'ellos' if varios else 'él'} promedia {_n(hs[stat].mean())} y la cumplió "
                     f"{int((hs[stat] >= line).sum())} veces.")
         else:
             txt += " Debería tener más balón y más minutos."
         r.append(txt)
     if x.get("vuelve"):
-        r.append(f"Vuelve {', '.join(x['vuelve'])}: con él la cumple el {_pct(x['cumple_con'] or 0)}, "
-                 "así que su vuelta no le quita la línea.")
+        varios = len(x["vuelve"]) > 1
+        r.append(f"{'Vuelven' if varios else 'Vuelve'} {' y '.join(x['vuelve'])}: con {'ellos' if varios else 'él'} la cumple el "
+                 f"{_pct(x['cumple_con'] or 0)}, así que {'su vuelta' if not varios else 'que vuelvan'} no le quita la línea.")
     # partido
     g = cx["by_id"][x["game_id"]]
     sp = g.get("market_spread")
