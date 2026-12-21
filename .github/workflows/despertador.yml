@@ -1,87 +1,81 @@
 name: Despertador (lanza el bot a la hora exacta)
 
-# GitHub retrasa mucho las ejecuciones programadas (a veces horas). Este despertador se programa
-# varias veces ANTES de cada momento clave; la primera que llega espera dentro de GitHub hasta la
-# hora exacta y entonces lanza "Picks NBA diarios" con una orden directa (que GitHub no retrasa).
-# Si llegan varias, solo la primera lanza el bot; las demás ven que ya está hecho y terminan.
+# GitHub retrasa mucho las ejecuciones programadas (hay días en que llegan 8-9 horas tarde).
+# Por eso el despertador funciona en CADENA: cada ejecución espera dentro de GitHub hasta el
+# siguiente momento clave, lanza "Picks NBA diarios" con una orden directa (que GitHub no
+# retrasa) y, antes de terminar, se vuelve a lanzar a sí mismo para el siguiente momento.
+# Así no depende de los horarios de GitHub. Los crons de abajo solo sirven para arrancar la
+# cadena si alguna vez se corta; si ya hay una en marcha, esperan en cola y no duplican nada.
 #
-# Horas en UTC (Madrid = UTC+1 en invierno; en verano, UTC+2: el bot llegaría 1 h antes).
-# El minuto de cada cron indica el momento:
-#   :02 -> revisión 08:37 UTC (09:37 Madrid)
-#   :07 -> tarde L-V 19:37 UTC (20:37 Madrid)
-#   :17 -> tarde S-D 16:37 UTC (17:37 Madrid)
-#   :12 -> noche 23:37 UTC (00:37 Madrid)
+# Momentos clave (UTC; Madrid = UTC+1 en invierno):
+#   revisión 08:37 (09:37 Madrid) · tarde 19:37 L-V (20:37) / 16:37 S-D (17:37) · noche 23:37 (00:37)
 on:
   schedule:
     - cron: "2 2 * * *"
-    - cron: "2 4 * * *"
-    - cron: "2 6 * * *"
-    - cron: "7 14 * * 1-5"
-    - cron: "7 16 * * 1-5"
-    - cron: "7 18 * * 1-5"
-    - cron: "17 11 * * 0,6"
-    - cron: "17 13 * * 0,6"
-    - cron: "17 15 * * 0,6"
-    - cron: "12 18 * * *"
-    - cron: "12 20 * * *"
-    - cron: "12 22 * * *"
+    - cron: "2 8 * * *"
+    - cron: "2 14 * * *"
+    - cron: "2 20 * * *"
   workflow_dispatch:
-    inputs:
-      modo:
-        description: "Modo que lanzará (revision, tarde, noche)"
-        type: choice
-        options: [tarde, revision, noche]
-        default: tarde
-      hora_utc:
-        description: "Hora objetivo en UTC (HH:MM); vacío = la del modo"
-        required: false
-        default: ""
 
 permissions:
   actions: write
   contents: read
+
+# una sola cadena: si llega otra ejecución mientras una espera, queda en cola
+concurrency:
+  group: despertador
+  cancel-in-progress: false
 
 jobs:
   despertar:
     runs-on: ubuntu-latest
     timeout-minutes: 350
     steps:
-      - name: Esperar a la hora exacta y lanzar el bot
+      - name: Esperar al siguiente momento, lanzar el bot y relanzar el despertador
         env:
           GH_TOKEN: ${{ github.token }}
           REPO: ${{ github.repository }}
-          PROGRAMA: ${{ github.event.schedule }}
-          MODO_MANUAL: ${{ inputs.modo }}
-          HORA_MANUAL: ${{ inputs.hora_utc }}
         run: |
           set -euo pipefail
-          minuto="${PROGRAMA%% *}"
-          case "$minuto" in
-            2)  MODO=revision; HORA=08:37; TOLERANCIA=360 ;;
-            7)  MODO=tarde;    HORA=19:37; TOLERANCIA=180 ;;
-            17) MODO=tarde;    HORA=16:37; TOLERANCIA=180 ;;
-            12) MODO=noche;    HORA=23:37; TOLERANCIA=90 ;;
-            *)  MODO="${MODO_MANUAL:-tarde}"
-                case "$MODO" in revision) HORA=08:37 ;; noche) HORA=23:37 ;; *) HORA=19:37 ;; esac
-                [ -n "${HORA_MANUAL:-}" ] && HORA="$HORA_MANUAL"
-                TOLERANCIA=180 ;;
-          esac
+          lanzado_desde() {
+            gh api "repos/$REPO/actions/workflows/picks.yml/runs?event=workflow_dispatch&created=>=$1" --jq '.total_count'
+          }
+          relanzar() {
+            for i in 1 2 3 4 5; do
+              gh api -X POST "repos/$REPO/actions/workflows/despertador.yml/dispatches" -f ref=main && return 0
+              sleep $((i * 20))
+            done
+            echo "No se pudo relanzar: la cadena la retomará el siguiente cron."
+          }
           ahora=$(date -u +%s)
-          objetivo=$(date -u -d "$(date -u +%F) $HORA" +%s)
-          espera=$((objetivo - ahora))
-          echo "Modo $MODO · objetivo $HORA UTC · faltan $((espera / 60)) min"
-          if [ "$espera" -gt 20700 ]; then
-            echo "Demasiado pronto (más de 5 h 45 min): lo hará otro despertador."; exit 0
-          fi
-          if [ "$espera" -lt $((-TOLERANCIA * 60)) ]; then
-            echo "Demasiado tarde: lo cubren las ejecuciones de respaldo."; exit 0
+          siguiente=""
+          for d in 0 1; do
+            dia=$(date -u -d "@$((ahora + d * 86400))" +%F)
+            if [ "$(date -u -d "$dia" +%u)" -ge 6 ]; then tarde=16:37; else tarde=19:37; fi
+            for momento in "revision 08:37 360" "tarde $tarde 180" "noche 23:37 90"; do
+              set -- $momento
+              t=$(date -u -d "$dia $2" +%s)
+              [ $((t + $3 * 60)) -lt "$ahora" ] && continue          # ya pasó del todo
+              desde=$(date -u -d "@$((t - 1800))" +%Y-%m-%dT%H:%M:%SZ)
+              if [ "$t" -le "$ahora" ] && [ "$(lanzado_desde "$desde")" -gt 0 ]; then continue; fi  # ya hecho
+              siguiente="$1 $t"; break 2
+            done
+          done
+          set -- $siguiente
+          MODO=$1; T=$2
+          espera=$((T - ahora))
+          echo "Siguiente: $MODO a las $(date -u -d "@$T" +'%F %H:%M') UTC · faltan $((espera / 60)) min"
+          if [ "$espera" -gt 20100 ]; then
+            sleep 20100                     # máximo ~5 h 35 min por ejecución
+            relanzar; exit 0
           fi
           if [ "$espera" -gt 0 ]; then sleep "$espera"; fi
-          sleep $((RANDOM % 45))   # evita que dos despertadores lancen a la vez
-          desde=$(date -u -d "@$((objetivo - 1800))" +%Y-%m-%dT%H:%M:%SZ)
-          ya=$(gh api "repos/$REPO/actions/workflows/picks.yml/runs?event=workflow_dispatch&created=>=$desde" --jq '.total_count')
-          if [ "$ya" -gt 0 ]; then
-            echo "Ya se lanzó el bot desde $desde ($ya ejecución/es). Nada que hacer."; exit 0
+          desde=$(date -u -d "@$((T - 1800))" +%Y-%m-%dT%H:%M:%SZ)
+          if [ "$(lanzado_desde "$desde")" -eq 0 ]; then
+            gh api -X POST "repos/$REPO/actions/workflows/picks.yml/dispatches" -f ref=main -f "inputs[modo]=$MODO"
+            echo "Bot lanzado en modo $MODO a las $(date -u +%H:%M) UTC."
+          else
+            echo "El bot ya se lanzó desde $desde."
           fi
-          gh api -X POST "repos/$REPO/actions/workflows/picks.yml/dispatches" -f ref=main -f "inputs[modo]=$MODO"
-          echo "Bot lanzado en modo $MODO a las $(date -u +%H:%M) UTC."
+          sleep 60
+          relanzar
