@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "generated": "2026-12-21T16:06:57.576620-05:00",
+ "generated": "2026-12-21T16:08:41.560221-05:00",
  "props": [
   {
    "tier": "seguro",
@@ -2063,7 +2063,7 @@
    "label": "20+",
    "avg10": 31.7,
    "avgS": 29.8,
-   "proj": 31.6,
+   "proj": 31.4,
    "min10": 34.1,
    "last10": [
     30,
@@ -2091,6 +2091,7 @@
    ],
    "flags": [
     "2º partido seguido (back-to-back)",
+    "Posible paliza: menos minutos",
     "Sin Devin Vassell, Victor Wembanyama"
    ],
    "h10": 10,
@@ -2100,11 +2101,11 @@
    "nS": 30,
    "rS": 0.8667,
    "p_emp": 0.8585,
-   "p_model": 0.9035,
-   "prob": 0.9679,
-   "prob_model": 0.8935,
+   "p_model": 0.9003,
+   "prob": 0.9676,
+   "prob_model": 0.8897,
    "prob_mkt": 0.9773,
-   "desacuerdo": -0.0838,
+   "desacuerdo": -0.0875,
    "last10_games": [
     {
      "date": "29/11",
@@ -2179,7 +2180,7 @@
    ],
    "avg5": 32.2,
    "min5": 34.4,
-   "proj_min": 32.2,
+   "proj_min": 32.0,
    "opp_factor": 1.035,
    "b2b": true,
    "key_out": [
@@ -4809,154 +4810,6 @@
   },
   {
    "tier": "seguro",
-   "game_id": "401910166",
-   "player_id": "5082206",
-   "player": "Brayden Burries",
-   "team": "MIL",
-   "team_id": "15",
-   "opp": "SA",
-   "pos": "G",
-   "stat": "REB",
-   "stat_name": "Rebotes",
-   "direction": "over",
-   "line": 3,
-   "label": "3+",
-   "avg10": 5.6,
-   "avgS": 5.6,
-   "proj": 5.9,
-   "min10": 26.7,
-   "last10": [
-    7,
-    5,
-    9,
-    3,
-    8,
-    1,
-    6,
-    3,
-    8,
-    6
-   ],
-   "last10_hit": [
-    true,
-    true,
-    true,
-    true,
-    true,
-    false,
-    true,
-    true,
-    true,
-    true
-   ],
-   "flags": [
-    "2º partido seguido (back-to-back)",
-    "Sin Tyler Herro, Kyle Kuzma"
-   ],
-   "h10": 9,
-   "n10": 10,
-   "r10": 0.9,
-   "hS": 27,
-   "nS": 30,
-   "rS": 0.9,
-   "p_emp": 0.8671,
-   "p_model": 0.8943,
-   "prob": 0.9558,
-   "prob_model": 0.8901,
-   "prob_mkt": 0.9663,
-   "desacuerdo": -0.0763,
-   "last10_games": [
-    {
-     "date": "28/11",
-     "opp": "OKC",
-     "home": 1,
-     "min": 37,
-     "v": 7
-    },
-    {
-     "date": "30/11",
-     "opp": "SA",
-     "home": 1,
-     "min": 15,
-     "v": 5
-    },
-    {
-     "date": "02/12",
-     "opp": "NY",
-     "home": 1,
-     "min": 19,
-     "v": 9
-    },
-    {
-     "date": "06/12",
-     "opp": "UTAH",
-     "home": 0,
-     "min": 22,
-     "v": 3
-    },
-    {
-     "date": "10/12",
-     "opp": "TOR",
-     "home": 1,
-     "min": 26,
-     "v": 8
-    },
-    {
-     "date": "12/12",
-     "opp": "MEM",
-     "home": 0,
-     "min": 25,
-     "v": 1
-    },
-    {
-     "date": "14/12",
-     "opp": "DAL",
-     "home": 0,
-     "min": 25,
-     "v": 6
-    },
-    {
-     "date": "16/12",
-     "opp": "HOU",
-     "home": 0,
-     "min": 27,
-     "v": 3
-    },
-    {
-     "date": "18/12",
-     "opp": "PHX",
-     "home": 1,
-     "min": 38,
-     "v": 8
-    },
-    {
-     "date": "20/12",
-     "opp": "GS",
-     "home": 1,
-     "min": 33,
-     "v": 6
-    }
-   ],
-   "avg5": 4.8,
-   "min5": 29.6,
-   "proj_min": 26.7,
-   "opp_factor": 1.004,
-   "b2b": true,
-   "key_out": [
-    "Tyler Herro",
-    "Kyle Kuzma"
-   ],
-   "starter_share": 0.3,
-   "sin_compa": null,
-   "companeros_duda": [],
-   "vuelve": null,
-   "odds_mkt": 1.03,
-   "odds_src": "exacta",
-   "odds_book": 1.03,
-   "matchup": "MIL @ SA"
-  },
-  {
-   "tier": "seguro",
    "game_id": "401910160",
    "player_id": "3136195",
    "player": "Karl-Anthony Towns",
@@ -5105,6 +4958,155 @@
   {
    "tier": "seguro",
    "game_id": "401910166",
+   "player_id": "5082206",
+   "player": "Brayden Burries",
+   "team": "MIL",
+   "team_id": "15",
+   "opp": "SA",
+   "pos": "G",
+   "stat": "REB",
+   "stat_name": "Rebotes",
+   "direction": "over",
+   "line": 3,
+   "label": "3+",
+   "avg10": 5.6,
+   "avgS": 5.6,
+   "proj": 5.8,
+   "min10": 26.7,
+   "last10": [
+    7,
+    5,
+    9,
+    3,
+    8,
+    1,
+    6,
+    3,
+    8,
+    6
+   ],
+   "last10_hit": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    true
+   ],
+   "flags": [
+    "2º partido seguido (back-to-back)",
+    "Posible paliza: menos minutos",
+    "Sin Tyler Herro, Kyle Kuzma"
+   ],
+   "h10": 9,
+   "n10": 10,
+   "r10": 0.9,
+   "hS": 27,
+   "nS": 30,
+   "rS": 0.9,
+   "p_emp": 0.8671,
+   "p_model": 0.8919,
+   "prob": 0.9556,
+   "prob_model": 0.8874,
+   "prob_mkt": 0.9663,
+   "desacuerdo": -0.0789,
+   "last10_games": [
+    {
+     "date": "28/11",
+     "opp": "OKC",
+     "home": 1,
+     "min": 37,
+     "v": 7
+    },
+    {
+     "date": "30/11",
+     "opp": "SA",
+     "home": 1,
+     "min": 15,
+     "v": 5
+    },
+    {
+     "date": "02/12",
+     "opp": "NY",
+     "home": 1,
+     "min": 19,
+     "v": 9
+    },
+    {
+     "date": "06/12",
+     "opp": "UTAH",
+     "home": 0,
+     "min": 22,
+     "v": 3
+    },
+    {
+     "date": "10/12",
+     "opp": "TOR",
+     "home": 1,
+     "min": 26,
+     "v": 8
+    },
+    {
+     "date": "12/12",
+     "opp": "MEM",
+     "home": 0,
+     "min": 25,
+     "v": 1
+    },
+    {
+     "date": "14/12",
+     "opp": "DAL",
+     "home": 0,
+     "min": 25,
+     "v": 6
+    },
+    {
+     "date": "16/12",
+     "opp": "HOU",
+     "home": 0,
+     "min": 27,
+     "v": 3
+    },
+    {
+     "date": "18/12",
+     "opp": "PHX",
+     "home": 1,
+     "min": 38,
+     "v": 8
+    },
+    {
+     "date": "20/12",
+     "opp": "GS",
+     "home": 1,
+     "min": 33,
+     "v": 6
+    }
+   ],
+   "avg5": 4.8,
+   "min5": 29.6,
+   "proj_min": 26.5,
+   "opp_factor": 1.004,
+   "b2b": true,
+   "key_out": [
+    "Tyler Herro",
+    "Kyle Kuzma"
+   ],
+   "starter_share": 0.3,
+   "sin_compa": null,
+   "companeros_duda": [],
+   "vuelve": null,
+   "odds_mkt": 1.03,
+   "odds_src": "exacta",
+   "odds_book": 1.03,
+   "matchup": "MIL @ SA"
+  },
+  {
+   "tier": "seguro",
+   "game_id": "401910166",
    "player_id": "4845367",
    "player": "Stephon Castle",
    "team": "SA",
@@ -5118,7 +5120,7 @@
    "label": "15+",
    "avg10": 24.0,
    "avgS": 23.0,
-   "proj": 23.9,
+   "proj": 23.8,
    "min10": 34.1,
    "last10": [
     21,
@@ -5146,6 +5148,7 @@
    ],
    "flags": [
     "2º partido seguido (back-to-back)",
+    "Posible paliza: menos minutos",
     "Sin Devin Vassell, Victor Wembanyama"
    ],
    "h10": 10,
@@ -5155,11 +5158,11 @@
    "nS": 30,
    "rS": 0.8667,
    "p_emp": 0.8585,
-   "p_model": 0.893,
-   "prob": 0.955,
-   "prob_model": 0.8802,
+   "p_model": 0.8896,
+   "prob": 0.9546,
+   "prob_model": 0.8762,
    "prob_mkt": 0.9663,
-   "desacuerdo": -0.0861,
+   "desacuerdo": -0.0901,
    "last10_games": [
     {
      "date": "29/11",
@@ -5234,7 +5237,7 @@
    ],
    "avg5": 22.8,
    "min5": 34.4,
-   "proj_min": 32.2,
+   "proj_min": 32.0,
    "opp_factor": 1.035,
    "b2b": true,
    "key_out": [
@@ -13793,6 +13796,7 @@
    ],
    "flags": [
     "2º partido seguido (back-to-back)",
+    "Posible paliza: menos minutos",
     "Sin Devin Vassell, Victor Wembanyama"
    ],
    "h10": 9,
@@ -13802,11 +13806,11 @@
    "nS": 31,
    "rS": 0.9032,
    "p_emp": 0.8701,
-   "p_model": 0.867,
-   "prob": 0.9216,
-   "prob_model": 0.8602,
+   "p_model": 0.8641,
+   "prob": 0.9212,
+   "prob_model": 0.857,
    "prob_mkt": 0.9348,
-   "desacuerdo": -0.0747,
+   "desacuerdo": -0.0778,
    "last10_games": [
     {
      "date": "30/11",
@@ -13881,7 +13885,7 @@
    ],
    "avg5": 5.8,
    "min5": 31.4,
-   "proj_min": 29.1,
+   "proj_min": 28.9,
    "opp_factor": 1.037,
    "b2b": true,
    "key_out": [
@@ -13895,300 +13899,6 @@
    "odds_mkt": 1.06,
    "odds_src": "exacta",
    "odds_book": 1.06,
-   "matchup": "MIL @ SA"
-  },
-  {
-   "tier": "seguro",
-   "game_id": "401910166",
-   "player_id": "4845367",
-   "player": "Stephon Castle",
-   "team": "SA",
-   "team_id": "24",
-   "opp": "MIL",
-   "pos": "G",
-   "stat": "PTS",
-   "stat_name": "Puntos",
-   "direction": "over",
-   "line": 10,
-   "label": "10+",
-   "avg10": 18.5,
-   "avgS": 17.6,
-   "proj": 18.6,
-   "min10": 34.1,
-   "last10": [
-    17,
-    27,
-    14,
-    20,
-    15,
-    17,
-    23,
-    21,
-    15,
-    16
-   ],
-   "last10_hit": [
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true
-   ],
-   "flags": [
-    "2º partido seguido (back-to-back)",
-    "Sin Devin Vassell, Victor Wembanyama"
-   ],
-   "h10": 10,
-   "n10": 10,
-   "r10": 1.0,
-   "hS": 28,
-   "nS": 30,
-   "rS": 0.9333,
-   "p_emp": 0.905,
-   "p_model": 0.9223,
-   "prob": 0.9203,
-   "last10_games": [
-    {
-     "date": "29/11",
-     "opp": "BOS",
-     "home": 1,
-     "min": 31,
-     "v": 17
-    },
-    {
-     "date": "30/11",
-     "opp": "MIL",
-     "home": 0,
-     "min": 36,
-     "v": 27
-    },
-    {
-     "date": "04/12",
-     "opp": "DAL",
-     "home": 0,
-     "min": 34,
-     "v": 14
-    },
-    {
-     "date": "08/12",
-     "opp": "MEM",
-     "home": 0,
-     "min": 32,
-     "v": 20
-    },
-    {
-     "date": "11/12",
-     "opp": "BOS",
-     "home": 0,
-     "min": 36,
-     "v": 15
-    },
-    {
-     "date": "13/12",
-     "opp": "LAC",
-     "home": 1,
-     "min": 40,
-     "v": 17
-    },
-    {
-     "date": "15/12",
-     "opp": "CLE",
-     "home": 0,
-     "min": 36,
-     "v": 23
-    },
-    {
-     "date": "16/12",
-     "opp": "TOR",
-     "home": 0,
-     "min": 28,
-     "v": 21
-    },
-    {
-     "date": "18/12",
-     "opp": "CHI",
-     "home": 1,
-     "min": 36,
-     "v": 15
-    },
-    {
-     "date": "20/12",
-     "opp": "NO",
-     "home": 0,
-     "min": 32,
-     "v": 16
-    }
-   ],
-   "avg5": 18.4,
-   "min5": 34.4,
-   "proj_min": 32.2,
-   "opp_factor": 1.034,
-   "b2b": true,
-   "key_out": [
-    "Devin Vassell",
-    "Victor Wembanyama"
-   ],
-   "starter_share": 1.0,
-   "sin_compa": null,
-   "companeros_duda": [],
-   "vuelve": null,
-   "odds_mkt": null,
-   "odds_src": null,
-   "prob_model": 0.9203,
-   "prob_mkt": null,
-   "odds_book": 1.07,
-   "matchup": "MIL @ SA"
-  },
-  {
-   "tier": "seguro",
-   "game_id": "401910166",
-   "player_id": "5037871",
-   "player": "Dylan Harper",
-   "team": "SA",
-   "team_id": "24",
-   "opp": "MIL",
-   "pos": "G",
-   "stat": "PRA",
-   "stat_name": "Pts+Reb+Ast",
-   "direction": "over",
-   "line": 15,
-   "label": "15+",
-   "avg10": 27.1,
-   "avgS": 27.9,
-   "proj": 25.3,
-   "min10": 29.0,
-   "last10": [
-    26,
-    21,
-    32,
-    39,
-    38,
-    6,
-    22,
-    28,
-    32,
-    27
-   ],
-   "last10_hit": [
-    true,
-    true,
-    true,
-    true,
-    true,
-    false,
-    true,
-    true,
-    true,
-    true
-   ],
-   "flags": [
-    "2º partido seguido (back-to-back)",
-    "Sin Devin Vassell, Victor Wembanyama"
-   ],
-   "h10": 9,
-   "n10": 10,
-   "r10": 0.9,
-   "hS": 23,
-   "nS": 24,
-   "rS": 0.9583,
-   "p_emp": 0.8832,
-   "p_model": 0.8901,
-   "prob": 0.9201,
-   "last10_games": [
-    {
-     "date": "17/11",
-     "opp": "DET",
-     "home": 1,
-     "min": 35,
-     "v": 26
-    },
-    {
-     "date": "27/11",
-     "opp": "LAL",
-     "home": 1,
-     "min": 24,
-     "v": 21
-    },
-    {
-     "date": "29/11",
-     "opp": "BOS",
-     "home": 1,
-     "min": 27,
-     "v": 32
-    },
-    {
-     "date": "02/12",
-     "opp": "TOR",
-     "home": 1,
-     "min": 30,
-     "v": 39
-    },
-    {
-     "date": "04/12",
-     "opp": "DAL",
-     "home": 0,
-     "min": 36,
-     "v": 38
-    },
-    {
-     "date": "08/12",
-     "opp": "MEM",
-     "home": 0,
-     "min": 8,
-     "v": 6
-    },
-    {
-     "date": "11/12",
-     "opp": "BOS",
-     "home": 0,
-     "min": 32,
-     "v": 22
-    },
-    {
-     "date": "16/12",
-     "opp": "TOR",
-     "home": 0,
-     "min": 32,
-     "v": 28
-    },
-    {
-     "date": "18/12",
-     "opp": "CHI",
-     "home": 1,
-     "min": 32,
-     "v": 32
-    },
-    {
-     "date": "20/12",
-     "opp": "NO",
-     "home": 0,
-     "min": 34,
-     "v": 27
-    }
-   ],
-   "avg5": 23.0,
-   "min5": 27.6,
-   "proj_min": 26.5,
-   "opp_factor": 1.035,
-   "b2b": true,
-   "key_out": [
-    "Devin Vassell",
-    "Victor Wembanyama"
-   ],
-   "starter_share": 0.8,
-   "sin_compa": null,
-   "companeros_duda": [],
-   "vuelve": null,
-   "odds_mkt": null,
-   "odds_src": null,
-   "prob_model": 0.9201,
-   "prob_mkt": null,
-   "odds_book": 1.07,
    "matchup": "MIL @ SA"
   },
   {
@@ -14496,6 +14206,302 @@
    "odds_src": "exacta",
    "odds_book": 1.07,
    "matchup": "PHX @ MIN"
+  },
+  {
+   "tier": "seguro",
+   "game_id": "401910166",
+   "player_id": "4845367",
+   "player": "Stephon Castle",
+   "team": "SA",
+   "team_id": "24",
+   "opp": "MIL",
+   "pos": "G",
+   "stat": "PTS",
+   "stat_name": "Puntos",
+   "direction": "over",
+   "line": 10,
+   "label": "10+",
+   "avg10": 18.5,
+   "avgS": 17.6,
+   "proj": 18.5,
+   "min10": 34.1,
+   "last10": [
+    17,
+    27,
+    14,
+    20,
+    15,
+    17,
+    23,
+    21,
+    15,
+    16
+   ],
+   "last10_hit": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "flags": [
+    "2º partido seguido (back-to-back)",
+    "Posible paliza: menos minutos",
+    "Sin Devin Vassell, Victor Wembanyama"
+   ],
+   "h10": 10,
+   "n10": 10,
+   "r10": 1.0,
+   "hS": 28,
+   "nS": 30,
+   "rS": 0.9333,
+   "p_emp": 0.905,
+   "p_model": 0.92,
+   "prob": 0.9178,
+   "last10_games": [
+    {
+     "date": "29/11",
+     "opp": "BOS",
+     "home": 1,
+     "min": 31,
+     "v": 17
+    },
+    {
+     "date": "30/11",
+     "opp": "MIL",
+     "home": 0,
+     "min": 36,
+     "v": 27
+    },
+    {
+     "date": "04/12",
+     "opp": "DAL",
+     "home": 0,
+     "min": 34,
+     "v": 14
+    },
+    {
+     "date": "08/12",
+     "opp": "MEM",
+     "home": 0,
+     "min": 32,
+     "v": 20
+    },
+    {
+     "date": "11/12",
+     "opp": "BOS",
+     "home": 0,
+     "min": 36,
+     "v": 15
+    },
+    {
+     "date": "13/12",
+     "opp": "LAC",
+     "home": 1,
+     "min": 40,
+     "v": 17
+    },
+    {
+     "date": "15/12",
+     "opp": "CLE",
+     "home": 0,
+     "min": 36,
+     "v": 23
+    },
+    {
+     "date": "16/12",
+     "opp": "TOR",
+     "home": 0,
+     "min": 28,
+     "v": 21
+    },
+    {
+     "date": "18/12",
+     "opp": "CHI",
+     "home": 1,
+     "min": 36,
+     "v": 15
+    },
+    {
+     "date": "20/12",
+     "opp": "NO",
+     "home": 0,
+     "min": 32,
+     "v": 16
+    }
+   ],
+   "avg5": 18.4,
+   "min5": 34.4,
+   "proj_min": 32.0,
+   "opp_factor": 1.034,
+   "b2b": true,
+   "key_out": [
+    "Devin Vassell",
+    "Victor Wembanyama"
+   ],
+   "starter_share": 1.0,
+   "sin_compa": null,
+   "companeros_duda": [],
+   "vuelve": null,
+   "odds_mkt": null,
+   "odds_src": null,
+   "prob_model": 0.9178,
+   "prob_mkt": null,
+   "odds_book": 1.07,
+   "matchup": "MIL @ SA"
+  },
+  {
+   "tier": "seguro",
+   "game_id": "401910166",
+   "player_id": "5037871",
+   "player": "Dylan Harper",
+   "team": "SA",
+   "team_id": "24",
+   "opp": "MIL",
+   "pos": "G",
+   "stat": "PRA",
+   "stat_name": "Pts+Reb+Ast",
+   "direction": "over",
+   "line": 15,
+   "label": "15+",
+   "avg10": 27.1,
+   "avgS": 27.9,
+   "proj": 25.1,
+   "min10": 29.0,
+   "last10": [
+    26,
+    21,
+    32,
+    39,
+    38,
+    6,
+    22,
+    28,
+    32,
+    27
+   ],
+   "last10_hit": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    true
+   ],
+   "flags": [
+    "2º partido seguido (back-to-back)",
+    "Posible paliza: menos minutos",
+    "Sin Devin Vassell, Victor Wembanyama"
+   ],
+   "h10": 9,
+   "n10": 10,
+   "r10": 0.9,
+   "hS": 23,
+   "nS": 24,
+   "rS": 0.9583,
+   "p_emp": 0.8832,
+   "p_model": 0.8868,
+   "prob": 0.9174,
+   "last10_games": [
+    {
+     "date": "17/11",
+     "opp": "DET",
+     "home": 1,
+     "min": 35,
+     "v": 26
+    },
+    {
+     "date": "27/11",
+     "opp": "LAL",
+     "home": 1,
+     "min": 24,
+     "v": 21
+    },
+    {
+     "date": "29/11",
+     "opp": "BOS",
+     "home": 1,
+     "min": 27,
+     "v": 32
+    },
+    {
+     "date": "02/12",
+     "opp": "TOR",
+     "home": 1,
+     "min": 30,
+     "v": 39
+    },
+    {
+     "date": "04/12",
+     "opp": "DAL",
+     "home": 0,
+     "min": 36,
+     "v": 38
+    },
+    {
+     "date": "08/12",
+     "opp": "MEM",
+     "home": 0,
+     "min": 8,
+     "v": 6
+    },
+    {
+     "date": "11/12",
+     "opp": "BOS",
+     "home": 0,
+     "min": 32,
+     "v": 22
+    },
+    {
+     "date": "16/12",
+     "opp": "TOR",
+     "home": 0,
+     "min": 32,
+     "v": 28
+    },
+    {
+     "date": "18/12",
+     "opp": "CHI",
+     "home": 1,
+     "min": 32,
+     "v": 32
+    },
+    {
+     "date": "20/12",
+     "opp": "NO",
+     "home": 0,
+     "min": 34,
+     "v": 27
+    }
+   ],
+   "avg5": 23.0,
+   "min5": 27.6,
+   "proj_min": 26.3,
+   "opp_factor": 1.035,
+   "b2b": true,
+   "key_out": [
+    "Devin Vassell",
+    "Victor Wembanyama"
+   ],
+   "starter_share": 0.8,
+   "sin_compa": null,
+   "companeros_duda": [],
+   "vuelve": null,
+   "odds_mkt": null,
+   "odds_src": null,
+   "prob_model": 0.9174,
+   "prob_mkt": null,
+   "odds_book": 1.07,
+   "matchup": "MIL @ SA"
   },
   {
    "tier": "seguro",
@@ -15092,153 +15098,6 @@
   },
   {
    "tier": "seguro",
-   "game_id": "401910166",
-   "player_id": "5105623",
-   "player": "Kel'el Ware",
-   "team": "MIL",
-   "team_id": "15",
-   "opp": "SA",
-   "pos": "C",
-   "stat": "PR",
-   "stat_name": "Pts+Reb",
-   "direction": "over",
-   "line": 10,
-   "label": "10+",
-   "avg10": 26.0,
-   "avgS": 19.1,
-   "proj": 23.1,
-   "min10": 30.5,
-   "last10": [
-    43,
-    31,
-    31,
-    17,
-    19,
-    22,
-    20,
-    16,
-    35,
-    26
-   ],
-   "last10_hit": [
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true
-   ],
-   "flags": [
-    "2º partido seguido (back-to-back)",
-    "Sin Tyler Herro, Kyle Kuzma"
-   ],
-   "h10": 10,
-   "n10": 10,
-   "r10": 1.0,
-   "hS": 27,
-   "nS": 30,
-   "rS": 0.9,
-   "p_emp": 0.8864,
-   "p_model": 0.921,
-   "prob": 0.9117,
-   "last10_games": [
-    {
-     "date": "28/11",
-     "opp": "OKC",
-     "home": 1,
-     "min": 31,
-     "v": 43
-    },
-    {
-     "date": "30/11",
-     "opp": "SA",
-     "home": 1,
-     "min": 29,
-     "v": 31
-    },
-    {
-     "date": "02/12",
-     "opp": "NY",
-     "home": 1,
-     "min": 30,
-     "v": 31
-    },
-    {
-     "date": "06/12",
-     "opp": "UTAH",
-     "home": 0,
-     "min": 32,
-     "v": 17
-    },
-    {
-     "date": "10/12",
-     "opp": "TOR",
-     "home": 1,
-     "min": 28,
-     "v": 19
-    },
-    {
-     "date": "12/12",
-     "opp": "MEM",
-     "home": 0,
-     "min": 27,
-     "v": 22
-    },
-    {
-     "date": "14/12",
-     "opp": "DAL",
-     "home": 0,
-     "min": 32,
-     "v": 20
-    },
-    {
-     "date": "16/12",
-     "opp": "HOU",
-     "home": 0,
-     "min": 28,
-     "v": 16
-    },
-    {
-     "date": "18/12",
-     "opp": "PHX",
-     "home": 1,
-     "min": 36,
-     "v": 35
-    },
-    {
-     "date": "20/12",
-     "opp": "GS",
-     "home": 1,
-     "min": 32,
-     "v": 26
-    }
-   ],
-   "avg5": 23.8,
-   "min5": 31.0,
-   "proj_min": 28.9,
-   "opp_factor": 0.979,
-   "b2b": true,
-   "key_out": [
-    "Tyler Herro",
-    "Kyle Kuzma"
-   ],
-   "starter_share": 0.9,
-   "sin_compa": null,
-   "companeros_duda": [],
-   "vuelve": null,
-   "odds_mkt": null,
-   "odds_src": null,
-   "prob_model": 0.9117,
-   "prob_mkt": null,
-   "odds_book": 1.08,
-   "matchup": "MIL @ SA"
-  },
-  {
-   "tier": "seguro",
    "game_id": "401910168",
    "player_id": "3936299",
    "player": "Jamal Murray",
@@ -15535,6 +15394,154 @@
    "prob_mkt": null,
    "odds_book": 1.08,
    "matchup": "PHX @ MIN"
+  },
+  {
+   "tier": "seguro",
+   "game_id": "401910166",
+   "player_id": "5105623",
+   "player": "Kel'el Ware",
+   "team": "MIL",
+   "team_id": "15",
+   "opp": "SA",
+   "pos": "C",
+   "stat": "PR",
+   "stat_name": "Pts+Reb",
+   "direction": "over",
+   "line": 10,
+   "label": "10+",
+   "avg10": 26.0,
+   "avgS": 19.1,
+   "proj": 22.9,
+   "min10": 30.5,
+   "last10": [
+    43,
+    31,
+    31,
+    17,
+    19,
+    22,
+    20,
+    16,
+    35,
+    26
+   ],
+   "last10_hit": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "flags": [
+    "2º partido seguido (back-to-back)",
+    "Posible paliza: menos minutos",
+    "Sin Tyler Herro, Kyle Kuzma"
+   ],
+   "h10": 10,
+   "n10": 10,
+   "r10": 1.0,
+   "hS": 27,
+   "nS": 30,
+   "rS": 0.9,
+   "p_emp": 0.8864,
+   "p_model": 0.9188,
+   "prob": 0.9092,
+   "last10_games": [
+    {
+     "date": "28/11",
+     "opp": "OKC",
+     "home": 1,
+     "min": 31,
+     "v": 43
+    },
+    {
+     "date": "30/11",
+     "opp": "SA",
+     "home": 1,
+     "min": 29,
+     "v": 31
+    },
+    {
+     "date": "02/12",
+     "opp": "NY",
+     "home": 1,
+     "min": 30,
+     "v": 31
+    },
+    {
+     "date": "06/12",
+     "opp": "UTAH",
+     "home": 0,
+     "min": 32,
+     "v": 17
+    },
+    {
+     "date": "10/12",
+     "opp": "TOR",
+     "home": 1,
+     "min": 28,
+     "v": 19
+    },
+    {
+     "date": "12/12",
+     "opp": "MEM",
+     "home": 0,
+     "min": 27,
+     "v": 22
+    },
+    {
+     "date": "14/12",
+     "opp": "DAL",
+     "home": 0,
+     "min": 32,
+     "v": 20
+    },
+    {
+     "date": "16/12",
+     "opp": "HOU",
+     "home": 0,
+     "min": 28,
+     "v": 16
+    },
+    {
+     "date": "18/12",
+     "opp": "PHX",
+     "home": 1,
+     "min": 36,
+     "v": 35
+    },
+    {
+     "date": "20/12",
+     "opp": "GS",
+     "home": 1,
+     "min": 32,
+     "v": 26
+    }
+   ],
+   "avg5": 23.8,
+   "min5": 31.0,
+   "proj_min": 28.7,
+   "opp_factor": 0.979,
+   "b2b": true,
+   "key_out": [
+    "Tyler Herro",
+    "Kyle Kuzma"
+   ],
+   "starter_share": 0.9,
+   "sin_compa": null,
+   "companeros_duda": [],
+   "vuelve": null,
+   "odds_mkt": null,
+   "odds_src": null,
+   "prob_model": 0.9092,
+   "prob_mkt": null,
+   "odds_book": 1.08,
+   "matchup": "MIL @ SA"
   },
   {
    "tier": "seguro",
@@ -15883,6 +15890,7 @@
    ],
    "flags": [
     "2º partido seguido (back-to-back)",
+    "Posible paliza: menos minutos",
     "Sin Devin Vassell, Victor Wembanyama"
    ],
    "h10": 9,
@@ -15892,11 +15900,11 @@
    "nS": 24,
    "rS": 0.9167,
    "p_emp": 0.8559,
-   "p_model": 0.7572,
-   "prob": 0.9014,
-   "prob_model": 0.7641,
+   "p_model": 0.7532,
+   "prob": 0.901,
+   "prob_model": 0.7599,
    "prob_mkt": 0.9248,
-   "desacuerdo": -0.1607,
+   "desacuerdo": -0.1649,
    "last10_games": [
     {
      "date": "17/11",
@@ -15971,7 +15979,7 @@
    ],
    "avg5": 3.8,
    "min5": 27.6,
-   "proj_min": 26.5,
+   "proj_min": 26.3,
    "opp_factor": 1.037,
    "b2b": true,
    "key_out": [
@@ -16453,153 +16461,6 @@
   },
   {
    "tier": "seguro",
-   "game_id": "401910166",
-   "player_id": "5082206",
-   "player": "Brayden Burries",
-   "team": "MIL",
-   "team_id": "15",
-   "opp": "SA",
-   "pos": "G",
-   "stat": "RA",
-   "stat_name": "Reb+Ast",
-   "direction": "over",
-   "line": 5,
-   "label": "5+",
-   "avg10": 9.4,
-   "avgS": 8.5,
-   "proj": 9.2,
-   "min10": 26.7,
-   "last10": [
-    12,
-    8,
-    10,
-    8,
-    10,
-    5,
-    10,
-    9,
-    12,
-    10
-   ],
-   "last10_hit": [
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true,
-    true
-   ],
-   "flags": [
-    "2º partido seguido (back-to-back)",
-    "Sin Tyler Herro, Kyle Kuzma"
-   ],
-   "h10": 10,
-   "n10": 10,
-   "r10": 1.0,
-   "hS": 27,
-   "nS": 30,
-   "rS": 0.9,
-   "p_emp": 0.8997,
-   "p_model": 0.9151,
-   "prob": 0.8917,
-   "last10_games": [
-    {
-     "date": "28/11",
-     "opp": "OKC",
-     "home": 1,
-     "min": 37,
-     "v": 12
-    },
-    {
-     "date": "30/11",
-     "opp": "SA",
-     "home": 1,
-     "min": 15,
-     "v": 8
-    },
-    {
-     "date": "02/12",
-     "opp": "NY",
-     "home": 1,
-     "min": 19,
-     "v": 10
-    },
-    {
-     "date": "06/12",
-     "opp": "UTAH",
-     "home": 0,
-     "min": 22,
-     "v": 8
-    },
-    {
-     "date": "10/12",
-     "opp": "TOR",
-     "home": 1,
-     "min": 26,
-     "v": 10
-    },
-    {
-     "date": "12/12",
-     "opp": "MEM",
-     "home": 0,
-     "min": 25,
-     "v": 5
-    },
-    {
-     "date": "14/12",
-     "opp": "DAL",
-     "home": 0,
-     "min": 25,
-     "v": 10
-    },
-    {
-     "date": "16/12",
-     "opp": "HOU",
-     "home": 0,
-     "min": 27,
-     "v": 9
-    },
-    {
-     "date": "18/12",
-     "opp": "PHX",
-     "home": 1,
-     "min": 38,
-     "v": 12
-    },
-    {
-     "date": "20/12",
-     "opp": "GS",
-     "home": 1,
-     "min": 33,
-     "v": 10
-    }
-   ],
-   "avg5": 9.2,
-   "min5": 29.6,
-   "proj_min": 26.7,
-   "opp_factor": 0.995,
-   "b2b": true,
-   "key_out": [
-    "Tyler Herro",
-    "Kyle Kuzma"
-   ],
-   "starter_share": 0.3,
-   "sin_compa": null,
-   "companeros_duda": [],
-   "vuelve": null,
-   "odds_mkt": null,
-   "odds_src": null,
-   "prob_model": 0.8917,
-   "prob_mkt": null,
-   "odds_book": 1.1,
-   "matchup": "MIL @ SA"
-  },
-  {
-   "tier": "seguro",
    "game_id": "401910159",
    "player_id": "5124612",
    "player": "VJ Edgecombe",
@@ -16769,6 +16630,154 @@
   },
   {
    "tier": "seguro",
+   "game_id": "401910166",
+   "player_id": "5082206",
+   "player": "Brayden Burries",
+   "team": "MIL",
+   "team_id": "15",
+   "opp": "SA",
+   "pos": "G",
+   "stat": "RA",
+   "stat_name": "Reb+Ast",
+   "direction": "over",
+   "line": 5,
+   "label": "5+",
+   "avg10": 9.4,
+   "avgS": 8.5,
+   "proj": 9.1,
+   "min10": 26.7,
+   "last10": [
+    12,
+    8,
+    10,
+    8,
+    10,
+    5,
+    10,
+    9,
+    12,
+    10
+   ],
+   "last10_hit": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "flags": [
+    "2º partido seguido (back-to-back)",
+    "Posible paliza: menos minutos",
+    "Sin Tyler Herro, Kyle Kuzma"
+   ],
+   "h10": 10,
+   "n10": 10,
+   "r10": 1.0,
+   "hS": 27,
+   "nS": 30,
+   "rS": 0.9,
+   "p_emp": 0.8997,
+   "p_model": 0.9128,
+   "prob": 0.8886,
+   "last10_games": [
+    {
+     "date": "28/11",
+     "opp": "OKC",
+     "home": 1,
+     "min": 37,
+     "v": 12
+    },
+    {
+     "date": "30/11",
+     "opp": "SA",
+     "home": 1,
+     "min": 15,
+     "v": 8
+    },
+    {
+     "date": "02/12",
+     "opp": "NY",
+     "home": 1,
+     "min": 19,
+     "v": 10
+    },
+    {
+     "date": "06/12",
+     "opp": "UTAH",
+     "home": 0,
+     "min": 22,
+     "v": 8
+    },
+    {
+     "date": "10/12",
+     "opp": "TOR",
+     "home": 1,
+     "min": 26,
+     "v": 10
+    },
+    {
+     "date": "12/12",
+     "opp": "MEM",
+     "home": 0,
+     "min": 25,
+     "v": 5
+    },
+    {
+     "date": "14/12",
+     "opp": "DAL",
+     "home": 0,
+     "min": 25,
+     "v": 10
+    },
+    {
+     "date": "16/12",
+     "opp": "HOU",
+     "home": 0,
+     "min": 27,
+     "v": 9
+    },
+    {
+     "date": "18/12",
+     "opp": "PHX",
+     "home": 1,
+     "min": 38,
+     "v": 12
+    },
+    {
+     "date": "20/12",
+     "opp": "GS",
+     "home": 1,
+     "min": 33,
+     "v": 10
+    }
+   ],
+   "avg5": 9.2,
+   "min5": 29.6,
+   "proj_min": 26.5,
+   "opp_factor": 0.995,
+   "b2b": true,
+   "key_out": [
+    "Tyler Herro",
+    "Kyle Kuzma"
+   ],
+   "starter_share": 0.3,
+   "sin_compa": null,
+   "companeros_duda": [],
+   "vuelve": null,
+   "odds_mkt": null,
+   "odds_src": null,
+   "prob_model": 0.8886,
+   "prob_mkt": null,
+   "odds_book": 1.1,
+   "matchup": "MIL @ SA"
+  },
+  {
+   "tier": "seguro",
    "game_id": "401910168",
    "player_id": "3913176",
    "player": "Brandon Ingram",
@@ -16913,153 +16922,6 @@
    "prob_mkt": null,
    "odds_book": 1.1,
    "matchup": "DEN @ LAC"
-  },
-  {
-   "tier": "seguro",
-   "game_id": "401910166",
-   "player_id": "5037871",
-   "player": "Dylan Harper",
-   "team": "SA",
-   "team_id": "24",
-   "opp": "MIL",
-   "pos": "G",
-   "stat": "RA",
-   "stat_name": "Reb+Ast",
-   "direction": "over",
-   "line": 5,
-   "label": "5+",
-   "avg10": 8.3,
-   "avgS": 9.4,
-   "proj": 8.5,
-   "min10": 29.0,
-   "last10": [
-    6,
-    7,
-    11,
-    8,
-    7,
-    1,
-    11,
-    11,
-    7,
-    14
-   ],
-   "last10_hit": [
-    true,
-    true,
-    true,
-    true,
-    true,
-    false,
-    true,
-    true,
-    true,
-    true
-   ],
-   "flags": [
-    "2º partido seguido (back-to-back)",
-    "Sin Devin Vassell, Victor Wembanyama"
-   ],
-   "h10": 9,
-   "n10": 10,
-   "r10": 0.9,
-   "hS": 23,
-   "nS": 24,
-   "rS": 0.9583,
-   "p_emp": 0.8832,
-   "p_model": 0.8474,
-   "prob": 0.8817,
-   "last10_games": [
-    {
-     "date": "17/11",
-     "opp": "DET",
-     "home": 1,
-     "min": 35,
-     "v": 6
-    },
-    {
-     "date": "27/11",
-     "opp": "LAL",
-     "home": 1,
-     "min": 24,
-     "v": 7
-    },
-    {
-     "date": "29/11",
-     "opp": "BOS",
-     "home": 1,
-     "min": 27,
-     "v": 11
-    },
-    {
-     "date": "02/12",
-     "opp": "TOR",
-     "home": 1,
-     "min": 30,
-     "v": 8
-    },
-    {
-     "date": "04/12",
-     "opp": "DAL",
-     "home": 0,
-     "min": 36,
-     "v": 7
-    },
-    {
-     "date": "08/12",
-     "opp": "MEM",
-     "home": 0,
-     "min": 8,
-     "v": 1
-    },
-    {
-     "date": "11/12",
-     "opp": "BOS",
-     "home": 0,
-     "min": 32,
-     "v": 11
-    },
-    {
-     "date": "16/12",
-     "opp": "TOR",
-     "home": 0,
-     "min": 32,
-     "v": 11
-    },
-    {
-     "date": "18/12",
-     "opp": "CHI",
-     "home": 1,
-     "min": 32,
-     "v": 7
-    },
-    {
-     "date": "20/12",
-     "opp": "NO",
-     "home": 0,
-     "min": 34,
-     "v": 14
-    }
-   ],
-   "avg5": 8.8,
-   "min5": 27.6,
-   "proj_min": 26.5,
-   "opp_factor": 1.038,
-   "b2b": true,
-   "key_out": [
-    "Devin Vassell",
-    "Victor Wembanyama"
-   ],
-   "starter_share": 0.8,
-   "sin_compa": null,
-   "companeros_duda": [],
-   "vuelve": null,
-   "odds_mkt": null,
-   "odds_src": null,
-   "prob_model": 0.8817,
-   "prob_mkt": null,
-   "odds_book": 1.11,
-   "matchup": "MIL @ SA"
   },
   {
    "tier": "seguro",
@@ -18166,7 +18028,7 @@
    "label": "2+",
    "avg10": 2.4,
    "avgS": 2.4,
-   "proj": 2.5,
+   "proj": 2.4,
    "min10": 34.1,
    "last10": [
     3,
@@ -18194,6 +18056,7 @@
    ],
    "flags": [
     "2º partido seguido (back-to-back)",
+    "Posible paliza: menos minutos",
     "Sin Devin Vassell, Victor Wembanyama"
    ],
    "h10": 8,
@@ -18203,11 +18066,11 @@
    "nS": 30,
    "rS": 0.7333,
    "p_emp": 0.7269,
-   "p_model": 0.6751,
-   "prob": 0.6851,
-   "prob_model": 0.6591,
+   "p_model": 0.6714,
+   "prob": 0.6843,
+   "prob_model": 0.6551,
    "prob_mkt": 0.6994,
-   "desacuerdo": -0.0402,
+   "desacuerdo": -0.0443,
    "last10_games": [
     {
      "date": "29/11",
@@ -18282,7 +18145,7 @@
    ],
    "avg5": 1.6,
    "min5": 34.4,
-   "proj_min": 32.2,
+   "proj_min": 32.0,
    "opp_factor": 1.06,
    "b2b": true,
    "key_out": [
@@ -20627,6 +20490,7 @@
    ],
    "flags": [
     "2º partido seguido (back-to-back)",
+    "Posible paliza: menos minutos",
     "Sin Devin Vassell, Victor Wembanyama"
    ],
    "h10": 7,
@@ -20712,7 +20576,7 @@
    ],
    "avg5": 1.2,
    "min5": 27.6,
-   "proj_min": 26.5,
+   "proj_min": 26.3,
    "opp_factor": 1.04,
    "b2b": true,
    "key_out": [
@@ -21210,6 +21074,7 @@
    ],
    "flags": [
     "2º partido seguido (back-to-back)",
+    "Posible paliza: menos minutos",
     "Sin Tyler Herro, Kyle Kuzma"
    ],
    "h10": 8,
@@ -21219,8 +21084,8 @@
    "nS": 30,
    "rS": 0.7,
    "p_emp": 0.7256,
-   "p_model": 0.6926,
-   "prob": 0.6414,
+   "p_model": 0.69,
+   "prob": 0.6384,
    "last10_games": [
     {
      "date": "28/11",
@@ -21295,7 +21160,7 @@
    ],
    "avg5": 0.8,
    "min5": 31.0,
-   "proj_min": 28.9,
+   "proj_min": 28.7,
    "opp_factor": 0.92,
    "b2b": true,
    "key_out": [
@@ -21308,7 +21173,7 @@
    "vuelve": null,
    "odds_mkt": null,
    "odds_src": null,
-   "prob_model": 0.6414,
+   "prob_model": 0.6384,
    "prob_mkt": null,
    "odds_book": 1.45,
    "matchup": "MIL @ SA"
@@ -21970,6 +21835,7 @@
    ],
    "flags": [
     "2º partido seguido (back-to-back)",
+    "Posible paliza: menos minutos",
     "Sin Tyler Herro, Kyle Kuzma"
    ],
    "h10": 8,
@@ -21979,8 +21845,8 @@
    "nS": 13,
    "rS": 0.6923,
    "p_emp": 0.6489,
-   "p_model": 0.6682,
-   "prob": 0.6797,
+   "p_model": 0.6656,
+   "prob": 0.677,
    "last10_games": [
     {
      "date": "28/11",
@@ -22055,7 +21921,7 @@
    ],
    "avg5": 1.4,
    "min5": 24.2,
-   "proj_min": 21.9,
+   "proj_min": 21.8,
    "opp_factor": 0.966,
    "b2b": true,
    "key_out": [
@@ -22068,7 +21934,7 @@
    "vuelve": null,
    "odds_mkt": null,
    "odds_src": null,
-   "prob_model": 0.6797,
+   "prob_model": 0.677,
    "prob_mkt": null,
    "odds_book": 1.38,
    "matchup": "MIL @ SA"
@@ -23330,153 +23196,6 @@
   },
   {
    "tier": "valor",
-   "game_id": "401910166",
-   "player_id": "5082206",
-   "player": "Brayden Burries",
-   "team": "MIL",
-   "team_id": "15",
-   "opp": "SA",
-   "pos": "G",
-   "stat": "PR",
-   "stat_name": "Pts+Reb",
-   "direction": "over",
-   "line": 15,
-   "label": "15+",
-   "avg10": 18.6,
-   "avgS": 17.7,
-   "proj": 18.6,
-   "min10": 26.7,
-   "last10": [
-    27,
-    12,
-    19,
-    10,
-    21,
-    15,
-    27,
-    21,
-    24,
-    10
-   ],
-   "last10_hit": [
-    true,
-    false,
-    true,
-    false,
-    true,
-    true,
-    true,
-    true,
-    true,
-    false
-   ],
-   "flags": [
-    "2º partido seguido (back-to-back)",
-    "Sin Tyler Herro, Kyle Kuzma"
-   ],
-   "h10": 7,
-   "n10": 10,
-   "r10": 0.7,
-   "hS": 20,
-   "nS": 30,
-   "rS": 0.6667,
-   "p_emp": 0.6622,
-   "p_model": 0.6447,
-   "prob": 0.6537,
-   "last10_games": [
-    {
-     "date": "28/11",
-     "opp": "OKC",
-     "home": 1,
-     "min": 37,
-     "v": 27
-    },
-    {
-     "date": "30/11",
-     "opp": "SA",
-     "home": 1,
-     "min": 15,
-     "v": 12
-    },
-    {
-     "date": "02/12",
-     "opp": "NY",
-     "home": 1,
-     "min": 19,
-     "v": 19
-    },
-    {
-     "date": "06/12",
-     "opp": "UTAH",
-     "home": 0,
-     "min": 22,
-     "v": 10
-    },
-    {
-     "date": "10/12",
-     "opp": "TOR",
-     "home": 1,
-     "min": 26,
-     "v": 21
-    },
-    {
-     "date": "12/12",
-     "opp": "MEM",
-     "home": 0,
-     "min": 25,
-     "v": 15
-    },
-    {
-     "date": "14/12",
-     "opp": "DAL",
-     "home": 0,
-     "min": 25,
-     "v": 27
-    },
-    {
-     "date": "16/12",
-     "opp": "HOU",
-     "home": 0,
-     "min": 27,
-     "v": 21
-    },
-    {
-     "date": "18/12",
-     "opp": "PHX",
-     "home": 1,
-     "min": 38,
-     "v": 24
-    },
-    {
-     "date": "20/12",
-     "opp": "GS",
-     "home": 1,
-     "min": 33,
-     "v": 10
-    }
-   ],
-   "avg5": 19.4,
-   "min5": 29.6,
-   "proj_min": 26.7,
-   "opp_factor": 0.979,
-   "b2b": true,
-   "key_out": [
-    "Tyler Herro",
-    "Kyle Kuzma"
-   ],
-   "starter_share": 0.3,
-   "sin_compa": null,
-   "companeros_duda": [],
-   "vuelve": null,
-   "odds_mkt": null,
-   "odds_src": null,
-   "prob_model": 0.6537,
-   "prob_mkt": null,
-   "odds_book": 1.42,
-   "matchup": "MIL @ SA"
-  },
-  {
-   "tier": "valor",
    "game_id": "401910159",
    "player_id": "4433249",
    "player": "Moussa Diabate",
@@ -23528,10 +23247,10 @@
    "rS": 0.6667,
    "p_emp": 0.656,
    "p_model": 0.6305,
-   "prob": 0.6514,
+   "prob": 0.6555,
    "prob_model": 0.6436,
-   "prob_mkt": 0.6617,
-   "desacuerdo": -0.0181,
+   "prob_mkt": 0.6668,
+   "desacuerdo": -0.0233,
    "last10_games": [
     {
      "date": "25/11",
@@ -23626,10 +23345,158 @@
     "min_sin": 28.7,
     "cumple_con": 0.733
    },
-   "odds_mkt": 1.44,
+   "odds_mkt": 1.43,
    "odds_src": "exacta",
-   "odds_book": 1.44,
+   "odds_book": 1.43,
    "matchup": "PHI @ CHA"
+  },
+  {
+   "tier": "valor",
+   "game_id": "401910166",
+   "player_id": "5082206",
+   "player": "Brayden Burries",
+   "team": "MIL",
+   "team_id": "15",
+   "opp": "SA",
+   "pos": "G",
+   "stat": "PR",
+   "stat_name": "Pts+Reb",
+   "direction": "over",
+   "line": 15,
+   "label": "15+",
+   "avg10": 18.6,
+   "avgS": 17.7,
+   "proj": 18.5,
+   "min10": 26.7,
+   "last10": [
+    27,
+    12,
+    19,
+    10,
+    21,
+    15,
+    27,
+    21,
+    24,
+    10
+   ],
+   "last10_hit": [
+    true,
+    false,
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false
+   ],
+   "flags": [
+    "2º partido seguido (back-to-back)",
+    "Posible paliza: menos minutos",
+    "Sin Tyler Herro, Kyle Kuzma"
+   ],
+   "h10": 7,
+   "n10": 10,
+   "r10": 0.7,
+   "hS": 20,
+   "nS": 30,
+   "rS": 0.6667,
+   "p_emp": 0.6622,
+   "p_model": 0.6384,
+   "prob": 0.647,
+   "last10_games": [
+    {
+     "date": "28/11",
+     "opp": "OKC",
+     "home": 1,
+     "min": 37,
+     "v": 27
+    },
+    {
+     "date": "30/11",
+     "opp": "SA",
+     "home": 1,
+     "min": 15,
+     "v": 12
+    },
+    {
+     "date": "02/12",
+     "opp": "NY",
+     "home": 1,
+     "min": 19,
+     "v": 19
+    },
+    {
+     "date": "06/12",
+     "opp": "UTAH",
+     "home": 0,
+     "min": 22,
+     "v": 10
+    },
+    {
+     "date": "10/12",
+     "opp": "TOR",
+     "home": 1,
+     "min": 26,
+     "v": 21
+    },
+    {
+     "date": "12/12",
+     "opp": "MEM",
+     "home": 0,
+     "min": 25,
+     "v": 15
+    },
+    {
+     "date": "14/12",
+     "opp": "DAL",
+     "home": 0,
+     "min": 25,
+     "v": 27
+    },
+    {
+     "date": "16/12",
+     "opp": "HOU",
+     "home": 0,
+     "min": 27,
+     "v": 21
+    },
+    {
+     "date": "18/12",
+     "opp": "PHX",
+     "home": 1,
+     "min": 38,
+     "v": 24
+    },
+    {
+     "date": "20/12",
+     "opp": "GS",
+     "home": 1,
+     "min": 33,
+     "v": 10
+    }
+   ],
+   "avg5": 19.4,
+   "min5": 29.6,
+   "proj_min": 26.5,
+   "opp_factor": 0.979,
+   "b2b": true,
+   "key_out": [
+    "Tyler Herro",
+    "Kyle Kuzma"
+   ],
+   "starter_share": 0.3,
+   "sin_compa": null,
+   "companeros_duda": [],
+   "vuelve": null,
+   "odds_mkt": null,
+   "odds_src": null,
+   "prob_model": 0.647,
+   "prob_mkt": null,
+   "odds_book": 1.44,
+   "matchup": "MIL @ SA"
   },
   {
    "tier": "valor",
@@ -25510,6 +25377,7 @@
    ],
    "flags": [
     "2º partido seguido (back-to-back)",
+    "Posible paliza: menos minutos",
     "Sin Tyler Herro, Kyle Kuzma"
    ],
    "h10": 7,
@@ -25595,7 +25463,7 @@
    ],
    "avg5": 1.0,
    "min5": 27.4,
-   "proj_min": 26.3,
+   "proj_min": 26.1,
    "opp_factor": 1.008,
    "b2b": true,
    "key_out": [
@@ -26128,6 +25996,7 @@
    ],
    "flags": [
     "2º partido seguido (back-to-back)",
+    "Posible paliza: menos minutos",
     "Sin Tyler Herro, Kyle Kuzma"
    ],
    "h10": 7,
@@ -26137,8 +26006,8 @@
    "nS": 30,
    "rS": 0.5667,
    "p_emp": 0.5625,
-   "p_model": 0.5353,
-   "prob": 0.5308,
+   "p_model": 0.5327,
+   "prob": 0.5281,
    "last10_games": [
     {
      "date": "28/11",
@@ -26213,7 +26082,7 @@
    ],
    "avg5": 0.6,
    "min5": 31.0,
-   "proj_min": 28.9,
+   "proj_min": 28.7,
    "opp_factor": 0.92,
    "b2b": true,
    "key_out": [
@@ -26226,7 +26095,7 @@
    "vuelve": null,
    "odds_mkt": null,
    "odds_src": null,
-   "prob_model": 0.5308,
+   "prob_model": 0.5281,
    "prob_mkt": null,
    "odds_book": 1.71,
    "matchup": "MIL @ SA"
@@ -26701,6 +26570,154 @@
    "team_id": "15",
    "opp": "SA",
    "pos": "F",
+   "stat": "PRA",
+   "stat_name": "Pts+Reb+Ast",
+   "direction": "over",
+   "line": 10,
+   "label": "10+",
+   "avg10": 11.4,
+   "avgS": 10.2,
+   "proj": 10.3,
+   "min10": 22.1,
+   "last10": [
+    16,
+    15,
+    15,
+    7,
+    14,
+    18,
+    6,
+    12,
+    5,
+    6
+   ],
+   "last10_hit": [
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    false
+   ],
+   "flags": [
+    "2º partido seguido (back-to-back)",
+    "Posible paliza: menos minutos",
+    "Sin Tyler Herro, Kyle Kuzma"
+   ],
+   "h10": 6,
+   "n10": 10,
+   "r10": 0.6,
+   "hS": 7,
+   "nS": 13,
+   "rS": 0.5385,
+   "p_emp": 0.5133,
+   "p_model": 0.4882,
+   "prob": 0.5294,
+   "last10_games": [
+    {
+     "date": "28/11",
+     "opp": "OKC",
+     "home": 1,
+     "min": 28,
+     "v": 16
+    },
+    {
+     "date": "30/11",
+     "opp": "SA",
+     "home": 1,
+     "min": 19,
+     "v": 15
+    },
+    {
+     "date": "02/12",
+     "opp": "NY",
+     "home": 1,
+     "min": 18,
+     "v": 15
+    },
+    {
+     "date": "06/12",
+     "opp": "UTAH",
+     "home": 0,
+     "min": 13,
+     "v": 7
+    },
+    {
+     "date": "10/12",
+     "opp": "TOR",
+     "home": 1,
+     "min": 22,
+     "v": 14
+    },
+    {
+     "date": "12/12",
+     "opp": "MEM",
+     "home": 0,
+     "min": 29,
+     "v": 18
+    },
+    {
+     "date": "14/12",
+     "opp": "DAL",
+     "home": 0,
+     "min": 26,
+     "v": 6
+    },
+    {
+     "date": "16/12",
+     "opp": "HOU",
+     "home": 0,
+     "min": 30,
+     "v": 12
+    },
+    {
+     "date": "18/12",
+     "opp": "PHX",
+     "home": 1,
+     "min": 16,
+     "v": 5
+    },
+    {
+     "date": "20/12",
+     "opp": "GS",
+     "home": 1,
+     "min": 20,
+     "v": 6
+    }
+   ],
+   "avg5": 9.4,
+   "min5": 24.2,
+   "proj_min": 21.8,
+   "opp_factor": 0.979,
+   "b2b": true,
+   "key_out": [
+    "Tyler Herro",
+    "Kyle Kuzma"
+   ],
+   "starter_share": 0.2,
+   "sin_compa": null,
+   "companeros_duda": [],
+   "vuelve": null,
+   "odds_mkt": null,
+   "odds_src": null,
+   "prob_model": 0.5294,
+   "prob_mkt": null,
+   "odds_book": 1.71,
+   "matchup": "MIL @ SA"
+  },
+  {
+   "tier": "alto",
+   "game_id": "401910166",
+   "player_id": "4397233",
+   "player": "Pete Nance",
+   "team": "MIL",
+   "team_id": "15",
+   "opp": "SA",
+   "pos": "F",
    "stat": "REB",
    "stat_name": "Rebotes",
    "direction": "over",
@@ -26736,6 +26753,7 @@
    ],
    "flags": [
     "2º partido seguido (back-to-back)",
+    "Posible paliza: menos minutos",
     "Sin Tyler Herro, Kyle Kuzma"
    ],
    "h10": 6,
@@ -26745,8 +26763,8 @@
    "nS": 13,
    "rS": 0.5385,
    "p_emp": 0.5133,
-   "p_model": 0.5153,
-   "prob": 0.5309,
+   "p_model": 0.5107,
+   "prob": 0.526,
    "last10_games": [
     {
      "date": "28/11",
@@ -26821,7 +26839,7 @@
    ],
    "avg5": 2.4,
    "min5": 24.2,
-   "proj_min": 21.9,
+   "proj_min": 21.8,
    "opp_factor": 1.004,
    "b2b": true,
    "key_out": [
@@ -26834,9 +26852,9 @@
    "vuelve": null,
    "odds_mkt": null,
    "odds_src": null,
-   "prob_model": 0.5309,
+   "prob_model": 0.526,
    "prob_mkt": null,
-   "odds_book": 1.71,
+   "odds_book": 1.72,
    "matchup": "MIL @ SA"
   },
   {
@@ -28632,10 +28650,10 @@
    "rS": 0.5185,
    "p_emp": 0.551,
    "p_model": 0.4559,
-   "prob": 0.4457,
+   "prob": 0.4515,
    "prob_model": 0.4545,
-   "prob_mkt": 0.4528,
-   "desacuerdo": 0.0016,
+   "prob_mkt": 0.4601,
+   "desacuerdo": -0.0056,
    "last10_games": [
     {
      "date": "28/11",
@@ -28730,9 +28748,9 @@
     "min_sin": 31.4,
     "cumple_con": 0.556
    },
-   "odds_mkt": 2.04,
+   "odds_mkt": 2.01,
    "odds_src": "exacta",
-   "odds_book": 2.04,
+   "odds_book": 2.01,
    "matchup": "PHI @ CHA"
   },
   {
@@ -35325,6 +35343,7 @@
    ],
    "flags": [
     "2º partido seguido (back-to-back)",
+    "Posible paliza: menos minutos",
     "Sin Devin Vassell, Victor Wembanyama"
    ],
    "h10": 5,
@@ -35334,8 +35353,8 @@
    "nS": 31,
    "rS": 0.4839,
    "p_emp": 0.5008,
-   "p_model": 0.5005,
-   "prob": 0.4971,
+   "p_model": 0.498,
+   "prob": 0.4944,
    "last10_games": [
     {
      "date": "30/11",
@@ -35410,7 +35429,7 @@
    ],
    "avg5": 0.6,
    "min5": 31.4,
-   "proj_min": 29.1,
+   "proj_min": 28.9,
    "opp_factor": 1.052,
    "b2b": true,
    "key_out": [
@@ -35423,9 +35442,9 @@
    "vuelve": null,
    "odds_mkt": null,
    "odds_src": null,
-   "prob_model": 0.4971,
+   "prob_model": 0.4944,
    "prob_mkt": null,
-   "odds_book": 1.81,
+   "odds_book": 1.82,
    "matchup": "MIL @ SA"
   },
   {
@@ -37914,153 +37933,6 @@
   },
   {
    "tier": "alto",
-   "game_id": "401910166",
-   "player_id": "4397233",
-   "player": "Pete Nance",
-   "team": "MIL",
-   "team_id": "15",
-   "opp": "SA",
-   "pos": "F",
-   "stat": "RA",
-   "stat_name": "Reb+Ast",
-   "direction": "over",
-   "line": 5,
-   "label": "5+",
-   "avg10": 4.7,
-   "avgS": 4.2,
-   "proj": 4.4,
-   "min10": 22.1,
-   "last10": [
-    7,
-    8,
-    7,
-    2,
-    4,
-    6,
-    3,
-    5,
-    3,
-    2
-   ],
-   "last10_hit": [
-    true,
-    true,
-    true,
-    false,
-    false,
-    true,
-    false,
-    true,
-    false,
-    false
-   ],
-   "flags": [
-    "2º partido seguido (back-to-back)",
-    "Sin Tyler Herro, Kyle Kuzma"
-   ],
-   "h10": 5,
-   "n10": 10,
-   "r10": 0.5,
-   "hS": 6,
-   "nS": 13,
-   "rS": 0.4615,
-   "p_emp": 0.4476,
-   "p_model": 0.4172,
-   "prob": 0.4555,
-   "last10_games": [
-    {
-     "date": "28/11",
-     "opp": "OKC",
-     "home": 1,
-     "min": 28,
-     "v": 7
-    },
-    {
-     "date": "30/11",
-     "opp": "SA",
-     "home": 1,
-     "min": 19,
-     "v": 8
-    },
-    {
-     "date": "02/12",
-     "opp": "NY",
-     "home": 1,
-     "min": 18,
-     "v": 7
-    },
-    {
-     "date": "06/12",
-     "opp": "UTAH",
-     "home": 0,
-     "min": 13,
-     "v": 2
-    },
-    {
-     "date": "10/12",
-     "opp": "TOR",
-     "home": 1,
-     "min": 22,
-     "v": 4
-    },
-    {
-     "date": "12/12",
-     "opp": "MEM",
-     "home": 0,
-     "min": 29,
-     "v": 6
-    },
-    {
-     "date": "14/12",
-     "opp": "DAL",
-     "home": 0,
-     "min": 26,
-     "v": 3
-    },
-    {
-     "date": "16/12",
-     "opp": "HOU",
-     "home": 0,
-     "min": 30,
-     "v": 5
-    },
-    {
-     "date": "18/12",
-     "opp": "PHX",
-     "home": 1,
-     "min": 16,
-     "v": 3
-    },
-    {
-     "date": "20/12",
-     "opp": "GS",
-     "home": 1,
-     "min": 20,
-     "v": 2
-    }
-   ],
-   "avg5": 3.8,
-   "min5": 24.2,
-   "proj_min": 21.9,
-   "opp_factor": 0.995,
-   "b2b": true,
-   "key_out": [
-    "Tyler Herro",
-    "Kyle Kuzma"
-   ],
-   "starter_share": 0.2,
-   "sin_compa": null,
-   "companeros_duda": [],
-   "vuelve": null,
-   "odds_mkt": null,
-   "odds_src": null,
-   "prob_model": 0.4555,
-   "prob_mkt": null,
-   "odds_book": 1.96,
-   "matchup": "MIL @ SA"
-  },
-  {
-   "tier": "alto",
    "game_id": "401910167",
    "player_id": "4395712",
    "player": "Andrew Nembhard",
@@ -38369,153 +38241,6 @@
    "prob_mkt": null,
    "odds_book": 1.74,
    "matchup": "IND @ LAL"
-  },
-  {
-   "tier": "alto",
-   "game_id": "401910166",
-   "player_id": "4997526",
-   "player": "Ousmane Dieng",
-   "team": "MIL",
-   "team_id": "15",
-   "opp": "SA",
-   "pos": "F",
-   "stat": "PR",
-   "stat_name": "Pts+Reb",
-   "direction": "over",
-   "line": 10,
-   "label": "10+",
-   "avg10": 12.1,
-   "avgS": 8.6,
-   "proj": 9.8,
-   "min10": 22.1,
-   "last10": [
-    22,
-    24,
-    10,
-    15,
-    5,
-    3,
-    6,
-    17,
-    3,
-    16
-   ],
-   "last10_hit": [
-    true,
-    true,
-    true,
-    true,
-    false,
-    false,
-    false,
-    true,
-    false,
-    true
-   ],
-   "flags": [
-    "2º partido seguido (back-to-back)",
-    "Sin Tyler Herro, Kyle Kuzma"
-   ],
-   "h10": 6,
-   "n10": 10,
-   "r10": 0.6,
-   "hS": 9,
-   "nS": 20,
-   "rS": 0.45,
-   "p_emp": 0.4922,
-   "p_model": 0.4118,
-   "prob": 0.4028,
-   "last10_games": [
-    {
-     "date": "28/11",
-     "opp": "OKC",
-     "home": 1,
-     "min": 28,
-     "v": 22
-    },
-    {
-     "date": "30/11",
-     "opp": "SA",
-     "home": 1,
-     "min": 31,
-     "v": 24
-    },
-    {
-     "date": "02/12",
-     "opp": "NY",
-     "home": 1,
-     "min": 23,
-     "v": 10
-    },
-    {
-     "date": "06/12",
-     "opp": "UTAH",
-     "home": 0,
-     "min": 26,
-     "v": 15
-    },
-    {
-     "date": "10/12",
-     "opp": "TOR",
-     "home": 1,
-     "min": 11,
-     "v": 5
-    },
-    {
-     "date": "12/12",
-     "opp": "MEM",
-     "home": 0,
-     "min": 17,
-     "v": 3
-    },
-    {
-     "date": "14/12",
-     "opp": "DAL",
-     "home": 0,
-     "min": 16,
-     "v": 6
-    },
-    {
-     "date": "16/12",
-     "opp": "HOU",
-     "home": 0,
-     "min": 27,
-     "v": 17
-    },
-    {
-     "date": "18/12",
-     "opp": "PHX",
-     "home": 1,
-     "min": 18,
-     "v": 3
-    },
-    {
-     "date": "20/12",
-     "opp": "GS",
-     "home": 1,
-     "min": 24,
-     "v": 16
-    }
-   ],
-   "avg5": 9.0,
-   "min5": 20.4,
-   "proj_min": 19.8,
-   "opp_factor": 0.979,
-   "b2b": true,
-   "key_out": [
-    "Tyler Herro",
-    "Kyle Kuzma"
-   ],
-   "starter_share": 0.1,
-   "sin_compa": null,
-   "companeros_duda": [],
-   "vuelve": null,
-   "odds_mkt": null,
-   "odds_src": null,
-   "prob_model": 0.4028,
-   "prob_mkt": null,
-   "odds_book": 2.19,
-   "matchup": "MIL @ SA"
   },
   {
    "tier": "alto",
@@ -38844,7 +38569,7 @@
    "label": "3+",
    "avg10": 2.4,
    "avgS": 2.4,
-   "proj": 2.5,
+   "proj": 2.4,
    "min10": 34.1,
    "last10": [
     3,
@@ -38872,6 +38597,7 @@
    ],
    "flags": [
     "2º partido seguido (back-to-back)",
+    "Posible paliza: menos minutos",
     "Sin Devin Vassell, Victor Wembanyama"
    ],
    "h10": 5,
@@ -38881,11 +38607,11 @@
    "nS": 30,
    "rS": 0.4333,
    "p_emp": 0.4325,
-   "p_model": 0.425,
-   "prob": 0.4329,
-   "prob_model": 0.4455,
+   "p_model": 0.4207,
+   "prob": 0.432,
+   "prob_model": 0.4408,
    "prob_mkt": 0.439,
-   "desacuerdo": 0.0066,
+   "desacuerdo": 0.0019,
    "last10_games": [
     {
      "date": "29/11",
@@ -38960,7 +38686,7 @@
    ],
    "avg5": 1.6,
    "min5": 34.4,
-   "proj_min": 32.2,
+   "proj_min": 32.0,
    "opp_factor": 1.06,
    "b2b": true,
    "key_out": [
@@ -39304,7 +39030,7 @@
    "label": "3+",
    "avg10": 4.2,
    "avgS": 2.7,
-   "proj": 3.3,
+   "proj": 3.2,
    "min10": 22.1,
    "last10": [
     9,
@@ -39332,6 +39058,7 @@
    ],
    "flags": [
     "2º partido seguido (back-to-back)",
+    "Posible paliza: menos minutos",
     "Sin Tyler Herro, Kyle Kuzma"
    ],
    "h10": 6,
@@ -39341,8 +39068,8 @@
    "nS": 20,
    "rS": 0.4,
    "p_emp": 0.4452,
-   "p_model": 0.5024,
-   "prob": 0.4795,
+   "p_model": 0.4988,
+   "prob": 0.4757,
    "last10_games": [
     {
      "date": "28/11",
@@ -39417,7 +39144,7 @@
    ],
    "avg5": 3.2,
    "min5": 20.4,
-   "proj_min": 19.8,
+   "proj_min": 19.7,
    "opp_factor": 1.004,
    "b2b": true,
    "key_out": [
@@ -39430,9 +39157,157 @@
    "vuelve": null,
    "odds_mkt": null,
    "odds_src": null,
-   "prob_model": 0.4795,
+   "prob_model": 0.4757,
    "prob_mkt": null,
-   "odds_book": 1.87,
+   "odds_book": 1.88,
+   "matchup": "MIL @ SA"
+  },
+  {
+   "tier": "alto",
+   "game_id": "401910166",
+   "player_id": "4997526",
+   "player": "Ousmane Dieng",
+   "team": "MIL",
+   "team_id": "15",
+   "opp": "SA",
+   "pos": "F",
+   "stat": "PA",
+   "stat_name": "Pts+Ast",
+   "direction": "over",
+   "line": 10,
+   "label": "10+",
+   "avg10": 12.8,
+   "avgS": 8.8,
+   "proj": 10.1,
+   "min10": 22.1,
+   "last10": [
+    22,
+    24,
+    11,
+    15,
+    5,
+    7,
+    8,
+    16,
+    4,
+    16
+   ],
+   "last10_hit": [
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    true,
+    false,
+    true
+   ],
+   "flags": [
+    "2º partido seguido (back-to-back)",
+    "Posible paliza: menos minutos",
+    "Sin Tyler Herro, Kyle Kuzma"
+   ],
+   "h10": 6,
+   "n10": 10,
+   "r10": 0.6,
+   "hS": 8,
+   "nS": 20,
+   "rS": 0.4,
+   "p_emp": 0.457,
+   "p_model": 0.4352,
+   "prob": 0.4298,
+   "last10_games": [
+    {
+     "date": "28/11",
+     "opp": "OKC",
+     "home": 1,
+     "min": 28,
+     "v": 22
+    },
+    {
+     "date": "30/11",
+     "opp": "SA",
+     "home": 1,
+     "min": 31,
+     "v": 24
+    },
+    {
+     "date": "02/12",
+     "opp": "NY",
+     "home": 1,
+     "min": 23,
+     "v": 11
+    },
+    {
+     "date": "06/12",
+     "opp": "UTAH",
+     "home": 0,
+     "min": 26,
+     "v": 15
+    },
+    {
+     "date": "10/12",
+     "opp": "TOR",
+     "home": 1,
+     "min": 11,
+     "v": 5
+    },
+    {
+     "date": "12/12",
+     "opp": "MEM",
+     "home": 0,
+     "min": 17,
+     "v": 7
+    },
+    {
+     "date": "14/12",
+     "opp": "DAL",
+     "home": 0,
+     "min": 16,
+     "v": 8
+    },
+    {
+     "date": "16/12",
+     "opp": "HOU",
+     "home": 0,
+     "min": 27,
+     "v": 16
+    },
+    {
+     "date": "18/12",
+     "opp": "PHX",
+     "home": 1,
+     "min": 18,
+     "v": 4
+    },
+    {
+     "date": "20/12",
+     "opp": "GS",
+     "home": 1,
+     "min": 24,
+     "v": 16
+    }
+   ],
+   "avg5": 10.2,
+   "min5": 20.4,
+   "proj_min": 19.7,
+   "opp_factor": 0.971,
+   "b2b": true,
+   "key_out": [
+    "Tyler Herro",
+    "Kyle Kuzma"
+   ],
+   "starter_share": 0.1,
+   "sin_compa": null,
+   "companeros_duda": [],
+   "vuelve": null,
+   "odds_mkt": null,
+   "odds_src": null,
+   "prob_model": 0.4298,
+   "prob_mkt": null,
+   "odds_book": 2.06,
    "matchup": "MIL @ SA"
   },
   {
@@ -39451,7 +39326,7 @@
    "label": "20+",
    "avg10": 18.6,
    "avgS": 17.7,
-   "proj": 18.6,
+   "proj": 18.5,
    "min10": 26.7,
    "last10": [
     27,
@@ -39479,6 +39354,7 @@
    ],
    "flags": [
     "2º partido seguido (back-to-back)",
+    "Posible paliza: menos minutos",
     "Sin Tyler Herro, Kyle Kuzma"
    ],
    "h10": 5,
@@ -39488,8 +39364,8 @@
    "nS": 30,
    "rS": 0.4,
    "p_emp": 0.4789,
-   "p_model": 0.3897,
-   "prob": 0.3592,
+   "p_model": 0.3831,
+   "prob": 0.3524,
    "last10_games": [
     {
      "date": "28/11",
@@ -39564,7 +39440,7 @@
    ],
    "avg5": 19.4,
    "min5": 29.6,
-   "proj_min": 26.7,
+   "proj_min": 26.5,
    "opp_factor": 0.979,
    "b2b": true,
    "key_out": [
@@ -39577,9 +39453,9 @@
    "vuelve": null,
    "odds_mkt": null,
    "odds_src": null,
-   "prob_model": 0.3592,
+   "prob_model": 0.3524,
    "prob_mkt": null,
-   "odds_book": 2.43,
+   "odds_book": 2.47,
    "matchup": "MIL @ SA"
   }
  ],
@@ -39790,9 +39666,9 @@
    "start_local": "22/12 02:00",
    "tier": "seguro",
    "market": "over",
-   "line": 201.5,
-   "prob": 0.9032,
-   "label": "Más de 201.5 puntos",
+   "line": 202.5,
+   "prob": 0.9006,
+   "label": "Más de 202.5 puntos",
    "odds": null,
    "odds_est": 1.09
   },
@@ -39802,11 +39678,11 @@
    "start_local": "22/12 02:00",
    "tier": "seguro",
    "market": "under",
-   "line": 253.5,
-   "prob": 0.9021,
-   "label": "Menos de 253.5 puntos",
+   "line": 254.5,
+   "prob": 0.9047,
+   "label": "Menos de 254.5 puntos",
    "odds": null,
-   "odds_est": 1.09
+   "odds_est": 1.08
   },
   {
    "game_id": "401910166",
@@ -39814,9 +39690,9 @@
    "start_local": "22/12 02:00",
    "tier": "seguro",
    "market": "over",
-   "line": 198.5,
-   "prob": 0.9012,
-   "label": "Más de 198.5 puntos",
+   "line": 197.5,
+   "prob": 0.9038,
+   "label": "Más de 197.5 puntos",
    "odds": null,
    "odds_est": 1.09
   },
@@ -39826,11 +39702,11 @@
    "start_local": "22/12 02:00",
    "tier": "seguro",
    "market": "under",
-   "line": 250.5,
-   "prob": 0.9041,
-   "label": "Menos de 250.5 puntos",
+   "line": 249.5,
+   "prob": 0.9015,
+   "label": "Menos de 249.5 puntos",
    "odds": null,
-   "odds_est": 1.08
+   "odds_est": 1.09
   },
   {
    "game_id": "401910167",
