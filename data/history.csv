@@ -5930,3 +5930,115 @@ date,game_id,partido,tipo,nivel,mercado,seleccion,prob,resultado,real
 2026-12-27,401910206,MEM @ LAL,partido,partido,Total (más de),Más de 196.5 puntos,0.9077,1,208
 2026-12-27,401910206,MEM @ LAL,partido,partido,Total (menos de),Menos de 249.5 puntos,0.9042,1,208
 2026-12-27,401910206,MEM @ LAL,partido,partido_alto,Ganador,Gana MEM,0.4746,0,98-110
+2026-12-28,401910209,GS @ PHX,jugador,seguro,Pts+Ast,Miles Bridges 10+ pts+ast,0.9721,1,23
+2026-12-28,401910207,NO @ TOR,jugador,seguro,Pts+Ast,RJ Barrett 15+ pts+ast,0.9713,1,32
+2026-12-28,401910210,MIN @ DEN,jugador,seguro,Pts+Reb+Ast,Jaden McDaniels 15+ pts+reb+ast,0.9712,1,33
+2026-12-28,401910209,GS @ PHX,jugador,seguro,Pts+Reb+Ast,Brandin Podziemski 15+ pts+reb+ast,0.9699,1,16
+2026-12-28,401910207,NO @ TOR,jugador,seguro,Pts+Reb+Ast,RJ Barrett 20+ pts+reb+ast,0.9691,1,36
+2026-12-28,401910210,MIN @ DEN,jugador,seguro,Pts+Ast,Nikola Jokic 20+ pts+ast,0.9684,1,34
+2026-12-28,401910209,GS @ PHX,jugador,seguro,Reb+Ast,Brandin Podziemski 5+ reb+ast,0.9681,0,1
+2026-12-28,401910209,GS @ PHX,jugador,seguro,Pts+Reb,Devin Booker 20+ pts+reb,0.9671,1,33
+2026-12-28,401910207,NO @ TOR,jugador,seguro,Pts+Reb+Ast,Immanuel Quickley 15+ pts+reb+ast,0.9667,1,37
+2026-12-28,401910207,NO @ TOR,jugador,seguro,Pts+Reb,Zion Williamson 15+ pts+reb,0.9664,1,15
+2026-12-28,401910208,CLE @ BOS,jugador,seguro,Pts+Ast,Jayson Tatum 20+ pts+ast,0.9628,1,29
+2026-12-28,401910207,NO @ TOR,jugador,seguro,Puntos,RJ Barrett 10+ puntos,0.9601,1,27
+2026-12-28,401910210,MIN @ DEN,jugador,seguro,Pts+Ast,LaMelo Ball 15+ pts+ast,0.9584,1,21
+2026-12-28,401910207,NO @ TOR,jugador,seguro,Pts+Reb+Ast,Michael Porter Jr. 15+ pts+reb+ast,0.9581,0,12
+2026-12-28,401910207,NO @ TOR,jugador,seguro,Pts+Reb+Ast,Jakob Poeltl 10+ pts+reb+ast,0.9571,1,33
+2026-12-28,401910208,CLE @ BOS,jugador,seguro,Pts+Reb,Neemias Queta 10+ pts+reb,0.9571,1,23
+2026-12-28,401910210,MIN @ DEN,jugador,seguro,Asistencias,Nikola Jokic 5+ asistencias,0.9564,0,2
+2026-12-28,401910208,CLE @ BOS,jugador,seguro,Reb+Ast,Derrick White 5+ reb+ast,0.9561,1,10
+2026-12-28,401910208,CLE @ BOS,jugador,seguro,Pts+Reb+Ast,Paul George 15+ pts+reb+ast,0.9556,1,34
+2026-12-28,401910209,GS @ PHX,jugador,seguro,Pts+Reb+Ast,Devin Booker 25+ pts+reb+ast,0.9539,1,37
+2026-12-28,401910208,CLE @ BOS,jugador,seguro,Puntos,Jayson Tatum 15+ puntos,0.9529,1,22
+2026-12-28,401910208,CLE @ BOS,jugador,seguro,Pts+Reb,Donovan Mitchell 15+ pts+reb,0.9528,1,27
+2026-12-28,401910208,CLE @ BOS,jugador,seguro,Pts+Ast,Derrick White 10+ pts+ast,0.9507,1,19
+2026-12-28,401910208,CLE @ BOS,jugador,seguro,Pts+Reb+Ast,Evan Mobley 15+ pts+reb+ast,0.9483,1,34
+2026-12-28,401910208,CLE @ BOS,jugador,seguro,Pts+Ast,Payton Pritchard 10+ pts+ast,0.9475,1,33
+2026-12-28,401910207,NO @ TOR,jugador,seguro,Pts+Ast,Zion Williamson 15+ pts+ast,0.947,0,14
+2026-12-28,401910207,NO @ TOR,jugador,seguro,Pts+Reb+Ast,Collin Murray-Boyles 10+ pts+reb+ast,0.9462,1,29
+2026-12-28,401910208,CLE @ BOS,jugador,seguro,Pts+Reb,Derrick White 10+ pts+reb,0.9423,1,15
+2026-12-28,401910209,GS @ PHX,jugador,seguro,Puntos,Devin Booker 15+ puntos,0.9418,1,32
+2026-12-28,401910210,MIN @ DEN,jugador,seguro,Reb+Ast,Nikola Jokic 10+ reb+ast,0.9372,0,9
+2026-12-28,401910207,NO @ TOR,jugador,seguro,Reb+Ast,Jeremiah Fears 5+ reb+ast,0.9363,1,10
+2026-12-28,401910207,NO @ TOR,jugador,seguro,Pts+Ast,Immanuel Quickley 15+ pts+ast,0.9357,1,33
+2026-12-28,401910207,NO @ TOR,jugador,seguro,Pts+Reb,Jeremiah Fears 10+ pts+reb,0.935,1,18
+2026-12-28,401910210,MIN @ DEN,jugador,seguro,Pts+Reb+Ast,LaMelo Ball 20+ pts+reb+ast,0.9349,1,24
+2026-12-28,401910209,GS @ PHX,jugador,seguro,Pts+Reb,Yaxel Lendeborg 15+ pts+reb,0.9321,1,20
+2026-12-28,401910209,GS @ PHX,jugador,seguro,Reb+Ast,Miles Bridges 5+ reb+ast,0.9313,1,10
+2026-12-28,401910210,MIN @ DEN,jugador,seguro,Pts+Reb,Jonathan Kuminga 10+ pts+reb,0.931,nula,
+2026-12-28,401910210,MIN @ DEN,jugador,seguro,Pts+Ast,Jamal Murray 20+ pts+ast,0.929,1,28
+2026-12-28,401910210,MIN @ DEN,jugador,seguro,Puntos,Jamal Murray 15+ puntos,0.9284,1,19
+2026-12-28,401910210,MIN @ DEN,jugador,seguro,Pts+Reb+Ast,Rudy Gobert 15+ pts+reb+ast,0.9276,1,43
+2026-12-28,401910208,CLE @ BOS,jugador,seguro,Pts+Reb+Ast,Donovan Mitchell 20+ pts+reb+ast,0.9272,1,32
+2026-12-28,401910208,CLE @ BOS,jugador,seguro,Pts+Reb+Ast,Jayson Tatum 30+ pts+reb+ast,0.9259,1,33
+2026-12-28,401910210,MIN @ DEN,jugador,seguro,Pts+Reb,LaMelo Ball 15+ pts+reb,0.9246,1,17
+2026-12-28,401910210,MIN @ DEN,jugador,seguro,Asistencias,Jamal Murray 3+ asistencias,0.9191,1,9
+2026-12-28,401910209,GS @ PHX,jugador,seguro,Pts+Reb+Ast,Yaxel Lendeborg 20+ pts+reb+ast,0.9077,1,24
+2026-12-28,401910209,GS @ PHX,jugador,seguro,Puntos,Brandin Podziemski 10+ puntos,0.887,1,15
+2026-12-28,401910208,CLE @ BOS,jugador,valor,Puntos 1er cuarto,James Harden 3+ puntos 1er cuarto,0.7042,1,5
+2026-12-28,401910207,NO @ TOR,jugador,valor,Pts+Reb,Jeremiah Fears 15+ pts+reb,0.7132,1,18
+2026-12-28,401910207,NO @ TOR,jugador,valor,Pts+Reb+Ast,Jeremiah Fears 20+ pts+reb+ast,0.6978,1,24
+2026-12-28,401910209,GS @ PHX,jugador,valor,Asistencias 1er cuarto,Yaxel Lendeborg 1+ asistencias 1er cuarto,0.6869,0,0
+2026-12-28,401910209,GS @ PHX,jugador,valor,Robos,Brandin Podziemski 1+ robos,0.6564,1,1
+2026-12-28,401910209,GS @ PHX,jugador,valor,Asistencias 1er cuarto,Brandin Podziemski 1+ asistencias 1er cuarto,0.6559,0,0
+2026-12-28,401910209,GS @ PHX,jugador,valor,Robos,Collin Gillespie 1+ robos,0.7023,1,1
+2026-12-28,401910210,MIN @ DEN,jugador,valor,Robos,Jamal Murray 1+ robos,0.7063,1,2
+2026-12-28,401910207,NO @ TOR,jugador,valor,Reb+Ast,Ja'Kobe Walter 5+ reb+ast,0.648,0,1
+2026-12-28,401910209,GS @ PHX,jugador,valor,Rebotes,Miles Bridges 5+ rebotes,0.7096,1,8
+2026-12-28,401910209,GS @ PHX,jugador,valor,Robos,Jordan Goodwin 1+ robos,0.6945,1,3
+2026-12-28,401910209,GS @ PHX,jugador,valor,Triples,Collin Gillespie 2+ triples,0.6876,1,2
+2026-12-28,401910207,NO @ TOR,jugador,valor,Pts+Reb,Jalen Green 15+ pts+reb,0.685,1,15
+2026-12-28,401910208,CLE @ BOS,jugador,valor,Asistencias 1er cuarto,Evan Mobley 1+ asistencias 1er cuarto,0.6821,1,1
+2026-12-28,401910207,NO @ TOR,jugador,valor,Rebotes,Ja'Kobe Walter 3+ rebotes,0.6706,0,1
+2026-12-28,401910210,MIN @ DEN,jugador,valor,Triples,Derrick Jones Jr. 1+ triples,0.6481,0,0
+2026-12-28,401910208,CLE @ BOS,jugador,valor,Puntos,James Harden 15+ puntos,0.624,1,24
+2026-12-28,401910207,NO @ TOR,jugador,valor,Tapones,Derik Queen 1+ tapones,0.6304,1,1
+2026-12-28,401910208,CLE @ BOS,jugador,valor,Puntos 1er cuarto,Paul George 3+ puntos 1er cuarto,0.6878,1,6
+2026-12-28,401910209,GS @ PHX,jugador,valor,Robos,Miles Bridges 1+ robos,0.6434,1,1
+2026-12-28,401910209,GS @ PHX,jugador,valor,Rebotes 1er cuarto,Dejounte Murray 1+ rebotes 1er cuarto,0.6647,0,0
+2026-12-28,401910207,NO @ TOR,jugador,alto,Rebotes,Jakob Poeltl 7+ rebotes,0.5544,1,9
+2026-12-28,401910207,NO @ TOR,jugador,alto,Rebotes,Zion Williamson 5+ rebotes,0.559,0,3
+2026-12-28,401910208,CLE @ BOS,jugador,alto,Puntos,Peyton Watson 10+ puntos,0.5001,1,17
+2026-12-28,401910210,MIN @ DEN,jugador,alto,Pts+Reb,Jonathan Kuminga 20+ pts+reb,0.5087,nula,
+2026-12-28,401910207,NO @ TOR,jugador,alto,Robos,Saddiq Bey 1+ robos,0.5183,1,1
+2026-12-28,401910207,NO @ TOR,jugador,alto,Asistencias 1er cuarto,Jalen Green 1+ asistencias 1er cuarto,0.5244,1,1
+2026-12-28,401910208,CLE @ BOS,jugador,alto,Pts+Ast,James Harden 25+ pts+ast,0.434,1,28
+2026-12-28,401910207,NO @ TOR,jugador,alto,Pts+Reb+Ast,Zion Williamson 30+ pts+reb+ast,0.5427,0,17
+2026-12-28,401910208,CLE @ BOS,jugador,alto,Rebotes,Sam Merrill 3+ rebotes,0.5399,1,6
+2026-12-28,401910208,CLE @ BOS,jugador,alto,Asistencias,Jayson Tatum 7+ asistencias,0.5325,1,7
+2026-12-28,401910210,MIN @ DEN,jugador,alto,Tapones,Derrick Jones Jr. 1+ tapones,0.5222,0,0
+2026-12-28,401910209,GS @ PHX,jugador,alto,Pts+Reb+Ast,Jordan Goodwin 15+ pts+reb+ast,0.5059,0,9
+2026-12-28,401910207,NO @ TOR,jugador,alto,Pts+Ast,Michael Porter Jr. 20+ pts+ast,0.5054,0,12
+2026-12-28,401910209,GS @ PHX,jugador,alto,Tapones,Yaxel Lendeborg 1+ tapones,0.4998,0,0
+2026-12-28,401910210,MIN @ DEN,jugador,alto,Robos,Kris Dunn 2+ robos,0.4987,1,3
+2026-12-28,401910207,NO @ TOR,jugador,alto,Pts+Reb,Michael Porter Jr. 25+ pts+reb,0.4914,0,10
+2026-12-28,401910210,MIN @ DEN,jugador,alto,Puntos,Derrick Jones Jr. 10+ puntos,0.4848,0,3
+2026-12-28,401910208,CLE @ BOS,jugador,alto,Pts+Reb,Peyton Watson 15+ pts+reb,0.4296,1,22
+2026-12-28,401910210,MIN @ DEN,jugador,alto,Pts+Reb,Rui Hachimura 20+ pts+reb,0.4284,nula,
+2026-12-28,401910208,CLE @ BOS,jugador,alto,Pts+Reb+Ast,James Harden 30+ pts+reb+ast,0.4021,1,33
+2026-12-28,401910207,NO @ TOR,jugador,alto,Reb+Ast,Jakob Poeltl 10+ reb+ast,0.4014,1,13
+2026-12-28,401910208,CLE @ BOS,jugador,alto,Asistencias,Donovan Mitchell 5+ asistencias,0.4882,1,5
+2026-12-28,401910208,CLE @ BOS,jugador,alto,Triples,Baylor Scheierman 2+ triples,0.4483,0,1
+2026-12-28,401910210,MIN @ DEN,jugador,alto,Puntos,Jonathan Kuminga 15+ puntos,0.4458,nula,
+2026-12-28,401910208,CLE @ BOS,jugador,alto,Puntos 1er cuarto,Neemias Queta 3+ puntos 1er cuarto,0.5012,0,2
+2026-12-28,401910208,CLE @ BOS,jugador,alto,Puntos 1er cuarto,Jayson Tatum 9+ puntos 1er cuarto,0.5002,0,5
+2026-12-28,401910210,MIN @ DEN,jugador,alto,Puntos 1er cuarto,Jaden McDaniels 5+ puntos 1er cuarto,0.5142,1,6
+2026-12-28,401910210,MIN @ DEN,jugador,alto,Puntos,LaMelo Ball 20+ puntos,0.5271,0,14
+2026-12-28,401910209,GS @ PHX,jugador,alto,Pts+Ast,Collin Gillespie 15+ pts+ast,0.4992,0,13
+2026-12-28,401910209,GS @ PHX,jugador,alto,Pts+Reb,Collin Gillespie 15+ pts+reb,0.4695,0,11
+2026-12-28,401910210,MIN @ DEN,jugador,alto,Pts+Reb+Ast,Trey Lyles 15+ pts+reb+ast,0.4502,1,16
+2026-12-28,401910210,MIN @ DEN,jugador,alto,Pts+Ast,Trey Lyles 10+ pts+ast,0.4362,1,12
+2026-12-28,401910207,NO @ TOR,jugador,alto,Asistencias,RJ Barrett 5+ asistencias,0.4216,1,5
+2026-12-28,401910209,GS @ PHX,jugador,alto,Pts+Ast,Miles Bridges 20+ pts+ast,0.4988,1,23
+2026-12-28,401910207,NO @ TOR,jugador,alto,Pts+Reb,Jamal Shead 10+ pts+reb,0.4681,0,5
+2026-12-28,401910209,GS @ PHX,jugador,alto,Rebotes,Ryan Dunn 5+ rebotes,0.4376,1,7
+2026-12-28,401910209,GS @ PHX,jugador,alto,Rebotes,Khaman Maluach 7+ rebotes,0.5043,1,9
+2026-12-28,401910207,NO @ TOR,partido,partido,Total (más de),Más de 197.5 puntos,0.904,1,203
+2026-12-28,401910207,NO @ TOR,partido,partido,Total (menos de),Menos de 249.5 puntos,0.9012,1,203
+2026-12-28,401910208,CLE @ BOS,partido,partido,Total (más de),Más de 196.5 puntos,0.9013,1,254
+2026-12-28,401910208,CLE @ BOS,partido,partido,Total (menos de),Menos de 248.5 puntos,0.9039,0,254
+2026-12-28,401910209,GS @ PHX,partido,partido,Total (más de),Más de 194.5 puntos,0.9075,1,217
+2026-12-28,401910209,GS @ PHX,partido,partido,Total (menos de),Menos de 247.5 puntos,0.9061,1,217
+2026-12-28,401910210,MIN @ DEN,partido,partido,Total (más de),Más de 203.5 puntos,0.9079,1,214
+2026-12-28,401910210,MIN @ DEN,partido,partido,Total (menos de),Menos de 256.5 puntos,0.9058,1,214
