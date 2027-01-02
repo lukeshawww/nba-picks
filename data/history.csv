@@ -6747,3 +6747,157 @@ date,game_id,partido,tipo,nivel,mercado,seleccion,prob,resultado,real
 2026-12-31,401910234,NY @ PHX,partido,partido,Total (más de),Más de 188.5 puntos,0.9002,1,223
 2026-12-31,401910234,NY @ PHX,partido,partido,Total (menos de),Menos de 240.5 puntos,0.9058,1,223
 2026-12-31,401910234,NY @ PHX,partido,partido_alto,Ganador,Gana PHX,0.4652,1,102-121
+2027-01-01,401910240,BOS @ UTAH,jugador,seguro,Pts+Reb+Ast,Lauri Markkanen 15+ pts+reb+ast,0.9717,1,16
+2027-01-01,401910238,PHI @ MIL,jugador,seguro,Pts+Reb+Ast,Tyrese Maxey 20+ pts+reb+ast,0.9708,1,37
+2027-01-01,401910239,DAL @ HOU,jugador,seguro,Pts+Ast,Amen Thompson 10+ pts+ast,0.9707,1,23
+2027-01-01,401910240,BOS @ UTAH,jugador,seguro,Pts+Ast,Keyonte George 15+ pts+ast,0.9706,1,19
+2027-01-01,401910238,PHI @ MIL,jugador,seguro,Pts+Reb+Ast,Joel Embiid 20+ pts+reb+ast,0.9699,1,35
+2027-01-01,401910235,SA @ WSH,jugador,seguro,Pts+Ast,Victor Wembanyama 20+ pts+ast,0.9689,1,25
+2027-01-01,401910237,LAC @ TOR,jugador,seguro,Reb+Ast,Jakob Poeltl 5+ reb+ast,0.9682,nula,
+2027-01-01,401910237,LAC @ TOR,jugador,seguro,Pts+Reb,Jakob Poeltl 10+ pts+reb,0.9679,nula,
+2027-01-01,401910235,SA @ WSH,jugador,seguro,Pts+Reb,Alex Sarr 10+ pts+reb,0.965,0,6
+2027-01-01,401910235,SA @ WSH,jugador,seguro,Pts+Reb+Ast,AJ Dybantsa 15+ pts+reb+ast,0.9624,1,35
+2027-01-01,401910236,ORL @ DET,jugador,seguro,Pts+Reb,Ausar Thompson 10+ pts+reb,0.9607,1,24
+2027-01-01,401910235,SA @ WSH,jugador,seguro,Reb+Ast,Dylan Harper 5+ reb+ast,0.9598,1,21
+2027-01-01,401910237,LAC @ TOR,jugador,seguro,Pts+Ast,Immanuel Quickley 15+ pts+ast,0.9598,1,27
+2027-01-01,401910239,DAL @ HOU,jugador,seguro,Pts+Reb,Kevin Durant 15+ pts+reb,0.9595,1,22
+2027-01-01,401910236,ORL @ DET,jugador,seguro,Pts+Ast,Daniss Jenkins 10+ pts+ast,0.9589,1,28
+2027-01-01,401910235,SA @ WSH,jugador,seguro,Pts+Reb+Ast,Devin Vassell 10+ pts+reb+ast,0.9561,1,21
+2027-01-01,401910237,LAC @ TOR,jugador,seguro,Pts+Reb+Ast,Collin Murray-Boyles 10+ pts+reb+ast,0.9542,1,35
+2027-01-01,401910239,DAL @ HOU,jugador,seguro,Pts+Ast,Cooper Flagg 20+ pts+ast,0.9539,nula,
+2027-01-01,401910235,SA @ WSH,jugador,seguro,Pts+Reb+Ast,Tobias Harris 10+ pts+reb+ast,0.9524,1,22
+2027-01-01,401910239,DAL @ HOU,jugador,seguro,Pts+Ast,Kevin Durant 15+ pts+ast,0.9512,1,24
+2027-01-01,401910238,PHI @ MIL,jugador,seguro,Pts+Reb,Tyrese Maxey 15+ pts+reb,0.95,1,32
+2027-01-01,401910235,SA @ WSH,jugador,seguro,Pts+Reb,Tobias Harris 10+ pts+reb,0.9498,1,20
+2027-01-01,401910240,BOS @ UTAH,jugador,seguro,Pts+Ast,Derrick White 10+ pts+ast,0.9497,1,35
+2027-01-01,401910239,DAL @ HOU,jugador,seguro,Pts+Reb+Ast,Cooper Flagg 25+ pts+reb+ast,0.9496,nula,
+2027-01-01,401910240,BOS @ UTAH,jugador,seguro,Pts+Reb,Lauri Markkanen 15+ pts+reb,0.9485,0,14
+2027-01-01,401910235,SA @ WSH,jugador,seguro,Pts+Reb+Ast,Victor Wembanyama 30+ pts+reb+ast,0.9473,1,35
+2027-01-01,401910235,SA @ WSH,jugador,seguro,Pts+Ast,Trae Young 15+ pts+ast,0.9466,1,22
+2027-01-01,401910235,SA @ WSH,jugador,seguro,Pts+Reb+Ast,Dylan Harper 15+ pts+reb+ast,0.9461,1,42
+2027-01-01,401910236,ORL @ DET,jugador,seguro,Pts+Reb+Ast,Duncan Robinson 10+ pts+reb+ast,0.943,1,17
+2027-01-01,401910240,BOS @ UTAH,jugador,seguro,Pts+Reb,Derrick White 10+ pts+reb,0.9428,1,37
+2027-01-01,401910235,SA @ WSH,jugador,seguro,Rebotes,Victor Wembanyama 7+ rebotes,0.9423,1,10
+2027-01-01,401910239,DAL @ HOU,jugador,seguro,Pts+Reb,Cooper Flagg 20+ pts+reb,0.9418,nula,
+2027-01-01,401910238,PHI @ MIL,jugador,seguro,Pts+Ast,LeBron James 15+ pts+ast,0.9417,1,28
+2027-01-01,401910238,PHI @ MIL,jugador,seguro,Reb+Ast,VJ Edgecombe 5+ reb+ast,0.9414,nula,
+2027-01-01,401910240,BOS @ UTAH,jugador,seguro,Puntos,Lauri Markkanen 10+ puntos,0.9413,1,12
+2027-01-01,401910240,BOS @ UTAH,jugador,seguro,Pts+Reb+Ast,Paul George 15+ pts+reb+ast,0.9409,1,45
+2027-01-01,401910237,LAC @ TOR,jugador,seguro,Pts+Reb,Keaton Wagler 10+ pts+reb,0.9399,1,31
+2027-01-01,401910235,SA @ WSH,jugador,seguro,Pts+Reb+Ast,Anthony Davis 20+ pts+reb+ast,0.9398,nula,
+2027-01-01,401910236,ORL @ DET,jugador,seguro,Pts+Reb+Ast,Desmond Bane 15+ pts+reb+ast,0.9387,1,30
+2027-01-01,401910236,ORL @ DET,jugador,seguro,Pts+Reb+Ast,Ausar Thompson 15+ pts+reb+ast,0.9369,1,30
+2027-01-01,401910240,BOS @ UTAH,jugador,seguro,Pts+Ast,Payton Pritchard 10+ pts+ast,0.9352,1,16
+2027-01-01,401910237,LAC @ TOR,jugador,seguro,Rebotes,RJ Barrett 3+ rebotes,0.9342,1,5
+2027-01-01,401910237,LAC @ TOR,jugador,seguro,Pts+Reb,RJ Barrett 15+ pts+reb,0.9337,1,30
+2027-01-01,401910239,DAL @ HOU,jugador,seguro,Pts+Reb+Ast,Alperen Sengun 25+ pts+reb+ast,0.9325,1,31
+2027-01-01,401910238,PHI @ MIL,jugador,seguro,Pts+Ast,Joel Embiid 15+ pts+ast,0.9324,1,27
+2027-01-01,401910239,DAL @ HOU,jugador,seguro,Rebotes,Alperen Sengun 5+ rebotes,0.9309,1,7
+2027-01-01,401910239,DAL @ HOU,jugador,seguro,Reb+Ast,Alperen Sengun 10+ reb+ast,0.9304,1,10
+2027-01-01,401910236,ORL @ DET,jugador,seguro,Puntos,Desmond Bane 10+ puntos,0.9297,1,20
+2027-01-01,401910238,PHI @ MIL,jugador,seguro,Pts+Reb,Brayden Burries 10+ pts+reb,0.929,1,17
+2027-01-01,401910237,LAC @ TOR,jugador,seguro,Reb+Ast,Aaron Gordon 5+ reb+ast,0.9277,1,11
+2027-01-01,401910238,PHI @ MIL,jugador,seguro,Reb+Ast,Tyler Herro 5+ reb+ast,0.9275,1,5
+2027-01-01,401910236,ORL @ DET,jugador,seguro,Pts+Reb,Isaiah Joe 10+ pts+reb,0.9273,1,20
+2027-01-01,401910239,DAL @ HOU,jugador,seguro,Pts+Reb+Ast,Amen Thompson 15+ pts+reb+ast,0.9271,1,31
+2027-01-01,401910238,PHI @ MIL,jugador,seguro,Rebotes,Joel Embiid 5+ rebotes,0.9267,1,8
+2027-01-01,401910237,LAC @ TOR,jugador,seguro,Pts+Ast,RJ Barrett 15+ pts+ast,0.9246,1,30
+2027-01-01,401910238,PHI @ MIL,jugador,seguro,Pts+Reb+Ast,LeBron James 20+ pts+reb+ast,0.9244,1,39
+2027-01-01,401910237,LAC @ TOR,jugador,seguro,Pts+Reb,Collin Murray-Boyles 10+ pts+reb,0.9237,1,33
+2027-01-01,401910238,PHI @ MIL,jugador,seguro,Pts+Ast,Tyler Herro 15+ pts+ast,0.9236,1,36
+2027-01-01,401910236,ORL @ DET,jugador,seguro,Pts+Ast,Ausar Thompson 10+ pts+ast,0.9223,1,20
+2027-01-01,401910237,LAC @ TOR,jugador,seguro,Asistencias,Jamal Shead 3+ asistencias,0.92,1,7
+2027-01-01,401910237,LAC @ TOR,jugador,seguro,Puntos,Immanuel Quickley 10+ puntos,0.9198,1,19
+2027-01-01,401910238,PHI @ MIL,jugador,seguro,Puntos,Tyrese Maxey 15+ puntos,0.9178,1,28
+2027-01-01,401910240,BOS @ UTAH,jugador,seguro,Pts+Reb+Ast,Keyonte George 20+ pts+reb+ast,0.9165,1,22
+2027-01-01,401910240,BOS @ UTAH,jugador,seguro,Pts+Reb+Ast,Brice Sensabaugh 10+ pts+reb+ast,0.9141,1,18
+2027-01-01,401910240,BOS @ UTAH,jugador,seguro,Rebotes,Paul George 3+ rebotes,0.912,1,8
+2027-01-01,401910239,DAL @ HOU,jugador,seguro,Pts+Reb+Ast,Kevin Durant 20+ pts+reb+ast,0.9093,1,28
+2027-01-01,401910240,BOS @ UTAH,jugador,seguro,Pts+Reb+Ast,Derrick White 15+ pts+reb+ast,0.905,1,44
+2027-01-01,401910236,ORL @ DET,jugador,seguro,Reb+Ast,Daniss Jenkins 5+ reb+ast,0.8949,1,5
+2027-01-01,401910239,DAL @ HOU,jugador,seguro,Rebotes,Tari Eason 3+ rebotes,0.8823,1,6
+2027-01-01,401910237,LAC @ TOR,jugador,valor,Asistencias 1er cuarto,Brandon Ingram 1+ asistencias 1er cuarto,0.6744,0,0
+2027-01-01,401910236,ORL @ DET,jugador,valor,Robos,Paul Reed 1+ robos,0.66,0,0
+2027-01-01,401910236,ORL @ DET,jugador,valor,Pts+Reb,Kevin Huerter 10+ pts+reb,0.6919,1,15
+2027-01-01,401910236,ORL @ DET,jugador,valor,Pts+Reb,Tristan da Silva 15+ pts+reb,0.6254,0,10
+2027-01-01,401910238,PHI @ MIL,jugador,valor,Robos,LeBron James 1+ robos,0.6942,0,0
+2027-01-01,401910240,BOS @ UTAH,jugador,valor,Robos,Derrick White 1+ robos,0.688,1,1
+2027-01-01,401910235,SA @ WSH,jugador,valor,Robos,Trae Young 1+ robos,0.6734,1,2
+2027-01-01,401910238,PHI @ MIL,jugador,valor,Pts+Ast,Pete Nance 5+ pts+ast,0.6438,0,2
+2027-01-01,401910238,PHI @ MIL,jugador,valor,Rebotes 1er cuarto,VJ Edgecombe 1+ rebotes 1er cuarto,0.6862,nula,
+2027-01-01,401910236,ORL @ DET,jugador,valor,Pts+Reb+Ast,Duncan Robinson 15+ pts+reb+ast,0.7074,1,17
+2027-01-01,401910239,DAL @ HOU,jugador,valor,Robos,Tari Eason 1+ robos,0.6793,0,0
+2027-01-01,401910236,ORL @ DET,jugador,valor,Puntos 1er cuarto,Tristan da Silva 3+ puntos 1er cuarto,0.6588,0,0
+2027-01-01,401910235,SA @ WSH,jugador,valor,Triples,Trae Young 2+ triples,0.6205,0,1
+2027-01-01,401910236,ORL @ DET,jugador,valor,Pts+Reb,Daniss Jenkins 15+ pts+reb,0.6446,1,27
+2027-01-01,401910237,LAC @ TOR,jugador,valor,Puntos,Immanuel Quickley 15+ puntos,0.6842,1,19
+2027-01-01,401910236,ORL @ DET,jugador,valor,Puntos 1er cuarto,Duncan Robinson 3+ puntos 1er cuarto,0.6681,1,3
+2027-01-01,401910238,PHI @ MIL,jugador,valor,Asistencias 1er cuarto,Joel Embiid 1+ asistencias 1er cuarto,0.6479,0,0
+2027-01-01,401910235,SA @ WSH,jugador,alto,Pts+Reb+Ast,Anthony Davis 35+ pts+reb+ast,0.5297,nula,
+2027-01-01,401910240,BOS @ UTAH,jugador,alto,Pts+Reb+Ast,Keyonte George 30+ pts+reb+ast,0.5368,0,22
+2027-01-01,401910235,SA @ WSH,jugador,alto,Reb+Ast,Victor Wembanyama 15+ reb+ast,0.5116,0,11
+2027-01-01,401910235,SA @ WSH,jugador,alto,Pts+Reb,Devin Vassell 15+ pts+reb,0.5149,1,20
+2027-01-01,401910239,DAL @ HOU,jugador,alto,Asistencias,Caleb Martin 3+ asistencias,0.4899,nula,
+2027-01-01,401910235,SA @ WSH,jugador,alto,Pts+Reb+Ast,Victor Wembanyama 45+ pts+reb+ast,0.5156,0,35
+2027-01-01,401910239,DAL @ HOU,jugador,alto,Asistencias,Marcus Smart 3+ asistencias,0.5264,nula,
+2027-01-01,401910235,SA @ WSH,jugador,alto,Rebotes,Tobias Harris 7+ rebotes,0.4562,0,2
+2027-01-01,401910239,DAL @ HOU,jugador,alto,Triples,Cooper Flagg 2+ triples,0.4934,nula,
+2027-01-01,401910239,DAL @ HOU,jugador,alto,Rebotes 1er cuarto,Fred VanVleet 1+ rebotes 1er cuarto,0.5063,1,1
+2027-01-01,401910238,PHI @ MIL,jugador,alto,Puntos 1er cuarto,VJ Edgecombe 3+ puntos 1er cuarto,0.5623,nula,
+2027-01-01,401910238,PHI @ MIL,jugador,alto,Robos,VJ Edgecombe 2+ robos,0.4743,nula,
+2027-01-01,401910236,ORL @ DET,jugador,alto,Puntos,Daniss Jenkins 15+ puntos,0.4366,1,25
+2027-01-01,401910238,PHI @ MIL,jugador,alto,Reb+Ast,Dean Wade 5+ reb+ast,0.531,0,4
+2027-01-01,401910239,DAL @ HOU,jugador,alto,Pts+Ast,Jabari Smith Jr. 15+ pts+ast,0.53,1,22
+2027-01-01,401910236,ORL @ DET,jugador,alto,Puntos,Wendell Carter Jr. 10+ puntos,0.5084,1,20
+2027-01-01,401910239,DAL @ HOU,jugador,alto,Rebotes 1er cuarto,Alperen Sengun 3+ rebotes 1er cuarto,0.4993,0,1
+2027-01-01,401910235,SA @ WSH,jugador,alto,Pts+Ast,Anthony Davis 25+ pts+ast,0.4889,nula,
+2027-01-01,401910236,ORL @ DET,jugador,alto,Robos,Ausar Thompson 2+ robos,0.4872,0,1
+2027-01-01,401910237,LAC @ TOR,jugador,alto,Robos,Keaton Wagler 1+ robos,0.4821,0,0
+2027-01-01,401910236,ORL @ DET,jugador,alto,Pts+Ast,Tristan da Silva 15+ pts+ast,0.4819,0,9
+2027-01-01,401910239,DAL @ HOU,jugador,alto,Pts+Reb,Jabari Smith Jr. 20+ pts+reb,0.4778,1,22
+2027-01-01,401910236,ORL @ DET,jugador,alto,Puntos,Paul Reed 10+ puntos,0.467,0,2
+2027-01-01,401910238,PHI @ MIL,jugador,alto,Rebotes,Pete Nance 3+ rebotes,0.4643,0,1
+2027-01-01,401910240,BOS @ UTAH,jugador,alto,Puntos,Lauri Markkanen 20+ puntos,0.459,0,12
+2027-01-01,401910238,PHI @ MIL,jugador,alto,Pts+Reb+Ast,Dean Wade 10+ pts+reb+ast,0.4515,0,4
+2027-01-01,401910240,BOS @ UTAH,jugador,alto,Puntos,Paul George 20+ puntos,0.4383,1,33
+2027-01-01,401910236,ORL @ DET,jugador,alto,Pts+Ast,Isaiah Joe 20+ pts+ast,0.4219,1,20
+2027-01-01,401910236,ORL @ DET,jugador,alto,Puntos,Duncan Robinson 15+ puntos,0.4127,0,10
+2027-01-01,401910238,PHI @ MIL,jugador,alto,Pts+Reb,Ousmane Dieng 10+ pts+reb,0.4037,1,11
+2027-01-01,401910239,DAL @ HOU,jugador,alto,Tapones,Kevin Durant 1+ tapones,0.4021,1,1
+2027-01-01,401910239,DAL @ HOU,jugador,alto,Rebotes,Alperen Sengun 10+ rebotes,0.4003,0,7
+2027-01-01,401910236,ORL @ DET,jugador,alto,Asistencias,Daniss Jenkins 5+ asistencias,0.5222,0,3
+2027-01-01,401910237,LAC @ TOR,jugador,alto,Robos,Brook Lopez 1+ robos,0.408,0,0
+2027-01-01,401910239,DAL @ HOU,jugador,alto,Puntos,Daniel Gafford 10+ puntos,0.5031,nula,
+2027-01-01,401910238,PHI @ MIL,jugador,alto,Asistencias,Ryan Rollins 5+ asistencias,0.4611,nula,
+2027-01-01,401910237,LAC @ TOR,jugador,alto,Puntos,Jamison Battle 10+ puntos,0.5121,0,9
+2027-01-01,401910237,LAC @ TOR,jugador,alto,Robos,Collin Murray-Boyles 2+ robos,0.5412,1,9
+2027-01-01,401910237,LAC @ TOR,jugador,alto,Robos,Max Strus 1+ robos,0.4635,0,0
+2027-01-01,401910235,SA @ WSH,jugador,alto,Rebotes,Trae Young 3+ rebotes,0.5044,1,3
+2027-01-01,401910235,SA @ WSH,jugador,alto,Rebotes 1er cuarto,Trae Young 1+ rebotes 1er cuarto,0.4593,0,0
+2027-01-01,401910236,ORL @ DET,jugador,alto,Puntos 1er cuarto,Ausar Thompson 3+ puntos 1er cuarto,0.4596,0,2
+2027-01-01,401910236,ORL @ DET,jugador,alto,Pts+Reb+Ast,Duncan Robinson 20+ pts+reb+ast,0.4052,0,17
+2027-01-01,401910238,PHI @ MIL,jugador,alto,Rebotes,Ousmane Dieng 3+ rebotes,0.5218,1,4
+2027-01-01,401910237,LAC @ TOR,jugador,alto,Pts+Reb,Jamal Shead 10+ pts+reb,0.5232,0,4
+2027-01-01,401910237,LAC @ TOR,jugador,alto,Puntos 1er cuarto,Brook Lopez 3+ puntos 1er cuarto,0.4933,0,0
+2027-01-01,401910238,PHI @ MIL,jugador,alto,Puntos 1er cuarto,Jaylen Brown 5+ puntos 1er cuarto,0.4861,1,6
+2027-01-01,401910240,BOS @ UTAH,jugador,alto,Triples,Baylor Scheierman 2+ triples,0.4732,0,0
+2027-01-01,401910237,LAC @ TOR,jugador,alto,Pts+Ast,Immanuel Quickley 25+ pts+ast,0.5383,1,27
+2027-01-01,401910235,SA @ WSH,jugador,alto,Pts+Reb+Ast,Carter Bryant 10+ pts+reb+ast,0.5042,1,19
+2027-01-01,401910237,LAC @ TOR,jugador,alto,Rebotes,Max Strus 5+ rebotes,0.4678,1,7
+2027-01-01,401910240,BOS @ UTAH,jugador,alto,Tapones,Derrick White 1+ tapones,0.4056,1,1
+2027-01-01,401910240,BOS @ UTAH,jugador,alto,Reb+Ast,Derrick White 10+ reb+ast,0.3764,1,16
+2027-01-01,401910237,LAC @ TOR,jugador,alto,Rebotes,Allen Graves 5+ rebotes,0.4702,1,14
+2027-01-01,401910240,BOS @ UTAH,jugador,alto,Robos,Sam Hauser 1+ robos,0.4032,0,0
+2027-01-01,,4 partidos,combinada,combinada,Combinada,Combinada de 4 (cuota justa 5.22),0.1915,0,1/4
+2027-01-01,401910235,SA @ WSH,partido,partido,Total (más de),Más de 190.5 puntos,0.9073,1,221
+2027-01-01,401910235,SA @ WSH,partido,partido,Total (menos de),Menos de 242.5 puntos,0.9002,1,221
+2027-01-01,401910236,ORL @ DET,partido,partido,Total (más de),Más de 186.5 puntos,0.9033,1,223
+2027-01-01,401910236,ORL @ DET,partido,partido,Total (menos de),Menos de 238.5 puntos,0.9043,1,223
+2027-01-01,401910237,LAC @ TOR,partido,partido,Total (más de),Más de 193.5 puntos,0.9058,1,225
+2027-01-01,401910237,LAC @ TOR,partido,partido,Total (menos de),Menos de 245.5 puntos,0.9018,1,225
+2027-01-01,401910238,PHI @ MIL,partido,partido,Total (más de),Más de 202.5 puntos,0.9061,1,214
+2027-01-01,401910238,PHI @ MIL,partido,partido,Total (menos de),Menos de 254.5 puntos,0.9015,1,214
+2027-01-01,401910239,DAL @ HOU,partido,partido,Total (más de),Más de 195.5 puntos,0.9056,1,218
+2027-01-01,401910239,DAL @ HOU,partido,partido,Total (menos de),Menos de 247.5 puntos,0.902,1,218
+2027-01-01,401910240,BOS @ UTAH,partido,partido,Total (más de),Más de 197.5 puntos,0.9078,1,228
+2027-01-01,401910240,BOS @ UTAH,partido,partido,Total (menos de),Menos de 250.5 puntos,0.9082,1,228
